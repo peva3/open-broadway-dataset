@@ -186,6 +186,11 @@ carries one open licence.
 | Kaggle "Broadway Datasets" | Requires an account/API token; mostly Tony winners and weekly grosses already covered elsewhere. |
 | Kaggle "Broadway Shows data" | Playbill-scraped grosses 1985–2022, licence "Unknown"; Playbill asks that content not be used to train models. |
 | Apify Playbill scraper | Paid third-party service. Out of scope (Section 36.4). |
+| IBDB via the Wayback Machine | `wayback/available` and CDX were probed for IBDB production URLs and prefixes; no snapshots were found for the tested patterns and the OBD numeric id cannot be confirmed as the IBDB production id. No recovery path. |
+| BroadwayWorld via the Wayback Machine | No archived snapshots exist for the tested missing-credit show and cast pages, so Wayback cannot fill BroadwayWorld's gaps. |
+| Wikipedia cast and infobox mining | Only 3 of 51 missing-cast articles had a usable bullet cast list (20 entries), and only 12 of 81 missing-creative articles had book/music/lyrics/director fields, several of them film rather than stage records. Too noisy to ingest broadly. |
+| Playbill pages via the Wayback Machine | Archived pages use the same data-poor layout; the person-list endpoint and later award tables are absent, so archives add nothing the live pages do not already provide. |
+| AboutTheArtists | Site notice explicitly prohibits scraping, derivative databases and AI use. Not accessed. |
 | `yuxinlg/musical_database_ibdb` | Scraper code only; explicitly ships no data and requires the same IBDB access that is blocked. |
 | `natyncaldas/broadway-grosses-dataset` | BroadwayWorld lifetime totals, one row per title. Only 48 of 1,005 title matches agreed with the seed's performance counts (e.g. *A Chorus Line* 2,456 vs 6,137), so a lifetime gross would attach to the wrong production. |
 
