@@ -2,8 +2,11 @@
 
 Legend: ✅ Complete · 🔄 In Progress · ⬜ Not Started · ⛔ Blocked
 
-**Current focus:** Phase 4 (Wikipedia enrichment) and Phase 7 (validation), then
-closing the 2021–2026 gap in the production index.
+**Current focus:** Phase 7 (QA invariants) and Phase 8 (database + API), then the
+read-only show and person pages. The dataset is complete enough to build on:
+every known production has a record and identity fields are 95–99% populated.
+Remaining holes are archival content, which the Phase 10 edit workflow is
+designed to close over time.
 
 ---
 
@@ -38,7 +41,7 @@ compiled dataset does not have.
 - [x] Seed index of productions with an opening date, 1927-01-01 → 2020 (7,114)
 - [x] Stable ids (`bway-<seed id>`) and file slugs (`<slug>-<year>`)
 - [x] Reconcile the seed's end date (2020) against current Broadway (2026) — 207 runs discovered, 25 merged back into cancelled seed records, 182 rendered
-- [ ] Verify the *Show Boat* 1927 opening house (seed says National Theatre, Washington DC; opened at the Ziegfeld)
+- [x] Verify the *Show Boat* 1927 opening house — Playbill confirms the Ziegfeld Theatre, New York
 - [x] Find and merge an authoritative list of openings 2021–2026 (Playbill weekly reports; 24 openings confirmed from article text)
 - [ ] Deduplicate productions that the seed splits or merges (revivals vs. transfers)
 
@@ -112,28 +115,107 @@ compiled dataset does not have.
 - [ ] Coverage report per field, per decade; publish it in the repo
 - [ ] Golden-file tests for the renderer
 
-## Phase 8 — Relational export ⬜
+## Phase 8 — Database and read API ⬜
 
-- [ ] Canonical `people/`, `theatres/`, `characters/` entity files
-- [ ] Export shows + credits + runs to SQLite and JSON
-- [ ] Stable public ids for people and characters (the front-end timeline depends on them)
-- [ ] Document the export contract for the front end
+Stack: PostgreSQL 16, FastAPI, SQLAlchemy 2 + Alembic, Pydantic v2. The
+Markdown/YAML corpus remains the seed and published export; PostgreSQL becomes
+the canonical store once edits go live. Python keeps the API and ETL in the same
+language as the existing pipeline.
 
-## Phase 9 — Front end ⬜
+- [ ] Add `docker-compose.dev.yml`: PostgreSQL, API, web, hot reload, named volumes
+- [ ] Schema: `productions`, `production_runs`, `venues`, `people`, `characters`, `credits`, `awards`, `award_productions`, `box_office_weeks`, `sources`, `flags`, `gaps`
+- [ ] Schema: `users`, `sessions`, `roles`, `change_proposals`, `proposal_changes`, `revisions`, `audit_log`
+- [ ] Keep flexible/rare fields as `JSONB`; keep every queryable relation typed
+- [ ] ETL: parse `data/shows/**/*.md` into the relational schema without losing provenance
+- [ ] ETL: load venues, box-office weeks, Tony records, Wikipedia metadata, source ids
+- [ ] Canonical person entity resolution: merge seed `id`, `pbp-`, `pbd-`, `bww-` duplicates into one person + aliases + redirect ids
+- [ ] Canonical theatre and character entities with stable public ids
+- [ ] Public URL ids: `/show/{slug}-{year}`, `/person/{person-slug}`, `/venue/{slug}`
+- [ ] Read API: list/filter shows, show detail, person detail, venue detail, coverage stats
+- [ ] Read API: credits, awards, runs, weekly box office embedded in detail responses
+- [ ] Search: PostgreSQL full-text (`tsvector`) + `pg_trgm` fuzzy title/person matching
+- [ ] Generate a typed TypeScript client from the OpenAPI schema
+- [ ] Contract tests: snapshot key API payloads; test 404s, pagination and filters
+- [ ] Rebuild/import job is idempotent and reports row counts vs. corpus counts
+- [ ] JSON export of the canonical database for repo backup, static archive and offline rebuilds
 
-- [ ] Design tokens and a `DESIGN.md` (contrast matrix, type scale, motion tokens)
-- [ ] Show page: run timeline with pauses and transfers
-- [ ] Person page: vertical career timeline (show → role → dates)
+## Phase 9 — Read-only show and person pages ⬜
+
+- [ ] `DESIGN.md`: colour tokens, type scale, spacing, chart palette, motion tokens
+- [ ] Next.js App Router + TypeScript shell, server components, ISR for show pages
+- [ ] Show page: identity header, status, run dates, venue, pre-Broadway engagements
+- [ ] Show page: interactive run timeline (previews, opening, closing, pauses, transfers)
+- [ ] Show page: cast table with characters, replacements, understudies, creative, producers, crew, orchestra
+- [ ] Show page: award timeline with wins/nominations and recipient links
+- [ ] Show page: weekly box-office chart (gross, attendance, capacity) with honest coverage labels
+- [ ] Show page: plot, sources, data gaps, last-updated and revision link
+- [ ] Person page: vertical career timeline (show → role → dates → award markers)
+- [ ] Person page: filter by cast / creative / crew / awards; link every credit back to its show
+- [ ] Venue page: production history and seat/capacity context
+- [ ] Chart primitives in `visx` + D3 scales; custom SVG, no default chart-library styling
+- [ ] Accessibility: WCAG 2.2 AA, keyboard navigation, reduced motion, chart data tables
+- [ ] SEO/social: metadata, canonical URLs, JSON-LD for productions and people
+- [ ] Playwright smoke tests + visual regression for show, person and venue pages
+- [ ] Render → score → revise loop per Anchor Section 79 on real pages, not mockups
+
+## Phase 10 — Edit proposals and moderation ⬜
+
+Rules: no anonymous writes. Every proposal carries an explanation and a factual
+source URL, and only an admin can approve it. The live record never changes until
+approval.
+
+- [ ] Authentication: GitHub OAuth first, email magic link later; no paid provider required
+- [ ] Roles: anonymous reader, registered proposer, moderator/admin
+- [ ] Proposal model: target entity, base revision, typed field/credit changes, explanation, source URL
+- [ ] Require explanation (minimum length) and a valid `http(s)` source URL on every proposal
+- [ ] Field-level edit UI: dates, venue, show type, counts, runtime, Wikipedia link
+- [ ] Credit edit UI: add/remove cast, replacement, understudy, creative, producer, crew, orchestra
+- [ ] Award edit UI: add nomination/win, recipient, category, year, link to person
+- [ ] Diff preview before submit: old value → proposed value, per field
+- [ ] Conflict detection: reject or rebase when the base revision is stale
+- [ ] Moderation queue: filter by show, age, field, proposer; approve/reject with reviewer note
+- [ ] Approval applies all changes in one transaction and writes a new revision
+- [ ] Revision history: per-field history, who changed it, when, explanation, source
+- [ ] Audit log for approvals, rejections, role changes, and person merges
+- [ ] Rate limiting, duplicate-proposal detection and basic spam controls
+- [ ] In-app notifications for proposer on decision; no paid email service in v1
+- [ ] Seed the first revisions from the imported corpus so history starts at a known baseline
+
+## Phase 11 — Editing QA, security and data integrity ⬜
+
+- [ ] Authorization tests: proposer cannot approve, admin-only routes, CSRF/session protection
+- [ ] Input validation and sanitisation on every writable field; URLs restricted to `http(s)`
+- [ ] XSS tests for free text, notes and source labels; sanitise rendered Markdown
+- [ ] Concurrency tests: two proposals on one field, stale base revision, rollback on failure
+- [ ] Invariant checks run before approval: closing ≥ opening, previews ≤ opening, performances > 0
+- [ ] Verified-NY-venue rule enforced on venue edits; pre-Broadway stays secondary
+- [ ] Person merge tool with undo and redirect preservation
+- [ ] Proposal abuse tests: oversized payloads, duplicate URLs, rate-limit enforcement
+- [ ] Accessibility tests for every edit form and the moderation queue
+- [ ] Backup/restore test: restore a snapshot and verify counts plus revision history
+
+## Phase 12 — Deployment and operations ⬜
+
+- [ ] Production Docker images for API and web; single Compose stack behind Caddy
+- [ ] PostgreSQL volume, migrations on deploy, least-privilege database roles
+- [ ] Nightly `pg_dump` plus periodic off-host copy; documented restore procedure
+- [ ] Health endpoint (liveness + readiness incl. database) and container health checks
+- [ ] Structured logs, request ids, basic metrics; no paid observability service
+- [ ] Deployment runbook and rollback steps
+- [ ] No GitHub Actions or other hosted automation without explicit approval
+
+## Phase 13 — Homepage, search and discovery (phase two) ⬜
+
+Only after the show/person pages and edit workflow are tested.
+
+- [ ] Homepage as an infographic entry point, not a generic marketing page
+- [ ] Global search across shows, people, venues, characters and awards
+- [ ] Filters: decade, genre, venue, award, run length, box-office coverage
 - [ ] Decade/genre/venue infographics in the usefulcharts.com register
-- [ ] Accessibility: WCAG floors, reduced motion, keyboard navigation
-- [ ] Render/score/revise loop per Anchor Section 79
-
-## Phase 10 — Packaging and deployment ⬜
-
-- [ ] Docker image for the site + data bundle
-- [ ] Static build pipeline from markdown → JSON → site
-- [ ] Health endpoint and container checks
-- [ ] Deployment runbook
+- [ ] Timeline and comparison views; shareable URLs for every view
+- [ ] Saved views or collections if a real user need appears
+- [ ] Performance budget for dense views; canvas/WebGL only if measurement requires it
+- [ ] Empty, loading and error states designed alongside the happy path
 
 ---
 
@@ -146,3 +228,9 @@ compiled dataset does not have.
    as a fallback. Open: whether to publish the cache itself so rebuilds are
    offline, since Playbill pages are not checksum-pinned.
 3. **Off-Broadway:** separate corpus after Broadway, or interleaved from day one?
+4. **Guest appearances:** add a separate `guest_appearances` bucket for documented
+   one-night cameos and walk-ons, rather than treating them as cast?
+5. **Edit accounts:** GitHub OAuth only for v1, or public email registration with
+   a moderation queue? The former is cheaper and less spam-prone.
+6. **Editable scope:** all show fields in v1, or start with credit/date corrections
+   and add the rest after the moderation flow is proven?
