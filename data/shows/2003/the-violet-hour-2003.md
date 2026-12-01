@@ -348,7 +348,22 @@ wikipedia:
   summary: "The Violet Hour is a play by Richard Greenberg which premiered at the  South Coast Repertory in 2002 and ran on Broadway in 2003."
   plot: "The play takes place in New York in 1919. A young publisher named John Pace Seavering has enough money to publish one book. He is torn between two options - publishing the gargantuan novel of his former college roommate, Denis McCleary, who hopes that he and his fiancée, Rosamund Plinth, can win the blessing of her wealthy father - or publishing the memoirs of his lover Jessie Brewster, a famous singer. Then, a mysterious machine appears in the office, spewing paper. John and his assistant Gidger discover that the papers are from books published far in the future, chronicling the history of the publishing house after it achieves success and prestige.  Gidger, John's assistant, learns that he is forgotten by time (while even his dog merits a mention). John learns that while he becomes a well-to-do publisher, the success has disastrous results for both Denis and Jessie. He tries to avert these fates by refusing to publish either manuscript, but realizes that their paths are unavoidable. Finally, he agrees to publish both, knowing that what happens afterwards is out of his hands."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11481-2004-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "The Violet Hour"
+    production_ids:
+      - "bway-11481"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-violet-hour-biltmore-theatre-vault-0000001525"
 source_material:
   work: null
   author: null
@@ -359,7 +374,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -376,6 +390,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Violet Hour
@@ -552,7 +569,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Outstanding Lighting Design | Donald Holder | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -567,10 +590,10 @@ The play takes place in New York in 1919. A young publisher named John Pace Seav
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Violet Hour](https://en.wikipedia.org/wiki/The_Violet_Hour) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

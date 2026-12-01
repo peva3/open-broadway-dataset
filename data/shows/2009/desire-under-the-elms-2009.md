@@ -358,7 +358,82 @@ wikipedia:
   summary: "Desire Under the Elms is a 1924 play written by Eugene O'Neill. Like Mourning Becomes Electra, Desire Under the Elms signifies an attempt by O'Neill to adapt plot elements and themes of Greek tragedy to a rural New England setting. It was inspired by the myth of Phaedra, Hippolytus, and Theseus. A film version was produced in 1958, and there is an operatic setting by Edward Thomas."
   plot: "Act 1, Scene 1\nThe play opens at the exterior of a farmhouse in New England. It is sunset on an early summer day in 1850. Eben Cabot enters and walks to the edge of the porch. He rings a bell to call in his half-brothers, Simeon and Peter, who emerge soon after Eben goes back inside. The two brothers begin to talk about gold in the west and the risk of leaving everything they have worked for here. Eben sticks his head out the window as the two brothers speculate over their father's disappearance to the west, saying that he hasn't left the farm in 30 years or more. They decide they can't go west until their father dies. Eben reveals himself then by saying he prays his father were dead. With one last look at the setting sun and the promise of the west, the brothers retreat inside for supper.\nAct 1, Scene 2\nThis scene opens at twilight in the kitchen of the farmhouse. As the three brothers eat dinner, Simeon and Peter reprimand Eben for speaking ill of their father. Eben then unloads his hate for his father because Eben blames him for his mother's death. He denounces his father saying he is his mother through and through. Eben also reveals his grudge against his half-brothers for not helping or protecting his mother. He then leaves to visit Min, his local prostitute. As Eben leaves, his brothers remark on how like his father he is.\nAct 1, Scene 3\nEben comes home late and wakes his brothers. He informs them that their father has remarried a 35-year-old woman and is on his way home. When Simeon and Peter realise the farm will go to her, they decide to go west. Eben desperately wants the farm because it belonged to his mother and he wishes to honor her memory. He offers to buy his brother's shares of the farm for $300 each. They tell him they will think about it, waiting to decide until they see their father's new wife and can see the money in person. However, as soon as Eben leaves the room, they decide to stop working the farm.\nAct 1, Scene 4\nThe brothers reveal to Eben they won't be working on the farm anymore, so Eben goes to milk the cows while Peter and Simeon get drunk. Eben returns to the house after seeing his father and his new wife on the horizon. Peter and Simeon decide to leave the farm and sign the papers for Eben. They walk outside; taunt their father, Ephraim, and his new wife, Abbie; and then leave for California. Abbie begins to explore the house and runs into Eben. They are attracted to one another but fight over the future possession of the farm. The scene closes with harsh words between Ephraim and Eben.\nAct 2, Scene 1\nThis scene takes place outside the farmhouse two months later. Abbie catches Eben on the way to visit Min, his choice prostitute. She tries to seduce him, but he has only a mind for owning the farm and leaves her. Ephraim enters and is transformed. He is now gentle and is coming around to the idea of Eben owning the farm. Abbie gets upset at possibly losing the farm to Eben and claims he was lusting after her. Ephraim wants to throw Eben off the farm, but Abbie convinces him that Eben is needed to do the farm work. She then suggests they have a son, and Ephraim promises to give her the farm if she does.\nAct 2, Scene 2\nEphraim and Abbie sit in their bedroom talking about having a son. Ephraim tells the story of how he made the farm when he was only 20 years old and the terrible loneliness he has experienced with his wives. Abbie has no interest in his story, and he leaves. Abbie then goes to Eben's room and kisses him. He kisses her, but then, confused, pushes her away. However, caught in her power, he agrees to court her in the parlor that has been closed since his mother's death.\nAct 2, Scene 3\nEben meets Abbie in the parlor where Eben talks about his mother, beginning to cry. Abbie comforts him, saying that she could be a new mom to him and asks him to kiss her. Eventually Eben gives in and admits he loves her and has since the first hour he met her.\nAct 2, Scene 4\nAbbie bids Eben goodbye as he …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324617-2009-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2009
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Richard Woodbury"
+    recipient_type: "person"
+    person_id: "93270"
+    productions:
+      - "Desire Under the Elms"
+    production_ids:
+      - "bway-324617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/desire-under-the-elms-st-james-theatre-vault-0000004167"
+  - id: "playbill-324617-2009-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2009
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Walt Spangler"
+    recipient_type: "person"
+    person_id: "108898"
+    productions:
+      - "Desire Under the Elms"
+    production_ids:
+      - "bway-324617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/desire-under-the-elms-st-james-theatre-vault-0000004167"
+  - id: "playbill-324617-2009-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2009
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Desire Under the Elms"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Desire Under the Elms"
+    production_ids:
+      - "bway-324617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/desire-under-the-elms-st-james-theatre-vault-0000004167"
+  - id: "playbill-324617-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Carla Gugino"
+    recipient_type: "person"
+    person_id: "14425"
+    productions:
+      - "Desire Under the Elms"
+    production_ids:
+      - "bway-324617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/desire-under-the-elms-st-james-theatre-vault-0000004167"
+  - id: "playbill-324617-2009-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2009
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Walt Spangler"
+    recipient_type: "person"
+    person_id: "108898"
+    productions:
+      - "Desire Under the Elms"
+    production_ids:
+      - "bway-324617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/desire-under-the-elms-st-james-theatre-vault-0000004167"
 source_material:
   work: null
   author: null
@@ -370,7 +445,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -387,6 +461,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Desire Under the Elms
@@ -562,7 +639,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Outstanding Music in a Play | Richard Woodbury | nominated |
+| 2009 | Outstanding Set Design for a Play | Walt Spangler | nominated |
+| 2009 | Distinguished Revival of a Play | Desire Under the Elms | nominated |
+| 2009 | Outstanding Actress in a Play | Carla Gugino | nominated |
+| 2009 | Outstanding Set Design | Walt Spangler | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -593,10 +680,10 @@ Abbie bids Eben goodbye as he …
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Desire Under the Elms](https://en.wikipedia.org/wiki/Desire_Under_the_Elms) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

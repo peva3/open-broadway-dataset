@@ -420,6 +420,36 @@ awards:
     note: "Music by Kurt Weil, lyrics by Bertolt Brecht. Adapted by Michael Feingold"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-2820-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Happy End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Happy End"
+    production_ids:
+      - "bway-2820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/happy-end-martin-beck-theatre-vault-0000008233"
+  - id: "playbill-2820-1977-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1977
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Meryl Streep"
+    recipient_type: "person"
+    person_id: "78327"
+    productions:
+      - "Happy End"
+    production_ids:
+      - "bway-2820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/happy-end-martin-beck-theatre-vault-0000008233"
 source_material:
   work: null
   author: null
@@ -444,6 +474,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -608,15 +641,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Book (Musical) | Happy End | nominated |
 | 1977 | Musical | Happy End | nominated |
 | 1977 | Original Musical Score | Happy End | nominated |
+| 1977 | Outstanding Musical | Happy End | nominated |
+| 1977 | Outstanding Actress in a Musical | Meryl Streep | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -641,3 +676,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

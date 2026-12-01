@@ -690,6 +690,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324690-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
+  - id: "playbill-324690-2009-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2009
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
+  - id: "playbill-324690-2009-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2009
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
+  - id: "playbill-324690-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
+  - id: "playbill-324690-2009-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
+  - id: "playbill-324690-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "Irving Berlin's White Christmas"
+    production_ids:
+      - "bway-324690"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irving-berlins-white-christmas-marquis-theatre-vault-0000008176"
 source_material:
   work: null
   author: null
@@ -713,6 +803,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -941,14 +1034,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Choreographer | Randy Skinner | nominated |
 | 2009 | Orchestrations | Larry Blank | nominated |
+| 2009 | Outstanding Director of a Musical | Walter Bobbie | nominated |
+| 2009 | Outstanding Set Design for a Musical | Anna Louizos | nominated |
+| 2009 | Outstanding Sound Design | Acme Sound Partners | nominated |
+| 2009 | Outstanding Costume Design | Carrie F. Robbins | nominated |
+| 2009 | Outstanding Orchestrations | Larry Blank | nominated |
+| 2009 | Outstanding Choreography | Randy Skinner | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -971,3 +1070,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

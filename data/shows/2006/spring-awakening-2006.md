@@ -1561,6 +1561,276 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-10980-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "John Gallagher, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2007
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Steven Sater"
+    recipient_type: "person"
+    person_id: "101704"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2007
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Duncan Sheik"
+    recipient_type: "person"
+    person_id: "25938"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2007
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jonathan Groff"
+    recipient_type: "person"
+    person_id: "59143"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Bill T. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Lea Michele"
+    recipient_type: "person"
+    person_id: "65474"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Steven Sater"
+    recipient_type: "person"
+    person_id: "101704"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2007
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Duncan Sheik"
+    recipient_type: "person"
+    person_id: "25938"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2007
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2007
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-best-musical-00"
+    award: "Best Musical"
+    year: 2007
+    category: "Best Musical"
+    result: "won"
+    recipient: "Steven Sater"
+    recipient_type: "person"
+    person_id: "101704"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-best-musical-01"
+    award: "Best Musical"
+    year: 2007
+    category: "Best Musical"
+    result: "won"
+    recipient: "Duncan Sheik"
+    recipient_type: "person"
+    person_id: "25938"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2007
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2007
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
+  - id: "playbill-10980-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jonathan Groff"
+    recipient_type: "person"
+    person_id: "59143"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-10980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spring-awakening-eugene-oneill-theatre-vault-0000004687"
 source_material:
   work: null
   author: null
@@ -1588,6 +1858,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1866,9 +2139,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 8 wins, 3 nominations.
+Awards: 20 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Musical) | Jonathan Groff | nominated |
 | 2007 | Actor (Featured Role – Musical) | John Gallagher, Jr. | won |
@@ -1881,8 +2154,26 @@ Tony Awards: 8 wins, 3 nominations.
 | 2007 | Orchestrations | Duncan Sheik | won |
 | 2007 | Original Musical Score | Spring Awakening | won |
 | 2007 | Scenic Design (Musical) | Christine Jones | nominated |
+| 2007 | Outstanding Actor in a Musical | John Gallagher, Jr. | nominated |
+| 2007 | Outstanding Book of a Musical | Steven Sater | nominated |
+| 2007 | Outstanding Orchestrations | Duncan Sheik | nominated |
+| 2007 | Outstanding Musical | Spring Awakening | won |
+| 2007 | Outstanding Actor in a Musical | Jonathan Groff | nominated |
+| 2007 | Outstanding Director of a Musical | Michael Mayer | won |
+| 2007 | Outstanding Choreography | Bill T. Jones | nominated |
+| 2007 | Outstanding Actress in a Musical | Lea Michele | nominated |
+| 2007 | Outstanding Lyrics | Steven Sater | won |
+| 2007 | Outstanding Music | Duncan Sheik | won |
+| 2007 | Distinguished Production of a Musical | Spring Awakening | won |
+| 2007 | Outstanding New Broadway Musical | Spring Awakening | won |
+| 2007 | Best Musical | Steven Sater | won |
+| 2007 | Best Musical | Duncan Sheik | won |
+| 2007 | Outstanding Director of a Musical | Michael Mayer | won |
+| 2007 | Outstanding New Broadway Musical | Spring Awakening | won |
+| 2007 | Outstanding New Score | Spring Awakening | won |
+| 2007 | Theatre World Award | Jonathan Groff | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1910,3 +2201,4 @@ Martha accidentally admits to her friends that her father abuses her physically 
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

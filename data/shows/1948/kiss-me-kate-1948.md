@@ -778,6 +778,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
+  - id: "playbill-5465-1949-best-musical-00"
+    award: "Best Musical"
+    year: 1949
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Cole Porter"
+    recipient_type: "person"
+    person_id: "19271"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5465"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183"
+  - id: "playbill-5465-1949-best-musical-01"
+    award: "Best Musical"
+    year: 1949
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Bella Spewack"
+    recipient_type: "person"
+    person_id: "9052"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5465"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183"
+  - id: "playbill-5465-1949-best-musical-02"
+    award: "Best Musical"
+    year: 1949
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Sam Spewack"
+    recipient_type: "person"
+    person_id: "98206"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5465"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-new-century-theatre-vault-0000006183"
 source_material:
   work: null
   author: null
@@ -805,6 +850,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1030,17 +1078,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 5 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Book (Musical) | Bella and Samuel Spewack | won |
 | 1949 | Costume Designer | Lemuel Ayers | won |
 | 1949 | Musical | Kiss Me Kate | won |
 | 1949 | Original Musical Score | Cole Porter | won |
 | 1949 | Producer (Musical) | Saint-Subber and Lemuel Ayers | won |
+| 1949 | Best Musical | Cole Porter | nominated |
+| 1949 | Best Musical | Bella Spewack | nominated |
+| 1949 | Best Musical | Sam Spewack | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1071,3 +1122,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1502,6 +1502,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-5475-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1993
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1993
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1993
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Jerome Sirlin"
+    recipient_type: "person"
+    person_id: "54844"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1993
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Kiss of the Spider Woman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1993
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-best-musical-00"
+    award: "Best Musical"
+    year: 1993
+    category: "Best Musical"
+    result: "won"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-best-musical-01"
+    award: "Best Musical"
+    year: 1993
+    category: "Best Musical"
+    result: "won"
+    recipient: "Fred Ebb"
+    recipient_type: "person"
+    person_id: "36386"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-best-musical-02"
+    award: "Best Musical"
+    year: 1993
+    category: "Best Musical"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1994-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1994
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1994-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1994
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Kiss of the Spider Woman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1995-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1995
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Vanessa Williams"
+    recipient_type: "person"
+    person_id: "106718"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
+  - id: "playbill-5475-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Kiss of the Spider Woman"
+    production_ids:
+      - "bway-5475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-of-the-spider-woman-broadhurst-theatre-vault-0000002005"
 source_material:
   work: null
   author: null
@@ -1529,6 +1724,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1828,9 +2026,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 7 wins, 5 nominations.
+Awards: 19 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Musical) | Brent Carver | won |
 | 1993 | Actress (Musical) | Chita Rivera | won |
@@ -1844,8 +2042,21 @@ Tony Awards: 7 wins, 5 nominations.
 | 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | won |
 | 1993 | Original Musical Score | Kiss of the Spider Woman--The Musical | nominated |
 | 1993 | Scenic Designer | Jerome Sirlin | nominated |
+| 1993 | Outstanding Actor in a Musical | Brent Carver | won |
+| 1993 | Outstanding Music | John Kander | won |
+| 1993 | Outstanding Costume Design | Florence Klotz | won |
+| 1993 | Outstanding Set Design | Jerome Sirlin | nominated |
+| 1993 | Outstanding Musical | Kiss of the Spider Woman | won |
+| 1993 | Outstanding Actress in a Musical | Chita Rivera | won |
+| 1993 | Best Musical | John Kander | won |
+| 1993 | Best Musical | Fred Ebb | won |
+| 1993 | Best Musical | Terrence McNally | won |
+| 1994 | Outstanding Actress in a Musical | Chita Rivera | won |
+| 1994 | Outstanding New Broadway Musical | Kiss of the Spider Woman | won |
+| 1995 | Theatre World Award | Vanessa Williams | won |
+| 1993 | Theatre World Award | Brent Carver | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1872,3 +2083,4 @@ Molina is allowed a short telephone conversation with his mother, and he announc
 - `wikipedia` — [Kiss of the Spider Woman (musical)](https://en.wikipedia.org/wiki/Kiss_of_the_Spider_Woman_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

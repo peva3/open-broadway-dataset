@@ -4178,6 +4178,276 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-9921-2006-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2006
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Marshall Brickman"
+    recipient_type: "person"
+    person_id: "pbp-marshallbrickman"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2006
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Rick Elice"
+    recipient_type: "person"
+    person_id: "93317"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2006
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "John Lloyd Young"
+    recipient_type: "person"
+    person_id: "57991"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christian Hoff"
+    recipient_type: "person"
+    person_id: "17823"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2006
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Jersey Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2006
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Reichard"
+    recipient_type: "person"
+    person_id: "21050"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2006
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Steve Canyon Kennedy"
+    recipient_type: "person"
+    person_id: "101493"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2006
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Jersey Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2006
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Jersey Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2006
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Jersey Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "John Lloyd Young"
+    recipient_type: "person"
+    person_id: "57991"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christian Hoff"
+    recipient_type: "person"
+    person_id: "17823"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2006
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2006
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2006
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
+  - id: "playbill-9921-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Lloyd Young"
+    recipient_type: "person"
+    person_id: "57991"
+    productions:
+      - "Jersey Boys"
+    production_ids:
+      - "bway-9921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jersey-boys-broadway-august-wilson-theatre-2005"
 source_material:
   work: null
   author: null
@@ -4205,6 +4475,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4553,9 +4826,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 12 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Musical) | John Lloyd Young | won |
 | 2006 | Actor (Featured Role – Musical) | Christian Hoff | won |
@@ -4565,8 +4838,26 @@ Tony Awards: 4 wins, 4 nominations.
 | 2006 | Musical | Jersey Boys | won |
 | 2006 | Orchestrations | Steve Orich | nominated |
 | 2006 | Scenic Design (Musical) | Klara Zieglerova | nominated |
+| 2006 | Outstanding Book of a Musical | Marshall Brickman | nominated |
+| 2006 | Outstanding Book of a Musical | Rick Elice | nominated |
+| 2006 | Outstanding Director of a Musical | Des McAnuff | nominated |
+| 2006 | Outstanding Actor in a Musical | John Lloyd Young | won |
+| 2006 | Outstanding Featured Actor in a Musical | Christian Hoff | nominated |
+| 2006 | Outstanding Musical | Jersey Boys | nominated |
+| 2006 | Outstanding Choreography | Sergio Trujillo | nominated |
+| 2006 | Outstanding Featured Actor in a Musical | Daniel Reichard | nominated |
+| 2006 | Outstanding Sound Design | Steve Canyon Kennedy | won |
+| 2006 | Outstanding New Broadway Musical | Jersey Boys | won |
+| 2006 | Distinguished Production of a Musical | Jersey Boys | won |
+| 2006 | Outstanding New Broadway Musical | Jersey Boys | won |
+| 2006 | Outstanding Actor in a Musical | John Lloyd Young | won |
+| 2006 | Outstanding Featured Actor in a Musical | Christian Hoff | nominated |
+| 2006 | Outstanding Director of a Musical | Des McAnuff | nominated |
+| 2006 | Outstanding Choreography | Sergio Trujillo | nominated |
+| 2006 | Outstanding Lighting Design | Howell Binkley | won |
+| 2006 | Theatre World Award | John Lloyd Young | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -4594,3 +4885,4 @@ Crewe schedules the group's first true recording session, and minutes before it 
 - `wikipedia` — [Jersey Boys](https://en.wikipedia.org/wiki/Jersey_Boys) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

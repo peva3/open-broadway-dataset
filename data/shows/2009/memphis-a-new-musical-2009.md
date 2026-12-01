@@ -725,7 +725,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 4 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Musical) | Chad Kimball | nominated |
 | 2010 | Actress (Musical) | Montego Glover | nominated |
@@ -736,7 +736,7 @@ Tony Awards: 4 wins, 4 nominations.
 | 2010 | Orchestrations | Daryl Waters & David Bryan | won |
 | 2010 | Original Musical Score | Memphis | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

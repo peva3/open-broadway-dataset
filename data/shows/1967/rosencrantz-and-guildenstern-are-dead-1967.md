@@ -616,6 +616,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "playbill-9317-1968-best-play-00"
+    award: "Best Play"
+    year: 1968
+    category: "Best Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rosencrantz-and-guildenstern-are-dead-alvin-theatre-vault-0000000888"
+  - id: "playbill-9317-1968-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1968
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Rosencrantz and Guildenstern Are Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rosencrantz and Guildenstern Are Dead"
+    production_ids:
+      - "bway-9317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rosencrantz-and-guildenstern-are-dead-alvin-theatre-vault-0000000888"
 source_material:
   work: null
   author: null
@@ -642,6 +672,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -835,9 +868,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 6 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1968 | Actor (Featured Role – Play) | Paul Hecht | nominated |
 | 1968 | Actor (Featured Role – Play) | Brian Murray | nominated |
@@ -847,8 +880,10 @@ Tony Awards: 4 wins, 4 nominations.
 | 1968 | Play | Rosencrantz and Guildenstern Are Dead | won |
 | 1968 | Producer (Play) | David Merrick Arts Foundation | won |
 | 1968 | Scenic Designer | Desmond Heeley | won |
+| 1968 | Best Play | Tom Stoppard | won |
+| 1968 | Outstanding Play | Rosencrantz and Guildenstern Are Dead | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -883,3 +918,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rosencrantz and Guildenstern Are Dead](https://en.wikipedia.org/wiki/Rosencrantz_and_Guildenstern_Are_Dead) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

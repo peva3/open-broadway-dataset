@@ -481,6 +481,66 @@ awards:
     note: "by David Mamet. Produced by Lincoln Center Theater, Gregory Mosher, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-323922-1988-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1988
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Speed-the-Plow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
+  - id: "playbill-323922-1988-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1988
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Gregory Mosher"
+    recipient_type: "person"
+    person_id: "41996"
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
+  - id: "playbill-323922-1988-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1988
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ron Silver"
+    recipient_type: "person"
+    person_id: "95690"
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
+  - id: "playbill-323922-1988-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1988
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Joe Mantegna"
+    recipient_type: "person"
+    person_id: "56399"
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-323922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-royale-theatre-vault-0000010198"
 source_material:
   work: null
   author: null
@@ -508,6 +568,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,15 +728,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Play) | Ron Silver | won |
 | 1988 | Director (Play) | Gregory Mosher | nominated |
 | 1988 | Play | Speed-the-Plow | nominated |
+| 1988 | Outstanding New Play | Speed-the-Plow | nominated |
+| 1988 | Outstanding Director of a Play | Gregory Mosher | nominated |
+| 1988 | Outstanding Actor in a Play | Ron Silver | won |
+| 1988 | Outstanding Actor in a Play | Joe Mantegna | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -701,3 +768,4 @@ The next morning Fox is back in Gould's office, excited about their upcoming mee
 - `wikipedia` — [Speed-the-Plow](https://en.wikipedia.org/wiki/Speed-the-Plow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

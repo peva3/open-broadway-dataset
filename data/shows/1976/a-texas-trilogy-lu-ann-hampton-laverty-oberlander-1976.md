@@ -280,7 +280,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311918-1977-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1977
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Everett McGill"
+    recipient_type: "person"
+    person_id: "33071"
+    productions:
+      - "A Texas Trilogy: Lu Ann Hampton Laverty Oberlander"
+    production_ids:
+      - "bway-311918"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-texas-trilogy-lu-ann-hampton-laverty-oberlander-broadhurst-theatre-vault-0000002023"
+  - id: "playbill-311918-1977-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1977
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Alan Schneider"
+    recipient_type: "person"
+    person_id: "1926"
+    productions:
+      - "A Texas Trilogy: Lu Ann Hampton Laverty Oberlander"
+    production_ids:
+      - "bway-311918"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-texas-trilogy-lu-ann-hampton-laverty-oberlander-broadhurst-theatre-vault-0000002023"
+  - id: "playbill-311918-1977-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1977
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Diane Ladd"
+    recipient_type: "person"
+    person_id: "23389"
+    productions:
+      - "A Texas Trilogy: Lu Ann Hampton Laverty Oberlander"
+    production_ids:
+      - "bway-311918"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-texas-trilogy-lu-ann-hampton-laverty-oberlander-broadhurst-theatre-vault-0000002023"
 source_material:
   work: null
   author: null
@@ -295,7 +340,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -304,6 +348,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Texas Trilogy: Lu Ann Hampton Laverty Oberlander
@@ -439,7 +486,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Outstanding Featured Actor in a Play | Everett McGill | nominated |
+| 1977 | Outstanding Director of a Play | Alan Schneider | won |
+| 1977 | Outstanding Actress in a Play | Diane Ladd | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -456,10 +511,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

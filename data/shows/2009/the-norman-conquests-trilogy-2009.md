@@ -455,7 +455,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Featured Role – Play) | Stephen Mangan | nominated |
 | 2009 | Actor (Featured Role – Play) | Paul Ritter | nominated |
@@ -465,7 +465,7 @@ Tony Awards: 1 win, 6 nominations.
 | 2009 | Revival (Play) | The Norman Conquests | won |
 | 2009 | Scenic Design (Play) | Rob Howell | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

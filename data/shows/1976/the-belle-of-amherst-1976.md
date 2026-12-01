@@ -155,6 +155,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323316-1976-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1976
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "The Belle of Amherst"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Belle of Amherst"
+    production_ids:
+      - "bway-323316"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-belle-of-amherst-longacre-theatre-vault-0000006894"
 source_material:
   work: null
   author: null
@@ -184,6 +199,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -309,13 +327,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Play) | Julie Harris | won |
+| 1976 | Unique Theatrical Experience | The Belle of Amherst | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -341,3 +360,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Belle of Amherst](https://en.wikipedia.org/wiki/The_Belle_of_Amherst) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

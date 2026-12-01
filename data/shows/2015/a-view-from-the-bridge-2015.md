@@ -497,6 +497,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331282-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Mark Strong"
+    recipient_type: "person"
+    person_id: "74812"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Nicola Walker"
+    recipient_type: "person"
+    person_id: "84751"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Ivo van Hove"
+    recipient_type: "person"
+    person_id: "49156"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2016
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Mark Strong"
+    recipient_type: "person"
+    person_id: "74812"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Nicola Walker"
+    recipient_type: "person"
+    person_id: "84751"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Ivo van Hove"
+    recipient_type: "person"
+    person_id: "49156"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
+  - id: "playbill-331282-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mark Strong"
+    recipient_type: "person"
+    person_id: "74812"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-331282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/a-view-from-the-bridge-lyceum-theatre-vault-0000014134"
 source_material:
   work: null
   author: null
@@ -524,6 +674,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,17 +834,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 7 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Mark Strong | nominated |
 | 2016 | Director (Play) | Ivo Van Hove | won |
 | 2016 | Lighting Design (Play) | Jan Versweyveld | nominated |
 | 2016 | Revival (Play) | Arthur Miller's A View from the Bridge | won |
 | 2016 | Scenic Design (Play) | Jan Versweyveld | nominated |
+| 2016 | Outstanding Revival of a Play | A View from the Bridge | won |
+| 2016 | Outstanding Actor in a Play | Mark Strong | nominated |
+| 2016 | Outstanding Actress in a Play | Nicola Walker | nominated |
+| 2016 | Outstanding Director of a Play | Ivo van Hove | won |
+| 2016 | Distinguished Revival of a Play | A View from the Bridge | won |
+| 2016 | Outstanding Actor in a Play | Mark Strong | nominated |
+| 2016 | Outstanding Actress in a Play | Nicola Walker | nominated |
+| 2016 | Outstanding Director of a Play | Ivo van Hove | won |
+| 2016 | Outstanding Revival of a Play | A View from the Bridge | nominated |
+| 2016 | Theatre World Award | Mark Strong | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -713,3 +876,4 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

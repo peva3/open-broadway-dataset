@@ -131,7 +131,22 @@ wikipedia:
   summary: "Bosoms and Neglect is a play by American playwright John Guare, first staged in 1979 at the Goodman Theatre in Chicago, Illinois."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323399-1979-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1979
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Kate Reid"
+    recipient_type: "person"
+    person_id: "62113"
+    productions:
+      - "Bosoms and Neglect"
+    production_ids:
+      - "bway-323399"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bosoms-and-neglect-longacre-theatre-vault-0000006885"
 source_material:
   work: null
   author: null
@@ -147,7 +162,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -161,6 +175,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Bosoms and Neglect
@@ -279,7 +296,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Outstanding Actress in a Play | Kate Reid | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -297,7 +320,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -305,3 +327,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bosoms and Neglect](https://en.wikipedia.org/wiki/Bosoms_and_Neglect) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

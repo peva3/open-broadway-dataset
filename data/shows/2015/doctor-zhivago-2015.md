@@ -971,7 +971,37 @@ wikipedia:
   summary: "Doctor Zhivago – A New Musical is a musical composed by Lucy Simon, lyrics by Michael Korie and Amy Powers, and book by Michael Weller; it is based on Boris Pasternak's 1957 novel Doctor Zhivago. It premiered in San Diego, California, in 2006, played in on tour in Australia in 2011, and, after several other productions, was staged on Broadway in 2015. Further productions have followed in several countries, including a long-running German production."
   plot: "In 1930s Moscow, a woman and a girl stand over the grave of a Russian poet, Dr. Zhivago. The scene shifts to another gravesite, decades earlier, in 1903. A young Yurii Zhivago says goodbye to his father and meets the couple who is taking him in. He becomes friends with the couple's daughter, Tonia, who is around his age. The scene shifts to yet another gravesite, 6 months later, where young Lara and her mother, Mrs. Guishar, mourn the death of Lara's father. Komarovsky, a friend of Lara's mother, buys a dress shop for Mrs. Guishar and hits on Lara, who is still a child. Young Lara, Tonia, and Yurii wonder about what the future will bring. (\"Two Worlds\")\nYears later, in August 1914, Yurii has graduated medical school and is engaged to Tonia. A teenaged Lara has become involved with Pasha, a revolutionary with the Communist party, who asks her to hide his gun. We see Pasha and other student revolutionaries start a protest that is violently broken up by the police. Yurii rushes out to help the wounded protestors.\nMeanwhile, Lara, who has been coerced into becoming Komarovsky's lover, is sick of being threatened by him and resolves to kill him. She hides Pasha's gun in her coat and follows Komarovsky to Yurii and Tonia's wedding, where Komarovsky gives a toast (\"Komarovsky's Toast\"). Lara tries to shoot Komarovsky, interrupting the festivities, but her aim is poor and she hits another man.\nYurii stitches up the wounded man and watches Lara and Komarovsky's conversation from afar. Yurii is intrigued by Lara and wonders what her relationship to Komarovsky is, and why she would shoot him. (\"Who Is She?\") After telling Komarovsky to stay away from her, Lara flees and Yurii confronts Komarovosky, who tells Yurii not to make an enemy of him.\nA few weeks later, at Pasha and Lara's wedding celebration, Pasha and his friends mock the tsar and dance. (\"It's a Godsend\") Later that night, Lara tells Pasha how she got involved with Komarovsky, and how she shot him because he acted like he owned her and would not stay away. She couldn't keep living like that, and thought killing him was the only way she could regain control of her life. (\"When the Music Played\") Lara then asks for Pasha's forgiveness, but he rushes out in a rage. Lara goes after him and runs into Yurii; he gives her his umbrella. (\"Who Is She? (Reprise)\")\nAt a train station, Yurii is saying goodbye to Anna, Alex, and Tonia before heading to the front as a field medic. He tells a worried Tonia that whenever she misses him, she should watch the moon and think of him, and that he will do the same. Time passes and Yurii sends letters to his family at home, telling Tonia that he is still watching the moon and thinking of her. (\"Watch The Moon\")\nIt is now 1915 and the soldiers at the front are trying to hold the front. Pasha, a soldier on the front lines, is trying to convince other soldiers to join the Communist cause. (\"Forward!\") The scene shifts to a field infirmary, where Lara is reporting for duty as a volunteer nurse. Yurii and Lara recognise each other, and she tells him that her husband's letters stopped when he was serving in this unit, and she came to the front looking for him. Yurii thanks her for trying to shoot Komarovsky, saying that Komarovsky drove his father to suicide. They talk about Yurii's poetry, and he reveals that his most famous poem was inspired by her. Yanko, a young soldier who is badly wounded, walks in and they attempt to treat him, pulling out the bullet. Yurii says that, by some miracle, the boy will live.\nBack in Moscow, Tonia reads to her parents and infant son a letter that Yurii has written her; in it, he speaks of Lara and praises her. In the field hospital, the nurses iron shirts and sheets and sing a folk song. The nurses tease Lara about her relationship with the doctor, and she says they're nothing more than friends. Yurii comes in and announces that the war is over. The nurses sing and dance in celebration. (\"Somewhere, My Love\")\nIt is …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331142-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tam Mutu"
+    recipient_type: "person"
+    person_id: "102970"
+    productions:
+      - "Doctor Zhivago"
+    production_ids:
+      - "bway-331142"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085"
+  - id: "playbill-331142-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Paul Alexander Nolan"
+    recipient_type: "person"
+    person_id: "87418"
+    productions:
+      - "Doctor Zhivago"
+    production_ids:
+      - "bway-331142"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doctor-zhivago-broadway-theatre-vault-0000014085"
 source_material:
   work: null
   author: null
@@ -982,7 +1012,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -999,6 +1028,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Doctor Zhivago
@@ -1269,7 +1301,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Distinguished Performance | Tam Mutu | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | Paul Alexander Nolan | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1292,10 +1331,10 @@ It is …
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doctor Zhivago (musical)](https://en.wikipedia.org/wiki/Doctor_Zhivago_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

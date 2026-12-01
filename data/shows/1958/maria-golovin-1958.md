@@ -178,7 +178,22 @@ wikipedia:
   summary: "Maria Golovin is an English language opera in three acts by Gian Carlo Menotti. It is through-composed and centers on a romantic encounter between a blind recluse named Donato and the title character, a married woman living in a European country a few years after a war. The work was commissioned by Peter Herman Adler of the NBC Opera Theatre.\nIts first performance was at the International Exposition Pavilion Theater at Expo '58 in Brussels on 20 August 1958. Later that year, David Merrick and the NBC Opera mounted a Broadway production billed as a \"musical drama.\" It was staged by Menotti and ran for five performances at the Martin Beck Theatre. The cast included Patricia Neway, Ruth Kobart, Norman Kelley, William Chapman, and Richard Cross, who won the 1959 Theatre World Award for his performance. Maria Golovin is not part of the usual operatic repertory and rarely is performed today, although The Paley Center for Media (Museum of Television & Radio) in New York  scheduled a screening of the 1959 NBC Opera production of the work, starring Franca Duval, Richard Cross, and Patricia Neway, for May 21, 2011 at 2 p.m. followed by a discussion with Richard Cross."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2591-1959-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1959
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Cross"
+    recipient_type: "person"
+    person_id: "92632"
+    productions:
+      - "Maria Golovin"
+    production_ids:
+      - "bway-2591"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maria-golovin-martin-beck-theatre-vault-0000008264"
 source_material:
   work: null
   author: null
@@ -195,7 +210,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -209,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Maria Golovin
@@ -335,7 +352,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Theatre World Award | Richard Cross | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -354,7 +377,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -362,3 +384,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Maria Golovin](https://en.wikipedia.org/wiki/Maria_Golovin) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

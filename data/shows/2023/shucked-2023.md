@@ -834,6 +834,441 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2023
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "John Shivers"
+    recipient_type: "person"
+    person_id: "58553"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2023
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Tilly Grimes"
+    recipient_type: "person"
+    person_id: "pbp-tillygrimes"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2023
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jason Howland"
+    recipient_type: "person"
+    person_id: "53134"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2023
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Brandy Clark"
+    recipient_type: "person"
+    person_id: "pbp-brandyclark"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2023
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Shane McAnally"
+    recipient_type: "person"
+    person_id: "pbp-shanemcanally"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2023
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Brandy Clark"
+    recipient_type: "person"
+    person_id: "pbp-brandyclark"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2023
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Shane McAnally"
+    recipient_type: "person"
+    person_id: "pbp-shanemcanally"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Kevin Cahoon"
+    recipient_type: "person"
+    person_id: "63605"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "won"
+    recipient: "Alex Newell"
+    recipient_type: "person"
+    person_id: "2528"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Andrew Durand"
+    recipient_type: "person"
+    person_id: "4692"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2023
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Shucked"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Brandy Clark"
+    recipient_type: "person"
+    person_id: "pbp-brandyclark"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Shane McAnally"
+    recipient_type: "person"
+    person_id: "pbp-shanemcanally"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Alex Newell"
+    recipient_type: "person"
+    person_id: "2528"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2023
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Brandy Clark"
+    recipient_type: "person"
+    person_id: "pbp-brandyclark"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2023
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Shane McAnally"
+    recipient_type: "person"
+    person_id: "pbp-shanemcanally"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jason Howland"
+    recipient_type: "person"
+    person_id: "53134"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2023
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Alex Newell"
+    recipient_type: "person"
+    person_id: "2528"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Caroline Innerbichler"
+    recipient_type: "person"
+    person_id: "pbp-carolineinnerbichler"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2023
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Shucked"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Ashley D. Kelley"
+    recipient_type: "person"
+    person_id: "pbp-ashleydkelley"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
+  - id: "playbill-pb-shucked-2023-03-12-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Caroline Innerbichler"
+    recipient_type: "person"
+    person_id: "pbp-carolineinnerbichler"
+    productions:
+      - "Shucked"
+    production_ids:
+      - "pb-shucked-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shucked-broadway-nederlander-theatre-2023"
 source_material:
   work: null
   author: null
@@ -859,6 +1294,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1052,9 +1490,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 8 wins, 30 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Musical | Shucked | nominated |
 | 2023 | Best Book of a Musical | Shucked | nominated |
@@ -1065,8 +1503,37 @@ Tony Awards: 1 win, 8 nominations.
 | 2023 | Best Sound Design of a Musical | John Shivers | nominated |
 | 2023 | Best Direction of a Musical | Jack O'Brien | nominated |
 | 2023 | Best Orchestrations | Jason Howland | nominated |
+| 2023 | Outstanding Book of a Musical | Robert Horn | nominated |
+| 2023 | Outstanding Sound Design of a Musical | John Shivers | nominated |
+| 2023 | Outstanding Costume Design of a Musical | Tilly Grimes | nominated |
+| 2023 | Outstanding Scenic Design of a Musical | Scott Pask | nominated |
+| 2023 | Outstanding Orchestrations | Jason Howland | nominated |
+| 2023 | Outstanding Lyrics | Brandy Clark | nominated |
+| 2023 | Outstanding Lyrics | Shane McAnally | nominated |
+| 2023 | Outstanding Music | Brandy Clark | won |
+| 2023 | Outstanding Music | Shane McAnally | won |
+| 2023 | Outstanding Direction of a Musical | Jack O'Brien | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Kevin Cahoon | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Alex Newell | won |
+| 2023 | Outstanding Lead Performance in a Musical | Andrew Durand | nominated |
+| 2023 | Outstanding Musical | Shucked | nominated |
+| 2023 | Outstanding Production of a Musical | Robert Horn | nominated |
+| 2023 | Outstanding Production of a Musical | Brandy Clark | nominated |
+| 2023 | Outstanding Production of a Musical | Shane McAnally | nominated |
+| 2023 | Distinguished Performance | Alex Newell | nominated |
+| 2023 | Outstanding Direction of a Musical | Jack O'Brien | nominated |
+| 2023 | Outstanding New Score | Brandy Clark | nominated |
+| 2023 | Outstanding New Score | Shane McAnally | nominated |
+| 2023 | Outstanding Book of a Musical | Robert Horn | won |
+| 2023 | Outstanding Orchestrations | Jason Howland | nominated |
+| 2023 | Outstanding Director of a Musical | Jack O'Brien | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Musical | Alex Newell | won |
+| 2023 | Outstanding Lead Performer in a Broadway Musical | Caroline Innerbichler | nominated |
+| 2023 | Outstanding New Broadway Musical | Shucked | nominated |
+| 2023 | Outstanding Debut Performance | Ashley D. Kelley | won |
+| 2023 | Outstanding Debut Performance | Caroline Innerbichler | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1092,3 +1559,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

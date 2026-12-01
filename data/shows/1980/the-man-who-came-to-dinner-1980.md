@@ -428,7 +428,37 @@ wikipedia:
   summary: "The Man Who Came to Dinner is a comedy play by George S. Kaufman and Moss Hart. It debuted on October 16, 1939, at the Music Box Theatre in New York City, where it ran until 1941, closing after 739 performances. It then enjoyed a number of New York and London revivals. The first London production was staged at The Savoy Theatre starring Robert Morley and Coral Browne."
   plot: "The play is set in the small town of Mesalia, Ohio in the weeks leading to Christmas in the late 1930s. The famously outlandish New York City radio wit Sheridan Whiteside ('Sherry' to his friends) is invited to dine at the house of the well-to-do factory owner Ernest W. Stanley and his family. But before Whiteside can enter the house, he slips on a patch of ice outside the Stanleys' front door and injures his hip. Confined to the Stanleys' home, Whiteside is looked after by several professionals: Dr. Bradley, the absent-minded town physician, Miss Preen, his frantic nurse, and Maggie Cutler, his faithful secretary.\nConfined to the house for a month, Whiteside drives his hosts mad by viciously insulting them, monopolizing their house and staff, running up large phone bills, and receiving many bizarre guests, including paroled convicts, and the eccentric Professor Metz, who brings him a glass-encased cockroach colony.  Although he earns the intense dislike of Mr. Stanley, Whiteside manages to befriend his adult children, June and Richard, as well as his wildly eccentric older sister, Harriet Stanley.\nHe also befriends local newspaperman and aspiring playwright Bert Jefferson but soon learns that Maggie has fallen in love with Bert, and plans to leave her job to marry him.  Unable to bear the thought of losing his secretary, Whiteside invites his friend, the glamorous and loose-living actress Lorraine Sheldon, to Mesalia to look at Bert's new play, hoping she can break up the marriage plans.  Dr. Bradley tells Whiteside he was mistaken in his diagnosis, and Whiteside is well enough to leave.  Whiteside buys the doctor's silence by pretending to want to work on a book with him, and for the rest of the play keeps brushing him off.\nWhiteside encourages June Stanley to elope with a young union organizer whom her father disapproves of, and Richard to run away and pursue his dream of becoming a photographer. Lorraine arrives, and Maggie instantly suspects Whiteside's efforts to interfere with her and Bert.  Whiteside and Maggie then receive a visit from their friend, noted British actor and playwright Beverly Carlton.  Maggie learns Beverly can do a great impression of Lord Bottomley, an English lord whom Lorraine is desperate to marry.  She gets Beverly to call Lorraine from the train station and pretend to be Lord Bottomley proposing, to get Lorraine to leave.  However, Whiteside soon sees through the ruse and when Lorraine realizes Maggie's involvement, she starts to seduce Bert as revenge.\nThe next day, Christmas, Bert is enthralled with Lorraine, and Maggie, hurt by Whiteside's betrayal, tells him she is quitting.  Feeling guilty, Sherry tries to think of a way to get Lorraine out of Mesalia.  He gets help from an unexpected visit by his friend, movie comedian Banjo.  Mr. Stanley, however, furious at Whiteside's interference with his family, has now ordered Sherry's eviction from the house and gives him fifteen minutes to leave.  All looks hopeless until an Egyptian mummy case is delivered to Whiteside (a Christmas gift from the Khedive of Egypt).  Whiteside and Banjo manage to trick Lorraine into the mummy case and shut her inside.  Sherry then sees a photo of Harriet Stanley when she was younger, and recognizes her as a famous axe murderer.  Using this information, he blackmails Mr. Stanley into helping them get the case onto Banjo's plane.\nWhiteside now stands, telling Maggie she is free to marry Bert and prepares to return to New York by train.  Unfortunately, as he is leaving the house, he slips on another patch of ice, injuring himself again.  He is carried back inside the house screaming as the curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324297-1981-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1981
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Roderick Cook"
+    recipient_type: "person"
+    person_id: "95283"
+    productions:
+      - "The Man Who Came to Dinner"
+    production_ids:
+      - "bway-324297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277"
+  - id: "playbill-324297-1981-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1981
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Carrie Nye"
+    recipient_type: "person"
+    person_id: "15131"
+    productions:
+      - "The Man Who Came to Dinner"
+    production_ids:
+      - "bway-324297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-man-who-came-to-dinner-circle-in-the-square-theatre-vault-0000003277"
 source_material:
   work: null
   author: null
@@ -441,7 +471,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -455,6 +484,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Man Who Came to Dinner
@@ -617,7 +649,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Outstanding Featured Actor in a Play | Roderick Cook | nominated |
+| 1981 | Outstanding Featured Actress in a Play | Carrie Nye | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -638,7 +677,6 @@ Whiteside now stands, telling Maggie she is free to marry Bert and prepares to r
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -646,3 +684,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man Who Came to Dinner](https://en.wikipedia.org/wiki/The_Man_Who_Came_to_Dinner) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1062,7 +1062,7 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 5 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Musical | Kimberly Akimbo | won |
 | 2023 | Best Book of a Musical | Kimberly Akimbo | won |
@@ -1073,7 +1073,7 @@ Tony Awards: 5 wins, 3 nominations.
 | 2023 | Best Direction of a Musical | Jessica Stone | nominated |
 | 2023 | Best Orchestrations | John Clancy | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

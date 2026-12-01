@@ -471,7 +471,22 @@ wikipedia:
   summary: "A Man for All Seasons is a play by Robert Bolt based on the life of Sir Thomas More. An early form of the play had been written for BBC Radio in 1954, and a one-hour live television version starring Bernard Hepton was produced in 1957 by the BBC, but after Bolt's success with The Flowering Cherry, he reworked it for the stage.\nIt was first performed in London opening at the Globe Theatre (now Gielgud Theatre) on 1 July 1960. It later found its way to Broadway, enjoying a critically and commercially successful run of over a year. It has had several revivals, and was subsequently made into a multi-Academy Award-winning 1966 feature film and a 1988 television movie.\nThe plot is based on the historical events leading up to the execution of More, the 16th-century Lord Chancellor of England, who refused to endorse Henry VIII's wish to divorce his wife Catherine of Aragon, who did not bear him a surviving son, so that he could marry Anne Boleyn.\nThe play portrays More as a man of principle, envied by rivals such as Thomas Cromwell, but loved by the common people and by his family."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311671-2009-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2009
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Patrick Page"
+    recipient_type: "person"
+    person_id: "87246"
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-311671"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-man-for-all-seasons-american-airlines-theatre-vault-0000010370"
 source_material:
   work: null
   author: null
@@ -483,7 +498,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -500,6 +514,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Man For All Seasons
@@ -680,7 +697,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Outstanding Featured Actor in a Play | Patrick Page | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -696,10 +719,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

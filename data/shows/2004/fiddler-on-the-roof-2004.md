@@ -1834,6 +1834,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-4494-2004-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2004
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Tom Pye"
+    recipient_type: "person"
+    person_id: "105571"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Alfred Molina"
+    recipient_type: "person"
+    person_id: "3014"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2004
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "David Leveaux"
+    recipient_type: "person"
+    person_id: "21986"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Alfred Molina"
+    recipient_type: "person"
+    person_id: "3014"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
+  - id: "playbill-4494-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "John Cariani"
+    recipient_type: "person"
+    person_id: "57077"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-minskoff-theatre-vault-0000002329"
 source_material:
   work: null
   author: null
@@ -1860,6 +2010,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2216,9 +2369,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Musical) | Alfred Molina | nominated |
 | 2004 | Actor (Featured Role – Musical) | John Cariani | nominated |
@@ -2226,8 +2379,18 @@ Tony Awards: 0 wins, 6 nominations.
 | 2004 | Orchestrations | Larry Hochman | nominated |
 | 2004 | Revival (Musical) | Fiddler on the Roof | nominated |
 | 2004 | Scenic Designer | Tom Pye | nominated |
+| 2004 | Outstanding Set Design for a Musical | Tom Pye | nominated |
+| 2004 | Outstanding Actor in a Musical | Alfred Molina | nominated |
+| 2004 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
+| 2004 | Distinguished Revival of a Musical | Fiddler on the Roof | nominated |
+| 2004 | Outstanding Director of a Musical | David Leveaux | nominated |
+| 2004 | Outstanding Actor in a Musical | Alfred Molina | nominated |
+| 2004 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
+| 2004 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+| 2004 | Outstanding Featured Actress in a Musical | Randy Graff | nominated |
+| 2004 | Outstanding Featured Actor in a Musical | John Cariani | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2252,3 +2415,4 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

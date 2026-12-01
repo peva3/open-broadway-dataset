@@ -740,7 +740,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-onceuponaonemoretime-2023-05-14-2024-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2024
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Loren Elstein"
+    recipient_type: "person"
+    person_id: "pbp-lorenelstein"
+    productions:
+      - "Once Upon A One More Time"
+    production_ids:
+      - "pb-onceuponaonemoretime-2023-05-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023"
+  - id: "playbill-pb-onceuponaonemoretime-2023-05-14-2024-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Justin Guarini"
+    recipient_type: "person"
+    person_id: "61570"
+    productions:
+      - "Once Upon A One More Time"
+    production_ids:
+      - "pb-onceuponaonemoretime-2023-05-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-upon-a-one-more-time-broadway-marquis-theatre-2023"
 source_material:
   work: null
   author: null
@@ -753,7 +783,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -765,6 +794,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Once Upon A One More Time
@@ -980,7 +1012,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Outstanding Costume Design of a Musical | Loren Elstein | nominated |
+| 2024 | Outstanding Featured Performer in a Broadway Musical | Justin Guarini | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -995,7 +1034,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -1005,3 +1043,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

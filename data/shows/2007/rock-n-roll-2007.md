@@ -581,6 +581,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11357-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Rufus Sewell"
+    recipient_type: "person"
+    person_id: "96852"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
+  - id: "playbill-11357-2008-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2008
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Sinéad Cusack"
+    recipient_type: "person"
+    person_id: "100336"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
+  - id: "playbill-11357-2008-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2008
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
+  - id: "playbill-11357-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Rock 'n' Roll"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
+  - id: "playbill-11357-2008-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2008
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Rock 'n' Roll"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock 'n' Roll"
+    production_ids:
+      - "bway-11357"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-n-roll-bernard-b-jacobs-theatre-vault-0000010172"
 source_material:
   work: null
   author: null
@@ -608,6 +683,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -808,16 +886,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Play) | Rufus Sewell | nominated |
 | 2008 | Actress (Featured Role – Play) | Sinead Cusack | nominated |
 | 2008 | Play | Rock 'n' Roll | nominated |
 | 2008 | Sound Design (Play) | Ian Dickinson | nominated |
+| 2009 | Outstanding Actor in a Play | Rufus Sewell | nominated |
+| 2008 | Outstanding Actress in a Play | Sinéad Cusack | nominated |
+| 2008 | Outstanding Play | Tom Stoppard | nominated |
+| 2008 | Distinguished Production of a Play | Rock 'n' Roll | nominated |
+| 2008 | Outstanding New Broadway Play | Rock 'n' Roll | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -842,3 +925,4 @@ This play is one of several works in Stoppard's oeuvre concerned with artistic d
 - `wikipedia` — [Rock 'n' Roll (play)](https://en.wikipedia.org/wiki/Rock_%27n%27_Roll_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

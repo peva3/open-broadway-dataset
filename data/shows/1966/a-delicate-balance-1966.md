@@ -246,6 +246,36 @@ awards:
     note: "by Edward Albee. Produced by Theatre 1967, Richard Barr and Clinton Wilder"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "playbill-323155-1967-best-play-00"
+    award: "Best Play"
+    year: 1967
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-martin-beck-theatre-vault-0000008242"
+  - id: "playbill-323155-1967-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1967
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-323155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-martin-beck-theatre-vault-0000008242"
 source_material:
   work: null
   author: null
@@ -273,6 +303,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -402,17 +435,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1967 | Actor (Play) | Hume Cronyn | nominated |
 | 1967 | Actress (Play) | Rosemary Murphy | nominated |
 | 1967 | Actress (Featured Role – Play) | Marian Seldes | won |
 | 1967 | Director (Play) | Alan Schneider | nominated |
 | 1967 | Play | A Delicate Balance | nominated |
+| 1967 | Best Play | Edward Albee | nominated |
+| 1967 | Pulitzer Prize for Drama | Edward Albee | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -437,3 +472,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -776,6 +776,1026 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332149-2018-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2018
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2018
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Gaelen Gilliland"
+    recipient_type: "person"
+    person_id: "37490"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2018
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Peter Nigrini"
+    recipient_type: "person"
+    person_id: "89359"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2018
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2018
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2018
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Nickelodeon"
+    recipient_type: "person"
+    person_id: "pbp-nickelodeon"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2018
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Ethan Slater"
+    recipient_type: "person"
+    person_id: "31921"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Tina Landau"
+    recipient_type: "person"
+    person_id: "105133"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2018
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2018
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Kyle Jarrow"
+    recipient_type: "person"
+    person_id: "64270"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "David Bowie"
+    recipient_type: "person"
+    person_id: "pbp-davidbowie"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Cyndi Lauper"
+    recipient_type: "person"
+    person_id: "20173"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Rob Hyman"
+    recipient_type: "person"
+    person_id: "pbp-robhyman"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Tina Landau"
+    recipient_type: "person"
+    person_id: "105133"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-05"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Nickelodeon"
+    recipient_type: "person"
+    person_id: "pbp-nickelodeon"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-06"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "They Might be Giants"
+    recipient_type: "person"
+    person_id: "pbp-theymightbegiants"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-07"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "T. I."
+    recipient_type: "person"
+    person_id: "pbp-ti"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-08"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Kyle Jarrow"
+    recipient_type: "person"
+    person_id: "64270"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-09"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "The Flaming Lips"
+    recipient_type: "person"
+    person_id: "pbp-theflaminglips"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-10"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: "98603"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-11"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "John Legend"
+    recipient_type: "person"
+    person_id: "pbp-johnlegend"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-12"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Yolanda Adams"
+    recipient_type: "person"
+    person_id: "pbp-yolandaadams"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-13"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Steven Tyler"
+    recipient_type: "person"
+    person_id: "101724"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-14"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Joe Perry"
+    recipient_type: "person"
+    person_id: "pbp-joeperry"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-15"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Jonathan Coulton"
+    recipient_type: "person"
+    person_id: "59114"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-16"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Alex Ebert"
+    recipient_type: "person"
+    person_id: "pbp-alexebert"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-17"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Lady Antebellum"
+    recipient_type: "person"
+    person_id: "pbp-ladyantebellum"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-18"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Panic! At the Disco"
+    recipient_type: "person"
+    person_id: "pbp-panicatthedisco"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-19"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Plain White T's"
+    recipient_type: "person"
+    person_id: "pbp-plainwhitets"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-20"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Tom Kenny"
+    recipient_type: "person"
+    person_id: "pbp-tomkenny"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-21"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Andy Paley"
+    recipient_type: "person"
+    person_id: "pbp-andypaley"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-22"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Domani"
+    recipient_type: "person"
+    person_id: "pbp-domani"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-23"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Lil'C"
+    recipient_type: "person"
+    person_id: "pbp-lilc"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-24"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Brian Eno"
+    recipient_type: "person"
+    person_id: "pbp-brianeno"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2018
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Ethan Slater"
+    recipient_type: "person"
+    person_id: "31921"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2018
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Nickelodeon"
+    recipient_type: "person"
+    person_id: "pbp-nickelodeon"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2018
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Kyle Jarrow"
+    recipient_type: "person"
+    person_id: "64270"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Cyndi Lauper"
+    recipient_type: "person"
+    person_id: "20173"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-02"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Rob Hyman"
+    recipient_type: "person"
+    person_id: "pbp-robhyman"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-03"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "They Might be Giants"
+    recipient_type: "person"
+    person_id: "pbp-theymightbegiants"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-04"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "T. I."
+    recipient_type: "person"
+    person_id: "pbp-ti"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-05"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "The Flaming Lips"
+    recipient_type: "person"
+    person_id: "pbp-theflaminglips"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-06"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: "98603"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-07"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "John Legend"
+    recipient_type: "person"
+    person_id: "pbp-johnlegend"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-08"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Yolanda Adams"
+    recipient_type: "person"
+    person_id: "pbp-yolandaadams"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-09"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Steven Tyler"
+    recipient_type: "person"
+    person_id: "101724"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-10"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Joe Perry"
+    recipient_type: "person"
+    person_id: "pbp-joeperry"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-11"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Jonathan Coulton"
+    recipient_type: "person"
+    person_id: "59114"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-12"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Alex Ebert"
+    recipient_type: "person"
+    person_id: "pbp-alexebert"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-13"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Lady Antebellum"
+    recipient_type: "person"
+    person_id: "pbp-ladyantebellum"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-14"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Panic! At the Disco"
+    recipient_type: "person"
+    person_id: "pbp-panicatthedisco"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-15"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Plain White T's"
+    recipient_type: "person"
+    person_id: "pbp-plainwhitets"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-16"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Domani"
+    recipient_type: "person"
+    person_id: "pbp-domani"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-new-score-17"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Lil'C"
+    recipient_type: "person"
+    person_id: "pbp-lilc"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Tina Landau"
+    recipient_type: "person"
+    person_id: "105133"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2018
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2018
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2018
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2018
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
+  - id: "playbill-332149-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Ethan Slater"
+    recipient_type: "person"
+    person_id: "31921"
+    productions:
+      - "SpongeBob SquarePants, The Broadway Musical"
+    production_ids:
+      - "bway-332149"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spongebobopening"
 source_material:
   work: null
   author: null
@@ -802,6 +1822,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1052,9 +2075,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 11 nominations.
+Awards: 29 wins, 51 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Musical) | Ethan Slater | nominated |
 | 2018 | Actor (Featured Role – Musical) | Gavin Lee | nominated |
@@ -1068,8 +2091,76 @@ Tony Awards: 1 win, 11 nominations.
 | 2018 | Original Musical Score | SpongeBob SquarePants: The Musical | nominated |
 | 2018 | Scenic Design (Musical) | David Zinn | won |
 | 2018 | Sound Design (Musical) | Walter Trarbach and Mike Dobson | nominated |
+| 2018 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | nominated |
+| 2018 | Outstanding Ensemble in a Broadway Show | Gaelen Gilliland | nominated |
+| 2018 | Outstanding Male Dancer in a Broadway Show | Gavin Lee | nominated |
+| 2018 | Outstanding Set Design for a Musical | David Zinn | won |
+| 2018 | Outstanding Projection Design | Peter Nigrini | nominated |
+| 2018 | Outstanding Wig and Hair Design | Charles G. LaPointe | won |
+| 2018 | Outstanding Costume Design of a Musical | David Zinn | nominated |
+| 2018 | Outstanding Musical | Nickelodeon | won |
+| 2018 | Outstanding Actor in a Musical | Ethan Slater | won |
+| 2018 | Outstanding Featured Actor in a Musical | Gavin Lee | won |
+| 2018 | Outstanding Director of a Musical | Tina Landau | won |
+| 2018 | Outstanding Choreography | Christopher Gattelli | nominated |
+| 2018 | Outstanding Book of a Musical | Kyle Jarrow | nominated |
+| 2018 | Outstanding Orchestrations | Tom Kitt | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tom Kitt | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Bowie | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Cyndi Lauper | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Rob Hyman | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tina Landau | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Nickelodeon | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | They Might be Giants | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | T. I. | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Kyle Jarrow | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | The Flaming Lips | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Sara Bareilles | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | John Legend | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Yolanda Adams | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Steven Tyler | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Perry | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jonathan Coulton | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Alex Ebert | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lady Antebellum | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Panic! At the Disco | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Plain White T's | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tom Kenny | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Andy Paley | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Domani | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lil'C | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Brian Eno | nominated |
+| 2018 | Outstanding Actor in a Musical | Ethan Slater | won |
+| 2018 | Outstanding New Broadway Musical | Nickelodeon | won |
+| 2018 | Outstanding Book of a Musical | Kyle Jarrow | nominated |
+| 2018 | Outstanding New Score | Tom Kitt | won |
+| 2018 | Outstanding New Score | Cyndi Lauper | won |
+| 2018 | Outstanding New Score | Rob Hyman | won |
+| 2018 | Outstanding New Score | They Might be Giants | won |
+| 2018 | Outstanding New Score | T. I. | won |
+| 2018 | Outstanding New Score | The Flaming Lips | won |
+| 2018 | Outstanding New Score | Sara Bareilles | won |
+| 2018 | Outstanding New Score | John Legend | won |
+| 2018 | Outstanding New Score | Yolanda Adams | won |
+| 2018 | Outstanding New Score | Steven Tyler | won |
+| 2018 | Outstanding New Score | Joe Perry | won |
+| 2018 | Outstanding New Score | Jonathan Coulton | won |
+| 2018 | Outstanding New Score | Alex Ebert | won |
+| 2018 | Outstanding New Score | Lady Antebellum | won |
+| 2018 | Outstanding New Score | Panic! At the Disco | won |
+| 2018 | Outstanding New Score | Plain White T's | won |
+| 2018 | Outstanding New Score | Domani | won |
+| 2018 | Outstanding New Score | Lil'C | won |
+| 2018 | Outstanding Director of a Musical | Tina Landau | won |
+| 2018 | Outstanding Choreographer | Christopher Gattelli | nominated |
+| 2018 | Outstanding Set Design | David Zinn | nominated |
+| 2018 | Outstanding Costume Design | David Zinn | nominated |
+| 2018 | Outstanding Lighting Design | Kevin Adams | nominated |
+| 2018 | Outstanding Orchestrations | Tom Kitt | nominated |
+| 2018 | Outstanding Featured Actor in a Musical | Gavin Lee | nominated |
+| 2018 | Outstanding Debut Performance | Ethan Slater | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1100,3 +2191,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [SpongeBob SquarePants (musical)](https://en.wikipedia.org/wiki/SpongeBob_SquarePants_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

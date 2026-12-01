@@ -471,7 +471,67 @@ wikipedia:
   summary: "Chinglish is a play by Tony Award winner David Henry Hwang. It is a comedy about an American businessman desperate to launch a new enterprise in China, which opened on Broadway in 2011 with direction by Leigh Silverman."
   plot: "An American businessman arrives in a bustling Chinese province looking to score a lucrative contract for his family's sign-making firm. He soon finds that the complexities of such a venture far outstrip the expected differences in language, customs and manners – and calls into questions even the most basic assumptions of human conduct.\n\nThe U.S. and China are at a critical moment in history—each nation is deeply interested in, but knows very little about the other. Chinglish was born from the many visits I’ve made to China over the past five or six years to witness the exciting changes there. During one visit, I toured a new arts center where everything was first-rate—except for the ridiculously translated English signs. It was at that moment I thought of writing this play.\"\n-David Henry Hwang, Playwright"
   awards_text: "The Chicago production was nominated for five Joseph Jefferson Awards:\n\nBest Production - Chinglish\nDirector - Leigh Silverman\nActress in a Principal Role - Jennifer Lim\nNew Work - David Henry Hwang - (WON)\nScenic Design - David Korins - (WON)\nThe Broadway production was nominated for three Drama Desk Awards:\n\n2012 Outstanding Play\n2012 Outstanding Actress in a Play (Jennifer Lim)\n2012 Outstanding Set Design (David Korins)"
-awards: []
+awards:
+  - id: "playbill-329994-2012-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2012
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jennifer Lim"
+    recipient_type: "person"
+    person_id: "54564"
+    productions:
+      - "Chinglish"
+    production_ids:
+      - "bway-329994"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
+  - id: "playbill-329994-2012-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2012
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "David Henry Hwang"
+    recipient_type: "person"
+    person_id: "21838"
+    productions:
+      - "Chinglish"
+    production_ids:
+      - "bway-329994"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
+  - id: "playbill-329994-2012-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2012
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "Chinglish"
+    production_ids:
+      - "bway-329994"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
+  - id: "playbill-329994-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jennifer Lim"
+    recipient_type: "person"
+    person_id: "54564"
+    productions:
+      - "Chinglish"
+    production_ids:
+      - "bway-329994"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chinglish-longacre-theatre-vault-0000013752"
 source_material:
   work: null
   author: null
@@ -482,7 +542,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -499,6 +558,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Chinglish
@@ -687,7 +749,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Outstanding Actress in a Play | Jennifer Lim | nominated |
+| 2012 | Outstanding Play | David Henry Hwang | nominated |
+| 2012 | Outstanding Set Design | David Korins | nominated |
+| 2012 | Theatre World Award | Jennifer Lim | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -705,10 +776,10 @@ The U.S. and China are at a critical moment in history—each nation is deeply i
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chinglish (play)](https://en.wikipedia.org/wiki/Chinglish_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

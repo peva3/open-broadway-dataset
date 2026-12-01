@@ -1026,6 +1026,201 @@ awards:
     note: "Producers: David Richenthal, Jack Viertel, Alan D. Marks, Michael Speyer, Bernard Abrams, David M. Milch, Stephen Moore, Debbie Bisno/Myla Lerner, Jujamcyn Theaters, Melly Garcia, Jamie deRoy, Jon Bierman, Richard Driehaus, Kevin Spirtas, Jay Binder, StageVentures 2009 Limited Partnership"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324689-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Terri White"
+    recipient_type: "person"
+    person_id: "103508"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2010
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2010
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2010
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Cheyenne Jackson"
+    recipient_type: "person"
+    person_id: "17582"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2010
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Finian's Rainbow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2010
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Finian's Rainbow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Finian's Rainbow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Terri White"
+    recipient_type: "person"
+    person_id: "103508"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
+  - id: "playbill-324689-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-324689"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-st-james-theatre-vault-0000004166"
 source_material:
   work: null
   author: null
@@ -1052,6 +1247,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1352,15 +1550,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Musical) | Kate Baldwin | nominated |
 | 2010 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2010 | Revival (Musical) | Finian's Rainbow | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Terri White | nominated |
+| 2010 | Outstanding Director of a Musical | Warren Carlyle | nominated |
+| 2010 | Outstanding Choreography | Warren Carlyle | nominated |
+| 2010 | Outstanding Actor in a Musical | Cheyenne Jackson | nominated |
+| 2010 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
+| 2010 | Outstanding Actress in a Musical | Kate Baldwin | nominated |
+| 2010 | Outstanding Revival of a Musical | Finian's Rainbow | nominated |
+| 2010 | Distinguished Revival of a Musical | Finian's Rainbow | nominated |
+| 2010 | Outstanding Revival of a Musical | Finian's Rainbow | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Terri White | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
+| 2010 | Outstanding Actress in a Musical | Kate Baldwin | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1388,3 +1599,4 @@ The sharecroppers begin unpacking extravagant gifts to themselves from their new
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

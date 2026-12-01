@@ -258,7 +258,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323956-1991-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1991
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Marcus Chong"
+    recipient_type: "person"
+    person_id: "72221"
+    productions:
+      - "Stand-Up Tragedy"
+    production_ids:
+      - "bway-323956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stand-up-tragedy-criterion-center-stage-right-vault-0000003841"
+  - id: "playbill-323956-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marcus Chong"
+    recipient_type: "person"
+    person_id: "72221"
+    productions:
+      - "Stand-Up Tragedy"
+    production_ids:
+      - "bway-323956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stand-up-tragedy-criterion-center-stage-right-vault-0000003841"
 source_material:
   work: null
   author: null
@@ -271,7 +301,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -283,6 +312,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Stand-Up Tragedy
@@ -437,7 +469,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1991 | Outstanding Featured Actor in a Play | Marcus Chong | nominated |
+| 1991 | Theatre World Award | Marcus Chong | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -453,7 +492,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -461,3 +499,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

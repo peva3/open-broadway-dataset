@@ -613,7 +613,22 @@ wikipedia:
   summary: "Silk Stockings is a musical with a book by George S. Kaufman, Leueen MacGrath, and Abe Burrows and music and lyrics by Cole Porter. The musical is loosely based on the Melchior Lengyel story Ninotchka and the 1939 film adaptation it inspired. It ran on Broadway in 1955. This was the last musical that Porter wrote for the stage."
   plot: "Special envoy Nina Yaschenko (Ninotchka) is dispatched from the Soviet Union to rescue three foolish commissars from the pleasures of Paris. Romanced by theatrical agent Steven Canfield, she eventually comes to recognize the virtues of capitalist indulgence. Meanwhile, Peter Boroff, Russia's greatest composer, is being wooed by Janice Dayton, America's swimming sweetheart, to write the score for her first non-aquatic picture, a musical adaptation of War and Peace."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-7165-1955-special-award-00"
+    award: "Special Award"
+    year: 1955
+    category: "Special Award"
+    result: "won"
+    recipient: "Gretchen Wyler"
+    recipient_type: "person"
+    person_id: "42091"
+    productions:
+      - "Silk Stockings"
+    production_ids:
+      - "bway-7165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/silk-stockings-imperial-theatre-vault-0000006058"
 source_material:
   work: null
   author: null
@@ -627,7 +642,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -641,6 +655,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Silk Stockings
@@ -855,7 +872,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Special Award | Gretchen Wyler | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -872,7 +895,6 @@ Special envoy Nina Yaschenko (Ninotchka) is dispatched from the Soviet Union to 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -880,3 +902,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Silk Stockings](https://en.wikipedia.org/wiki/Silk_Stockings) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

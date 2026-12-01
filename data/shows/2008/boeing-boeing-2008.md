@@ -626,6 +626,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-311559-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
+  - id: "playbill-311559-2008-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2008
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
+  - id: "playbill-311559-2008-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2008
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Boeing-Boeing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
+  - id: "playbill-311559-2008-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2008
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Boeing-Boeing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
+  - id: "playbill-311559-2008-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2008
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Boeing-Boeing"
+    production_ids:
+      - "bway-311559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boeing-boeing-longacre-theatre-vault-0000006849"
 source_material:
   work: null
   author: null
@@ -653,6 +728,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -837,9 +915,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 5 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Play) | Mark Rylance | won |
 | 2008 | Actress (Featured Role – Play) | Mary McCormack | nominated |
@@ -847,8 +925,13 @@ Tony Awards: 2 wins, 4 nominations.
 | 2008 | Director (Play) | Matthew Warchus | nominated |
 | 2008 | Revival (Play) | Boeing-Boeing | won |
 | 2008 | Sound Design (Play) | Simon Baker | nominated |
+| 2009 | Outstanding Actor in a Play | Mark Rylance | won |
+| 2008 | Outstanding Director of a Play | Matthew Warchus | nominated |
+| 2008 | Outstanding Revival of a Play | Boeing-Boeing | won |
+| 2008 | Distinguished Revival of a Play | Boeing-Boeing | nominated |
+| 2008 | Theatre World Award | Mark Rylance | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -870,3 +953,4 @@ The play is set in the 1960s, and centres on bachelor Bernard, who has a flat in
 - `wikipedia` — [Boeing-Boeing (play)](https://en.wikipedia.org/wiki/Boeing-Boeing_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

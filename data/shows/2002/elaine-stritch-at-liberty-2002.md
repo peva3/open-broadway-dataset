@@ -361,7 +361,127 @@ wikipedia:
   summary: "Elaine Stritch at Liberty is an autobiographical one-woman show written by Elaine Stritch and John Lahr, and produced by George C. Wolfe, based on Stritch's personal anecdotes, as well as showtunes and Broadway standards that reflect her life both on and off the stage."
   plot: "The show consists of spoken monologues from Stritch following her life and career, interspersed with showtunes and pop standards that complement her stories. Stritch had previously sung many of the songs in major productions, such as \"The Ladies Who Lunch\" from Company and \"Civilization\" from Angel in the Wings, which she originated on Broadway. Her experiences and relationship with show business are focal points, while she also explores more intimate, personal themes like her alcoholism and romantic relationships."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4379-2002-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2002
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2002
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "John Lahr"
+    recipient_type: "person"
+    person_id: "57940"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2002
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2002
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-special-citation-00"
+    award: "Special Citation"
+    year: 2002
+    category: "Special Citation"
+    result: "won"
+    recipient: "John Lahr"
+    recipient_type: "person"
+    person_id: "57940"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-special-citation-01"
+    award: "Special Citation"
+    year: 2002
+    category: "Special Citation"
+    result: "won"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
+  - id: "playbill-4379-2002-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2002
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Elaine Stritch at Liberty"
+    production_ids:
+      - "bway-4379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/elaine-stritch-at-liberty-neil-simon-theatre-vault-0000000845"
 source_material:
   work: null
   author: null
@@ -373,7 +493,6 @@ gaps:
   - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -390,6 +509,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Elaine Stritch At Liberty
@@ -568,7 +690,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 6 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Outstanding Orchestrations | Jonathan Tunick | nominated |
+| 2002 | Outstanding Director of a Musical | George C. Wolfe | nominated |
+| 2002 | Outstanding Book of a Musical | John Lahr | won |
+| 2002 | Outstanding Book of a Musical | Elaine Stritch | won |
+| 2002 | Outstanding Solo Performance | Elaine Stritch | won |
+| 2002 | Special Citation | John Lahr | won |
+| 2002 | Special Citation | Elaine Stritch | won |
+| 2002 | Outstanding Solo Performance | Elaine Stritch | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -583,7 +718,6 @@ The show consists of spoken monologues from Stritch following her life and caree
 - No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -592,3 +726,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Elaine Stritch at Liberty](https://en.wikipedia.org/wiki/Elaine_Stritch_at_Liberty) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -597,6 +597,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-adaptation-00"
+    award: "Outstanding Adaptation"
+    year: 2026
+    category: "Outstanding Adaptation"
+    result: "won"
+    recipient: "Robert Icke"
+    recipient_type: "person"
+    person_id: "pbp-roberticke"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2026
+    category: "Outstanding Lead Performance in a Play"
+    result: "won"
+    recipient: "Lesley Manville"
+    recipient_type: "person"
+    person_id: "pbp-lesleymanville"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2026
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Tom Gibbons"
+    recipient_type: "person"
+    person_id: "105402"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2026
+    category: "Outstanding Projection and Video Design"
+    result: "won"
+    recipient: "Tal Yarden"
+    recipient_type: "person"
+    person_id: "102950"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lesley Manville"
+    recipient_type: "person"
+    person_id: "pbp-lesleymanville"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2026
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Robert Icke"
+    recipient_type: "person"
+    person_id: "pbp-roberticke"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Robert Icke"
+    recipient_type: "person"
+    person_id: "pbp-roberticke"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Lesley Manville"
+    recipient_type: "person"
+    person_id: "pbp-lesleymanville"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
+  - id: "playbill-pb-oedipus-2025-11-02-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Lesley Manville"
+    recipient_type: "person"
+    person_id: "pbp-lesleymanville"
+    productions:
+      - "Oedipus"
+    production_ids:
+      - "pb-oedipus-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oedipus-broadway-studio-54-2025"
 source_material:
   work: null
   author: null
@@ -623,6 +758,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -783,9 +921,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 6 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Play | Oedipus | nominated |
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | Mark Strong | nominated |
@@ -794,8 +932,17 @@ Tony Awards: 1 win, 6 nominations.
 | 2026 | Best Lighting Design of a Play | Natasha Chivers | nominated |
 | 2026 | Best Sound Design of a Play | Tom Gibbons | nominated |
 | 2026 | Best Direction of a Play | Robert Icke | nominated |
+| 2026 | Outstanding Adaptation | Robert Icke | won |
+| 2026 | Outstanding Lead Performance in a Play | Lesley Manville | won |
+| 2026 | Outstanding Sound Design of a Play | Tom Gibbons | won |
+| 2026 | Outstanding Projection and Video Design | Tal Yarden | won |
+| 2026 | Distinguished Performance | Lesley Manville | nominated |
+| 2026 | Outstanding New Broadway Play | Robert Icke | nominated |
+| 2026 | Outstanding Direction of a Play | Robert Icke | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | Lesley Manville | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Lesley Manville | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -822,3 +969,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

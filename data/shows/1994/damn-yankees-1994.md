@@ -1212,6 +1212,81 @@ awards:
     note: "Produced by Mitchell Maxwell, PolyGram Diversified Entertainment, Dan Markley, Kevin McCollum, Victoria Maxwell, Fred H. Krones, Andrea Nasher, The Frankel-Viertel-Baruch Group, Paula Heil Fisher, Julie Ross, Jon B. Platt, Alan Schuster and Peter Breger"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-4168-1994-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1994
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Damn Yankees"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
+  - id: "playbill-4168-1994-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1994
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Damn Yankees"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
+  - id: "playbill-4168-1994-outstanding-supporting-actor-in-a-musical-00"
+    award: "Outstanding Supporting Actor in a Musical"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Musical"
+    result: "won"
+    recipient: "Jarrod Emick"
+    recipient_type: "person"
+    person_id: "53089"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
+  - id: "playbill-4168-1994-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1994
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
+  - id: "playbill-4168-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jarrod Emick"
+    recipient_type: "person"
+    person_id: "53089"
+    productions:
+      - "Damn Yankees"
+    production_ids:
+      - "bway-4168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/damn-yankees-marquis-theatre-vault-0000008191"
 source_material:
   work: null
   author: null
@@ -1239,6 +1314,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1520,16 +1598,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actor (Musical) | Victor Garber | nominated |
 | 1994 | Actor (Featured Role – Musical) | Jarrod Emick | won |
 | 1994 | Choreographer | Rob Marshall | nominated |
 | 1994 | Revival (Musical) | Damn Yankees | nominated |
+| 1994 | Outstanding Revival of a Musical | Damn Yankees | nominated |
+| 1994 | Outstanding Orchestrations | Damn Yankees | nominated |
+| 1994 | Outstanding Supporting Actor in a Musical | Jarrod Emick | won |
+| 1994 | Outstanding Choreography | Rob Marshall | won |
+| 1994 | Theatre World Award | Jarrod Emick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1559,3 +1642,4 @@ Back at home, Joe rushes into …
 - `wikipedia` — [Damn Yankees](https://en.wikipedia.org/wiki/Damn_Yankees) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

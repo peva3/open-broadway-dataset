@@ -750,6 +750,66 @@ awards:
     note: "Written, devised, and directed by Robert Dhery, music by Gerard Calvi, English lyrics by Ross Parker. David Merrick and Joseph Kipness, present the Jack Hylton Production"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "playbill-5496-1959-best-musical-00"
+    award: "Best Musical"
+    year: 1959
+    category: "Best Musical"
+    result: "won"
+    recipient: "Robert Dhéry"
+    recipient_type: "person"
+    person_id: "93983"
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
+  - id: "playbill-5496-1959-best-musical-01"
+    award: "Best Musical"
+    year: 1959
+    category: "Best Musical"
+    result: "won"
+    recipient: "Gerard Calvi"
+    recipient_type: "person"
+    person_id: "40027"
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
+  - id: "playbill-5496-1959-best-musical-02"
+    award: "Best Musical"
+    year: 1959
+    category: "Best Musical"
+    result: "won"
+    recipient: "Francis Blanche"
+    recipient_type: "person"
+    person_id: "pbp-francisblanche"
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
+  - id: "playbill-5496-1959-best-musical-03"
+    award: "Best Musical"
+    year: 1959
+    category: "Best Musical"
+    result: "won"
+    recipient: "Ross Parker"
+    recipient_type: "person"
+    person_id: "96413"
+    productions:
+      - "La Plume de Ma Tante"
+    production_ids:
+      - "bway-5496"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/la-plume-de-ma-tante-royale-theatre-vault-0000010239"
 source_material:
   work: null
   author: null
@@ -777,6 +837,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -996,15 +1059,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 4 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Conductor and Musical Director | Gershon Kingsley | nominated |
 | 1959 | Director [Play or Musical] | Robert Dhery | nominated |
 | 1959 | Musical | La Plume de Ma Tante | nominated |
+| 1959 | Best Musical | Robert Dhéry | won |
+| 1959 | Best Musical | Gerard Calvi | won |
+| 1959 | Best Musical | Francis Blanche | won |
+| 1959 | Best Musical | Ross Parker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1029,3 +1096,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [La Plume de Ma Tante](https://en.wikipedia.org/wiki/La_Plume_de_Ma_Tante) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

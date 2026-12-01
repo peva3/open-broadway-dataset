@@ -327,6 +327,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
+  - id: "playbill-322818-1952-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1952
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Joseph Kramm"
+    recipient_type: "person"
+    person_id: "59738"
+    productions:
+      - "The Shrike"
+    production_ids:
+      - "bway-322818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shrike-cort-theatre-vault-0000003556"
 source_material:
   work: null
   author: null
@@ -356,6 +371,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -503,14 +521,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 3 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1952 | Actor (Play) | José Ferrer | won |
 | 1952 | Director [Play or Musical] | José Ferrer | won |
+| 1952 | Pulitzer Prize for Drama | Joseph Kramm | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -540,3 +559,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shrike (play)](https://en.wikipedia.org/wiki/The_Shrike_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

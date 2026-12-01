@@ -10,8 +10,8 @@ chart-first, not a generic web app.
 (including undated never-opened projects), 182 runs discovered in weekly
 box-office reports since 2021, and 25 later runs folded back into seed records
 that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
-article (2,314 with a plot section), 1,425 have weekly box office, 1,648 have
-structured Tony Awards records, and 7,064 carry cast credits (2,421 with
+article (2,314 with a plot section), 1,425 have weekly box office, 2,191 have
+structured award records (Tony and other New York award bodies), and 7,064 carry cast credits (2,421 with
 understudies or swings).
 The front end comes after the dataset is populated.
 
@@ -67,7 +67,7 @@ fill gaps without changing the schema:
 - `box_office` totals plus the full weekly series (gross, attendance, capacity,
   performances)
 - Wikipedia summary, plot and awards text with article attribution
-- Tony Awards records: ceremony year, category, result, recipient, linked
+- Award records: ceremony year, award body, category, result, recipient, linked
   production and person ids
 - source material, adaptations, recordings, flags, gaps and sources
 

@@ -346,7 +346,22 @@ wikipedia:
   summary: "Legend is a play by Samuel A. Taylor. The Broadway production was directed by Robert Drivas and starred Elizabeth Ashley, F. Murray Abraham, and George Dzundza. After 18 previews it opened on May 13, 1976, at the Ethel Barrymore Theatre, where it ran for \nonly five performances.\nThe comedy is set in the Old West and tells the story of a mysterious, romantic girl who appears in a remote mining town in search of its legendary heroes. She finds what she is seeking in an Outlaw, a Sheriff, a Banker, and the rough but lovable men of the town.\nLegend was nominated for the Drama Desk Award for Outstanding Lighting Design (Thomas Skelton) and Outstanding Set Design (Santo Loquasto)."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323318-1976-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1976
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Thomas R. Skelton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Legend"
+    production_ids:
+      - "bway-323318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legend-ethel-barrymore-theatre-vault-0000004325"
 source_material:
   work: null
   author: null
@@ -360,7 +375,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -374,6 +388,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Legend
@@ -530,7 +547,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Outstanding Lighting Design | Thomas R. Skelton | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -547,7 +570,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -555,3 +577,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Legend (play)](https://en.wikipedia.org/wiki/Legend_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

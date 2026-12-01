@@ -1110,6 +1110,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-4322-1982-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1982
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1982
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1982
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1982
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Ben Harney"
+    recipient_type: "person"
+    person_id: "9203"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1982
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Tom Eyen"
+    recipient_type: "person"
+    person_id: "105381"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1982
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1982
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Dreamgirls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1982
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Jennifer Holliday"
+    recipient_type: "person"
+    person_id: "54542"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1982
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sheryl Lee Ralph"
+    recipient_type: "person"
+    person_id: "99848"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1982
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Cleavant Derricks"
+    recipient_type: "person"
+    person_id: "18944"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
+  - id: "playbill-4322-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jennifer Holliday"
+    recipient_type: "person"
+    person_id: "54542"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4322"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-imperial-theatre-vault-0000006038"
 source_material:
   work: null
   author: null
@@ -1136,6 +1301,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1411,9 +1579,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 7 nominations.
+Awards: 11 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Musical) | Ben Harney | won |
 | 1982 | Actress (Musical) | Jennifer Holliday | won |
@@ -1428,8 +1596,19 @@ Tony Awards: 6 wins, 7 nominations.
 | 1982 | Musical | Dreamgirls | nominated |
 | 1982 | Original Musical Score | Dreamgirls | nominated |
 | 1982 | Scenic Designer | Robin Wagner | nominated |
+| 1982 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
+| 1982 | Outstanding Lighting Design | Tharon Musser | won |
+| 1982 | Outstanding Set Design | Robin Wagner | won |
+| 1982 | Outstanding Featured Actor in a Musical | Ben Harney | nominated |
+| 1982 | Outstanding Lyrics | Tom Eyen | nominated |
+| 1982 | Outstanding Director of a Musical | Michael Bennett | nominated |
+| 1982 | Outstanding Musical | Dreamgirls | nominated |
+| 1982 | Outstanding Actress in a Musical | Jennifer Holliday | won |
+| 1982 | Outstanding Actress in a Musical | Sheryl Lee Ralph | nominated |
+| 1982 | Outstanding Featured Actor in a Musical | Cleavant Derricks | won |
+| 1982 | Theatre World Award | Jennifer Holliday | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1456,3 +1635,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

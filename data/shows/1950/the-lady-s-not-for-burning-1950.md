@@ -195,7 +195,37 @@ wikipedia:
   summary: "The Lady's Not for Burning is a 1948 play by Christopher Fry.\nA romantic comedy in three acts, in verse, it is set in the Middle Ages (\"1400, either more or less or exactly\"). It reflects the world's \"exhaustion and despair\" following World War II, with a war-weary soldier, Thomas Mendip, who wants to die, and an accused witch, Jennet, who wants to live. In form, it resembles Shakespeare's pastoral comedies.\nIt was performed at an Arts Theatre private club for two weeks in London in 1949 starring Alec Clunes, who had also commissioned it. Later that year John Gielgud took the play on a provincial tour followed by a successful London run at the Globe (now Gielgud) Theatre. Gielgud took the play to the United States, where it opened on Broadway at the Royale Theatre on 8 November 1950, with Pamela Brown as the female lead. Richard Burton and Claire Bloom had parts in the cast. It was revived on Broadway in 1983. In the United Kingdom, a reading was produced at the National Theatre in 2006 and it was fully revived in a production at the Finborough Theatre, London, in 2007."
   plot: "Thomas Mendip, a world-weary recently discharged soldier, wants to be hanged. Visiting the house of Hebble Tyson, the mayor of Cool Clary, he explains this to the mayor's clerk, Richard, through a window. Alizon, the fiancée of the Mayor's nephew Humphrey, enters the room and she and Richard immediately feel a connection, although their conversation is interrupted by Thomas' asides. Shortly afterwards, Nicholas, Humphrey's brother, enters and declares that he has killed Humphrey in a battle over Alizon, and thus deserves her hand in marriage. Margaret, who is Mayor Tyson's sister and the mother of Nicholas and Humphrey, arrives. Nicholas and Richard are sent to get Humphrey from the garden, where he lies quite alive. Noises outside the house reveal a witch-hunt is in progress; Thomas repeatedly reminds everyone that he is there to be hanged, asking why his wish is ignored. The Mayor comes in and says that Thomas shall not be hanged without reason, prompting Thomas to claim that he has killed two people. The Mayor does not believe him. The accused witch, Jennet, then enters. After recounting her accusers' wild tales about her mystical powers, and laughing over their ludicrous nature, she is shocked to hear that the Mayor also believes them. The mayor sends Richard to get the constable to have her arrested, but Richard does not do so as he does not think she is a witch. The Chaplain enters next, apologizing for his lateness for evening prayers. Thomas claims to be the devil and that the world will soon end. The Mayor has both him and Jennet arrested.\nLater on, the mayor and Tappercoom, the Justice, discuss the prisoners' unusual reactions to the mild tortures they are being put through; Jennet will not admit to any crimes at all, whilst Thomas continually admits to new ones. Margaret rushes in, horrified by the clamor the crowd outside is making about the alleged crimes of Thomas and Jennet. The Chaplain suggests inviting Thomas to the family's party that night, thinking that this will cheer Thomas up and make him leave. Despite the family's shock, the Justice considers the proposal. Meanwhile, Richard enters, somewhat drunk. He is depressed about Thomas and Jennet, and about his hopelessness over Alizon. He reveals that Humphrey and Nicholas were sitting in the cellar with Jennet, not saying a word. The mayor, still displeased with Richard's refusal to fetch a constable, commands him to scrub the floor. Nicholas enters, ecstatic and bloody, followed by Humphrey, who explains that Nicholas attempted to address the crowd and was hit by a brick. Margaret questions her boys on their contact with Jennet. Nicholas claims his own intentions were honorable, but disparages Humphrey's. Margaret takes Nicholas off to be cleaned up. To determine the guilt of the prisoners, the mayor proposes that he, Humphrey, Tappercoom, and the Chaplain hide upstairs and eavesdrop on Jennet and Thomas. Thomas talks about how awful humanity is, and Jennet explains that people think she's a witch because they claim that she turned Old Skipps, the same man that Thomas claims to have murdered, into a dog. They grow closer as they talk, and Jennet finally declares that she loves him, whether he's the devil or not. The Mayor re-enters with his company. Taking her declaration as an admission of guilt, he demands she be burned the next day. Thomas is outraged both at the sentence and the fact that he's being ignored, but the Justice proclaims him guilty only of being depressing and depressed, and sentences him to attend the party that night. Thomas reluctantly consents, provided that Jennet is also allowed to attend; he threatens to inform the whole countryside that the mayor and Tappercoom released a murderer if they don't agree. They do, as does Jennet, if somewhat despondently.\nThat evening, Thomas, Humphrey, and Nicholas are bored together, waiting for Jennet to be ready for the party. Margaret, vexed over Jennet's continued presence in her house, urges her …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-312405-1951-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1951
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Christopher Fry"
+    recipient_type: "person"
+    person_id: "18073"
+    productions:
+      - "The Lady's Not for Burning"
+    production_ids:
+      - "bway-312405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ladys-not-for-burning-royale-theatre-vault-0000010264"
+  - id: "playbill-312405-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Burton"
+    recipient_type: "person"
+    person_id: "92566"
+    productions:
+      - "The Lady's Not for Burning"
+    production_ids:
+      - "bway-312405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ladys-not-for-burning-royale-theatre-vault-0000010264"
 source_material:
   work: null
   author: null
@@ -211,7 +241,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -225,6 +254,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Lady's Not For Burning
@@ -348,7 +380,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Best Foreign Play | Christopher Fry | won |
+| 1951 | Theatre World Award | Richard Burton | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -368,7 +407,6 @@ That evening, Thomas, Humphrey, and Nicholas are bored together, waiting for Jen
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -376,3 +414,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady's Not for Burning](https://en.wikipedia.org/wiki/The_Lady%27s_Not_for_Burning) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

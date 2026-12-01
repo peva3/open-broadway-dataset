@@ -772,6 +772,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-311568-2004-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2004
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2004
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Henry IV"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2004
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2004
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2004
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Ralph Funicello"
+    recipient_type: "person"
+    person_id: "91065"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2004
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mark Bennett"
+    recipient_type: "person"
+    person_id: "74580"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-special-award-00"
+    award: "Special Award"
+    year: 2004
+    category: "Special Award"
+    result: "won"
+    recipient: "Dakin Matthews"
+    recipient_type: "person"
+    person_id: "20504"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2004
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2004
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Ralph Funicello"
+    recipient_type: "person"
+    person_id: "91065"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2004
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
+  - id: "playbill-311568-2004-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2004
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Henry IV"
+    production_ids:
+      - "bway-311568"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/henry-iv-vivian-beaumont-theatre-vault-0000011223"
 source_material:
   work: null
   author: null
@@ -796,6 +976,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1023,9 +1206,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 7 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Play) | Kevin Kline | nominated |
 | 2004 | Costume Designer | Jess Goldstein | nominated |
@@ -1033,8 +1216,20 @@ Tony Awards: 2 wins, 4 nominations.
 | 2004 | Lighting Designer | Brian MacDevitt | nominated |
 | 2004 | Revival (Play) | Henry IV | won |
 | 2004 | Scenic Designer | Ralph Funicello | nominated |
+| 2004 | Outstanding Costume Design | Jess Goldstein | nominated |
+| 2004 | Outstanding Revival of a Play | Henry IV | won |
+| 2004 | Outstanding Actor in a Play | Kevin Kline | won |
+| 2004 | Outstanding Director of a Play | Jack O'Brien | won |
+| 2004 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+| 2004 | Outstanding Set Design for a Play | Ralph Funicello | nominated |
+| 2004 | Outstanding Sound Design | Mark Bennett | nominated |
+| 2004 | Special Award | Dakin Matthews | won |
+| 2004 | Outstanding Director of a Play | Jack O'Brien | won |
+| 2004 | Outstanding Set Design | Ralph Funicello | nominated |
+| 2004 | Outstanding Actor in a Play | Kevin Kline | nominated |
+| 2004 | Outstanding Costume Design | Jess Goldstein | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1058,3 +1253,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

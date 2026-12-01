@@ -542,6 +542,81 @@ awards:
     note: "Producers: Jeffrey Richards/Michael B. Rothfeld, Raymond J. Greenwald, Jerry Frankel, Darren Bagert"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311859-2001-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2001
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Best Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-311859"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
+  - id: "playbill-311859-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Michael Learned"
+    recipient_type: "person"
+    person_id: "78885"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-311859"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
+  - id: "playbill-311859-2001-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2001
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Best Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-311859"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
+  - id: "playbill-311859-2001-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2001
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Charles Durning"
+    recipient_type: "person"
+    person_id: "16205"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-311859"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
+  - id: "playbill-311859-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Chris Noth"
+    recipient_type: "person"
+    person_id: "17747"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-311859"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-virginia-theatre-vault-0000005233"
 source_material:
   work: null
   author: null
@@ -566,6 +641,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -756,13 +834,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Revival (Play) | Gore Vidal's The Best Man | nominated |
+| 2001 | Outstanding Revival of a Play | The Best Man | won |
+| 2001 | Outstanding Actress in a Play | Michael Learned | nominated |
+| 2001 | Outstanding Revival of a Play | The Best Man | won |
+| 2001 | Outstanding Featured Actor in a Play | Charles Durning | nominated |
+| 2001 | Theatre World Award | Chris Noth | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -786,3 +869,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

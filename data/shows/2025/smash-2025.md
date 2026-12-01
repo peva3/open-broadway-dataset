@@ -830,6 +830,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Joshua Bergasse"
+    recipient_type: "person"
+    person_id: "60338"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2025
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Smash"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2025
+    category: "Outstanding Featured Performance in a Musical"
+    result: "won"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Rick Elice"
+    recipient_type: "person"
+    person_id: "93317"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
+  - id: "playbill-pb-smash-2025-03-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "Smash"
+    production_ids:
+      - "pb-smash-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/smash-broadway-imperial-theatre-2025"
 source_material:
   work: null
   author: null
@@ -855,6 +990,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1069,14 +1207,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Brooks Ashmanskas | nominated |
 | 2025 | Best Choreography | Joshua Bergasse | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | Joshua Bergasse | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Robyn Hurder | won |
+| 2025 | Outstanding Ensemble in a Broadway Show | Smash | nominated |
+| 2025 | Outstanding Featured Performance in a Musical | Brooks Ashmanskas | won |
+| 2025 | Outstanding Production of a Musical | Bob Martin | nominated |
+| 2025 | Outstanding Production of a Musical | Rick Elice | nominated |
+| 2025 | Outstanding Direction of a Musical | Susan Stroman | nominated |
+| 2025 | Distinguished Performance | Brooks Ashmanskas | nominated |
+| 2025 | Distinguished Performance | Robyn Hurder | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1102,3 +1249,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

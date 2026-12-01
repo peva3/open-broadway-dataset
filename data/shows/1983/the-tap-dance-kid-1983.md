@@ -749,6 +749,36 @@ awards:
     note: "Produced by Stanley White, Evelyn Barron, Harvey J. Klaris, and Michel Stuart"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-7480-1984-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1984
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Hinton Battle"
+    recipient_type: "person"
+    person_id: "47080"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tap-dance-kid-broadhurst-theatre-vault-0000002017"
+  - id: "playbill-7480-1984-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1984
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Martine Allard"
+    recipient_type: "person"
+    person_id: "75397"
+    productions:
+      - "The Tap Dance Kid"
+    production_ids:
+      - "bway-7480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tap-dance-kid-broadhurst-theatre-vault-0000002017"
 source_material:
   work: null
   author: null
@@ -777,6 +807,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1004,9 +1037,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 3 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Featured Role – Musical) | Hinton Battle | won |
 | 1984 | Actor (Featured Role – Musical) | Samuel E. Wright | nominated |
@@ -1015,8 +1048,10 @@ Tony Awards: 2 wins, 5 nominations.
 | 1984 | Choreographer | Danny Daniels | won |
 | 1984 | Director (Musical) | Vivian Matalon | nominated |
 | 1984 | Musical | The Tap Dance Kid | nominated |
+| 1984 | Outstanding Featured Actor in a Musical | Hinton Battle | nominated |
+| 1984 | Theatre World Award | Martine Allard | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1046,3 +1081,4 @@ Ginnie comes to Dipsey's loft, confused and upset, not knowing how to cheer up W
 - `wikipedia` — [The Tap Dance Kid](https://en.wikipedia.org/wiki/The_Tap_Dance_Kid) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

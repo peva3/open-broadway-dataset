@@ -631,7 +631,22 @@ wikipedia:
   summary: "The Ritz is a comedic farce by Terrence McNally. The 1975 Broadway production starred Rita Moreno, who won a Tony Award for her performance as Googie Gomez. Moreno and the original cast reprised their roles for the 1976 film adaptation directed by Richard Lester."
   plot: "The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman Gaetano Proclo, a heterosexual, has taken refuge from his homicidal brother-in-law Carmine Vespucci, a mobster. Gaetano stumbles across an assortment of oddball characters, including a rabid chubby chaser, go-go boys, a squeaky-voiced detective, and Googie Gomez, a third-rate entertainer with visions of Broadway glory who mistakes him for a famous producer and whom he mistakes for a man in drag. Further complications arise when Gaetano's wife, Vivian, tracks him down and jumps to all the wrong conclusions about his sexual orientation."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11358-2008-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2008
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Ritz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Ritz"
+    production_ids:
+      - "bway-11358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ritz-studio-54-vault-0000004919"
 source_material:
   work: null
   author: null
@@ -642,7 +657,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -659,6 +673,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Ritz
@@ -883,7 +900,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Distinguished Revival of a Play | The Ritz | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -898,10 +921,10 @@ The farce is set in a gay bathhouse in Manhattan, where unsuspecting businessman
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ritz (play)](https://en.wikipedia.org/wiki/The_Ritz_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

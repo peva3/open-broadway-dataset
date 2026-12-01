@@ -186,7 +186,22 @@ wikipedia:
   summary: "My Sweet Charlie is a 1970 American made-for-television drama film directed by Lamont Johnson. The teleplay by Richard Levinson and William Link is based on the novel of the same name by David Westheimer. Produced by Universal Television and broadcast by NBC on January 20, 1970, it later had a brief theatrical release. It is considered a landmark in television films. The film was made on location in Port Bolivar, Texas."
   plot: "Set during the Civil Rights Movement, Charlie Roberts is a militant African American attorney from New York City falsely accused of murder during a demonstration in rural Texas.\nEscaping from his captors, Charlie breaks into a vacant coastal vacation home, where he encounters white Marlene Chambers, an uneducated, prejudiced, unwed pregnant teenager who has been shunned by her father and boyfriend due to her pregnancy and who sought refuge in the vacant home a few weeks before Charlie arrives.\nRealizing their survival depends upon their willingness to help each other, their relationship, at first defined by mutual contempt, prejudice, and hostility, slowly evolves into a touching friendship."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323162-1967-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1967
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bonnie Bedelia"
+    recipient_type: "person"
+    person_id: "12391"
+    productions:
+      - "My Sweet Charlie"
+    production_ids:
+      - "bway-323162"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-sweet-charlie-longacre-theatre-vault-0000006917"
 source_material:
   work: null
   author: null
@@ -199,7 +214,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -213,6 +227,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # My Sweet Charlie
@@ -336,7 +353,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Theatre World Award | Bonnie Bedelia | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -354,7 +377,6 @@ Realizing their survival depends upon their willingness to help each other, thei
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -362,3 +384,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Sweet Charlie](https://en.wikipedia.org/wiki/My_Sweet_Charlie) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

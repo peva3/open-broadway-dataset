@@ -237,7 +237,52 @@ wikipedia:
   summary: "Primo is a 2005 film directed by Richard Wilson, starring the BAFTA-nominated Antony Sher and broadcast by HBO and the BBC.\nThis film is a recording of the Royal National Theatre production of the play Primo, also directed by Wilson. Adapted by Antony Sher from If This Is a Man, also known as  Survival in Auschwitz (1947) by Primo Levi, it is a monologue told as a memoir by an older Primo looking back at his life in Auschwitz.\nSet designer Hildegard Bechtler devised a symbolist set consisting of a single bare wall and a lone chair with variations in lighting.\nBritish composer, Jonathan Goldstein, was nominated for an Ivor Novelllo award for the score to the film.\nWilson and Sher travelled to Auschwitz whilst researching the play. Sher was confined in the back of a lorry and German actors were hired to shout out orders to him in order to give him some feel of the powerlessness and confusion Levi experienced during his incarceration. Sher said that he found the play terribly draining; he refused to extend the play or to tour with it."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11400-2006-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2006
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Antony Sher"
+    recipient_type: "person"
+    person_id: "6394"
+    productions:
+      - "Primo"
+    production_ids:
+      - "bway-11400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
+  - id: "playbill-11400-2006-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2006
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Primo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Primo"
+    production_ids:
+      - "bway-11400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
+  - id: "playbill-11400-2006-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2006
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Antony Sher"
+    recipient_type: "person"
+    person_id: "6394"
+    productions:
+      - "Primo"
+    production_ids:
+      - "bway-11400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/primo-music-box-theatre-vault-0000002568"
 source_material:
   work: null
   author: null
@@ -250,7 +295,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -267,6 +311,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Primo
@@ -435,7 +482,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Outstanding Solo Performance | Antony Sher | won |
+| 2006 | Outstanding New Broadway Play | Primo | nominated |
+| 2006 | Outstanding Solo Performance | Antony Sher | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -451,7 +506,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -460,3 +514,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Primo (film)](https://en.wikipedia.org/wiki/Primo_%28film%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

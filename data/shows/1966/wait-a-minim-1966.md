@@ -206,7 +206,22 @@ wikipedia:
   summary: "Wait a Minim! (1962–68) was a musical revue conceived by Leon Gluckman, with original songs by Jeremy Taylor, and a collection of international folk music arranged by Andrew Tracey. Many authentic instruments were played to accompany dances and pantomimes satirizing the national characteristics and political and social eccentricities of many countries. The only spoken words were when the cast was introduced, and in the South African scene where apartheid was ridiculed.\nThe revue originated in South Africa and toured Southern Rhodesia (now Zimbabwe), and London before opening on Broadway in New York City."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2703-1966-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1966
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Wait a Minim!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wait a Minim!"
+    production_ids:
+      - "bway-2703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wait-a-minim-john-golden-theatre-vault-0000008439"
 source_material:
   work: null
   author: null
@@ -222,7 +237,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -236,6 +250,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Wait a Minim!
@@ -365,7 +382,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Outstanding Musical | Wait a Minim! | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -383,7 +406,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -391,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wait a Minim!](https://en.wikipedia.org/wiki/Wait_a_Minim%21) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

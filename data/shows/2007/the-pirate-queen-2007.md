@@ -906,7 +906,67 @@ wikipedia:
   summary: "The Pirate Queen is a musical with music by Claude-Michel Schönberg, French lyrics by Alain Boublil and English lyric adaptations by Richard Maltby Jr. and John Dempsey. The French book was written by Boublil and Schönberg and the English book adaptation was by Maltby Jr.\nBased on the 1986 book Grania: She-King of the Irish Seas by Morgan Llywelyn, The Pirate Queen marks the first time Boublil and Schönberg have created a musical with American collaborators. It is based on the life and adventures of the 16th century Irish chieftain and pirate Gráinne O'Malley, who was one of the last Irish clan leaders to resist the English conquest of Gaelic Ireland.\nAfter a Chicago tryout in 2006, the musical opened on Broadway on 5 April 2007 and closed on 17 June 2007 after only 85 regular performances and 32 previews.\nThe cast featured Stephanie J. Block as Grace O'Malley, Hadley Fraser as Tiernan and Linda Balgord, who was nominated for a Drama Desk Award for her performance as Queen Elizabeth I.  The show received harsh appraisals from the critics and had weak sales."
   plot: "Grace O’Malley, the eighteen-year-old daughter of Dubhdara, Chieftain of the O’Malley clan, and her childhood sweetheart Tiernan sneak aboard the newly christened ship The Pirate Queen (\"Prologue\"). Grace tells her father she wants to be a sailor, but Dubhdara tells her it is impossible, as it is considered unlucky to have a woman on board a ship. Grace expresses her frustration to Tiernan (\"Woman\").\nGrace disguises herself as a cabin boy and stows away. When one of the ship's spars breaks in a storm, Grace climbs the rigging to cut the mainsail free. The sailors cheer the \"boy's\" bravery, but are shocked to learn his true identity. Dubhdara is furious, but appreciates Grace's heroism, so he allows her to join the ship's crew. Since her mother's death, Grace has been Dubhdara's only family. Though he loves her deeply, he realises that he barely knows the passionate woman she has become (\"My Grace\"). Tiernan is overjoyed that the woman he loves will be allowed to stay on the ship. Although their relationship must be kept secret, they swear themselves to each other (\"Here on This Night\").\nDuring a battle with an English vessel, Dubhdara is wounded and Grace instinctively takes charge. Though outnumbered, they defeat the English soldiers and sink the warship. Seeing what his daughter has done, Dubhdara decides to defy tradition and train her to be a sea captain like himself. Several years pass.\nIn 1558, Henry VIII's successor, Mary Tudor, dies suddenly, and Elizabeth I ascends to the throne (\"The Waking of the Queen\"). Elizabeth summons her court, and shows her condescending ministers how forceful she intends to be as Queen (\"Rah-Rah, Tip-Top\"). The Queen names her royal advisor Sir Richard Bingham the Lord Governor of Ireland, with instructions to quell the Irish rebellion and kill Grace O'Malley.\nThe increased aggression from England forces the Irish clans to take drastic measures. Dubhdara summons the chieftain of his clan's ancient rival, the Clan O’Flaherty, to a meeting in which he proposes that they arrange a marriage between Grace, and O’Flaherty's son, Donal. When the marriage produces a son, the clans will be united. Grace is horrified, since she loves Tiernan, yet she knows the necessity for such a political act and agrees (\"The Choice Is Mine\"). Donal vows that he will tame this Pirate Queen (\"Boys’ll Be Boys\"). The next day, the two clan leaders preside over \"The Wedding\". Tiernan watches, devastated, yet senses that Grace will need him one day and he decides to stay near her (\"I’ll Be There\").\nThe English set a trap for Grace. They land in the small town of Belclare and the men take up arms, leaving Grace and the women behind. With the town deserted except for \"helpless females,\" Grace mobilizes the women and they kill the invaders. Only Bingham is left alive, with instructions to tell the Queen \"he was bested by a woman.\"\nTiernan arrives with news that Dubhdara is dying. Grace races off to Clew Bay, and Clan O’Flaherty goes with her (\"A Day Beyond Belclare\"). Donal expects that his marriage to Grace will make him the chieftain of both clans, but Dubhdara, however, passes the chieftain's ring and mantle to Grace, making her the first woman ever to become leader of a clan. Dubhdara dies, and the clan gives him a sailor's funeral, in a flaming boat set out to sea (\"Sail to the Stars\").\n\nGrace, once again captain of The Pirate Queen, gives birth aboard ship (\"It's a Boy\"). The Pirate Queen is attacked by the English and Grace, despite having just given birth, joins the fight (\"Enemy at Port Side\"). The Irish prevail, at considerable cost, but Grace can only think of Donal's cowardice. According to Irish law, a marriage becomes permanent only after three years. Grace invokes this law and banishes Donal from her life (\"I Dismiss You\"). Once again, Grace and Tiernan are free to be together (\"If I Said I Loved You\").\nIn England, Elizabeth faces a complex dilemma. As Queen, her most important obligation is to produce an …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-10730-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Linda Balgord"
+    recipient_type: "person"
+    person_id: "67716"
+    productions:
+      - "The Pirate Queen"
+    production_ids:
+      - "bway-10730"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
+  - id: "playbill-10730-2007-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2007
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "The Pirate Queen"
+    production_ids:
+      - "bway-10730"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
+  - id: "playbill-10730-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Pirate Queen"
+    production_ids:
+      - "bway-10730"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
+  - id: "playbill-10730-2007-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Carol Leavy Joyce"
+    recipient_type: "person"
+    person_id: "14760"
+    productions:
+      - "The Pirate Queen"
+    production_ids:
+      - "bway-10730"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirate-queen-hilton-theatre-vault-0000004677"
 source_material:
   work: null
   author: null
@@ -917,7 +977,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -934,6 +993,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Pirate Queen
@@ -1239,7 +1301,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Outstanding Featured Actress in a Musical | Linda Balgord | nominated |
+| 2007 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2007 | Outstanding Choreography | Graciela Daniele | nominated |
+| 2007 | Outstanding Choreography | Carol Leavy Joyce | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1263,10 +1334,10 @@ In England, Elizabeth faces a complex dilemma. As Queen, her most important obli
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirate Queen](https://en.wikipedia.org/wiki/The_Pirate_Queen) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

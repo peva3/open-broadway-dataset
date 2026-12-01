@@ -236,7 +236,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323342-1977-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1977
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Cecilia Hart"
+    recipient_type: "person"
+    person_id: "15666"
+    productions:
+      - "Dirty Linen & New-Found-Land"
+    production_ids:
+      - "bway-323342"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-linen-new-found-land-john-golden-theatre-vault-0000008411"
+  - id: "playbill-323342-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Cecilia Hart"
+    recipient_type: "person"
+    person_id: "15666"
+    productions:
+      - "Dirty Linen & New-Found-Land"
+    production_ids:
+      - "bway-323342"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-linen-new-found-land-john-golden-theatre-vault-0000008411"
 source_material:
   work: null
   author: null
@@ -251,7 +281,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -260,6 +289,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Dirty Linen & New-Found-Land
@@ -393,7 +425,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Outstanding Featured Actress in a Play | Cecilia Hart | nominated |
+| 1977 | Theatre World Award | Cecilia Hart | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -410,10 +449,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

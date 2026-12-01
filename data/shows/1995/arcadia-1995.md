@@ -543,6 +543,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-311790-1995-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1995
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
+  - id: "playbill-311790-1995-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1995
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
+  - id: "playbill-311790-1995-best-play-00"
+    award: "Best Play"
+    year: 1995
+    category: "Best Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
+  - id: "playbill-311790-1995-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1995
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: "11488"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
+  - id: "playbill-311790-1995-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1995
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Arcadia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
+  - id: "playbill-311790-1995-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1995
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: "11488"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-311790"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-vivian-beaumont-theatre-vault-0000011241"
 source_material:
   work: null
   author: null
@@ -570,6 +660,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -751,15 +844,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Lighting Designer | Paul Pyant | nominated |
 | 1995 | Play | Arcadia | nominated |
 | 1995 | Scenic Designer | Mark Thompson | nominated |
+| 1995 | Outstanding Play | Tom Stoppard | nominated |
+| 1995 | Outstanding Set Design | Mark Thompson | nominated |
+| 1995 | Best Play | Tom Stoppard | won |
+| 1995 | Outstanding Debut Performance | Billy Crudup | won |
+| 1995 | Outstanding New Broadway Play | Arcadia | nominated |
+| 1995 | Theatre World Award | Billy Crudup | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -781,3 +880,4 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

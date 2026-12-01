@@ -387,6 +387,51 @@ awards:
     note: "Author: Nilo Cruz; Producers: Roger Berlind, Daryl Roth, Ray Larsen, Robert G. Bartner, The McCarter Theatre Center"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11477-2004-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2004
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Anna in the Tropics"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna in the Tropics"
+    production_ids:
+      - "bway-11477"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
+  - id: "playbill-11477-2004-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2004
+    category: "John Gassner Award"
+    result: "nominated"
+    recipient: "Nilo Cruz"
+    recipient_type: "person"
+    person_id: "84888"
+    productions:
+      - "Anna in the Tropics"
+    production_ids:
+      - "bway-11477"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
+  - id: "playbill-11477-2003-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2003
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Nilo Cruz"
+    recipient_type: "person"
+    person_id: "84888"
+    productions:
+      - "Anna in the Tropics"
+    production_ids:
+      - "bway-11477"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-in-the-tropics-royale-theatre-vault-0000010180"
 source_material:
   work: null
   author: null
@@ -414,6 +459,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -587,14 +635,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Play) | Daphne Rubin-Vega | nominated |
 | 2004 | Play | Anna in the Tropics | nominated |
+| 2004 | Outstanding New Broadway Play | Anna in the Tropics | nominated |
+| 2004 | John Gassner Award | Nilo Cruz | nominated |
+| 2003 | Pulitzer Prize for Drama | Nilo Cruz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -617,3 +668,4 @@ In the play, the lector reads Anna Karenina, sparking the characters' lives and 
 - `wikipedia` — [Anna in the Tropics](https://en.wikipedia.org/wiki/Anna_in_the_Tropics) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

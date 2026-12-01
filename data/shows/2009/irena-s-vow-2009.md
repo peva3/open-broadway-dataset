@@ -433,7 +433,22 @@ wikipedia:
   summary: "Irena's Vow is a Broadway play recounting the story of Irena Gut, a Polish nurse who, at the risk of her life, saved twelve Jews during World War II in German-occupied Poland.\nBased on the book In My Hands by Irene Gut Opdyke published in 1999."
   plot: "After Poland was invaded by Germany and the Soviet Union in September 1939, Irena Gut, a 19 year old Polish Catholic nurse at the outbreak of World War II, was captured by the Soviet Army. After escaping, she was caught in a German roundup to be used as a slave laborer.\nEventually she became the housekeeper to a German army major. After she witnessed the gruesome fate of Jews in German-occupied Poland, Gut resolved at the risk of her life to conceal a dozen Jews threatened by the German Holocaust extermination program. The penalty that the Germans imposed on any Pole found to be harboring or otherwise aiding Jews was death.\nOne day Gut's employer discovered that she was concealing Jews in his house. Gut begged him to spare them; he agreed to, and never betrayed them or her. Gut became the German officer's mistress. Before the Red Army arrived, she fled with the people that she was protecting into the forest. After the war, suspected falsely by some of having collaborated with the Germans, she emigrated to the United States."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324610-2009-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2009
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Irena's Vow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Irena's Vow"
+    production_ids:
+      - "bway-324610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/irenas-vow-walter-kerr-theatre-vault-0000010032"
 source_material:
   work: null
   author: null
@@ -444,7 +459,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -461,6 +475,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Irena's Vow
@@ -635,7 +652,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Outstanding New Broadway Play | Irena's Vow | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -652,10 +675,10 @@ One day Gut's employer discovered that she was concealing Jews in his house. Gut
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Irena's Vow](https://en.wikipedia.org/wiki/Irena%27s_Vow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -200,6 +200,51 @@ awards:
     note: "Produced by Roundabout Theatre Co., Gene Feist and Michael Fried"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-311817-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Amanda Plummer"
+    recipient_type: "person"
+    person_id: "4194"
+    productions:
+      - "A Taste of Honey"
+    production_ids:
+      - "bway-311817"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-taste-of-honey-century-theatre-vault-0000013072"
+  - id: "playbill-311817-1982-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1982
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Amanda Plummer"
+    recipient_type: "person"
+    person_id: "4194"
+    productions:
+      - "A Taste of Honey"
+    production_ids:
+      - "bway-311817"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-taste-of-honey-century-theatre-vault-0000013072"
+  - id: "playbill-311817-1981-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1981
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Amanda Plummer"
+    recipient_type: "person"
+    person_id: "4194"
+    productions:
+      - "A Taste of Honey"
+    production_ids:
+      - "bway-311817"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-taste-of-honey-century-theatre-vault-0000013072"
 source_material:
   work: null
   author: null
@@ -228,6 +273,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -352,14 +400,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actress (Play) | Amanda Plummer | nominated |
 | 1982 | Revival | A Taste of Honey | nominated |
+| 1981 | Outstanding Actress in a Play | Amanda Plummer | nominated |
+| 1982 | Outstanding Actress in a Play | Amanda Plummer | won |
+| 1981 | Theatre World Award | Amanda Plummer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -390,3 +441,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Taste of Honey](https://en.wikipedia.org/wiki/A_Taste_of_Honey) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

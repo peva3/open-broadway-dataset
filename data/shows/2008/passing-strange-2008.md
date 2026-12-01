@@ -705,6 +705,231 @@ awards:
     note: "Music: Stew and Heidi Rodewald Lyrics: Stew"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11394-2008-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2008
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Breaker"
+    recipient_type: "person"
+    person_id: "20869"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2008
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Stew"
+    recipient_type: "person"
+    person_id: "101740"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2008
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Stew"
+    recipient_type: "person"
+    person_id: "101740"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2008
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Heidi Rodewald"
+    recipient_type: "person"
+    person_id: "44933"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2008
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Passing Strange"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2008
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Karole Armitage"
+    recipient_type: "person"
+    person_id: "61955"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2008
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stew"
+    recipient_type: "person"
+    person_id: "101740"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2008
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stew"
+    recipient_type: "person"
+    person_id: "101740"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2008
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Heidi Rodewald"
+    recipient_type: "person"
+    person_id: "44933"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2008
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Passing Strange"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-best-musical-00"
+    award: "Best Musical"
+    year: 2008
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stew"
+    recipient_type: "person"
+    person_id: "101740"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-best-musical-01"
+    award: "Best Musical"
+    year: 2008
+    category: "Best Musical"
+    result: "won"
+    recipient: "Heidi Rodewald"
+    recipient_type: "person"
+    person_id: "44933"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2008
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Passing Strange"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2008
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "de'Adre Aziza"
+    recipient_type: "person"
+    person_id: "22522"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
+  - id: "playbill-11394-2008-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2008
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Daniel Breaker"
+    recipient_type: "person"
+    person_id: "20869"
+    productions:
+      - "Passing Strange"
+    production_ids:
+      - "bway-11394"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passing-strange-belasco-theatre-vault-0000010750"
 source_material:
   work: null
   author: null
@@ -731,6 +956,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -945,9 +1173,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 9 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Musical) | Stew | nominated |
 | 2008 | Actor (Featured Role – Musical) | Daniel Breaker | nominated |
@@ -956,8 +1184,23 @@ Tony Awards: 1 win, 6 nominations.
 | 2008 | Musical | Passing Strange | nominated |
 | 2008 | Orchestrations | Stew & Heidi Rodewald | nominated |
 | 2008 | Original Musical Score | Passing Strange | nominated |
+| 2008 | Outstanding Actor in a Musical | Daniel Breaker | nominated |
+| 2008 | Outstanding Book of a Musical | Stew | nominated |
+| 2008 | Outstanding Orchestrations | Stew | nominated |
+| 2008 | Outstanding Orchestrations | Heidi Rodewald | nominated |
+| 2008 | Outstanding Musical | Passing Strange | won |
+| 2008 | Outstanding Choreography | Karole Armitage | nominated |
+| 2008 | Outstanding Lyrics | Stew | won |
+| 2008 | Outstanding Music | Stew | won |
+| 2008 | Outstanding Music | Heidi Rodewald | won |
+| 2008 | Distinguished Production of a Musical | Passing Strange | nominated |
+| 2008 | Best Musical | Stew | won |
+| 2008 | Best Musical | Heidi Rodewald | won |
+| 2008 | Outstanding New Score | Passing Strange | nominated |
+| 2008 | Theatre World Award | de'Adre Aziza | won |
+| 2008 | Theatre World Award | Daniel Breaker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -983,3 +1226,4 @@ The Narrator's self-reflections promptly enter into the Youth's story ("Work the
 - `wikipedia` — [Passing Strange](https://en.wikipedia.org/wiki/Passing_Strange) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

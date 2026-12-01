@@ -556,6 +556,186 @@ awards:
     note: "by August Wilson. Produced by Lloyd Richards, Yale Repertory Theatre, Center Theatre Group/Ahmanson Theatre, Gordon Davidson, Jujamcyn Theatres, Benjamin Mordecai, Eugene O'Neill Theatre, Huntington Theatre Company, Goodman Theatre and Old Globe Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-323963-1990-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1990
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1990
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1990
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Charles S. Dutton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1990
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Rocky Carroll"
+    recipient_type: "person"
+    person_id: "95247"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-best-play-00"
+    award: "Best Play"
+    year: 1990
+    category: "Best Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1990
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1990
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1990
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Rocky Carroll"
+    recipient_type: "person"
+    person_id: "95247"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1990
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rocky Carroll"
+    recipient_type: "person"
+    person_id: "95247"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
+  - id: "playbill-323963-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tommy Hollis"
+    recipient_type: "person"
+    person_id: "105732"
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "bway-323963"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-walter-kerr-theatre-vault-0000010056"
 source_material:
   work: null
   author: null
@@ -583,6 +763,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -749,17 +932,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 6 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Play) | Charles S. Dutton | nominated |
 | 1990 | Actor (Featured Role – Play) | Rocky Carroll | nominated |
 | 1990 | Actress (Featured Role – Play) | S. Epatha Merkerson | nominated |
 | 1990 | Director (Play) | Lloyd Richards | nominated |
 | 1990 | Play | The Piano Lesson | nominated |
+| 1990 | Outstanding Director of a Play | Lloyd Richards | nominated |
+| 1990 | Outstanding New Play | The Piano Lesson | won |
+| 1990 | Outstanding Actor in a Play | Charles S. Dutton | nominated |
+| 1990 | Outstanding Actress in a Play | The Piano Lesson | nominated |
+| 1990 | Outstanding Featured Actor in a Play | Rocky Carroll | nominated |
+| 1990 | Best Play | August Wilson | won |
+| 1990 | Outstanding Director | Lloyd Richards | nominated |
+| 1990 | Outstanding New Broadway Play | The Piano Lesson | nominated |
+| 1990 | Outstanding Debut Performance | Rocky Carroll | won |
+| 1990 | Pulitzer Prize for Drama | August Wilson | won |
+| 1990 | Theatre World Award | Rocky Carroll | won |
+| 1990 | Theatre World Award | Tommy Hollis | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -786,3 +981,4 @@ Scenes 3–5: Boy Willie enters the Charles house with Grace and begins to fool 
 - `wikipedia` — [The Piano Lesson](https://en.wikipedia.org/wiki/The_Piano_Lesson) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

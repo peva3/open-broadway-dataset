@@ -255,7 +255,22 @@ wikipedia:
   summary: "The Constant Wife, a play written in 1926 by W. Somerset Maugham, is a comedy whose modern and amusing take on marriage and infidelity gives a quick-witted, alternative view on how to deal with an extramarital affair.\nA \"sparkling comedy of ill manners\", The Constant Wife features the resourceful and charming Constance Middleton, who has long known that her husband had been having an affair with her best friend, Marie-Louise. When the affair is publicly acknowledged, rather than reprimanding or divorcing him, she embraces the opportunity to create an independent life, starting a new job, paying her husband for room and board, and taking on her own lover.\nThe Constant Wife was later published for general sale in April 1927."
   plot: "Called one of Maugham's \"most clever and captivating creations\", Constance is the calm, intelligent, and self-possessed wife of John Middleton, a successful London doctor. Knowing full well of her husband's infidelity with her best friend Marie-Louise, Constance purposefully pretends that she has no idea of the affair. When Marie-Louise's jealous husband publicly confronts Constance about their spouses' affair, Constance protects both her husband and Marie-Louise by cleverly lying to disprove his evidence. She later reveals to her family that she has known of the affair all along, and further confounds them by demonstrating a total lack of sentiment on the subject of matrimony. Resolving to establish her own economic independence (\"which she considers the only real independence\"), she goes into business as an interior decorator with her friend Barbara. After taking London by storm in her new role, she determines to pay her husband for her room and board, and then announces she is going off for an Italian vacation with a longtime admirer. Her husband is, in turn, shocked and outraged at this turn of events, but finally capitulates to her outrageous charm—and to their unusual arrangement—as the curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323550-1975-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1975
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Caroline Lagerfelt"
+    recipient_type: "person"
+    person_id: "14927"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-323550"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-constant-wife-shubert-theatre-vault-0000010470"
 source_material:
   work: null
   author: null
@@ -268,7 +283,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -282,6 +296,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Constant Wife
@@ -423,7 +440,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Featured Actress in a Play | Caroline Lagerfelt | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -439,7 +462,6 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -447,3 +469,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

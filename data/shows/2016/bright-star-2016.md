@@ -794,6 +794,396 @@ awards:
     note: "Music: Steve Martin and Edie Brickell Lyrics: Edie Brickell"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Allison Briner-Dardenne"
+    recipient_type: "person"
+    person_id: "pbp-allisonbrinerdardenne"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "William Youmans"
+    recipient_type: "person"
+    person_id: "111739"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Michael X. Martin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Sandra DeNise"
+    recipient_type: "person"
+    person_id: "98473"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Sarah Jane Shanks"
+    recipient_type: "person"
+    person_id: "98744"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Tony Roach"
+    recipient_type: "person"
+    person_id: "105954"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Max Chernin"
+    recipient_type: "person"
+    person_id: "77309"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Patrick Cummings"
+    recipient_type: "person"
+    person_id: "87165"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Josh Rhodes"
+    recipient_type: "person"
+    person_id: "60323"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2016
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Steve Martin"
+    recipient_type: "person"
+    person_id: "101549"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2016
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Edie Brickell"
+    recipient_type: "person"
+    person_id: "26975"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2016
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Nevin Steinberg"
+    recipient_type: "person"
+    person_id: "84483"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2016
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2016
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "August Eriksmoen"
+    recipient_type: "person"
+    person_id: "7666"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "A.J. Shively"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Paul Alexander Nolan"
+    recipient_type: "person"
+    person_id: "87418"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Carmen Cusack"
+    recipient_type: "person"
+    person_id: "14609"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2016
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2016
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2016
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Josh Rhodes"
+    recipient_type: "person"
+    person_id: "60323"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2016
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2016
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Bright Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Carmen Cusack"
+    recipient_type: "person"
+    person_id: "14609"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
+  - id: "playbill-331411-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carmen Cusack"
+    recipient_type: "person"
+    person_id: "14609"
+    productions:
+      - "Bright Star"
+    production_ids:
+      - "bway-331411"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bright-star-cort-theatre-vault-0000014147"
 source_material:
   work: null
   author: null
@@ -821,6 +1211,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1055,17 +1448,43 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 5 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Musical) | Carmen Cusack | nominated |
 | 2016 | Book (Musical) | Steve Martin | nominated |
 | 2016 | Musical | Bright Star | nominated |
 | 2016 | Orchestrations | August Eriksmoen | nominated |
 | 2016 | Original Musical Score | Bright Star | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Allison Briner-Dardenne | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | William Youmans | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Michael X. Martin | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Sandra DeNise | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Sarah Jane Shanks | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Tony Roach | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Max Chernin | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Patrick Cummings | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Josh Rhodes | nominated |
+| 2016 | Outstanding Music | Steve Martin | won |
+| 2016 | Outstanding Music | Edie Brickell | won |
+| 2016 | Outstanding Sound Design of a Musical | Nevin Steinberg | nominated |
+| 2016 | Outstanding Costume Design of a Musical | Jane Greenwood | nominated |
+| 2016 | Outstanding Orchestrations | August Eriksmoen | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | A.J. Shively | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Paul Alexander Nolan | nominated |
+| 2016 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
+| 2016 | Distinguished Production of a Musical | Bright Star | nominated |
+| 2016 | Outstanding New Broadway Musical | Bright Star | won |
+| 2016 | Outstanding Director of a Musical | Walter Bobbie | nominated |
+| 2016 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 2016 | Outstanding Choreographer | Josh Rhodes | nominated |
+| 2016 | Outstanding New Score | Bright Star | won |
+| 2016 | Outstanding Book of a Musical | Bright Star | nominated |
+| 2016 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
+| 2016 | Theatre World Award | Carmen Cusack | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1096,3 +1515,4 @@ In Raleigh, Alice requests permission to look through adoption papers drafted du
 - `wikipedia` — [Bright Star (musical)](https://en.wikipedia.org/wiki/Bright_Star_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

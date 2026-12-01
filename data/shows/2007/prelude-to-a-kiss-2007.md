@@ -428,7 +428,22 @@ wikipedia:
   summary: "Prelude to a Kiss is a 1988 play by Craig Lucas. The play, with a runtime of roughly 70 minutes, tells the story of Peter and Rita, a couple that falls in love despite the woman's pessimistic fear of the world. Shortly after their wedding, a supernatural event tests the strength of their love and commitment to each other. When it premiered, it was considered by many critics to be an allegory for couples affected by the AIDS crisis.\nA preview version of the play premiered on January 15, 1988, at South Coast Repertory in Costa Mesa, California, directed by Norman René. Following this, the play was revised and made its official debut on March 14, 1990, in New York City. The revised, official version was directed by Réné, with Alec Baldwin and Mary-Louise Parker as Peter and Rita. The title is taken from the 1938 torch song of the same title by Duke Ellington.\nThe play was later adapted into a 1992 film of the same title. Lucas adapted the play into a screenplay himself, and the play's original director Norman René. Alec Baldwin returned to play the role of Peter for the film, while Rita was played by Meg Ryan."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11469-2007-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2007
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Robin Bartlett"
+    recipient_type: "person"
+    person_id: "95116"
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11469"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-american-airlines-theatre-vault-0000010375"
 source_material:
   work: null
   author: null
@@ -440,7 +455,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -457,6 +471,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Prelude to a Kiss
@@ -647,7 +664,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Outstanding Featured Actress in a Play | Robin Bartlett | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -663,10 +686,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -399,6 +399,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-323906-1988-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1988
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Gough"
+    recipient_type: "person"
+    person_id: "78718"
+    productions:
+      - "Breaking the Code"
+    production_ids:
+      - "bway-323906"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/breaking-the-code-neil-simon-theatre-vault-0000000866"
+  - id: "playbill-323906-1988-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1988
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Derek Jacobi"
+    recipient_type: "person"
+    person_id: "23121"
+    productions:
+      - "Breaking the Code"
+    production_ids:
+      - "bway-323906"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/breaking-the-code-neil-simon-theatre-vault-0000000866"
 source_material:
   work: null
   author: null
@@ -427,6 +457,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -581,15 +614,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Play) | Derek Jacobi | nominated |
 | 1988 | Actor (Featured Role – Play) | Michael Gough | nominated |
 | 1988 | Director (Play) | Clifford Williams | nominated |
+| 1988 | Outstanding Featured Actor in a Play | Michael Gough | nominated |
+| 1988 | Outstanding Actor in a Play | Derek Jacobi | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -612,3 +647,4 @@ No plot summary recorded.
 - `wikipedia` — [Breaking the Code](https://en.wikipedia.org/wiki/Breaking_the_Code) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

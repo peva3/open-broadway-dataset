@@ -568,6 +568,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331102-2015-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2015
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2015
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2015
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Audience"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Richard McCabe"
+    recipient_type: "person"
+    person_id: "92971"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2015
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Audience"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2015
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2015
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Richard McCabe"
+    recipient_type: "person"
+    person_id: "92971"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2015
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2015
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
+  - id: "playbill-331102-2015-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2015
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Audience"
+    production_ids:
+      - "bway-331102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-audience-gerald-schoenfeld-theatre-vault-0000014076"
 source_material:
   work: null
   author: null
@@ -595,6 +760,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -771,15 +939,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 5 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actress (Play) | Helen Mirren | won |
 | 2015 | Actor (Featured Role – Play) | Richard McCabe | won |
 | 2015 | Costume Design (Play) | Bob Crowley | nominated |
+| 2015 | Outstanding Actress in a Play | Helen Mirren | won |
+| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
+| 2015 | Distinguished Production of a Play | The Audience | nominated |
+| 2015 | Distinguished Performance | Helen Mirren | nominated |
+| 2015 | Distinguished Performance | Richard McCabe | nominated |
+| 2015 | Outstanding New Broadway Play | The Audience | nominated |
+| 2015 | Outstanding Director of a Play | Stephen Daldry | nominated |
+| 2015 | Outstanding Featured Actor in a Play | Richard McCabe | won |
+| 2015 | Outstanding Actress in a Play | Helen Mirren | won |
+| 2015 | Outstanding Lighting Design | Rick Fisher | nominated |
+| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -801,3 +980,4 @@ No plot summary recorded.
 - `wikipedia` — [The Audience (2013 play)](https://en.wikipedia.org/wiki/The_Audience_%282013_play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

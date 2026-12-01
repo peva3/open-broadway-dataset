@@ -538,6 +538,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-323243-1971-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1971
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Cliff Gorman"
+    recipient_type: "person"
+    person_id: "19035"
+    productions:
+      - "Lenny"
+    production_ids:
+      - "bway-323243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lenny-brooks-atkinson-theatre-vault-0000008040"
+  - id: "playbill-323243-1971-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1971
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Lenny"
+    production_ids:
+      - "bway-323243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lenny-brooks-atkinson-theatre-vault-0000008040"
+  - id: "playbill-323243-1971-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1971
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Tom O'Horgan"
+    recipient_type: "person"
+    person_id: "105542"
+    productions:
+      - "Lenny"
+    production_ids:
+      - "bway-323243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lenny-brooks-atkinson-theatre-vault-0000008040"
 source_material:
   work: null
   author: null
@@ -564,6 +609,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,14 +800,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 4 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actor (Play) | Cliff Gorman | won |
 | 1972 | Actor (Featured Role – Play) | Joe Silver | nominated |
+| 1971 | Outstanding Performance | Cliff Gorman | won |
+| 1971 | Outstanding Set Design | Robin Wagner | won |
+| 1971 | Outstanding Director | Tom O'Horgan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -783,3 +834,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lenny (play)](https://en.wikipedia.org/wiki/Lenny_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

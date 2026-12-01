@@ -306,6 +306,21 @@ awards:
     note: "by Joseph A. Walker. Produced by Negro Ensemble Co., Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "playbill-321739-1973-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1973
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "Joseph A. Walker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The River Niger"
+    production_ids:
+      - "bway-321739"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-river-niger-brooks-atkinson-theatre-vault-0000008037"
 source_material:
   work: null
   author: null
@@ -333,6 +348,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -467,15 +485,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actor (Featured Role – Play) | Douglas Turner Ward | nominated |
 | 1974 | Actress (Featured Role – Play) | Roxie Roker | nominated |
 | 1974 | Play | The River Niger | won |
+| 1973 | Most Promising Playwright | Joseph A. Walker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -500,3 +519,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The River Niger](https://en.wikipedia.org/wiki/The_River_Niger) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

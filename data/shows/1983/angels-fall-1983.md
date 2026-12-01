@@ -216,6 +216,21 @@ awards:
     note: "by Lanford Wilson. Produced by Elliot Martin, Circle Repertory Co., Lucille Lortel, The Shubert Organization, and The Kennedy Center"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-311810-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Brian Tarantina"
+    recipient_type: "person"
+    person_id: "12962"
+    productions:
+      - "Angels Fall"
+    production_ids:
+      - "bway-311810"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-fall-longacre-theatre-vault-0000006880"
 source_material:
   work: null
   author: null
@@ -244,6 +259,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -364,14 +382,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Director (Play) | Marshall W. Mason | nominated |
 | 1983 | Play | Angels Fall | nominated |
+| 1983 | Theatre World Award | Brian Tarantina | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -399,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angels Fall](https://en.wikipedia.org/wiki/Angels_Fall) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

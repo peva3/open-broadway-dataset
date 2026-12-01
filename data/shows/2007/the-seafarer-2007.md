@@ -447,6 +447,66 @@ awards:
     note: "Author: Conor McPherson; Producers: Ostar Productions, Bob Boyett, Roy Furman, Lawrence Horowitz, Jam Theatricals, Bill Rollnick/Nancy Ellison Rollnick, James D'Orta, Thomas S. Murphy, Ralph Guild/Jon Avnet, Philip Geier/Keough Partners, Eric Falkenstein/Max OnStage, The National Theatre of Great Britain"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2008
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Conleth Hill"
+    recipient_type: "person"
+    person_id: "19427"
+    productions:
+      - "The Seafarer"
+    production_ids:
+      - "bway-11359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
+  - id: "playbill-11359-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Seafarer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Seafarer"
+    production_ids:
+      - "bway-11359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
+  - id: "playbill-11359-2008-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2008
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Seafarer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Seafarer"
+    production_ids:
+      - "bway-11359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
+  - id: "playbill-11359-2008-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2008
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jim Norton"
+    recipient_type: "person"
+    person_id: "55529"
+    productions:
+      - "The Seafarer"
+    production_ids:
+      - "bway-11359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-seafarer-booth-theatre-vault-0000001656"
 source_material:
   work: null
   author: null
@@ -475,6 +535,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,16 +697,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Featured Role – Play) | Jim Norton | won |
 | 2008 | Actor (Featured Role – Play) | Conleth Hill | nominated |
 | 2008 | Director (Play) | Conor McPherson | nominated |
 | 2008 | Play | The Seafarer | nominated |
+| 2008 | Outstanding Featured Actor in a Play | Conleth Hill | won |
+| 2008 | Distinguished Production of a Play | The Seafarer | nominated |
+| 2008 | Outstanding New Broadway Play | The Seafarer | nominated |
+| 2008 | Outstanding Featured Actor in a Play | Jim Norton | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -666,3 +733,4 @@ No plot summary recorded.
 - `wikipedia` — [The Seafarer (play)](https://en.wikipedia.org/wiki/The_Seafarer_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

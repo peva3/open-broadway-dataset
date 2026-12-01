@@ -1165,7 +1165,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actress (Musical) | Molly Picon | nominated |
 | 1962 | Costume Designer | Miles White | nominated |
@@ -1173,7 +1173,7 @@ Tony Awards: 0 wins, 5 nominations.
 | 1962 | Original Musical Score | Jerry Herman | nominated |
 | 1962 | Producer (Musical) | Gerard Oestriecher | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

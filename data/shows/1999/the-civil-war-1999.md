@@ -893,6 +893,216 @@ awards:
     note: "Music by Frank Wildhorn, lyrics by Jack Murphy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-4034-1999-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1999
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Frank Wildhorn"
+    recipient_type: "person"
+    person_id: "36091"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Cheryl Freeman"
+    recipient_type: "person"
+    person_id: "17500"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michel Bell"
+    recipient_type: "person"
+    person_id: "79332"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-new-musical-00"
+    award: "Outstanding New Musical"
+    year: 1999
+    category: "Outstanding New Musical"
+    result: "nominated"
+    recipient: "Frank Wildhorn"
+    recipient_type: "person"
+    person_id: "36091"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-new-musical-01"
+    award: "Outstanding New Musical"
+    year: 1999
+    category: "Outstanding New Musical"
+    result: "nominated"
+    recipient: "Jack Murphy"
+    recipient_type: "person"
+    person_id: "50521"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-new-musical-02"
+    award: "Outstanding New Musical"
+    year: 1999
+    category: "Outstanding New Musical"
+    result: "nominated"
+    recipient: "Gregory Boyd"
+    recipient_type: "person"
+    person_id: "41951"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1999
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Civil War"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1999
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Civil War"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Cheryl Freeman"
+    recipient_type: "person"
+    person_id: "17500"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gilles Chiasson"
+    recipient_type: "person"
+    person_id: "40550"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
+  - id: "playbill-4034-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michel Bell"
+    recipient_type: "person"
+    person_id: "79332"
+    productions:
+      - "The Civil War"
+    production_ids:
+      - "bway-4034"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-civil-war-st-james-theatre-vault-0000004172"
 source_material:
   work: null
   author: null
@@ -921,6 +1131,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1200,14 +1413,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Musical | The Civil War. | nominated |
 | 1999 | Original Musical Score | The Civil War. | nominated |
+| 1999 | Outstanding Music | Frank Wildhorn | nominated |
+| 1999 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Cheryl Freeman | nominated |
+| 1999 | Outstanding Featured Actor in a Musical | Michel Bell | nominated |
+| 1999 | Outstanding New Musical | Frank Wildhorn | nominated |
+| 1999 | Outstanding New Musical | Jack Murphy | nominated |
+| 1999 | Outstanding New Musical | Gregory Boyd | nominated |
+| 1999 | Distinguished Production of a Musical | The Civil War | nominated |
+| 1999 | Outstanding Director of a Musical | Jerry Zaks | nominated |
+| 1999 | Outstanding New Broadway Musical | The Civil War | nominated |
+| 1999 | Outstanding Lighting Design | Paul Gallo | won |
+| 1999 | Outstanding Featured Actress in a Musical | Cheryl Freeman | nominated |
+| 1999 | Outstanding Featured Actor in a Musical | Gilles Chiasson | nominated |
+| 1999 | Outstanding Featured Actor in a Musical | Michel Bell | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1230,3 +1457,4 @@ No plot summary recorded.
 - `wikipedia` — [The Civil War (musical)](https://en.wikipedia.org/wiki/The_Civil_War_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

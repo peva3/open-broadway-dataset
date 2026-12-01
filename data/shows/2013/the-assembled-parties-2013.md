@@ -462,6 +462,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330460-2013-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2013
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "The Assembled Parties"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
+  - id: "playbill-330460-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Lynne Meadow"
+    recipient_type: "person"
+    person_id: "70508"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
+  - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
+  - id: "playbill-330460-2013-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2013
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
+  - id: "playbill-330460-2013-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2013
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Assembled Parties"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
+  - id: "playbill-330460-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "The Assembled Parties"
+    production_ids:
+      - "bway-330460"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-assembled-parties-samuel-j-friedman-theatre-vault-0000013977"
 source_material:
   work: null
   author: null
@@ -489,6 +579,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -655,15 +748,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Featured Role – Play) | Judith Light | won |
 | 2013 | Play | The Assembled Parties | nominated |
 | 2013 | Scenic Design (Play) | Santo Loquasto | nominated |
+| 2013 | Outstanding Play | The Assembled Parties | nominated |
+| 2013 | Outstanding Director of a Play | Lynne Meadow | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Judith Light | won |
+| 2013 | Outstanding Set Design | Santo Loquasto | nominated |
+| 2013 | Distinguished Production of a Play | The Assembled Parties | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Judith Light | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -686,3 +785,4 @@ In 1980, the Bascov family gets together to celebrate Christmas. They are Jewish
 - `wikipedia` — [The Assembled Parties](https://en.wikipedia.org/wiki/The_Assembled_Parties) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

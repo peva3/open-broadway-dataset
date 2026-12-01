@@ -378,6 +378,51 @@ awards:
     note: "by David Rabe. Produced by Joseph Papp"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "playbill-323268-1974-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1974
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Madeline Kahn"
+    recipient_type: "person"
+    person_id: "71322"
+    productions:
+      - "Boom Boom Room"
+    production_ids:
+      - "bway-323268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boom-boom-room-vivian-beaumont-theatre-vault-0000011278"
+  - id: "playbill-323268-1974-best-american-play-00"
+    award: "Best American Play"
+    year: 1974
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "David Rabe"
+    recipient_type: "person"
+    person_id: "22174"
+    productions:
+      - "Boom Boom Room"
+    production_ids:
+      - "bway-323268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boom-boom-room-vivian-beaumont-theatre-vault-0000011278"
+  - id: "playbill-323268-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mary Woronov"
+    recipient_type: "person"
+    person_id: "76350"
+    productions:
+      - "Boom Boom Room"
+    production_ids:
+      - "bway-323268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boom-boom-room-vivian-beaumont-theatre-vault-0000011278"
 source_material:
   work: null
   author: null
@@ -401,6 +446,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -551,15 +599,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actress (Play) | Madeline Kahn | nominated |
 | 1974 | Lighting Designer | Martin Aronstein | nominated |
 | 1974 | Play | Boom Boom Room | nominated |
+| 1974 | Outstanding Performance | Madeline Kahn | won |
+| 1974 | Best American Play | David Rabe | nominated |
+| 1974 | Theatre World Award | Mary Woronov | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -583,3 +634,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

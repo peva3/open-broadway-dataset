@@ -524,6 +524,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323582-1977-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1977
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1977
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1977
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Meryl Streep"
+    recipient_type: "person"
+    person_id: "78327"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1977
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-special-award-00"
+    award: "Special Award"
+    year: 1977
+    category: "Special Award"
+    result: "won"
+    recipient: "Elizabeth Swados"
+    recipient_type: "person"
+    person_id: "29770"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1977
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Andrei Serban"
+    recipient_type: "person"
+    person_id: "4630"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1977
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
+  - id: "playbill-323582-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael Cristofer"
+    recipient_type: "person"
+    person_id: "78558"
+    productions:
+      - "The Cherry Orchard"
+    production_ids:
+      - "bway-323582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cherry-orchard-vivian-beaumont-theatre-vault-0000011264"
 source_material:
   work: null
   author: null
@@ -551,6 +671,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -727,17 +850,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 9 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Play) | Irene Worth | nominated |
 | 1977 | Costume Designer | Santo Loquasto | won |
 | 1977 | Lighting Designer | Jennifer Tipton | won |
 | 1977 | Revival | The Cherry Orchard | nominated |
 | 1977 | Scenic Designer | Santo Loquasto | nominated |
+| 1977 | Outstanding Actress in a Play | Irene Worth | won |
+| 1977 | Outstanding Lighting Design | Jennifer Tipton | won |
+| 1977 | Outstanding Featured Actress in a Play | Meryl Streep | nominated |
+| 1977 | Outstanding Set Design | Santo Loquasto | won |
+| 1977 | Special Award | Elizabeth Swados | won |
+| 1977 | Outstanding Director of a Play | Andrei Serban | won |
+| 1977 | Outstanding Set Design | Santo Loquasto | won |
+| 1977 | Theatre World Award | Michael Cristofer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -768,3 +899,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

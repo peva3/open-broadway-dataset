@@ -437,6 +437,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329874-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Bobby Cannavale"
+    recipient_type: "person"
+    person_id: "12256"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2011
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Stephen Adly Guirgis"
+    recipient_type: "person"
+    person_id: "101187"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Yul Vázquez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2011
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Motherf**ker With the Hat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2011
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Motherf**ker With the Hat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Y&ugrave;l Vazquez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2011
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Elizabeth Rodriguez"
+    recipient_type: "person"
+    person_id: "29735"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Todd Rosenthal"
+    recipient_type: "person"
+    person_id: "105249"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Bobby Cannavale"
+    recipient_type: "person"
+    person_id: "12256"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-00"
+    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    year: 2011
+    category: "The Lunt-Fontanne Award for Ensemble Excellence"
+    result: "won"
+    recipient: "Bobby Cannavale"
+    recipient_type: "person"
+    person_id: "12256"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-01"
+    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    year: 2011
+    category: "The Lunt-Fontanne Award for Ensemble Excellence"
+    result: "won"
+    recipient: "Elizabeth Rodriguez"
+    recipient_type: "person"
+    person_id: "29735"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-02"
+    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    year: 2011
+    category: "The Lunt-Fontanne Award for Ensemble Excellence"
+    result: "won"
+    recipient: "Annabella Sciorra"
+    recipient_type: "person"
+    person_id: "5748"
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
+  - id: "playbill-329874-2011-the-lunt-fontanne-award-for-ensemble-excellence-03"
+    award: "The Lunt-Fontanne Award for Ensemble Excellence"
+    year: 2011
+    category: "The Lunt-Fontanne Award for Ensemble Excellence"
+    result: "won"
+    recipient: "Y&ugrave;l Vazquez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Motherf**ker With the Hat"
+    production_ids:
+      - "bway-329874"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-motherf-ker-with-the-hat-gerald-schoenfeld-theatre-vault-0000013726"
 source_material:
   work: null
   author: null
@@ -462,6 +672,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -607,9 +820,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 6 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Play) | Bobby Cannavale | nominated |
 | 2011 | Actor (Featured Role – Play) | Yul Vázquez | nominated |
@@ -617,8 +830,22 @@ Tony Awards: 0 wins, 6 nominations.
 | 2011 | Director (Play) | Anna D. Shapiro | nominated |
 | 2011 | Play | The Motherf**ker with the Hat | nominated |
 | 2011 | Scenic Design (Play) | Todd Rosenthal | nominated |
+| 2011 | Outstanding Actor in a Play | Bobby Cannavale | won |
+| 2011 | Outstanding Play | Stephen Adly Guirgis | nominated |
+| 2011 | Outstanding Featured Actor in a Play | Yul Vázquez | nominated |
+| 2011 | Distinguished Production of a Play | The Motherf**ker With the Hat | nominated |
+| 2011 | Outstanding New Broadway Play | The Motherf**ker With the Hat | nominated |
+| 2011 | Outstanding Featured Actor in a Play | Y&ugrave;l Vazquez | nominated |
+| 2011 | Outstanding Featured Actress in a Play | Elizabeth Rodriguez | won |
+| 2011 | Outstanding Director of a Play | Anna D. Shapiro | nominated |
+| 2011 | Outstanding Set Design | Todd Rosenthal | nominated |
+| 2011 | Outstanding Actor in a Play | Bobby Cannavale | nominated |
+| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Bobby Cannavale | won |
+| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Elizabeth Rodriguez | won |
+| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Annabella Sciorra | won |
+| 2011 | The Lunt-Fontanne Award for Ensemble Excellence | Y&ugrave;l Vazquez | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -643,3 +870,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

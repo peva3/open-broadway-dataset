@@ -550,6 +550,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330031-2012-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2012
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Camp"
+    recipient_type: "person"
+    person_id: "11069"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2012
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2012
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2012
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2012
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2012
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2012
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2012
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2012
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Andrew Garfield"
+    recipient_type: "person"
+    person_id: "4702"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
+  - id: "playbill-330031-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Finn Wittrock"
+    recipient_type: "person"
+    person_id: "33772"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-330031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-ethel-barrymore-theatre-vault-0000013861"
 source_material:
   work: null
   author: null
@@ -576,6 +756,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -742,9 +925,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 8 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Play) | Philip Seymour Hoffman | nominated |
 | 2012 | Actor (Featured Role – Play) | Andrew Garfield | nominated |
@@ -753,8 +936,20 @@ Tony Awards: 2 wins, 5 nominations.
 | 2012 | Lighting Design (Play) | Brian MacDevitt | nominated |
 | 2012 | Revival (Play) | Arthur Miller's Death of a Salesman | won |
 | 2012 | Sound Design (Play) | Scott Lehrer | nominated |
+| 2012 | Outstanding Lighting Design | Brian MacDevitt | won |
+| 2012 | Outstanding Featured Actor in a Play | Bill Camp | nominated |
+| 2012 | Outstanding Director of a Play | Mike Nichols | won |
+| 2012 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 2012 | Outstanding Actor in a Play | Philip Seymour Hoffman | nominated |
+| 2012 | Distinguished Revival of a Play | Death of a Salesman | won |
+| 2012 | Outstanding Actor in a Play | Philip Seymour Hoffman | nominated |
+| 2012 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 2012 | Outstanding Director of a Play | Mike Nichols | nominated |
+| 2012 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+| 2012 | Outstanding Featured Actor in a Play | Andrew Garfield | nominated |
+| 2012 | Theatre World Award | Finn Wittrock | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -775,3 +970,4 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

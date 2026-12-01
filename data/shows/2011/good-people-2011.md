@@ -425,6 +425,141 @@ awards:
     note: "Author: David Lindsay-Abaire; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329766-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Frances McDormand"
+    recipient_type: "person"
+    person_id: "34748"
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2011
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2011
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Good People"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-best-play-00"
+    award: "Best Play"
+    year: 2011
+    category: "Best Play"
+    result: "won"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Frances McDormand"
+    recipient_type: "person"
+    person_id: "34748"
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2011
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Good People"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2011
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Estelle Parsons"
+    recipient_type: "person"
+    person_id: "31796"
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
+  - id: "playbill-329766-2011-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2011
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Renée Elise Goldsberry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good People"
+    production_ids:
+      - "bway-329766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-people-samuel-j-friedman-theatre-vault-0000013720"
 source_material:
   work: null
   author: null
@@ -452,6 +587,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -627,14 +765,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 4 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Frances McDormand | won |
 | 2011 | Play | Good People | nominated |
+| 2011 | Outstanding Actress in a Play | Frances McDormand | won |
+| 2011 | Outstanding Play | David Lindsay-Abaire | nominated |
+| 2011 | Distinguished Production of a Play | Good People | nominated |
+| 2011 | Best Play | David Lindsay-Abaire | won |
+| 2011 | Outstanding Actress in a Play | Frances McDormand | won |
+| 2011 | Outstanding New Broadway Play | Good People | nominated |
+| 2011 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2011 | Outstanding Featured Actress in a Play | Estelle Parsons | nominated |
+| 2011 | Outstanding Featured Actress in a Play | Renée Elise Goldsberry | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -658,3 +805,4 @@ Later, Margie's landlady receives an envelope marked as having Margie's rent ins
 - `wikipedia` — [Good People (play)](https://en.wikipedia.org/wiki/Good_People_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

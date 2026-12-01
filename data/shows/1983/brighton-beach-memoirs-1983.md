@@ -612,6 +612,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-311572-1983-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1983
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Brighton Beach Memoirs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
+  - id: "playbill-311572-1983-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1983
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
+  - id: "playbill-311572-1983-best-play-00"
+    award: "Best Play"
+    year: 1983
+    category: "Best Play"
+    result: "won"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
+  - id: "playbill-311572-1983-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1983
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Brighton Beach Memoirs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
+  - id: "playbill-311572-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-311572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-alvin-theatre-vault-0000000871"
 source_material:
   work: null
   author: null
@@ -640,6 +715,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -850,16 +928,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 5 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Featured Role – Play) | Matthew Broderick | won |
 | 1983 | Actor (Featured Role – Play) | Zeljko Ivanek | nominated |
 | 1983 | Actress (Featured Role – Play) | Elizabeth Franz | nominated |
 | 1983 | Director (Play) | Gene Saks | won |
+| 1983 | Outstanding New Play | Brighton Beach Memoirs | nominated |
+| 1983 | Outstanding Actor in a Play | Matthew Broderick | nominated |
+| 1983 | Best Play | Neil Simon | won |
+| 1983 | Outstanding New Broadway Play | Brighton Beach Memoirs | won |
+| 1983 | Theatre World Award | Matthew Broderick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -882,3 +965,4 @@ No plot summary recorded.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

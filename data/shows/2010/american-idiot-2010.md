@@ -1133,6 +1133,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329662-2010-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Steven Hoggett"
+    recipient_type: "person"
+    person_id: "101660"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2010
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2010
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2010
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "American Idiot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "American Idiot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2010
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "American Idiot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
+  - id: "playbill-329662-2010-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2010
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "American Idiot"
+    production_ids:
+      - "bway-329662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-idiot-st-james-theatre-vault-0000004165"
 source_material:
   work: null
   author: null
@@ -1160,6 +1265,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1443,15 +1551,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 4 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Lighting Design (Musical) | Kevin Adams | won |
 | 2010 | Musical | American Idiot | nominated |
 | 2010 | Scenic Design (Musical) | Christine Jones | won |
+| 2010 | Outstanding Choreographer in a Broadway Show | Steven Hoggett | nominated |
+| 2010 | Outstanding Director of a Musical | Michael Mayer | won |
+| 2010 | Outstanding Orchestrations | Tom Kitt | nominated |
+| 2010 | Outstanding Musical | American Idiot | nominated |
+| 2010 | Distinguished Production of a Musical | American Idiot | nominated |
+| 2010 | Outstanding New Broadway Musical | American Idiot | nominated |
+| 2010 | Outstanding Lighting Design | Kevin Adams | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1478,3 +1593,4 @@ Back in the city, Johnny refuses some dope from Jimmy and instead chooses to rev
 - `wikipedia` — [American Idiot (musical)](https://en.wikipedia.org/wiki/American_Idiot_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

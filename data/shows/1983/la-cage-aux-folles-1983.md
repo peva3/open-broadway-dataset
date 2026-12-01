@@ -1528,6 +1528,186 @@ awards:
     note: "Music and lyrics by Jerry Herman"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-3777-1984-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1984
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Jerry Herman"
+    recipient_type: "person"
+    person_id: "54944"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1984
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jerry Herman"
+    recipient_type: "person"
+    person_id: "54944"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1984
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1984
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1984
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jim Tyler"
+    recipient_type: "person"
+    person_id: "55579"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1984
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1984
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1984
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Gene Barry"
+    recipient_type: "person"
+    person_id: "37898"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1984
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1984
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1984
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
+  - id: "playbill-3777-1984-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1984
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3777"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-palace-theatre-vault-0000009148"
 source_material:
   work: null
   author: null
@@ -1556,6 +1736,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1822,9 +2005,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 3 nominations.
+Awards: 12 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Musical) | George Hearn | won |
 | 1984 | Actor (Musical) | Gene Barry | nominated |
@@ -1835,8 +2018,20 @@ Tony Awards: 6 wins, 3 nominations.
 | 1984 | Lighting Designer | Jules Fisher | nominated |
 | 1984 | Musical | La Cage aux Folles | won |
 | 1984 | Original Musical Score | La Cage aux Folles | won |
+| 1984 | Outstanding Music | Jerry Herman | won |
+| 1984 | Outstanding Lyrics | Jerry Herman | nominated |
+| 1984 | Outstanding Lighting Design | Jules Fisher | nominated |
+| 1984 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1984 | Outstanding Orchestrations | Jim Tyler | nominated |
+| 1984 | Outstanding Musical | La Cage aux Folles | nominated |
+| 1984 | Outstanding Actor in a Musical | George Hearn | won |
+| 1984 | Outstanding Actor in a Musical | Gene Barry | nominated |
+| 1984 | Outstanding Book of a Musical | Harvey Fierstein | nominated |
+| 1984 | Outstanding Actor in a Musical | George Hearn | won |
+| 1984 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1984 | Outstanding New Broadway Musical | La Cage aux Folles | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1864,3 +2059,4 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -326,6 +326,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-english-2025-01-05-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Sanaz Toossi"
+    recipient_type: "person"
+    person_id: "pbp-sanaztoossi"
+    productions:
+      - "English"
+    production_ids:
+      - "pb-english-2025-01-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
+  - id: "playbill-pb-english-2025-01-05-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Knud Adams"
+    recipient_type: "person"
+    person_id: "pbp-knudadams"
+    productions:
+      - "English"
+    production_ids:
+      - "pb-english-2025-01-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
+  - id: "playbill-pb-english-2025-01-05-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tala Ashe"
+    recipient_type: "person"
+    person_id: "pbp-talaashe"
+    productions:
+      - "English"
+    production_ids:
+      - "pb-english-2025-01-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
+  - id: "playbill-pb-english-2025-01-05-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Marjan Neshat"
+    recipient_type: "person"
+    person_id: "pbp-marjanneshat"
+    productions:
+      - "English"
+    production_ids:
+      - "pb-english-2025-01-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
+  - id: "playbill-pb-english-2025-01-05-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Marjan Neshat"
+    recipient_type: "person"
+    person_id: "pbp-marjanneshat"
+    productions:
+      - "English"
+    production_ids:
+      - "pb-english-2025-01-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/english-broadway-todd-haimes-theatre-2025"
 source_material:
   work: null
   author: null
@@ -352,6 +427,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -496,17 +574,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Play | English | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Tala Ashe | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Marjan Neshat | nominated |
 | 2025 | Best Scenic Design of a Play | Marsha Ginsberg | nominated |
 | 2025 | Best Direction of a Play | Knud Adams | nominated |
+| 2025 | Outstanding Production of a Play | Sanaz Toossi | nominated |
+| 2025 | Outstanding Direction of a Play | Knud Adams | nominated |
+| 2025 | Distinguished Performance | Tala Ashe | nominated |
+| 2025 | Distinguished Performance | Marjan Neshat | nominated |
+| 2025 | Outstanding Debut Performance | Marjan Neshat | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -533,3 +616,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -460,6 +460,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-00"
+    award: "Outstanding Lead Performer in a Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Musical"
+    result: "won"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-musical-00"
+    award: "Outstanding Lead Performer in a Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Musical"
+    result: "won"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2024
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Days Of Wine And Roses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2024
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Adam Guettel"
+    recipient_type: "person"
+    person_id: "784"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Adam Guettel"
+    recipient_type: "person"
+    person_id: "784"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jamie Lawrence"
+    recipient_type: "person"
+    person_id: "pbp-jamielawrence"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
+  - id: "playbill-pb-daysofwineandroses-2024-01-07-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Michael Greif"
+    recipient_type: "person"
+    person_id: "78731"
+    productions:
+      - "Days Of Wine And Roses"
+    production_ids:
+      - "pb-daysofwineandroses-2024-01-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/days-of-wine-and-roses-broadway-studio-54-2024"
 source_material:
   work: null
   author: null
@@ -485,6 +635,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -658,15 +811,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Days of Wine and Roses | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Musical | Brian d'Arcy James | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Kelli O'Hara | nominated |
+| 2024 | Outstanding Lead Performer in a Musical | Brian d'Arcy James | won |
+| 2024 | Outstanding Lead Performer in a Musical | Kelli O'Hara | won |
+| 2024 | Distinguished Performance | Kelli O'Hara | nominated |
+| 2024 | Outstanding New Broadway Musical | Days Of Wine And Roses | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Musical | Brian d'Arcy James | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Musical | Kelli O'Hara | won |
+| 2024 | Outstanding Score | Adam Guettel | nominated |
+| 2024 | Outstanding Orchestrations | Adam Guettel | nominated |
+| 2024 | Outstanding Orchestrations | Jamie Lawrence | nominated |
+| 2024 | Outstanding Direction of a Musical | Michael Greif | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -692,3 +855,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

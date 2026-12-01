@@ -1518,6 +1518,426 @@ awards:
     note: "Music & Lyrics: Wayne Kirkpatrick and Karey Kirkpatrick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331157-2015-best-choreographer-00"
+    award: "Best Choreographer"
+    year: 2015
+    category: "Best Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-best-male-dancer-00"
+    award: "Best Male Dancer"
+    year: 2015
+    category: "Best Male Dancer"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2015
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Brad Oscar"
+    recipient_type: "person"
+    person_id: "12580"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2015
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Karey Kirkpatrick"
+    recipient_type: "person"
+    person_id: "61857"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2015
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Wayne Kirkpatrick"
+    recipient_type: "person"
+    person_id: "109605"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "John O'Farrell"
+    recipient_type: "person"
+    person_id: "58252"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Karey Kirkpatrick"
+    recipient_type: "person"
+    person_id: "61857"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2015
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2015
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2015
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2015
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Heidi Blickenstaff"
+    recipient_type: "person"
+    person_id: "44925"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Cariani"
+    recipient_type: "person"
+    person_id: "57077"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2015
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jeff Croiter"
+    recipient_type: "person"
+    person_id: "54159"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2015
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
+  - id: "playbill-331157-2015-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2015
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Something Rotten!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Something Rotten!"
+    production_ids:
+      - "bway-331157"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/something-rotten-st-james-theatre-vault-0000014096"
 source_material:
   work: null
   author: null
@@ -1545,6 +1965,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1819,9 +2242,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 9 nominations.
+Awards: 2 wins, 36 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Musical) | Brian d'Arcy James | nominated |
 | 2015 | Actor (Featured Role – Musical) | Christian Borle | won |
@@ -1833,8 +2256,36 @@ Tony Awards: 1 win, 9 nominations.
 | 2015 | Musical | Something Rotten! | nominated |
 | 2015 | Orchestrations | Larry Hochman | nominated |
 | 2015 | Original Musical Score | Something Rotten! | nominated |
+| 2015 | Best Choreographer | Casey Nicholaw | nominated |
+| 2015 | Best Male Dancer | Christian Borle | nominated |
+| 2015 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2015 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | Brad Oscar | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | Christian Borle | won |
+| 2015 | Outstanding Lyrics | Karey Kirkpatrick | nominated |
+| 2015 | Outstanding Lyrics | Wayne Kirkpatrick | nominated |
+| 2015 | Outstanding Book of a Musical | John O'Farrell | nominated |
+| 2015 | Outstanding Book of a Musical | Karey Kirkpatrick | nominated |
+| 2015 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
+| 2015 | Outstanding Musical | Something Rotten! | nominated |
+| 2015 | Outstanding Orchestrations | Larry Hochman | nominated |
+| 2015 | Distinguished Production of a Musical | Something Rotten! | nominated |
+| 2015 | Distinguished Performance | Christian Borle | nominated |
+| 2015 | Distinguished Performance | Brian d'Arcy James | nominated |
+| 2015 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
+| 2015 | Outstanding Set Design | Scott Pask | nominated |
+| 2015 | Outstanding Choreographer | Casey Nicholaw | nominated |
+| 2015 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
+| 2015 | Outstanding New Score | Something Rotten! | nominated |
+| 2015 | Outstanding Book of a Musical | Something Rotten! | nominated |
+| 2015 | Outstanding Featured Actress in a Musical | Heidi Blickenstaff | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | John Cariani | nominated |
+| 2015 | Outstanding Actor in a Musical | Christian Borle | nominated |
+| 2015 | Outstanding Lighting Design | Jeff Croiter | nominated |
+| 2015 | Outstanding Costume Design | Gregg Barnes | nominated |
+| 2015 | Outstanding New Broadway Musical | Something Rotten! | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1864,3 +2315,4 @@ The troupe is rehearsing Omelette: The Musical ("It's Eggs!"). Shylock is their 
 - `wikipedia` — [Something Rotten!](https://en.wikipedia.org/wiki/Something_Rotten%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

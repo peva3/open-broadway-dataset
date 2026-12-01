@@ -2310,6 +2310,126 @@ awards:
     note: "Produced by The Shubert Organization, Roger Berlind, Suntory International Corp., Byron Goldman, and Emanuel Azenberg"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1989
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Scott Wise"
+    recipient_type: "person"
+    person_id: "99089"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1989
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1989
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Debbie Gravitte"
+    recipient_type: "person"
+    person_id: "22632"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1989
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jason Alexander"
+    recipient_type: "person"
+    person_id: "53102"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1989
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Jerome Robbins' Broadway"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1989
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jason Alexander"
+    recipient_type: "person"
+    person_id: "53102"
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
+  - id: "playbill-5313-1989-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1989
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Jerome Robbins' Broadway"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jerome Robbins' Broadway"
+    production_ids:
+      - "bway-5313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerome-robbins-broadway-imperial-theatre-vault-0000006034"
 source_material:
   work: null
   author: null
@@ -2338,6 +2458,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2826,9 +2949,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 4 nominations.
+Awards: 11 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Musical) | Jason Alexander | won |
 | 1989 | Actor (Musical) | Robert La Fosse | nominated |
@@ -2840,8 +2963,16 @@ Tony Awards: 6 wins, 4 nominations.
 | 1989 | Director (Musical) | Jerome Robbins | won |
 | 1989 | Lighting Designer | Jennifer Tipton | won |
 | 1989 | Musical | Jerome Robbins' Broadway | won |
+| 1989 | Outstanding Actor in a Musical | Scott Wise | nominated |
+| 1989 | Outstanding Actress in a Musical | Faith Prince | nominated |
+| 1989 | Outstanding Lighting Design | Jennifer Tipton | won |
+| 1989 | Outstanding Actress in a Musical | Debbie Gravitte | nominated |
+| 1989 | Outstanding Actor in a Musical | Jason Alexander | won |
+| 1989 | Outstanding Musical | Jerome Robbins' Broadway | won |
+| 1989 | Outstanding Actor in a Musical | Jason Alexander | won |
+| 1989 | Outstanding New Broadway Musical | Jerome Robbins' Broadway | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2864,3 +2995,4 @@ No plot summary recorded.
 - `wikipedia` — [Jerome Robbins' Broadway](https://en.wikipedia.org/wiki/Jerome_Robbins%27_Broadway) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

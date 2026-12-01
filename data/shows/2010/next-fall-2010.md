@@ -441,6 +441,81 @@ awards:
     note: "Author: Geoffrey Nauffts; Producers: Elton John and David Furnish, Barbara Manocherian, Richard Willis, Tom Smedes, Carole L. Haber/Chase Mishkin, Ostar, Anthony Barrile, Michael Palitz, Bob Boyett, James Spry/Catherine Schreiber, Probo Productions, Roy Furman, Naked Angels"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324695-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Sean Dugan"
+    recipient_type: "person"
+    person_id: "99126"
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
+  - id: "playbill-324695-2010-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2010
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Geoffrey Nauffts"
+    recipient_type: "person"
+    person_id: "38213"
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
+  - id: "playbill-324695-2010-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2010
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Next Fall"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
+  - id: "playbill-324695-2010-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2010
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Next Fall"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
+  - id: "playbill-324695-2010-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2010
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Geoffrey Nauffts"
+    recipient_type: "person"
+    person_id: "38213"
+    productions:
+      - "Next Fall"
+    production_ids:
+      - "bway-324695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-fall-helen-hayes-theatre-vault-0000006693"
 source_material:
   work: null
   author: null
@@ -468,6 +543,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,14 +714,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Director (Play) | Sheryl Kaller | nominated |
 | 2010 | Play | Next Fall | nominated |
+| 2010 | Outstanding Featured Actor in a Play | Sean Dugan | nominated |
+| 2010 | Outstanding Play | Geoffrey Nauffts | nominated |
+| 2010 | Distinguished Production of a Play | Next Fall | nominated |
+| 2010 | Outstanding New Broadway Play | Next Fall | nominated |
+| 2010 | John Gassner Award | Geoffrey Nauffts | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -665,3 +748,4 @@ Luke believes in God. Adam believes in everything else. "Next Fall" portrays the
 - `wikipedia` — [Next Fall](https://en.wikipedia.org/wiki/Next_Fall) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

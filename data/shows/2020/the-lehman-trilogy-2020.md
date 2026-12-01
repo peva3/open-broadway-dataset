@@ -470,7 +470,202 @@ wikipedia:
   summary: "The Lehman Trilogy is a three-act play by Italian novelist and playwright Stefano Massini. It follows the lives of three immigrant brothers from when they arrived in America and founded an investment firm through the collapse of Lehman Brothers in 2008. It has been translated into 24 languages, staged by such directors as Luca Ronconi and Sam Mendes, and was later published as a novel in English. An English translation of the play by Mirella Cheeseman was produced at the National Theatre in 2018. The production, featuring three actors and one pianist, was directed by Sam Mendes and included the cast of Simon Russell Beale, Adam Godley and Ben Miles. It earned five Laurence Olivier Award nominations.\nThe production made its Broadway transfer in March 2020 and performed briefly before the COVID-19 pandemic. The play resumed performances in fall 2021 with Adrian Lester replacing Ben Miles. The production received universal critical acclaim and eight Tony Award nominations, winning five awards including for Best Play, Best Direction of a Play for Sam Mendes, and Best Actor in a Play for Simon Russell Beale.\nThe play has been criticized both for playing down the role of the Lehman …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333347-2022-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2022
+    category: "Outstanding Production of a Play"
+    result: "won"
+    recipient: "The Lehman Trilogy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2022
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Simon Russell Beale"
+    recipient_type: "person"
+    person_id: "100303"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2022
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Adam Godley"
+    recipient_type: "person"
+    person_id: "776"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2022
+    category: "Outstanding Projection and Video Design"
+    result: "won"
+    recipient: "Luke Halls"
+    recipient_type: "person"
+    person_id: "70164"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2022
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Nick Powell"
+    recipient_type: "person"
+    person_id: "84699"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-sound-design-01"
+    award: "Outstanding Sound Design"
+    year: 2022
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Dominic Bilkey"
+    recipient_type: "person"
+    person_id: "23867"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2022
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jon Clark"
+    recipient_type: "person"
+    person_id: "59016"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2022
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Es Devlin"
+    recipient_type: "person"
+    person_id: "31696"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2022
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2022
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Adrian Lester"
+    recipient_type: "person"
+    person_id: "pbp-adrianlester"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2022
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Simon Russell Beale"
+    recipient_type: "person"
+    person_id: "100303"
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
+  - id: "playbill-333347-2022-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2022
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Lehman Trilogy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lehman Trilogy"
+    production_ids:
+      - "bway-333347"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lehman-trilogynederlander-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -482,7 +677,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -499,6 +693,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Lehman Trilogy
@@ -676,7 +873,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 8 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding Production of a Play | The Lehman Trilogy | won |
+| 2022 | Outstanding Direction of a Play | Sam Mendes | nominated |
+| 2022 | Distinguished Performance | Simon Russell Beale | nominated |
+| 2022 | Outstanding Actor in a Play | Adam Godley | nominated |
+| 2022 | Outstanding Projection and Video Design | Luke Halls | won |
+| 2022 | Outstanding Sound Design | Nick Powell | won |
+| 2022 | Outstanding Sound Design | Dominic Bilkey | won |
+| 2022 | Outstanding Lighting Design | Jon Clark | won |
+| 2022 | Outstanding Scenic Design | Es Devlin | nominated |
+| 2022 | Outstanding Director of a Play | Sam Mendes | won |
+| 2022 | Outstanding Actor in a Play | Adrian Lester | nominated |
+| 2022 | Outstanding Actor in a Play | Simon Russell Beale | won |
+| 2022 | Outstanding New Broadway Play | The Lehman Trilogy | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -692,10 +907,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lehman Trilogy](https://en.wikipedia.org/wiki/The_Lehman_Trilogy) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

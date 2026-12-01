@@ -580,14 +580,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actor (Play) | Art Carney | nominated |
 | 1969 | Actor (Featured Role – Play) | Richard Castellano | nominated |
 | 1969 | Actress (Featured Role – Play) | Anna Manahan | nominated |
 | 1969 | Play | Lovers | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

@@ -1555,6 +1555,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2024
+    category: "Outstanding Scenic Design of a Musical"
+    result: "won"
+    recipient: "Paul Tate dePoo III"
+    recipient_type: "person"
+    person_id: "pbp-paultatedepooiii"
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Eva Noblezada"
+    recipient_type: "person"
+    person_id: "32655"
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2024
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Great Gatsby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2024
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Paul Tate dePoo III"
+    recipient_type: "person"
+    person_id: "pbp-paultatedepooiii"
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2024
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: "67727"
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
+  - id: "playbill-pb-thegreatgatsby-2024-03-31-2024-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2024
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "Paul Tate dePoo III"
+    recipient_type: "person"
+    person_id: "pbp-paultatedepooiii"
+    productions:
+      - "The Great Gatsby"
+    production_ids:
+      - "pb-thegreatgatsby-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-gatsby-broadway-broadway-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1580,6 +1670,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1843,13 +1936,19 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 4 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Costume Design of a Musical | Linda Cho | won |
+| 2024 | Outstanding Scenic Design of a Musical | Paul Tate dePoo III | won |
+| 2024 | Distinguished Performance | Eva Noblezada | nominated |
+| 2024 | Outstanding New Broadway Musical | The Great Gatsby | nominated |
+| 2024 | Outstanding Scenic Design | Paul Tate dePoo III | won |
+| 2024 | Outstanding Costume Design | Linda Cho | won |
+| 2024 | Outstanding Video/Projections | Paul Tate dePoo III | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1875,3 +1974,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

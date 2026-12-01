@@ -291,6 +291,96 @@ awards:
     note: "by Anna Deavere Smith. Produced by Benjamin Mordecai, Laura Rafaty, Ric Wanetik, The New York Shakespeare Festival, The Mark Taper Forum, Harriet Newman Leve, Jeanne Rizzo, James D. Stern, Daryl Roth, Jo-Lynne Worley, Ronald A. Pizzuti, The Booking Office, and Freddy Bienstock"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-324022-1994-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1994
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "batwin + robin productions"
+    recipient_type: "person"
+    person_id: "pbp-batwinrobinproductions"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
+  - id: "playbill-324022-1994-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1994
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "John Gromada"
+    recipient_type: "person"
+    person_id: "57599"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
+  - id: "playbill-324022-1994-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 1994
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Anna Deavere Smith"
+    recipient_type: "person"
+    person_id: "5741"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
+  - id: "playbill-324022-1994-special-citation-00"
+    award: "Special Citation"
+    year: 1994
+    category: "Special Citation"
+    result: "won"
+    recipient: "Anna Deavere Smith"
+    recipient_type: "person"
+    person_id: "5741"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
+  - id: "playbill-324022-1994-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1994
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
+  - id: "playbill-324022-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anna Deavere Smith"
+    recipient_type: "person"
+    person_id: "5741"
+    productions:
+      - "Twilight: Los Angeles, 1992"
+    production_ids:
+      - "bway-324022"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twilight-los-angeles-1992-cort-theatre-vault-0000003485"
 source_material:
   work: null
   author: null
@@ -321,6 +411,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -469,14 +562,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 4 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Play) | Anna Deavere Smith | nominated |
 | 1994 | Play | Twilight: Los Angeles, 1992 | nominated |
+| 1994 | Outstanding Special Effects | batwin + robin productions | nominated |
+| 1994 | Outstanding Sound Design | John Gromada | nominated |
+| 1994 | Outstanding Solo Performance | Anna Deavere Smith | won |
+| 1994 | Special Citation | Anna Deavere Smith | won |
+| 1994 | Outstanding Director of a Play | George C. Wolfe | won |
+| 1994 | Theatre World Award | Anna Deavere Smith | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -502,3 +601,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Twilight: Los Angeles, 1992](https://en.wikipedia.org/wiki/Twilight%3A_Los_Angeles%2C_1992) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

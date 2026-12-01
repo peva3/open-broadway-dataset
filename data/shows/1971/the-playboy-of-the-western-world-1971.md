@@ -266,7 +266,22 @@ wikipedia:
   summary: "The Playboy of the Western World is a three-act play written by Irish playwright John Millington Synge, first performed at the Abbey Theatre, Dublin, on 26 January 1907. The work is considered a centerpiece of the Irish Literary Revival movement and influenced numerous other writers of the period, but was initially met with riots and protests in Dublin when it first premiered. It is set in Michael James Flaherty's public house in County Mayo during the early 1900s, and tells the story of Christy Mahon, a young man running away from his farm, claiming he killed his father.\nThe play is known for its use of the poetic, evocative language of Hiberno-English, heavily influenced by the Irish language, as Synge celebrates the lyrical speech of the Irish. It remains a popular piece of literature in Ireland, and has been adapted for theatre musicals, plays, and films."
   plot: "On the west coast of County Mayo Christy Mahon comes into Flaherty's tavern. He claims that he is on the run because he killed his father by driving a loy into his head. Everyone is impressed by Christy's boldness, and Flaherty's daughter (and barmaid), Pegeen, falls in love with Christy, to the dismay of her suitor, Shawn Keogh. Because of the novelty of Christy's exploits and the skill with which he tells his story, he becomes something of a town hero. Other women also become attracted to him, including the Widow Quin, who tries unsuccessfully to seduce Christy at Shawn's behest. Christy also impresses the village with his victory in a donkey race, using the slowest beast.\nEventually Christy's father, Mahon, who had actually only been  wounded, tracks him to the tavern. When the townsfolk realize that Christy's father is alive, everyone, including Pegeen, shuns him as a liar and a coward. To regain Pegeen's love and the respect of the town, Christy attacks his father a second time. This time it seems that Old Mahon really is dead, but instead of praising Christy, the townspeople, led by Pegeen, bind and prepare to hang him to avoid being implicated as accessories to murder. Christy's life is saved when his father, beaten and bloodied, crawls back onto the scene, having improbably survived his son's second attack. The two condemn the villagers' hypocrisy and leave to wander the world, their roles now reversed; Christy as \"master\" and his father subordinate. Shawn eagerly states that he and Pegeen can now be married, but she spurns him. Pegeen laments betraying and losing Christy: \"I've lost the only playboy of the western world.\""
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322116-1971-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1971
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Martha Henry"
+    recipient_type: "person"
+    person_id: "75097"
+    productions:
+      - "The Playboy of the Western World"
+    production_ids:
+      - "bway-322116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-playboy-of-the-western-world-vivian-beaumont-theatre-vault-0000011289"
 source_material:
   work: null
   author: null
@@ -279,7 +294,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -293,6 +307,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Playboy of the Western World
@@ -422,7 +439,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Theatre World Award | Martha Henry | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -439,7 +462,6 @@ Eventually Christy's father, Mahon, who had actually only been  wounded, tracks 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -447,3 +469,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Playboy of the Western World](https://en.wikipedia.org/wiki/The_Playboy_of_the_Western_World) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

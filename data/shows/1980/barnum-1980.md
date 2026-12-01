@@ -723,6 +723,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-3382-1980-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1980
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1980
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1980
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1980
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Barnum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1980
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1980
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Joe Layton"
+    recipient_type: "person"
+    person_id: "56380"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1980
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Barnum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
+  - id: "playbill-3382-1980-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1980
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marianne Tatum"
+    recipient_type: "person"
+    person_id: "73293"
+    productions:
+      - "Barnum"
+    production_ids:
+      - "bway-3382"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barnum-st-james-theatre-vault-0000004184"
 source_material:
   work: null
   author: null
@@ -750,6 +870,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -961,9 +1084,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 6 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actor (Musical) | Jim Dale | won |
 | 1980 | Actress (Featured Role – Musical) | Glenn Close | nominated |
@@ -975,8 +1098,16 @@ Tony Awards: 3 wins, 7 nominations.
 | 1980 | Musical | Barnum | nominated |
 | 1980 | Original Musical Score | Barnum | nominated |
 | 1980 | Scenic Designer | David Mitchell | won |
+| 1980 | Outstanding Music | Cy Coleman | nominated |
+| 1980 | Outstanding Set Design | David Mitchell | nominated |
+| 1980 | Outstanding Choreography | Joe Layton | nominated |
+| 1980 | Outstanding Musical | Barnum | nominated |
+| 1980 | Outstanding Actor in a Musical | Jim Dale | won |
+| 1980 | Outstanding Director of a Musical | Joe Layton | nominated |
+| 1980 | Outstanding New Broadway Musical | Barnum | won |
+| 1980 | Theatre World Award | Marianne Tatum | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1004,3 +1135,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barnum (musical)](https://en.wikipedia.org/wiki/Barnum_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

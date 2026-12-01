@@ -511,7 +511,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2025
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Mick Potter"
+    recipient_type: "person"
+    person_id: "79472"
+    productions:
+      - "Stephen Sondheim's Old Friends"
+    production_ids:
+      - "pb-stephensondheimsoldfriends-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
+  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Cameron Mackintosh"
+    recipient_type: "person"
+    person_id: "14047"
+    productions:
+      - "Stephen Sondheim's Old Friends"
+    production_ids:
+      - "pb-stephensondheimsoldfriends-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
+  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "Stephen Sondheim's Old Friends"
+    production_ids:
+      - "pb-stephensondheimsoldfriends-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
+  - id: "playbill-pb-stephensondheimsoldfriends-2025-03-30-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lea Salonga"
+    recipient_type: "person"
+    person_id: "65479"
+    productions:
+      - "Stephen Sondheim's Old Friends"
+    production_ids:
+      - "pb-stephensondheimsoldfriends-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stephen-sondheims-old-friends-broadway-samuel-j-friedman-theatre-2025"
 source_material:
   work: null
   author: null
@@ -527,7 +587,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -539,6 +598,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Stephen Sondheim's Old Friends
@@ -731,7 +793,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Outstanding Sound Design of a Musical | Mick Potter | nominated |
+| 2025 | Outstanding Production of a Musical | Cameron Mackintosh | nominated |
+| 2025 | Distinguished Performance | Beth Leavel | nominated |
+| 2025 | Distinguished Performance | Lea Salonga | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -748,7 +819,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -758,3 +828,4 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

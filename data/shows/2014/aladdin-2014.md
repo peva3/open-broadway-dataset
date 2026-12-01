@@ -4618,6 +4618,351 @@ awards:
     note: "Music: Alan Menken Lyrics: Howard Ashman, Tim Rice and Chad Beguelin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330623-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "James Monroe Iglehart"
+    recipient_type: "person"
+    person_id: "51929"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2014
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2014
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2014
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Adam Jacobs"
+    recipient_type: "person"
+    person_id: "790"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "James Monroe Iglehart"
+    recipient_type: "person"
+    person_id: "51929"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2014
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Aladdin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2014
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2014
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Howard Ashman"
+    recipient_type: "person"
+    person_id: "47350"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-lyrics-02"
+    award: "Outstanding Lyrics"
+    year: 2014
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2014
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2014
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Aladdin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "James Monroe Iglehart"
+    recipient_type: "person"
+    person_id: "51929"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2014
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Aladdin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2014
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2014
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Howard Ashman"
+    recipient_type: "person"
+    person_id: "47350"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-new-score-02"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-new-score-03"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2014
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2014
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
+  - id: "playbill-330623-2014-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2014
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Aladdin"
+    production_ids:
+      - "bway-330623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aladdin-new-amsterdam-theatre-vault-0000014037"
 source_material:
   work: null
   author: null
@@ -4643,6 +4988,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -5080,17 +5428,40 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Featured Role – Musical) | James Monroe Iglehart | won |
 | 2014 | Book (Musical) | Chad Beguelin | nominated |
 | 2014 | Choreographer | Casey Nicholaw | nominated |
 | 2014 | Musical | Aladdin | nominated |
 | 2014 | Original Musical Score | Aladdin | nominated |
+| 2014 | Outstanding Male Dancer in a Broadway Show | James Monroe Iglehart | nominated |
+| 2014 | Outstanding Choreographer in a Broadway Show | Casey Nicholaw | nominated |
+| 2014 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2014 | Outstanding Music | Alan Menken | nominated |
+| 2014 | Outstanding Actor in a Musical | Adam Jacobs | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | James Monroe Iglehart | won |
+| 2014 | Outstanding Musical | Aladdin | nominated |
+| 2014 | Outstanding Lyrics | Chad Beguelin | nominated |
+| 2014 | Outstanding Lyrics | Howard Ashman | nominated |
+| 2014 | Outstanding Lyrics | Tim Rice | nominated |
+| 2014 | Outstanding Book of a Musical | Chad Beguelin | nominated |
+| 2014 | Distinguished Production of a Musical | Aladdin | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | James Monroe Iglehart | nominated |
+| 2014 | Outstanding New Broadway Musical | Aladdin | nominated |
+| 2014 | Outstanding Costume Design | Gregg Barnes | nominated |
+| 2014 | Outstanding Book of a Musical | Chad Beguelin | nominated |
+| 2014 | Outstanding New Score | Chad Beguelin | nominated |
+| 2014 | Outstanding New Score | Howard Ashman | nominated |
+| 2014 | Outstanding New Score | Tim Rice | nominated |
+| 2014 | Outstanding New Score | Alan Menken | nominated |
+| 2014 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2014 | Outstanding Choreographer | Casey Nicholaw | nominated |
+| 2014 | Outstanding Set Design | Bob Crowley | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -5115,3 +5486,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

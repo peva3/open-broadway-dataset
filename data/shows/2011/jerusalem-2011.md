@@ -638,6 +638,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329902-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
+  - id: "playbill-329902-2011-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2011
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Jerusalem"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
+  - id: "playbill-329902-2011-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 2011
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
+  - id: "playbill-329902-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Jerusalem"
+    production_ids:
+      - "bway-329902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jerusalem-music-box-theatre-vault-0000013724"
 source_material:
   work: null
   author: null
@@ -665,6 +725,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -858,9 +921,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Play) | Mark Rylance | won |
 | 2011 | Actor (Featured Role – Play) | Mackenzie Crook | nominated |
@@ -868,8 +931,12 @@ Tony Awards: 1 win, 5 nominations.
 | 2011 | Play | Jerusalem | nominated |
 | 2011 | Scenic Design (Play) | Ultz | nominated |
 | 2011 | Sound Design (Play) | Ian Dickinson for Autograph | nominated |
+| 2011 | Outstanding Actor in a Play | Mark Rylance | nominated |
+| 2011 | Distinguished Production of a Play | Jerusalem | nominated |
+| 2011 | Best Foreign Play | Jez Butterworth | won |
+| 2011 | Outstanding Actor in a Play | Mark Rylance | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -891,3 +958,4 @@ On St George's Day, morning of the local county fair in Wiltshire, Johnny "Roost
 - `wikipedia` — [Jerusalem (play)](https://en.wikipedia.org/wiki/Jerusalem_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

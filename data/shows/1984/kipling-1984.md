@@ -113,7 +113,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323834-1985-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 1985
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Alec McCowen"
+    recipient_type: "person"
+    person_id: "2395"
+    productions:
+      - "Kipling"
+    production_ids:
+      - "bway-323834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kipling-royale-theatre-vault-0000010206"
 source_material:
   work: null
   author: null
@@ -130,7 +145,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -139,6 +153,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Kipling
@@ -249,7 +266,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Solo Performance | Alec McCowen | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -267,10 +290,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

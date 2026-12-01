@@ -773,6 +773,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-6387-1978-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
+  - id: "playbill-6387-1978-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1978
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
+  - id: "playbill-6387-1978-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1978
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
+  - id: "playbill-6387-1978-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1978
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
+  - id: "playbill-6387-1978-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1978
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
+  - id: "playbill-6387-1978-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1978
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "On the Twentieth Century"
+    production_ids:
+      - "bway-6387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-twentieth-century-st-james-theatre-vault-0000004189"
 source_material:
   work: null
   author: null
@@ -800,6 +890,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1017,9 +1110,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 10 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Musical) | John Cullum | won |
 | 1978 | Actress (Musical) | Madeline Kahn | nominated |
@@ -1030,8 +1123,14 @@ Tony Awards: 5 wins, 4 nominations.
 | 1978 | Musical | On the Twentieth Century | nominated |
 | 1978 | Original Musical Score | On the Twentieth Century | won |
 | 1978 | Scenic Designer | Robin Wagner | won |
+| 1978 | Outstanding Featured Actor in a Musical | Kevin Kline | won |
+| 1978 | Outstanding Set Design | Robin Wagner | won |
+| 1978 | Outstanding Music | Cy Coleman | won |
+| 1978 | Outstanding Costume Design | Florence Klotz | won |
+| 1978 | Outstanding Actress in a Musical | Judy Kaye | nominated |
+| 1978 | Theatre World Award | Judy Kaye | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1061,3 +1160,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On the Twentieth Century](https://en.wikipedia.org/wiki/On_the_Twentieth_Century) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -960,6 +960,36 @@ awards:
     note: "Music and lyrics by Mbongeni Ngema and Hugh Masekela"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-2943-1988-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Mbongeni Ngema"
+    recipient_type: "person"
+    person_id: "77900"
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sarafina-cort-theatre-vault-0000003489"
+  - id: "playbill-2943-1988-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Hugh Masekela"
+    recipient_type: "person"
+    person_id: "pbp-hughmasekela"
+    productions:
+      - "Sarafina!"
+    production_ids:
+      - "bway-2943"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sarafina-cort-theatre-vault-0000003489"
 source_material:
   work: null
   author: null
@@ -989,6 +1019,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1208,17 +1241,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actress (Featured Role – Musical) | Leleti Khumalo | nominated |
 | 1988 | Choreographer | Ndaba Mhlongo and Mbongeni Ngema | nominated |
 | 1988 | Director (Musical) | Mbongeni Ngema | nominated |
 | 1988 | Musical | Sarafina! | nominated |
 | 1988 | Original Musical Score | Sarafina! | nominated |
+| 1988 | Outstanding Music | Mbongeni Ngema | nominated |
+| 1988 | Outstanding Music | Hugh Masekela | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1243,3 +1278,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Sarafina! (musical)](https://en.wikipedia.org/wiki/Sarafina%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

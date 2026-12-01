@@ -769,7 +769,22 @@ wikipedia:
   summary: "Girl from the North Country is a jukebox musical with music and lyrics by Bob Dylan and written by Conor McPherson. It is the second show to use Dylan's music after Twyla Tharp's The Times They Are a-Changin'."
   plot: "The setting is on the shores of Lake Superior in Duluth, in the winter of 1934 and America is in the grip of the Great Depression.\nThe story is narrated by Dr. Walker, physician to the Laine family. Nick Laine is the proprietor of a rundown guesthouse. The bank is threatening to foreclose on the property and he is desperate to find a way to save his family from homelessness. His wife, Elizabeth, is suffering from a form of dementia which propels her from catatonic detachment to childlike, uninhibited outbursts which are becoming difficult to manage. Their children are Gene, who is in his early twenties, and their adopted daughter, Marianne, who is nineteen.\nMarianne is five months pregnant and the identity of the father is a mystery she guards carefully. Nick is trying to arrange a marriage between Marianne and a local shoe mender, Mr. Perry, in order to secure her future. The social awkwardness is complicated by the fact that Marianne is a black girl living with a white family. She was abandoned in the guesthouse as a baby and brought up by Nick and Elizabeth.\nGene is unable to get a grip on his life, and veers between ambitions of becoming a writer and debilitating alcohol binges, a situation not helped when his sweetheart, Kate, announces she is marrying a man with better prospects.\nNick has become involved in a relationship with a resident of the guest house, Mrs. Neilsen, a widow who is waiting for her late husband's will to clear probate. They dream of a better future when her money comes through, although she scolds Nick for his constant pessimism.\nAlso staying at the house are a family, the Burkes. Mr. Burke lost his business in the crash. His wife, Laura, and his son, Elias, share a room upstairs. Elias has a learning disability and the family struggle to come to terms with their reduced state.\nLate at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, and a down-on-his-luck boxer, Joe Scott, arrive looking for shelter. The arrival of these characters is a catalyst, changing everything for everyone in the house."
   awards_text: "The show opened on March 5, 2020. One week later, on March 12, 2020, New York City's stay-in-place order came into effect at 5:00pm EDT and all theatres had to shut down due to the COVID-19 pandemic. Some awards, such as the Drama Desk Awards, allowed shows that opened after February 19 to submit for consideration for the 2020-21 awards season instead. The production ultimately resumed performances in October 2021."
-awards: []
+awards:
+  - id: "playbill-333145-2020-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Conor McPherson"
+    recipient_type: "person"
+    person_id: "19490"
+    productions:
+      - "Girl From the North Country"
+    production_ids:
+      - "bway-333145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/girl-from-the-north-countrybelasco-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -779,7 +794,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -796,6 +810,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Girl from the North Country
@@ -1024,7 +1041,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Outstanding Production of a Musical | Conor McPherson | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1044,10 +1067,10 @@ Late at night, during a storm, a self-styled clergyman Bible salesman, Marlowe, 
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Girl from the North Country (musical)](https://en.wikipedia.org/wiki/Girl_from_the_North_Country_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

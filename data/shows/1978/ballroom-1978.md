@@ -735,6 +735,126 @@ awards:
     note: "Produced by Michael Bennett, Bob Avian, Bernard Gersten, and Susan MacNair"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-2824-1979-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1979
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jerome Kass"
+    recipient_type: "person"
+    person_id: "54812"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1979
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1979
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Dorothy Loudon"
+    recipient_type: "person"
+    person_id: "25242"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1979
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1979
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Patricia Drylie"
+    recipient_type: "person"
+    person_id: "86970"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1979
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1979
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
+  - id: "playbill-2824-1979-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1979
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Avian"
+    recipient_type: "person"
+    person_id: "11920"
+    productions:
+      - "Ballroom"
+    production_ids:
+      - "bway-2824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ballroom-majestic-theatre-vault-0000007826"
 source_material:
   work: null
   author: null
@@ -761,6 +881,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -970,9 +1093,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 3 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Musical) | Vincent Gardenia | nominated |
 | 1979 | Actress (Musical) | Dorothy Loudon | nominated |
@@ -982,8 +1105,16 @@ Tony Awards: 1 win, 7 nominations.
 | 1979 | Director (Musical) | Michael Bennett | nominated |
 | 1979 | Lighting Designer | Tharon Musser | nominated |
 | 1979 | Musical | Ballroom | nominated |
+| 1979 | Outstanding Book of a Musical | Jerome Kass | nominated |
+| 1979 | Outstanding Director of a Musical | Michael Bennett | nominated |
+| 1979 | Outstanding Actress in a Musical | Dorothy Loudon | nominated |
+| 1979 | Outstanding Lighting Design | Tharon Musser | nominated |
+| 1979 | Outstanding Featured Actress in a Musical | Patricia Drylie | nominated |
+| 1979 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
+| 1979 | Outstanding Choreography | Michael Bennett | won |
+| 1979 | Outstanding Choreography | Bob Avian | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1013,3 +1144,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ballroom (musical)](https://en.wikipedia.org/wiki/Ballroom_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

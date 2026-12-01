@@ -286,6 +286,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "playbill-323041-1961-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1961
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Big Fish, Little Fish"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big Fish, Little Fish"
+    production_ids:
+      - "bway-323041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-fish-little-fish-anta-playhouse-vault-0000005313"
 source_material:
   work: null
   author: null
@@ -312,6 +327,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -450,16 +468,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 3 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actor (Play) | Hume Cronyn | nominated |
 | 1961 | Actor (Featured Role – Play) | Martin Gable | won |
 | 1961 | Actor (Featured Role – Play) | George Grizzard | nominated |
 | 1961 | Director (Play) | Sir John Gielgud | won |
+| 1961 | Outstanding Ensemble Performance | Big Fish, Little Fish | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -488,3 +507,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Fish, Little Fish](https://en.wikipedia.org/wiki/Big_Fish%2C_Little_Fish) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

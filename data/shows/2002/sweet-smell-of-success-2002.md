@@ -900,6 +900,246 @@ awards:
     note: "Music: Marvin Hamlisch Lyrics: Craig Carnelia"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-7436-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2002
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Sweet Smell of Success"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2002
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2002
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2002
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2002
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Craig Carnelia"
+    recipient_type: "person"
+    person_id: "19958"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2002
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Marvin Hamlisch"
+    recipient_type: "person"
+    person_id: "75467"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2002
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Sweet Smell of Success"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2002
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Sweet Smell of Success"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
+  - id: "playbill-7436-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Sweet Smell of Success"
+    production_ids:
+      - "bway-7436"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-smell-of-success-martin-beck-theatre-vault-0000008208"
 source_material:
   work: null
   author: null
@@ -928,6 +1168,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1195,9 +1438,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 3 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Musical) | John Lithgow | won |
 | 2002 | Actor (Featured Role – Musical) | Brian d'Arcy James | nominated |
@@ -1206,8 +1449,24 @@ Tony Awards: 1 win, 6 nominations.
 | 2002 | Musical | Sweet Smell of Success | nominated |
 | 2002 | Orchestrations | William David Brohn | nominated |
 | 2002 | Original Musical Score | Sweet Smell of Success | nominated |
+| 2002 | Outstanding Choreography | Christopher Wheeldon | nominated |
+| 2002 | Outstanding Musical | Sweet Smell of Success | nominated |
+| 2002 | Outstanding Actor in a Musical | John Lithgow | won |
+| 2002 | Outstanding Book of a Musical | John Guare | nominated |
+| 2002 | Outstanding Set Design for a Musical | Bob Crowley | nominated |
+| 2002 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
+| 2002 | Outstanding Costume Design | Bob Crowley | nominated |
+| 2002 | Outstanding Director of a Musical | Nicholas Hytner | nominated |
+| 2002 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2002 | Outstanding Lyrics | Craig Carnelia | nominated |
+| 2002 | Outstanding Music | Marvin Hamlisch | nominated |
+| 2002 | Distinguished Production of a Musical | Sweet Smell of Success | nominated |
+| 2002 | Outstanding New Broadway Musical | Sweet Smell of Success | nominated |
+| 2002 | Outstanding Choreography | Christopher Wheeldon | nominated |
+| 2002 | Outstanding Actor in a Musical | Brian d'Arcy James | nominated |
+| 2002 | Outstanding Actor in a Musical | John Lithgow | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1230,3 +1489,4 @@ No plot summary recorded.
 - `wikipedia` — [Sweet Smell of Success (musical)](https://en.wikipedia.org/wiki/Sweet_Smell_of_Success_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -869,6 +869,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-6651-1973-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1973
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1973
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Ben Vereen"
+    recipient_type: "person"
+    person_id: "9327"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1973
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1973
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-best-musical-00"
+    award: "Best Musical"
+    year: 1973
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-best-musical-01"
+    award: "Best Musical"
+    year: 1973
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Stephen Schwartz"
+    recipient_type: "person"
+    person_id: "101397"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-best-musical-02"
+    award: "Best Musical"
+    year: 1973
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Roger O. Hirson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1973
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
+  - id: "playbill-6651-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Rubinstein"
+    recipient_type: "person"
+    person_id: "58464"
+    productions:
+      - "Pippin"
+    production_ids:
+      - "bway-6651"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pippin-imperial-theatre-vault-0000006044"
 source_material:
   work: null
   author: null
@@ -895,6 +1045,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1131,9 +1284,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 6 nominations.
+Awards: 12 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Musical) | Ben Vereen | won |
 | 1973 | Actress (Musical) | Leland Palmer | nominated |
@@ -1146,8 +1299,18 @@ Tony Awards: 5 wins, 6 nominations.
 | 1973 | Musical | Pippin | nominated |
 | 1973 | Original Musical Score | Pippin | nominated |
 | 1973 | Scenic Designer | Tony Walton | won |
+| 1973 | Outstanding Costume Design | Patricia Zipprodt | won |
+| 1973 | Outstanding Director | Bob Fosse | won |
+| 1973 | Outstanding Performance | Ben Vereen | won |
+| 1973 | Outstanding Set Design | Tony Walton | won |
+| 1973 | Outstanding Choreography | Bob Fosse | won |
+| 1973 | Best Musical | Bob Fosse | nominated |
+| 1973 | Best Musical | Stephen Schwartz | nominated |
+| 1973 | Best Musical | Roger O. Hirson | nominated |
+| 1973 | Outstanding Director of a Musical | Bob Fosse | won |
+| 1973 | Theatre World Award | John Rubinstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1176,3 +1339,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pippin (musical)](https://en.wikipedia.org/wiki/Pippin_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

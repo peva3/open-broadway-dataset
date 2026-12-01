@@ -366,6 +366,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-waitingforgodot-2025-09-14-2026-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2026
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Soutra Gilmour"
+    recipient_type: "person"
+    person_id: "100654"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "pb-waitingforgodot-2025-09-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-broadway-hudson-theatre-2025"
+  - id: "playbill-pb-waitingforgodot-2025-09-14-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brandon J. Dirden"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "pb-waitingforgodot-2025-09-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-broadway-hudson-theatre-2025"
 source_material:
   work: null
   author: null
@@ -392,6 +422,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,13 +559,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Brandon J. Dirden | nominated |
+| 2026 | Outstanding Scenic Design of a Play | Soutra Gilmour | nominated |
+| 2026 | Distinguished Performance | Brandon J. Dirden | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -559,3 +594,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -479,6 +479,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-311685-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Thomas Jefferson Byrd"
+    recipient_type: "person"
+    person_id: "104572"
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311685"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ma-raineys-black-bottom-royale-theatre-vault-0000010182"
 source_material:
   work: null
   author: null
@@ -506,6 +521,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -700,13 +718,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Featured Role – Play) | Thomas Jefferson Byrd | nominated |
+| 2003 | Theatre World Award | Thomas Jefferson Byrd | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -729,3 +748,4 @@ By the time Ma Rainey arrives with entourage in tow, recording has fallen badly 
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

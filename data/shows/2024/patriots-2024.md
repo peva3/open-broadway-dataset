@@ -428,6 +428,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-lead-performer-in-a-play-00"
+    award: "Outstanding Lead Performer in a Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Play"
+    result: "nominated"
+    recipient: "Michael Stuhlbarg"
+    recipient_type: "person"
+    person_id: "79217"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-featured-performer-in-a-play-00"
+    award: "Outstanding Featured Performer in a Play"
+    year: 2024
+    category: "Outstanding Featured Performer in a Play"
+    result: "nominated"
+    recipient: "Will Keen"
+    recipient_type: "person"
+    person_id: "pbp-willkeen"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2024
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Peter Morgan"
+    recipient_type: "person"
+    person_id: "89345"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Michael Stuhlbarg"
+    recipient_type: "person"
+    person_id: "79217"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2024
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Peter Morgan"
+    recipient_type: "person"
+    person_id: "89345"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Michael Stuhlbarg"
+    recipient_type: "person"
+    person_id: "79217"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2024
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "Ash J Woodward"
+    recipient_type: "person"
+    person_id: "7456"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-patriots-2024-04-07-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Will Keen"
+    recipient_type: "person"
+    person_id: "pbp-willkeen"
+    productions:
+      - "Patriots"
+    production_ids:
+      - "pb-patriots-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/patriots-broadway-ethel-barrymore-theatre-2024"
 source_material:
   work: null
   author: null
@@ -454,6 +589,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -624,13 +762,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actor in a Leading Role in a Play | Michael Stuhlbarg | nominated |
+| 2024 | Outstanding Lead Performer in a Play | Michael Stuhlbarg | nominated |
+| 2024 | Outstanding Featured Performer in a Play | Will Keen | nominated |
+| 2024 | Outstanding Production of a Play | Peter Morgan | nominated |
+| 2024 | Outstanding Direction of a Play | Rupert Goold | nominated |
+| 2024 | Distinguished Performance | Michael Stuhlbarg | nominated |
+| 2024 | Outstanding New Broadway Play | Peter Morgan | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Play | Michael Stuhlbarg | nominated |
+| 2024 | Outstanding Video/Projections | Ash J Woodward | nominated |
+| 2024 | Theatre World Award | Will Keen | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -657,3 +804,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -412,12 +412,12 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 2 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Play) | Audra McDonald | won |
 | 2014 | Sound Design (Play) | Steve Canyon Kennedy | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

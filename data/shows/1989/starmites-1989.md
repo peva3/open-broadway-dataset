@@ -576,6 +576,21 @@ awards:
     note: "Produced by Hinks Shimberg, Mary Keil, and Steven Warnick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-2955-1989-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1989
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sharon McNight"
+    recipient_type: "person"
+    person_id: "99537"
+    productions:
+      - "Starmites"
+    production_ids:
+      - "bway-2955"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starmites-criterion-center-stage-right-vault-0000003843"
 source_material:
   work: null
   author: null
@@ -602,6 +617,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -801,9 +819,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Musical) | Gabriel Barre | nominated |
 | 1989 | Actor (Musical) | Brian Lane Green | nominated |
@@ -811,8 +829,9 @@ Tony Awards: 0 wins, 6 nominations.
 | 1989 | Choreographer | Michele Assaf | nominated |
 | 1989 | Director (Musical) | Larry Carpenter | nominated |
 | 1989 | Musical | Starmites | nominated |
+| 1989 | Theatre World Award | Sharon McNight | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -833,3 +852,4 @@ Eleanor, a shy teenager from the 80s, creates and explores a dream world (Inners
 - `wikipedia` — [Starmites](https://en.wikipedia.org/wiki/Starmites) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

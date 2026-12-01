@@ -3059,6 +3059,426 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-6779-2001-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2001
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2001
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Mel Brooks"
+    recipient_type: "person"
+    person_id: "78002"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2001
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Cady Huffman"
+    recipient_type: "person"
+    person_id: "13959"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gary Beach"
+    recipient_type: "person"
+    person_id: "37674"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2001
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Producers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2001
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2001
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Mel Brooks"
+    recipient_type: "person"
+    person_id: "78002"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2001
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "The Producers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2001
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Producers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-best-musical-00"
+    award: "Best Musical"
+    year: 2001
+    category: "Best Musical"
+    result: "won"
+    recipient: "Mel Brooks"
+    recipient_type: "person"
+    person_id: "78002"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-best-musical-01"
+    award: "Best Musical"
+    year: 2001
+    category: "Best Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2001
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Producers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Cady Huffman"
+    recipient_type: "person"
+    person_id: "13959"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gary Beach"
+    recipient_type: "person"
+    person_id: "37674"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
+  - id: "playbill-6779-2001-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2001
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "The Producers"
+    production_ids:
+      - "bway-6779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-producers-st-james-theatre-vault-0000004170"
 source_material:
   work: null
   author: null
@@ -3086,6 +3506,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3446,9 +3869,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 12 wins, 3 nominations.
+Awards: 36 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Musical) | Nathan Lane | won |
 | 2001 | Actor (Musical) | Matthew Broderick | nominated |
@@ -3465,8 +3888,36 @@ Tony Awards: 12 wins, 3 nominations.
 | 2001 | Orchestrations | Doug Besterman | won |
 | 2001 | Original Musical Score | The Producers, the new Mel Brooks musical | won |
 | 2001 | Scenic Designer | Robin Wagner | won |
+| 2001 | Outstanding Orchestrations | Doug Besterman | won |
+| 2001 | Outstanding Book of a Musical | Mel Brooks | won |
+| 2001 | Outstanding Book of a Musical | Thomas Meehan | won |
+| 2001 | Outstanding Choreography | Susan Stroman | won |
+| 2001 | Outstanding Director of a Musical | Susan Stroman | won |
+| 2001 | Outstanding Featured Actress in a Musical | Cady Huffman | won |
+| 2001 | Outstanding Featured Actor in a Musical | Gary Beach | won |
+| 2001 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 2001 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
+| 2001 | Outstanding Musical | The Producers | won |
+| 2001 | Outstanding Set Design for a Musical | Robin Wagner | won |
+| 2001 | Outstanding Lyrics | Mel Brooks | won |
+| 2001 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
+| 2001 | Outstanding Costume Design | William Ivey Long | won |
+| 2001 | Distinguished Production of a Musical | The Producers | won |
+| 2001 | Outstanding New Broadway Musical | The Producers | won |
+| 2001 | Best Musical | Mel Brooks | won |
+| 2001 | Best Musical | Thomas Meehan | won |
+| 2001 | Outstanding Choreography | Susan Stroman | won |
+| 2001 | Outstanding New Broadway Musical | The Producers | won |
+| 2001 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 2001 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Cady Huffman | won |
+| 2001 | Outstanding Featured Actor in a Musical | Gary Beach | won |
+| 2001 | Outstanding Director of a Musical | Susan Stroman | won |
+| 2001 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
+| 2001 | Outstanding Costume Design | William Ivey Long | won |
+| 2001 | Outstanding Set Design | Robin Wagner | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -3494,3 +3945,4 @@ At the auditions for the role of Hitler, Roger rejects one actor after another i
 - `wikipedia` — [The Producers (musical)](https://en.wikipedia.org/wiki/The_Producers_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

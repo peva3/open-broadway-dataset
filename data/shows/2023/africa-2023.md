@@ -375,6 +375,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-743-2024-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2024
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Jocelyn Bioh"
+    recipient_type: "person"
+    person_id: "56161"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-featured-performer-in-a-play-00"
+    award: "Outstanding Featured Performer in a Play"
+    year: 2024
+    category: "Outstanding Featured Performer in a Play"
+    result: "nominated"
+    recipient: "Brittany Adebumola"
+    recipient_type: "person"
+    person_id: "pbp-brittanyadebumola"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2024
+    category: "Outstanding Wig and Hair"
+    result: "won"
+    recipient: "Nikiya Mathis"
+    recipient_type: "person"
+    person_id: "pbp-nikiyamathis"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2024
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Jocelyn Bioh"
+    recipient_type: "person"
+    person_id: "56161"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Whitney White"
+    recipient_type: "person"
+    person_id: "pbp-whitneywhite"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Zenzi Williams"
+    recipient_type: "person"
+    person_id: "pbp-zenziwilliams"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2024
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Jocelyn Bioh"
+    recipient_type: "person"
+    person_id: "56161"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
+  - id: "playbill-743-2024-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2024
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: "22756"
+    productions:
+      - "Jaja’s African Hair Braiding"
+    production_ids:
+      - "bway-743"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jajas-african-hair-braiding-broadway-samuel-j-friedman-theatre-2023"
 source_material:
   work: null
   author: null
@@ -399,6 +519,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -546,17 +669,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Play | Jaja's African Hair Braiding | nominated |
 | 2024 | Best Scenic Design of a Play | David Zinn | nominated |
 | 2024 | Best Costume Design of a Play | Dede Ayite | won |
 | 2024 | Best Sound Design of a Play | Justin Ellington and Stefania Bulbarella | nominated |
 | 2024 | Best Direction of a Play | Whitney White | nominated |
+| 2024 | Outstanding Play | Jocelyn Bioh | nominated |
+| 2024 | Outstanding Featured Performer in a Play | Brittany Adebumola | nominated |
+| 2024 | Outstanding Wig and Hair | Nikiya Mathis | won |
+| 2024 | Outstanding Production of a Play | Jocelyn Bioh | nominated |
+| 2024 | Outstanding Direction of a Play | Whitney White | nominated |
+| 2024 | Distinguished Performance | Zenzi Williams | nominated |
+| 2024 | Outstanding New Broadway Play | Jocelyn Bioh | nominated |
+| 2024 | Outstanding Costume Design | Dede Ayite | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -581,3 +712,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

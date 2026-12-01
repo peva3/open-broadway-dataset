@@ -961,6 +961,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2023
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "won"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: "12674"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2023
+    category: "Outstanding Production of a Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "David Krumholtz"
+    recipient_type: "person"
+    person_id: "21938"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 2023
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2023
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2023
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Isaac Madge"
+    recipient_type: "person"
+    person_id: "pbp-isaacmadge"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2023
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2023
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Brigitte Reiffenstuel"
+    recipient_type: "person"
+    person_id: "pbp-brigittereiffenstuel"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "won"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: "12674"
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
+  - id: "playbill-pb-leopoldstadt-2022-09-18-2023-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2023
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Leopoldstadt"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Leopoldstadt"
+    production_ids:
+      - "pb-leopoldstadt-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leopoldstadt-broadway-longacre-theatre-2022"
 source_material:
   work: null
   author: null
@@ -986,6 +1151,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1192,9 +1360,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 11 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Play | Leopoldstadt | won |
 | 2023 | Best Performance by an Actor in a Featured Role in a Play | Brandon Uranowitz | won |
@@ -1202,8 +1370,19 @@ Tony Awards: 4 wins, 2 nominations.
 | 2023 | Best Costume Design of a Play | Brigitte Reiffenstuel | won |
 | 2023 | Best Lighting Design of a Play | Neil Austin | nominated |
 | 2023 | Best Direction of a Play | Patrick Marber | won |
+| 2023 | Outstanding Play | Tom Stoppard | won |
+| 2023 | Outstanding Featured Performance in a Play | Brandon Uranowitz | won |
+| 2023 | Outstanding Production of a Play | Tom Stoppard | won |
+| 2023 | Distinguished Performance | David Krumholtz | nominated |
+| 2023 | Best Foreign Play | Tom Stoppard | won |
+| 2023 | Outstanding Director of a Play | Patrick Marber | won |
+| 2023 | Outstanding Projection and Video Design | Isaac Madge | nominated |
+| 2023 | Outstanding Lighting Design | Neil Austin | nominated |
+| 2023 | Outstanding Costume Design | Brigitte Reiffenstuel | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Play | Brandon Uranowitz | won |
+| 2023 | Outstanding New Broadway Play | Leopoldstadt | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1229,3 +1408,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

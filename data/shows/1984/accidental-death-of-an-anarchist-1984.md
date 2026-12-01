@@ -226,7 +226,22 @@ wikipedia:
   summary: "Accidental Death of an Anarchist (Italian: Morte accidentale di un anarchico) is a play by Italian playwright Dario Fo that premiered in 1970. It has been performed across the world in more than forty countries. The play is based on the 1969 Piazza Fontana bombing and on the death of Giuseppe Pinelli, an Italian anarchist, during a police interrogation."
   plot: "The play opens with Inspector Francesco Bertozzo interrogating a clever, quick-witted and mischievous fraudster, simply known as the Maniac, in Bertozzo's office on the third floor of the police headquarters in Milan. The Maniac constantly outsmarts the dim-witted Bertozzo and, when Bertozzo leaves the room, intercepts a phone call from Inspector Pissani. Pissani reveals to the Maniac that a judge is due at the police station to investigate the interrogation of an \"accidental\" death of the anarchist, while the Maniac pretends to be a colleague of Bertozzo's and tells Pissani that Bertozzo is \"blowing a raspberry\" at him. The Maniac decides to impersonate the judge, Marco Malipiero, an opportunity he has been waiting a while for, and to humiliate the policemen responsible for the \"accidental\" death of an Anarchist. After Bertozzo re-enters his office, the Maniac is forced out of the office, taking Bertozzo's coat and hat to use in his disguise. Bertozzo chases him, running into Pissani, who punches him in retaliation for \"blowing a raspberry\" at him.\nThe Maniac, now impersonating Malipiero, finds Pissani and his lackey, the Constable, in the room where the anarchist was during his interrogation. Telling them that he is Malipiero, the Maniac asks for the Superintendent, who was involved with the interrogation with Pissani and the Constable. The Maniac orders the three policemen to re-enact the events of the interrogation; in turn fabricating many of the events, such as changing beating the anarchist to making jokes with him, incorporating new lines into the transcript and even breaking out in song. When the investigation reaches the matter of the fall, the Constable reveals he grabbed the anarchist's shoe, in an attempt to stop him from falling. However, the Maniac notes that witnesses reported that the anarchist had both shoes on. When Pissani surmises that the anarchist was wearing a galosh, the Superintendent breaks into a rage, making Pissani accidentally reveal that the Superintendent pushed the anarchist out of the window. The two policemen then realise that the Maniac was listening. The phone in the office suddenly rings, which Pissani answers. He tells them that it is a journalist called Maria Feletti, whom the Superintendent agreed to meet to clear rumors about the interrogation, wanting to come up to the office.\nAs the presence of Judge Malipiero would endanger them, the policemen tell the Maniac to leave for the time being. Instead, the Maniac intends to disguise himself as a forensic expert from Rome, Captain Piccini. The Maniac leaves the office. Feletti nearly exposes the three policemen, until the Maniac re-enters, as an extravagantly-dressed amputee. The Maniac manages to concoct a story on how the anarchist died: one of the impatient policemen hit the anarchist in the neck, an ambulance being called; the anarchist then being led to the window for fresh air, and pushed accidentally out of the window due to uncoordinated balance between the two policemen leading him to the window. Feletti is unconvinced, noting how the death of the anarchist was reported by the police to be a suicide, opposed to their original comment that it was \"accidental\". Bertozzo suddenly enters, delivering a replica of a bomb from another attack. Bertozzo partially recognises the Maniac, as he knows Captain Piccini, but is dissuaded by Pissani and the Superintendent. Feletti begins to pick out the inconsistencies in the policemen's stories, and showing that bombers in Milan are fascists, not revolutionaries.\nBertozzo realises that \"Piccini\" is the Maniac, after seeing his coat and hat on a stand. Bertozzo, holding the policemen at gunpoint, orders Feletti to cuff the three policemen; getting the Maniac to show them his medical records, exposing him as a fraud. The Maniac reveals a tape recorder, which he used to record Pissani and the Superintendent's tirade, exposing their crime. The Maniac strips off his disguise, making him recognizable …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311764-1985-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1985
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Accidental Death of an Anarchist"
+    production_ids:
+      - "bway-311764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/accidental-death-of-an-anarchist-belasco-theatre-vault-0000010779"
 source_material:
   work: null
   author: null
@@ -239,7 +254,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -253,6 +267,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Accidental Death of an Anarchist
@@ -388,7 +405,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Actor in a Play | Jonathan Pryce | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -407,7 +430,6 @@ Bertozzo realises that "Piccini" is the Maniac, after seeing his coat and hat on
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -415,3 +437,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Accidental Death of an Anarchist](https://en.wikipedia.org/wiki/Accidental_Death_of_an_Anarchist) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

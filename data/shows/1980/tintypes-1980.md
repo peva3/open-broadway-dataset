@@ -357,6 +357,96 @@ awards:
     note: "Produced by Richmond Crinkley, Royal Pardon Productions, Ivan Block, Larry J. Silva, Eve Skina, and Joan F. Tobin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-2869-1980-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1980
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Tintypes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
+  - id: "playbill-2869-1980-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1980
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
+  - id: "playbill-2869-1980-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1980
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Mary Kyte"
+    recipient_type: "person"
+    person_id: "75965"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
+  - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Carolyn Mignini"
+    recipient_type: "person"
+    person_id: "15048"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
+  - id: "playbill-2869-1980-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mary Catherine Wright"
+    recipient_type: "person"
+    person_id: "75660"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
+  - id: "playbill-2869-1980-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1980
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Gary Pearle"
+    recipient_type: "person"
+    person_id: "37754"
+    productions:
+      - "Tintypes"
+    production_ids:
+      - "bway-2869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tintypes-john-golden-theatre-vault-0000008403"
 source_material:
   work: null
   author: null
@@ -383,6 +473,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -554,15 +647,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actress (Featured Role – Musical) | Lynne Thigpen | nominated |
 | 1981 | Book (Musical) | Tintypes | nominated |
 | 1981 | Musical | Tintypes | nominated |
+| 1980 | Outstanding Musical | Tintypes | nominated |
+| 1980 | Outstanding Actor in a Musical | Jerry Zaks | nominated |
+| 1980 | Outstanding Choreography | Mary Kyte | nominated |
+| 1980 | Outstanding Featured Actress in a Musical | Carolyn Mignini | nominated |
+| 1980 | Outstanding Featured Actress in a Musical | Mary Catherine Wright | nominated |
+| 1980 | Outstanding Director of a Musical | Gary Pearle | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -586,3 +685,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tintypes](https://en.wikipedia.org/wiki/Tintypes) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

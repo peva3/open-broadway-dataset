@@ -586,6 +586,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-2837-1978-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1978
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Working"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
+  - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Lenora Nemetz"
+    recipient_type: "person"
+    person_id: "65993"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
+  - id: "playbill-2837-1978-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Bobo Lewis"
+    recipient_type: "person"
+    person_id: "12357"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
+  - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Brad Sullivan"
+    recipient_type: "person"
+    person_id: "12587"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
+  - id: "playbill-2837-1978-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Matt Landers"
+    recipient_type: "person"
+    person_id: "76595"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
+  - id: "playbill-2837-1978-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1978
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Stephen Schwartz"
+    recipient_type: "person"
+    person_id: "101397"
+    productions:
+      - "Working"
+    production_ids:
+      - "bway-2837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/working-46th-street-theatre-vault-0000003093"
 source_material:
   work: null
   author: null
@@ -613,6 +703,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -810,9 +903,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Featured Role – Musical) | Steven Boockvor | nominated |
 | 1978 | Actor (Featured Role – Musical) | Rex Everhart | nominated |
@@ -820,8 +913,14 @@ Tony Awards: 0 wins, 6 nominations.
 | 1978 | Lighting Designer | Ken Billington | nominated |
 | 1978 | Original Musical Score | Working | nominated |
 | 1978 | Scenic Designer | David Mitchell | nominated |
+| 1978 | Outstanding Musical | Working | nominated |
+| 1978 | Outstanding Featured Actress in a Musical | Lenora Nemetz | nominated |
+| 1978 | Outstanding Featured Actress in a Musical | Bobo Lewis | won |
+| 1978 | Outstanding Featured Actor in a Musical | Brad Sullivan | nominated |
+| 1978 | Outstanding Featured Actor in a Musical | Matt Landers | nominated |
+| 1978 | Outstanding Director of a Musical | Stephen Schwartz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -848,3 +947,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Working (musical)](https://en.wikipedia.org/wiki/Working_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

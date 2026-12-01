@@ -981,6 +981,156 @@ awards:
     note: "Produced by Universal Pictures"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-3480-1978-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1978
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Henderson Forsythe"
+    recipient_type: "person"
+    person_id: "45874"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1978
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Peter Masterson"
+    recipient_type: "person"
+    person_id: "89323"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1978
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Carlin Glynn"
+    recipient_type: "person"
+    person_id: "14465"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1978
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Pamela Blair"
+    recipient_type: "person"
+    person_id: "86612"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1978
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Carol Hall"
+    recipient_type: "person"
+    person_id: "14731"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1978
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Carol Hall"
+    recipient_type: "person"
+    person_id: "14731"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1978
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Best Little Whorehouse in Texas"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1978
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
+  - id: "playbill-3480-1978-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1978
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carlin Glynn"
+    recipient_type: "person"
+    person_id: "14465"
+    productions:
+      - "The Best Little Whorehouse in Texas"
+    production_ids:
+      - "bway-3480"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-little-whorehouse-in-texas-46th-street-theatre-vault-0000003092"
 source_material:
   work: null
   author: null
@@ -1007,6 +1157,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1270,9 +1423,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 7 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Featured Role – Musical) | Henderson Forsythe | won |
 | 1979 | Actress (Featured Role – Musical) | Carlin Glynn | won |
@@ -1281,8 +1434,18 @@ Tony Awards: 2 wins, 5 nominations.
 | 1979 | Choreographer | Tommy Tune | nominated |
 | 1979 | Director (Musical) | Peter Masterson and Tommy Tune | nominated |
 | 1979 | Musical | The Best Little Whorehouse in Texas | nominated |
+| 1978 | Outstanding Actor in a Musical | Henderson Forsythe | nominated |
+| 1978 | Outstanding Director of a Musical | Peter Masterson | won |
+| 1978 | Outstanding Actress in a Musical | Carlin Glynn | nominated |
+| 1978 | Outstanding Choreography | Tommy Tune | nominated |
+| 1978 | Outstanding Featured Actress in a Musical | Pamela Blair | nominated |
+| 1978 | Outstanding Lyrics | Carol Hall | won |
+| 1978 | Outstanding Music | Carol Hall | won |
+| 1978 | Outstanding Musical | The Best Little Whorehouse in Texas | nominated |
+| 1978 | Outstanding Director of a Musical | Tommy Tune | won |
+| 1978 | Theatre World Award | Carlin Glynn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1306,3 +1469,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse in Texas](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_in_Texas) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

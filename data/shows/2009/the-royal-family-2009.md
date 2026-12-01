@@ -589,6 +589,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324658-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2010
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Royal Family"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Reg Rogers"
+    recipient_type: "person"
+    person_id: "91966"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
+  - id: "playbill-324658-2010-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2010
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-324658"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-samuel-j-friedman-theatre-vault-0000001507"
 source_material:
   work: null
   author: null
@@ -616,6 +736,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -817,17 +940,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Play) | Jan Maxwell | nominated |
 | 2010 | Actress (Featured Role – Play) | Rosemary Harris | nominated |
 | 2010 | Costume Design (Play) | Catherine Zuber | won |
 | 2010 | Revival (Play) | The Royal Family | nominated |
 | 2010 | Scenic Design (Play) | John Lee Beatty | nominated |
+| 2010 | Outstanding Actress in a Play | Jan Maxwell | won |
+| 2010 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 2010 | Outstanding Revival of a Play | The Royal Family | nominated |
+| 2010 | Outstanding Set Design | John Lee Beatty | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Rosemary Harris | nominated |
+| 2010 | Outstanding Featured Actor in a Play | Reg Rogers | nominated |
+| 2010 | Outstanding Actress in a Play | Jan Maxwell | nominated |
+| 2010 | Outstanding Director of a Play | Doug Hughes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -849,3 +980,4 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -335,6 +335,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-11548-1965-best-play-00"
+    award: "Best Play"
+    year: 1965
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "The Odd Couple"
+    production_ids:
+      - "bway-11548"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-odd-couple-plymouth-theatre-vault-0000009599"
 source_material:
   work: null
   author: null
@@ -362,6 +377,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -502,17 +520,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 1 nomination.
+Awards: 4 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Play) | Walter Matthau | won |
 | 1965 | Author (Play) | Neil Simon | won |
 | 1965 | Director (Play) | Mike Nichols | won |
 | 1965 | Play | The Odd Couple | nominated |
 | 1965 | Scenic Designer | Oliver Smith | won |
+| 1965 | Best Play | Neil Simon | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -537,3 +556,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Odd Couple (play)](https://en.wikipedia.org/wiki/The_Odd_Couple_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

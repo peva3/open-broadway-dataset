@@ -619,6 +619,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1968/category/any/show/any/"
+  - id: "playbill-4987-1967-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1967
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Leslie Uggams"
+    recipient_type: "person"
+    person_id: "66785"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hallelujah-baby-martin-beck-theatre-vault-0000008241"
+  - id: "playbill-4987-1967-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1967
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Leslie Uggams"
+    recipient_type: "person"
+    person_id: "66785"
+    productions:
+      - "Hallelujah, Baby!"
+    production_ids:
+      - "bway-4987"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hallelujah-baby-martin-beck-theatre-vault-0000008241"
 source_material:
   work: null
   author: null
@@ -646,6 +676,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -839,9 +872,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 7 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1968 | Actor (Musical) | Robert Hooks | nominated |
 | 1968 | Actress (Musical) | Leslie Uggams | won |
@@ -852,8 +885,10 @@ Tony Awards: 5 wins, 4 nominations.
 | 1968 | Musical | Hallelujah, Baby! | won |
 | 1968 | Original Musical Score | Jule Styne, Betty Comden, and Adolph Green | won |
 | 1968 | Producer (Musical) | Albert Selden, Hal James, Jane C. Nusbaum, and Harry Rigby | won |
+| 1967 | Outstanding Debut Performance | Leslie Uggams | won |
+| 1967 | Theatre World Award | Leslie Uggams | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -879,3 +914,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hallelujah, Baby!](https://en.wikipedia.org/wiki/Hallelujah%2C_Baby%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

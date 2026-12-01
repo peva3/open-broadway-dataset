@@ -1114,6 +1114,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332566-2019-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2019
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Nick Powell"
+    recipient_type: "person"
+    person_id: "84699"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2019
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2019
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Tom Glynn-Carney"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2019
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "won"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Paddy Considine"
+    recipient_type: "person"
+    person_id: "86544"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-best-play-00"
+    award: "Best Play"
+    year: 2019
+    category: "Best Play"
+    result: "won"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2019
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Fionnula Flanagan"
+    recipient_type: "person"
+    person_id: "33780"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2019
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2019
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2019
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2019
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Paddy Considine"
+    recipient_type: "person"
+    person_id: "86544"
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
+  - id: "playbill-332566-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Tom Glynn-Carney"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Ferryman"
+    production_ids:
+      - "bway-332566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ferrymanbernard-b-jacobs-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1141,6 +1351,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1377,9 +1590,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 5 nominations.
+Awards: 14 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Play | The Ferryman | won |
 | 2019 | Best Performance by an Actor in a Leading Role in a Play | Paddy Considine | nominated |
@@ -1390,8 +1603,22 @@ Tony Awards: 4 wins, 5 nominations.
 | 2019 | Best Lighting Design of a Play | Peter Mumford | nominated |
 | 2019 | Best Sound Design of a Play | Nick Powell | nominated |
 | 2019 | Best Direction of a Play | Sam Mendes | won |
+| 2019 | Outstanding Sound Design of a Play | Nick Powell | won |
+| 2019 | Outstanding Director of a Play | Sam Mendes | won |
+| 2019 | Outstanding Featured Actor in a Play | Tom Glynn-Carney | won |
+| 2019 | Outstanding Play | Jez Butterworth | won |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Jez Butterworth | won |
+| 2019 | Distinguished Performance | Paddy Considine | nominated |
+| 2019 | Best Play | Jez Butterworth | won |
+| 2019 | Outstanding Featured Actress in a Play | Fionnula Flanagan | nominated |
+| 2019 | Outstanding Costume Design | Rob Howell | nominated |
+| 2019 | Outstanding Scenic Design | Rob Howell | nominated |
+| 2019 | Outstanding Director of a Play | Sam Mendes | won |
+| 2019 | Outstanding New Broadway Play | Jez Butterworth | won |
+| 2019 | Outstanding Debut Performance | Paddy Considine | won |
+| 2019 | Outstanding Debut Performance | Tom Glynn-Carney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1413,3 +1640,4 @@ The play is set in a farmhouse in County Armagh, Northern Ireland in 1981. It is
 - `wikipedia` — [The Ferryman (play)](https://en.wikipedia.org/wiki/The_Ferryman_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

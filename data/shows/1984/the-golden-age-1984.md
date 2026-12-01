@@ -190,7 +190,37 @@ wikipedia:
   summary: "The Golden Age is a 1985 play written by Australian writer and playwright Louis Nowra. It is based on the story that Nowra heard from an academic about \"a strange group of people in the wilds of South-West Tasmania just before World War II\"."
   plot: "Francis Morris, a young, enthusiastic engineer from Melbourne, and his wealthy friend Peter, a geologist from Hobart, depart on an endeavour of exploring the wilds of Tasmania. After becoming lost in the wilderness, they stumble upon a group of people who have been living in isolation since the mid-19th century.\nBecause of this social seclusion the tribe has developed its own unique language and culture constructed upon the social conventions of Regency England. Upon returning to Hobart, the pair informs Peter's father Dr William Archer of the group, and he arranges for their integration back into civilization.\nThe group does not integrate into society well in relation to their mental and physical incapacities. They are seen as \"an endorsement of Nazi beliefs\" and, as a result, the tribe is imprisoned in an asylum. In the meantime, with the advent of World War II, Peter and Francis are sent to Europe to fight. In the years that follow, one by one each member of the group dies, with the exception of Betsheb, leaving her suffering \"profound depressions\" and in an unfit condition to be released, so for another year she remains at New Norfolk Asylum, during which time she is given shock treatment.\nFrancis is eventually sent back to Australia. Having been disillusioned and traumatized by the events of the war, as well as resentful of the Australian attitude towards our history and mistakes, Francis elects to live with Betsheb once more in the wilderness, taking her back home."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323825-1984-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1984
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Golden Age"
+    production_ids:
+      - "bway-323825"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-age-jack-lawrence-theatre-vault-0000013413"
+  - id: "playbill-323825-1984-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1984
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "The Golden Age"
+    production_ids:
+      - "bway-323825"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-age-jack-lawrence-theatre-vault-0000013413"
 source_material:
   work: null
   author: null
@@ -203,7 +233,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -217,6 +246,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Golden Age
@@ -344,7 +376,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 1984 | Outstanding Actress in a Play | Irene Worth | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -363,7 +402,6 @@ Francis is eventually sent back to Australia. Having been disillusioned and trau
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -371,3 +409,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Golden Age (Nowra play)](https://en.wikipedia.org/wiki/The_Golden_Age_%28Nowra_play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

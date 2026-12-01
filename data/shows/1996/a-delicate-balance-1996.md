@@ -585,6 +585,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-311793-1996-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1996
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Gerald Gutierrez"
+    recipient_type: "person"
+    person_id: "39886"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
+  - id: "playbill-311793-1996-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1996
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Delicate Balance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
+  - id: "playbill-311793-1996-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1996
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
+  - id: "playbill-311793-1996-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1996
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
+  - id: "playbill-311793-1996-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1996
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "George Grizzard"
+    recipient_type: "person"
+    person_id: "38820"
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
+  - id: "playbill-311793-1996-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1996
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "A Delicate Balance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Delicate Balance"
+    production_ids:
+      - "bway-311793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-delicate-balance-plymouth-theatre-vault-0000009552"
 source_material:
   work: null
   author: null
@@ -613,6 +703,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -796,9 +889,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 7 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Play) | George Grizzard | won |
 | 1996 | Actress (Play) | Rosemary Harris | nominated |
@@ -807,8 +900,14 @@ Tony Awards: 3 wins, 4 nominations.
 | 1996 | Director (Play) | Gerald Gutierrez | won |
 | 1996 | Revival (Play) | A Delicate Balance | won |
 | 1996 | Scenic Designer | John Lee Beatty | nominated |
+| 1996 | Outstanding Director of a Play | Gerald Gutierrez | won |
+| 1996 | Outstanding Revival of a Play | A Delicate Balance | won |
+| 1996 | Outstanding Featured Actress in a Play | Elaine Stritch | won |
+| 1996 | Outstanding Actress in a Play | Rosemary Harris | nominated |
+| 1996 | Outstanding Actor in a Play | George Grizzard | nominated |
+| 1996 | Distinguished Production of a Revival | A Delicate Balance | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -831,3 +930,4 @@ No plot summary recorded.
 - `wikipedia` — [A Delicate Balance (play)](https://en.wikipedia.org/wiki/A_Delicate_Balance_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

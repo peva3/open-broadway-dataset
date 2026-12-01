@@ -193,6 +193,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "playbill-3505-1963-special-citation-00"
+    award: "Special Citation"
+    year: 1963
+    category: "Special Citation"
+    result: "won"
+    recipient: "Jonathan Miller"
+    recipient_type: "person"
+    person_id: "59170"
+    productions:
+      - "Beyond the Fringe"
+    production_ids:
+      - "bway-3505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
+  - id: "playbill-3505-1963-special-citation-01"
+    award: "Special Citation"
+    year: 1963
+    category: "Special Citation"
+    result: "won"
+    recipient: "Alan Bennett"
+    recipient_type: "person"
+    person_id: "1761"
+    productions:
+      - "Beyond the Fringe"
+    production_ids:
+      - "bway-3505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
+  - id: "playbill-3505-1963-special-citation-02"
+    award: "Special Citation"
+    year: 1963
+    category: "Special Citation"
+    result: "won"
+    recipient: "Dudley Moore"
+    recipient_type: "person"
+    person_id: "25888"
+    productions:
+      - "Beyond the Fringe"
+    production_ids:
+      - "bway-3505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
+  - id: "playbill-3505-1963-special-citation-03"
+    award: "Special Citation"
+    year: 1963
+    category: "Special Citation"
+    result: "won"
+    recipient: "Peter Cook"
+    recipient_type: "person"
+    person_id: "89076"
+    productions:
+      - "Beyond the Fringe"
+    production_ids:
+      - "bway-3505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beyond-the-fringe-john-golden-theatre-vault-0000008444"
 source_material:
   work: null
   author: null
@@ -220,6 +280,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -356,13 +419,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 4 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Stage Technician | Milton Smith | nominated |
+| 1963 | Special Citation | Jonathan Miller | won |
+| 1963 | Special Citation | Alan Bennett | won |
+| 1963 | Special Citation | Dudley Moore | won |
+| 1963 | Special Citation | Peter Cook | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -387,3 +454,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond the Fringe](https://en.wikipedia.org/wiki/Beyond_the_Fringe) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -548,6 +548,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11434-2006-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2006
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Zoë Wanamaker"
+    recipient_type: "person"
+    person_id: "112645"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Ned Eisenberg"
+    recipient_type: "person"
+    person_id: "84039"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Richard Topol"
+    recipient_type: "person"
+    person_id: "93205"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Lauren Ambrose"
+    recipient_type: "person"
+    person_id: "65058"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-04"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Mark Ruffalo"
+    recipient_type: "person"
+    person_id: "74780"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-05"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Pablo Schreiber"
+    recipient_type: "person"
+    person_id: "86534"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-06"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Ben Gazzara"
+    recipient_type: "person"
+    person_id: "9187"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-ensemble-performance-07"
+    award: "Outstanding Ensemble Performance"
+    year: 2006
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Peter Kybart"
+    recipient_type: "person"
+    person_id: "89282"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2006
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Awake and Sing!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
+  - id: "playbill-11434-2006-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2006
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Awake and Sing!"
+    production_ids:
+      - "bway-11434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/awake-and-sing-belasco-theatre-vault-0000010752"
 source_material:
   work: null
   author: null
@@ -576,6 +741,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -760,9 +928,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 6 nominations.
+Awards: 12 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Featured Role – Play) | Mark Ruffalo | nominated |
 | 2006 | Actor (Featured Role – Play) | Pablo Schreiber | nominated |
@@ -772,8 +940,19 @@ Tony Awards: 2 wins, 6 nominations.
 | 2006 | Lighting Design (Play) | Christopher Akerlind | nominated |
 | 2006 | Revival (Play) | Awake and Sing! | won |
 | 2006 | Scenic Design (Play) | Michael Yeargan | nominated |
+| 2006 | Outstanding Lighting Design | Christopher Akerlind | nominated |
+| 2006 | Outstanding Ensemble Performance | Zoë Wanamaker | won |
+| 2006 | Outstanding Ensemble Performance | Ned Eisenberg | won |
+| 2006 | Outstanding Ensemble Performance | Richard Topol | won |
+| 2006 | Outstanding Ensemble Performance | Lauren Ambrose | won |
+| 2006 | Outstanding Ensemble Performance | Mark Ruffalo | won |
+| 2006 | Outstanding Ensemble Performance | Pablo Schreiber | won |
+| 2006 | Outstanding Ensemble Performance | Ben Gazzara | won |
+| 2006 | Outstanding Ensemble Performance | Peter Kybart | won |
+| 2006 | Outstanding Revival of a Play | Awake and Sing! | won |
+| 2006 | Outstanding Set Design for a Play | Michael Yeargan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -796,3 +975,4 @@ No plot summary recorded.
 - `wikipedia` — [Awake and Sing!](https://en.wikipedia.org/wiki/Awake_and_Sing%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

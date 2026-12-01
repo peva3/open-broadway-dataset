@@ -683,7 +683,52 @@ wikipedia:
   summary: "Of Thee I Sing is a musical with a score by George Gershwin, lyrics by Ira Gershwin and a book by George S. Kaufman and Morrie Ryskind.  The musical lampoons American politics; the story concerns John P. Wintergreen, who runs for President of the United States on the \"love\" platform. When he falls in love with the sensible Mary Turner instead of Diana Devereaux, the beautiful pageant winner selected for him, he gets into political hot water.\nThe original Broadway production, directed by Kaufman, opened in 1931 and ran for 441 performances, gaining critical and box office success.  It has been revived twice on Broadway and in concert stagings in the U.S. and in London.  In 1932, Of Thee I Sing was the first musical to win the Pulitzer Prize for Drama."
   plot: "In the U.S. in the 1930s, a campaign parade is taking place to support \"Wintergreen for President\".  John P. Wintergreen has been nominated for President and Alexander Throttlebottom has been nominated for Vice President, but he is of such little importance no one can remember who he is.  Politicians meet in a hotel room to devise a campaign platform, and when they ask the chambermaid what she cares about, she first says \"money,\" then \"love\" when pressed further.  The men decide that Wintergreen's platform will be \"love\"; they'll have a pageant to select the most beautiful girl in the United States, and Wintergreen will fall in love and marry her.\nThe pageant begins in Atlantic City, New Jersey, and the contestants wonder, \"Who Is the Lucky Girl to Be?\"  The photographers assure them that even if they do not win, they will surely be loved (\"The Dimple on My Knee\").  Wintergreen is getting nervous about marrying a girl he doesn't know.  While the girls are at the final judging, he confides in Mary Turner, the sensible young woman running the pageant.  He does not want to marry a girl just because she's beautiful; he wants a wife who will make a good home for him and his future children.  Mary shares her corn muffin with him.  Wintergreen tells Mary that he'd rather marry her than any of the girls in the contest.  He kisses her, and she agrees to marry him.  The judges of the pageant announce that Diana Devereaux, a beautiful southern girl, has won the contest, but Wintergreen declares that he loves Mary Turner.  When he gives some of Mary's extraordinary corn muffins to the judges, they agree that John and Mary are meant to wed (\"Because, Because\").\nOutside Madison Square Garden in New York City, at a rally for Wintergreen, the campaigners declare that \"Love Is Sweeping the Country\".  Inside, where politicians are speaking in favor of Wintergreen, a wrestling match is going on just below the speakers' platform as Alexander Throttlebottom tries to explain to the organizers that he's the candidate for Vice-President. Wintergreen proposes to Mary onstage, as he has in forty-seven states before.  She accepts again, and Wintergreen sings the campaign song to her, \"Of Thee I Sing\".\nOn election night, Wintergreen wins by a landslide.  Inauguration Day arrives, which is also Wintergreen's wedding day. As his inaugural address, Wintergreen bids goodbye to the girls he used to know (\"Here's a Kiss for Cinderella\").  The Chief Justice presides over the wedding ceremony, and just after he has pronounced John and Mary man and wife, Diana Devereaux interrupts the proceedings. She is serving Wintergreen with a summons for breach of promise.  She insists she is the one he should have married (\"I Was the Most Beautiful Blossom\").  The Supreme Court rules that Mary's corn muffins are more important than justice in this matter, and Diana angrily leaves to tell her story across the nation.  Wintergreen leads the Supreme Court and spectators in a chorus of \"Of Thee I Sing\".\n\nJohn and Mary settle down to business in the White House.  Her \"desk,\" back-to-back with his, is a fully loaded tea-table. Their secretaries greet each other \"Hello, Good Morning\".  Alexander Throttlebottom, now Vice-President, sneaks into the White House with a tour group.  When a guide tells him that the Vice-President's job is to preside over the U. S. Senate, Throttlebottom eagerly dashes off to the Capitol.  Wintergreen's fellow party members inform him that Diana Devereaux is gaining support across the nation.  Wintergreen holds a press conference and tells the reporters that his love for Mary is the only thing that matters (\"Who Cares?\").  The French ambassador unexpectedly arrives (\"Garçon, S'il Vous Plaît\").  He has a surprise for Mr. Wintergreen: Diana is \"'The Illegitimate Daughter' of an illegitimate son of an illegitimate nephew of Napoleon.\"  He insists that Wintergreen annul his marriage and marry Diana to right his grievous offense against France.  Everyone …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-6317-1932-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1932
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Ira Gershwin"
+    recipient_type: "person"
+    person_id: "48353"
+    productions:
+      - "Of Thee I Sing"
+    production_ids:
+      - "bway-6317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/of-thee-i-sing-music-box-theatre-vault-0000002686"
+  - id: "playbill-6317-1932-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1932
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "George S. Kaufman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Of Thee I Sing"
+    production_ids:
+      - "bway-6317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/of-thee-i-sing-music-box-theatre-vault-0000002686"
+  - id: "playbill-6317-1932-pulitzer-prize-for-drama-02"
+    award: "Pulitzer Prize for Drama"
+    year: 1932
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Morrie Ryskind"
+    recipient_type: "person"
+    person_id: "81837"
+    productions:
+      - "Of Thee I Sing"
+    production_ids:
+      - "bway-6317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/of-thee-i-sing-music-box-theatre-vault-0000002686"
 source_material:
   work: null
   author: null
@@ -700,7 +745,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -714,6 +758,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Of Thee I Sing
@@ -902,7 +949,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1932 | Pulitzer Prize for Drama | Ira Gershwin | won |
+| 1932 | Pulitzer Prize for Drama | George S. Kaufman | won |
+| 1932 | Pulitzer Prize for Drama | Morrie Ryskind | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -926,7 +981,6 @@ John and Mary settle down to business in the White House.  Her "desk," back-to-b
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -934,3 +988,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Thee I Sing](https://en.wikipedia.org/wiki/Of_Thee_I_Sing) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

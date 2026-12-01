@@ -29,6 +29,8 @@ from .roles import department
 from .tony import FIRST_YEAR as TONY_FIRST_YEAR
 from .tony import fetch_years, link as link_awards, load as load_awards
 from .tony import summary as awards_summary
+from .playbill_awards import fetch_many as fetch_playbill_awards
+from .playbill_awards import load as load_playbill_awards
 from .wikipedia import load_index, resolve_all
 
 DEFAULT_CACHE = Path("data/cache/wikipedia")
@@ -59,6 +61,10 @@ def main(argv: list[str] | None = None) -> int:
     gen.add_argument(
         "--tony", type=Path, default=Path("data/cache/tony"),
         help="Tony Awards ceremony cache written by the awards command",
+    )
+    gen.add_argument(
+        "--playbill-awards", type=Path, default=Path("data/cache/playbill_awards"),
+        help="Playbill production-page awards cache",
     )
     gen.add_argument(
         "--no-discover", action="store_true",
@@ -117,6 +123,14 @@ def main(argv: list[str] | None = None) -> int:
     awards.add_argument("--delay", type=float, default=0.4)
     awards.add_argument("--refresh", action="store_true")
 
+    pb_awards = sub.add_parser(
+        "playbill-awards", help="fetch awards listed on Playbill production pages"
+    )
+    pb_awards.add_argument("--entries", type=Path, default=Path("data/cache/playbill_shows/entries.json"))
+    pb_awards.add_argument("--cache", type=Path, default=Path("data/cache/playbill_awards"))
+    pb_awards.add_argument("--workers", type=int, default=8)
+    pb_awards.add_argument("--limit", type=int, default=0)
+
     box = sub.add_parser("boxoffice", help="fetch Playbill weekly gross reports")
     box.add_argument("--start", type=date.fromisoformat, default=date(1985, 6, 9))
     box.add_argument("--end", type=date.fromisoformat, default=date.today())
@@ -135,6 +149,8 @@ def main(argv: list[str] | None = None) -> int:
         return _awards(args)
     if args.command == "bww":
         return _bww(args)
+    if args.command == "playbill-awards":
+        return _playbill_awards(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -236,6 +252,10 @@ def _generate(dataset: Dataset, args: argparse.Namespace) -> int:
 
     tony_awards, _missing = load_awards(args.tony) if args.tony.is_dir() else ([], [])
     awards_by_show = link_awards(tony_awards, dataset) if tony_awards else {}
+    if args.playbill_awards.is_dir():
+        for award in load_playbill_awards(args.playbill_awards, entries, dataset):
+            for production_id in award.production_ids:
+                awards_by_show.setdefault(production_id, []).append(award)
 
     used: set[tuple[str, str]] = set()
     written = 0
@@ -356,6 +376,16 @@ def _bww(args: argparse.Namespace) -> int:
         targets, args.cache, workers=args.workers, refresh=args.refresh
     )
     print(f"BroadwayWorld returned data for {found} ({failed} empty or failed)")
+    return 0
+
+
+def _playbill_awards(args: argparse.Namespace) -> int:
+    entries = load_entries(args.entries)
+    if args.limit:
+        entries = dict(list(entries.items())[: args.limit])
+    print(f"fetching awards for {len(entries)} Playbill productions")
+    found, failed = fetch_playbill_awards(entries, args.cache, workers=args.workers)
+    print(f"Playbill awards found on {found} pages ({failed} failed)")
     return 0
 
 

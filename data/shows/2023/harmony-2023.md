@@ -696,7 +696,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-harmony-2023-10-22-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Bruce Sussman"
+    recipient_type: "person"
+    person_id: "13251"
+    productions:
+      - "Harmony"
+    production_ids:
+      - "pb-harmony-2023-10-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023"
+  - id: "playbill-pb-harmony-2023-10-22-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Barry Manilow"
+    recipient_type: "person"
+    person_id: "8566"
+    productions:
+      - "Harmony"
+    production_ids:
+      - "pb-harmony-2023-10-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harmony-broadway-ethel-barrymore-theatre-2023"
 source_material:
   work: null
   author: null
@@ -709,7 +739,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -721,6 +750,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Harmony
@@ -922,7 +954,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Outstanding Production of a Musical | Bruce Sussman | nominated |
+| 2024 | Outstanding Production of a Musical | Barry Manilow | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -937,7 +976,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -947,3 +985,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

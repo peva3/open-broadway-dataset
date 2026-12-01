@@ -265,7 +265,22 @@ wikipedia:
   summary: "Born Yesterday is a play written by Garson Kanin which premiered on Broadway in 1946, starring Judy Holliday as Billie Dawn. The play was adapted into\na successful 1950 film of the same name."
   plot: "An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress Billie Dawn with him to Washington, D.C. When Billie's ignorance becomes a liability to Brock's business dealings, he hires a journalist, Paul Verrall, to educate his girlfriend. In the process of learning, Billie Dawn realizes how corrupt Harry is and begins interfering with his plans to bribe a Congressman into passing legislation that would allow Brock's business to make more money."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322697-1946-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1946
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Paul Douglas"
+    recipient_type: "person"
+    person_id: "87565"
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-322697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-lyceum-theatre-vault-0000007202"
 source_material:
   work: null
   author: null
@@ -279,7 +294,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -293,6 +307,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Born Yesterday
@@ -428,7 +445,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Theatre World Award | Paul Douglas | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -445,7 +468,6 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -453,3 +475,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

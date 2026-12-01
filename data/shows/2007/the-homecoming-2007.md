@@ -437,6 +437,141 @@ awards:
     note: "Producers: Jeffrey Richards, Jerry Frankel, Jam Theatricals, Ergo Entertainment, Barbara & Buddy Freitag, Michael Gardner, Herbert Goldsmith Productions, Terry E. Schnuck, Harold Thau, Michael Filerman/Lynne Peyser, Ronald Frankel/David Jaroslawicz, Love Bunny Entertainment"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Ian McShane"
+    recipient_type: "person"
+    person_id: "47946"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Gareth Saxe"
+    recipient_type: "person"
+    person_id: "37599"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "James Frain"
+    recipient_type: "person"
+    person_id: "51525"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-04"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Eve Best"
+    recipient_type: "person"
+    person_id: "32758"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-ensemble-performance-05"
+    award: "Outstanding Ensemble Performance"
+    year: 2008
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Michael McKean"
+    recipient_type: "person"
+    person_id: "78974"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2008
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2008
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Eve Best"
+    recipient_type: "person"
+    person_id: "32758"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
+  - id: "playbill-11380-2008-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2008
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Homecoming"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-cort-theatre-vault-0000003466"
 source_material:
   work: null
   author: null
@@ -464,6 +599,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -640,15 +778,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 7 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Play) | Eve Best | nominated |
 | 2008 | Actor (Featured Role – Play) | Raul Esparza | nominated |
 | 2008 | Revival (Play) | The Homecoming | nominated |
+| 2008 | Outstanding Ensemble Performance | Raúl Esparza | won |
+| 2008 | Outstanding Ensemble Performance | Ian McShane | won |
+| 2008 | Outstanding Ensemble Performance | Gareth Saxe | won |
+| 2008 | Outstanding Ensemble Performance | James Frain | won |
+| 2008 | Outstanding Ensemble Performance | Eve Best | won |
+| 2008 | Outstanding Ensemble Performance | Michael McKean | won |
+| 2008 | Outstanding Featured Actor in a Play | Raúl Esparza | nominated |
+| 2008 | Outstanding Actress in a Play | Eve Best | nominated |
+| 2008 | Outstanding Revival of a Play | The Homecoming | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -671,3 +818,4 @@ Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the m
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

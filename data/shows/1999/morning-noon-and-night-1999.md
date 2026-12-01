@@ -172,7 +172,22 @@ wikipedia:
   summary: "Morning, Noon and Night may refer to:\n\nMorning, Noon and Night (novel), a novel by Sidney Sheldon\nMorning, Noon and Night (film), a 1933 Fleischer Studios animated short film featuring the von Suppé music\nMorning, Noon and Night, a trio of plays written in 1968 by Terrence McNally, Israel Horovitz, and Leonard Melfi, see Noon\nMorning, Noon and Night (convenience store), a Scottish convenience store chain\nMorning Noon Night, a 2002 album by Canadian singer-songwriter Jim Guthrie\n\"Morning, Noon & Night\", a song recorded by Big Joe Turner"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311819-2000-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2000
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Spalding Gray"
+    recipient_type: "person"
+    person_id: "100658"
+    productions:
+      - "Morning, Noon and Night"
+    production_ids:
+      - "bway-311819"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/morning-noon-and-night-vivian-beaumont-theatre-vault-0000011231"
 source_material:
   work: null
   author: null
@@ -186,7 +201,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -203,6 +217,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Morning, Noon and Night
@@ -337,7 +354,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Outstanding Solo Performance | Spalding Gray | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -354,7 +377,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -363,3 +385,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning, Noon and Night](https://en.wikipedia.org/wiki/Morning%2C_Noon_and_Night) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

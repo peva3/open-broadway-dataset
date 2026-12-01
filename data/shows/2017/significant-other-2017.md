@@ -408,7 +408,22 @@ wikipedia:
   summary: "Significant Other is an American play written by Joshua Harmon, which premiered Off-Broadway in 2015, followed by a Broadway production at the Booth Theatre in Spring 2017."
   plot: "The play concerns the lives of four friends in their late 20s and their search for relationships in 21st century New York City. Playwright Joshua Harmon explained the premise by saying: “How do you make life work for yourself when you feel that you’re not living the life you’re supposed to be living or want to be living? And how do you deal with that when the changes that you need to make are in some ways outside of your control?”"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331575-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Gideon Glick"
+    recipient_type: "person"
+    person_id: "40424"
+    productions:
+      - "Significant Other"
+    production_ids:
+      - "bway-331575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/significant-other-booth-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -418,7 +433,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -435,6 +449,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Significant Other
@@ -602,7 +619,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Distinguished Performance | Gideon Glick | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -616,10 +639,10 @@ The play concerns the lives of four friends in their late 20s and their search f
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Significant Other (play)](https://en.wikipedia.org/wiki/Significant_Other_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

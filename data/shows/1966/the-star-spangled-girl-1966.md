@@ -179,7 +179,37 @@ wikipedia:
   summary: "The Star-Spangled Girl is a comedy written by Neil Simon. The play is set in San Francisco, California, in the 1960s."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323163-1967-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1967
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Benjamin"
+    recipient_type: "person"
+    person_id: "92517"
+    productions:
+      - "The Star-Spangled Girl"
+    production_ids:
+      - "bway-323163"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-star-spangled-girl-plymouth-theatre-vault-0000009598"
+  - id: "playbill-323163-1967-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1967
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Connie Stevens"
+    recipient_type: "person"
+    person_id: "19477"
+    productions:
+      - "The Star-Spangled Girl"
+    production_ids:
+      - "bway-323163"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-star-spangled-girl-plymouth-theatre-vault-0000009598"
 source_material:
   work: null
   author: null
@@ -194,7 +224,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +237,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Star-Spangled Girl
@@ -336,7 +368,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Theatre World Award | Richard Benjamin | won |
+| 1967 | Theatre World Award | Connie Stevens | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -354,7 +393,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -362,3 +400,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Star-Spangled Girl](https://en.wikipedia.org/wiki/The_Star-Spangled_Girl) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

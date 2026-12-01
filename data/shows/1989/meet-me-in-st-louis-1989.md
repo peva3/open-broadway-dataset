@@ -1155,6 +1155,36 @@ awards:
     note: "Music and lyrics by Hugh Martin and Ralph Blaine"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-5965-1990-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1990
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Meet Me in St. Louis"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meet-me-in-st-louis-george-gershwin-theatre-vault-0000011042"
+  - id: "playbill-5965-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jason Workman"
+    recipient_type: "person"
+    person_id: "53212"
+    productions:
+      - "Meet Me in St. Louis"
+    production_ids:
+      - "bway-5965"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meet-me-in-st-louis-george-gershwin-theatre-vault-0000011042"
 source_material:
   work: null
   author: null
@@ -1181,6 +1211,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1469,16 +1502,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Book (Musical) | Meet Me in St. Louis | nominated |
 | 1990 | Choreographer | Joan Brickhill | nominated |
 | 1990 | Musical | Meet Me in St. Louis | nominated |
 | 1990 | Original Musical Score | Meet Me in St. Louis | nominated |
+| 1990 | Outstanding New Broadway Musical | Meet Me in St. Louis | nominated |
+| 1990 | Theatre World Award | Jason Workman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1504,3 +1539,4 @@ Act II opens on Halloween, where Tootie and Agnes are getting ready to go trick 
 - `wikipedia` — [Meet Me in St. Louis (musical)](https://en.wikipedia.org/wiki/Meet_Me_in_St._Louis_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -360,7 +360,37 @@ wikipedia:
   summary: "Aren't We All? is a stage play in three acts by Frederick Lonsdale. The plot of this drawing room comedy concerns the Hon William Tatham, whose wife catches him kissing another woman at a party, but she had an extramarital kiss of her own; meanwhile a society lady works to secure the hand of William's father, Lord Grenham.\nThe play premiered in London in 1923, has been revived both in the West End and on Broadway, and has been adapted for film, radio and television."
   plot: "The Hon Willie Tatham is at a dance at his own house, hosted by Lady Frinton. He is surprised by the return of his wife Margot from a long trip to Egypt. She catches the lonely Willie with Kitty Lake just at the moment when the former actress gives him a consoling kiss. There is a serious row, and Margot adopts the tone of a deeply injured wife. Fortunately for Willie, his widowed father, Lord Grenham, who has a roving eye and wide worldly experience, finds a young Australian, John Willcocks, who had a flirtation with Margot in Egypt more romantic and possibly more passionate than a casual kiss at a jazz supper party. Margot has fled Egypt to avoid further temptation. Grenham arranges for Willcocks, who has come to London in search of her, to have a chance of rekindling the Egyptian romance. Willocks proves a gentleman and abandons his pursuit. Mutual forgiveness is the result.\nMeanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot, irritated by Grenham's efforts regarding Willcocks, assists in this by placing an announcement of Grenham's engagement to Frinton in The Times. This is all observed closely by the vicar, Lynton, and his wife, who is Grenham's sister. The Lyntons learn something, however, from Grenham's flexible attitude toward life. With the young couple reconciled and Lady Frinton triumphant, the vicar reproaches Grenham for calling him \"a bloody old fool\". Grenham responds by putting his arm round the vicar's shoulders and says, \"But aren't we all, old friend?\"."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311766-1985-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1985
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Lynn Redgrave"
+    recipient_type: "person"
+    person_id: "70465"
+    productions:
+      - "Aren't We All?"
+    production_ids:
+      - "bway-311766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arent-we-all-brooks-atkinson-theatre-vault-0000008018"
+  - id: "playbill-311766-1985-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1985
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Aren't We All?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aren't We All?"
+    production_ids:
+      - "bway-311766"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arent-we-all-brooks-atkinson-theatre-vault-0000008018"
 source_material:
   work: null
   author: null
@@ -371,7 +401,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -388,6 +417,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Aren't We All?
@@ -557,7 +589,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Actress in a Play | Lynn Redgrave | nominated |
+| 1985 | Outstanding Revival | Aren't We All? | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -573,10 +612,10 @@ Meanwhile, Lady Frinton manoeuvres to lure Lord Grenham into a marriage. Margot,
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Aren't We All?](https://en.wikipedia.org/wiki/Aren%27t_We_All%3F) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

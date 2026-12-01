@@ -675,6 +675,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311877-1999-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1999
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Christopher Shutt"
+    recipient_type: "person"
+    person_id: "18150"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1999
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Tennessee Williams"
+    recipient_type: "person"
+    person_id: "103405"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Corin Redgrave"
+    recipient_type: "person"
+    person_id: "19761"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Finbar Lynch"
+    recipient_type: "person"
+    person_id: "33763"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "James Black"
+    recipient_type: "person"
+    person_id: "51224"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Chris Parry"
+    recipient_type: "person"
+    person_id: "17754"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1999
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Richard Hoover"
+    recipient_type: "person"
+    person_id: "92827"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1999
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Steven Edis"
+    recipient_type: "person"
+    person_id: "101642"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Corin Redgrave"
+    recipient_type: "person"
+    person_id: "19761"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1999
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Not About Nightingales"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
+  - id: "playbill-311877-1999-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1999
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Richard Hoover"
+    recipient_type: "person"
+    person_id: "92827"
+    productions:
+      - "Not About Nightingales"
+    production_ids:
+      - "bway-311877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/not-about-nightingales-circle-in-the-square-theatre-vault-0000003225"
 source_material:
   work: null
   author: null
@@ -702,6 +897,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -902,9 +1100,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 7 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Play) | Corin Redgrave | nominated |
 | 1999 | Actor (Featured Role – Play) | Finbar Lynch | nominated |
@@ -912,8 +1110,21 @@ Tony Awards: 1 win, 5 nominations.
 | 1999 | Lighting Designer | Chris Parry | nominated |
 | 1999 | Play | Not About Nightingales | nominated |
 | 1999 | Scenic Designer | Richard Hoover | won |
+| 1999 | Outstanding Sound Design | Christopher Shutt | won |
+| 1999 | Outstanding New Play | Tennessee Williams | nominated |
+| 1999 | Outstanding Actor in a Play | Corin Redgrave | nominated |
+| 1999 | Outstanding Actor in a Play | Finbar Lynch | nominated |
+| 1999 | Outstanding Director of a Play | Trevor Nunn | won |
+| 1999 | Outstanding Featured Actor in a Play | James Black | nominated |
+| 1999 | Outstanding Lighting Design | Chris Parry | won |
+| 1999 | Outstanding Set Design for a Play | Richard Hoover | won |
+| 1999 | Outstanding Music in a Play | Steven Edis | nominated |
+| 1999 | Outstanding Actor in a Play | Corin Redgrave | nominated |
+| 1999 | Outstanding Director of a Play | Trevor Nunn | nominated |
+| 1999 | Outstanding New Broadway Play | Not About Nightingales | won |
+| 1999 | Outstanding Set Design | Richard Hoover | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -948,3 +1159,4 @@ Jim enters with a bloody arm. He tells her that he walked too close to one of th
 - `wikipedia` — [Not About Nightingales](https://en.wikipedia.org/wiki/Not_About_Nightingales) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

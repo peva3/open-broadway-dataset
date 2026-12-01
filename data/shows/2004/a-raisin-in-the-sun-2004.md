@@ -533,6 +533,156 @@ awards:
     note: "Producers: David Binder, Vivek J. Tiwary, Susan Batson, Carl Rumbaugh, Ruth Hendel, Arielle Tepper, Jayne Baron Sherman, Dede Harris, Barbara Whitman, Cynthia Stroum"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11482-2004-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2004
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: "63500"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2004
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2004
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Phylicia Rashad"
+    recipient_type: "person"
+    person_id: "89991"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2004
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A Raisin in the Sun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2004
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "A Raisin in the Sun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2004
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Phylicia Rashad"
+    recipient_type: "person"
+    person_id: "89991"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2004
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A Raisin in the Sun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2004
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2004
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Teagle F. Bougere"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
+  - id: "playbill-11482-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sanaa Lathan"
+    recipient_type: "person"
+    person_id: "98438"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-11482"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-royale-theatre-vault-0000010179"
 source_material:
   work: null
   author: null
@@ -560,6 +710,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -749,16 +902,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 6 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Play) | Phylicia Rashad | won |
 | 2004 | Actress (Featured Role – Play) | Audra McDonald | won |
 | 2004 | Actress (Featured Role – Play) | Sanaa Lathan | nominated |
 | 2004 | Revival (Play) | A Raisin in the Sun | nominated |
+| 2004 | Outstanding Director of a Play | Kenny Leon | nominated |
+| 2004 | Outstanding Featured Actress in a Play | Audra McDonald | won |
+| 2004 | Outstanding Actress in a Play | Phylicia Rashad | won |
+| 2004 | Outstanding Revival of a Play | A Raisin in the Sun | nominated |
+| 2004 | Distinguished Revival of a Play | A Raisin in the Sun | nominated |
+| 2004 | Outstanding Actress in a Play | Phylicia Rashad | nominated |
+| 2004 | Outstanding Revival of a Play | A Raisin in the Sun | nominated |
+| 2004 | Outstanding Featured Actress in a Play | Audra McDonald | won |
+| 2004 | Outstanding Featured Actor in a Play | Teagle F. Bougere | nominated |
+| 2004 | Theatre World Award | Sanaa Lathan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -785,3 +948,4 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -802,6 +802,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
+  - id: "playbill-6504-1952-best-musical-00"
+    award: "Best Musical"
+    year: 1952
+    category: "Best Musical"
+    result: "won"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "Pal Joey"
+    production_ids:
+      - "bway-6504"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084"
+  - id: "playbill-6504-1952-best-musical-01"
+    award: "Best Musical"
+    year: 1952
+    category: "Best Musical"
+    result: "won"
+    recipient: "Lorenz Hart"
+    recipient_type: "person"
+    person_id: "68556"
+    productions:
+      - "Pal Joey"
+    production_ids:
+      - "bway-6504"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084"
+  - id: "playbill-6504-1952-best-musical-02"
+    award: "Best Musical"
+    year: 1952
+    category: "Best Musical"
+    result: "won"
+    recipient: "John O'Hara"
+    recipient_type: "person"
+    person_id: "58254"
+    productions:
+      - "Pal Joey"
+    production_ids:
+      - "bway-6504"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pal-joey-broadhurst-theatre-vault-0000002084"
 source_material:
   work: null
   author: null
@@ -829,6 +874,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1067,15 +1115,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1952 | Actress (Featured Role – Musical) | Helen Gallagher | won |
 | 1952 | Choreographer | Robert Alton | won |
 | 1952 | Conductor and Musical Director | Max Meth | won |
+| 1952 | Best Musical | Richard Rodgers | won |
+| 1952 | Best Musical | Lorenz Hart | won |
+| 1952 | Best Musical | John O'Hara | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1106,3 +1157,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pal Joey (musical)](https://en.wikipedia.org/wiki/Pal_Joey_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

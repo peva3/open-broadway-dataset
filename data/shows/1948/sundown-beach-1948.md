@@ -286,7 +286,22 @@ wikipedia:
   summary: "Sundown Beach is a 1948 play in two acts by American playwright Bessie Breuer. Directed by Elia Kazan, the play opened on Broadway at the Belasco Theatre on September 7, 1948, closing after seven performances on September 11, 1948. The cast notably included Julie Harris, who won a Theatre World Award for her portrayal of Ida Mae, as well as Cloris Leachman and child actor Joey Fallon making their respective Broadway debuts."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321042-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "Sundown Beach"
+    production_ids:
+      - "bway-321042"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sundown-beach-belasco-theatre-vault-0000010832"
 source_material:
   work: null
   author: null
@@ -304,7 +319,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -318,6 +332,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Sundown Beach
@@ -440,7 +457,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Theatre World Award | Julie Harris | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -460,7 +483,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -468,3 +490,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sundown Beach](https://en.wikipedia.org/wiki/Sundown_Beach) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

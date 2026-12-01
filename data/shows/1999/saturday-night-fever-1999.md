@@ -1440,7 +1440,37 @@ wikipedia:
   summary: "Saturday Night Fever is a 1998 jukebox musical based on the 1977 film Saturday Night Fever. Its book is by Nan Knighton (in collaboration with Arlene Phillips, Paul Nicholas, and Robert Stigwood), and the songs mostly consist of songs that were featured in the film's soundtrack, which in turn were mostly written and performed by the Bee Gees.\nThe musical focuses on Tony Manero, an Italian-American Brooklyn youth whose weekend is spent at the local discotheque. There he luxuriates in the admiration of the crowd and a growing relationship with Stephanie Mangano, and can temporarily forget the realities of his life, including a dead-end job in a paint store and his gang of deadbeat friends. In an effort to make it a family-friendly show, many of the film's darker elements, including references to racial conflict, drug use, and violence, were eliminated from the plot."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-7026-2000-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2000
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Saturday Night Fever"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Saturday Night Fever"
+    production_ids:
+      - "bway-7026"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332"
+  - id: "playbill-7026-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Carpinello"
+    recipient_type: "person"
+    person_id: "51314"
+    productions:
+      - "Saturday Night Fever"
+    production_ids:
+      - "bway-7026"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saturday-night-fever-minskoff-theatre-vault-0000002332"
 source_material:
   work: null
   author: null
@@ -1451,7 +1481,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1468,6 +1497,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Saturday Night Fever
@@ -1806,7 +1838,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Outstanding New Broadway Musical | Saturday Night Fever | nominated |
+| 2000 | Outstanding Actor in a Musical | James Carpinello | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1821,10 +1860,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saturday Night Fever (musical)](https://en.wikipedia.org/wiki/Saturday_Night_Fever_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

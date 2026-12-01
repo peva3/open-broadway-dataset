@@ -253,6 +253,96 @@ awards:
     note: "by Bernard Slade. Produced by Morton Gottlieb"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323289-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Charles Grodin"
+    recipient_type: "person"
+    person_id: "16375"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
+  - id: "playbill-323289-1975-outstanding-new-play-american-00"
+    award: "Outstanding New Play (American)"
+    year: 1975
+    category: "Outstanding New Play (American)"
+    result: "won"
+    recipient: "Same Time, Next Year"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
+  - id: "playbill-323289-1975-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1975
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
+  - id: "playbill-323289-1975-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1975
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Ellen Burstyn"
+    recipient_type: "person"
+    person_id: "29906"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
+  - id: "playbill-323289-1975-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1975
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Charles Grodin"
+    recipient_type: "person"
+    person_id: "16375"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
+  - id: "playbill-323289-1975-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 1975
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Ellen Burstyn"
+    recipient_type: "person"
+    person_id: "29906"
+    productions:
+      - "Same Time, Next Year"
+    production_ids:
+      - "bway-323289"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/same-time-next-year-brooks-atkinson-theatre-vault-0000008033"
 source_material:
   work: null
   author: null
@@ -279,6 +369,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -420,15 +513,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 5 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Ellen Burstyn | won |
 | 1975 | Director (Play) | Gene Saks | nominated |
 | 1975 | Play | Same Time, Next Year | nominated |
+| 1975 | Outstanding Actor in a Play | Charles Grodin | nominated |
+| 1975 | Outstanding New Play (American) | Same Time, Next Year | won |
+| 1975 | Outstanding Director of a Play | Gene Saks | nominated |
+| 1975 | Outstanding Actress in a Play | Ellen Burstyn | won |
+| 1975 | Outstanding Ensemble Performance | Charles Grodin | won |
+| 1975 | Outstanding Ensemble Performance | Ellen Burstyn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -453,3 +552,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Same Time, Next Year (play)](https://en.wikipedia.org/wiki/Same_Time%2C_Next_Year_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

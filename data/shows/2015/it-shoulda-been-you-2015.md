@@ -588,7 +588,187 @@ wikipedia:
   summary: "It Shoulda Been You is a musical with music by Barbara Anselmi and book and lyrics by Brian Hargrove. The musical ran on Broadway from March 17, 2015 (previews) to August 9, 2015. The musical involves a wedding which brings together the families who are quite, and comically, different."
   plot: "At the St. George Hotel, it is the morning of Rebecca Steinberg and Brian Howard's wedding. Jenny, Rebecca's sister, talks of her nerves before the wedding and how glad she is that she isn't the one having to have all the problems of a bride (\"I Never Wanted This\"). Judy and Murray are Jenny and Rebecca's parents. Judy, an overbearing, talkative Jewish mother, barks commands at Jenny to make sure things are organized. While trying to keep things together, Jenny accidentally calls Rebecca's ex, Marty, and lets it slip the wedding is taking place that day. Marty is convinced that it is a sign that he needs to stop the wedding and talk Rebecca out of it. He rushes to the hotel.\nThe bride and groom share their mutual excitement and fears (\"This Day (Opening)\"). Things go well with a few comedic missteps, including the visible impact of the wedding on the groom's mother, Georgette, who doesn't want to lose her son to another woman. When things seem to settle, the best man, Greg, comes in and announces that Rebecca wants to stop the wedding. Jenny rushes to her side, and Rebecca says that there's a smudge on her wedding dress—it must be a sign.\nAnnie, the co-maid of honor, tries to talk to her along with Brian and Greg, until Brian insinuates that Annie has been too controlling over the wedding. That triggers something in Annie, and she runs off with Greg and Brian immediately rushing after her to apologize. Jenny once again smoothes over the situation by getting the stain out of the dress. Rebecca and Jenny sing about how much they admire each other, both seeing qualities in the other that they respect (\"Perfect\"). On the other side of the hotel, Marty arrives and is instantly spotted by Murray, who expresses his joy over seeing him before. Murray admits that he wishes it were Marty marrying Rebecca instead of Brian. He is joined by Judy, the drunken Uncle Morty, and flirtatious Aunt Sheila, who all echo this sentiment (\"It Shoulda Been You\").\nWhen Jenny sees Marty, she tries to get him to leave. However, Marty appeals to their longtime friendship and all the times that he has been there for her. Jenny reminisces with him, and it's revealed they did get together, but for some reason Marty stopped calling her and she never knew why (\"Who\"). She reluctantly agrees to give him only a few short minutes with Rebecca. Meanwhile, Brian is having a few moments with George, his father. George says that now that Brian is getting married, he wants to try to have a closer relationship with him—something he and his own father never had (\"Back in the Day\"). He also gives Brian a pre-nuptial agreement and tells him to consider signing it before the wedding, completely unaware that Marty is hiding behind a plant and has heard their conversation.\nThe bridal party gets their hair and makeup done, and tensions between Georgette and Judy are running high. Rebecca and Jenny beg Judy to be polite. After Georgette, assuming a cheerful tone, takes a few back-handed jabs at her, Judy emulates her demeanor to hurl shots back at her, including pointing out Georgette's latest face lift (\"Nice\").\nMarty arrives and throws everything into disarray when he announces the plans for the pre-nuptial agreement. Rebecca is shocked and runs off. Everyone goes to find her. Jenny starts panicking that the wedding will be over before it has begun. She is reassured by Albert, the wedding planner, that all will be well. He shares stories of all the weddings he's been involved in, pointing out that nothing has ever shocked him or prevented the ceremony from taking place, including that a wedding day pre-nuptial agreement is not legally binding (\"Albert's Turn\").\nBrian tries to confide in Georgette and tells her that he owes everything he has achieved in life to her. As he leaves, Georgette laments losing her son to another woman and wishes he had turned out gay, or at least waited until after she died to find someone (\"Where Did I Go Wrong?\"). Everyone is still searching for …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330197-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Lisa Howard"
+    recipient_type: "person"
+    person_id: "67996"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Josh Grisetti"
+    recipient_type: "person"
+    person_id: "60304"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "It Shoulda Been You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lisa Howard"
+    recipient_type: "person"
+    person_id: "67996"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2015
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "It Shoulda Been You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Josh Grisetti"
+    recipient_type: "person"
+    person_id: "60304"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "It Shoulda Been You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
+  - id: "playbill-330197-2015-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2015
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "It Shoulda Been You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Shoulda Been You"
+    production_ids:
+      - "bway-330197"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-shoulda-been-you-brooks-atkinson-theatre-vault-0000014091"
 source_material:
   work: null
   author: null
@@ -598,7 +778,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -615,6 +794,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # It Shoulda Been You
@@ -820,7 +1002,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 12 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Outstanding Actress in a Musical | Lisa Howard | nominated |
+| 2015 | Outstanding Featured Actress in a Musical | Tyne Daly | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | Josh Grisetti | nominated |
+| 2015 | Distinguished Production of a Musical | It Shoulda Been You | nominated |
+| 2015 | Distinguished Performance | Lisa Howard | nominated |
+| 2015 | Distinguished Performance | Tyne Daly | nominated |
+| 2015 | Outstanding Director of a Musical | David Hyde Pierce | nominated |
+| 2015 | Outstanding New Score | It Shoulda Been You | nominated |
+| 2015 | Outstanding Featured Actor in a Musical | Josh Grisetti | nominated |
+| 2015 | Outstanding Actress in a Musical | Tyne Daly | nominated |
+| 2015 | Outstanding Book of a Musical | It Shoulda Been You | nominated |
+| 2015 | Outstanding New Broadway Musical | It Shoulda Been You | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -840,10 +1039,10 @@ Brian tries to confide in Georgette and tells her that he owes everything he has
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [It Shoulda Been You](https://en.wikipedia.org/wiki/It_Shoulda_Been_You) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -181,6 +181,66 @@ awards:
     note: "by Athol Fugard, John Kani, and Winston Ntshona. Produced by Hillard Elkins, Lester Osterman Productions, Bernard Delfont, and Michael White"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-321773-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Winston Ntshona"
+    recipient_type: "person"
+    person_id: "112044"
+    productions:
+      - "Sizwe Banzi Is Dead"
+    production_ids:
+      - "bway-321773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
+  - id: "playbill-321773-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "John Kani"
+    recipient_type: "person"
+    person_id: "57859"
+    productions:
+      - "Sizwe Banzi Is Dead"
+    production_ids:
+      - "bway-321773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
+  - id: "playbill-321773-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Sizwe Banzi Is Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sizwe Banzi Is Dead"
+    production_ids:
+      - "bway-321773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
+  - id: "playbill-321773-1975-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1975
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Athol Fugard"
+    recipient_type: "person"
+    person_id: "7539"
+    productions:
+      - "Sizwe Banzi Is Dead"
+    production_ids:
+      - "bway-321773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sizwe-banzi-is-dead-edison-theatre-vault-0000013406"
 source_material:
   work: null
   author: null
@@ -210,6 +270,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -317,15 +380,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Play) | John Kani and Winston Ntshona | won |
 | 1975 | Director (Play) | Athol Fugard | nominated |
 | 1975 | Play | Sizwe Banzi is Dead and The Island | nominated |
+| 1975 | Outstanding Actor in a Play | Winston Ntshona | nominated |
+| 1975 | Outstanding Actor in a Play | John Kani | nominated |
+| 1975 | Outstanding New Play (Foreign) | Sizwe Banzi Is Dead | nominated |
+| 1975 | Outstanding Director of a Play | Athol Fugard | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -351,3 +418,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sizwe Banzi Is Dead](https://en.wikipedia.org/wiki/Sizwe_Banzi_Is_Dead) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

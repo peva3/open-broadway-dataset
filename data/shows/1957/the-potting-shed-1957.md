@@ -247,6 +247,21 @@ awards:
     note: "by Graham Greene. Produced by Carmen Capalbo and Stanley Chase"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-321282-1957-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1957
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carol Lynley"
+    recipient_type: "person"
+    person_id: "14774"
+    productions:
+      - "The Potting Shed"
+    production_ids:
+      - "bway-321282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-potting-shed-bijou-theatre-vault-0000001399"
 source_material:
   work: null
   author: null
@@ -276,6 +291,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -395,15 +413,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actress (Play) | Sybil Thorndike | nominated |
 | 1957 | Actor (Featured Role – Play) | Frank Conroy | won |
 | 1957 | Play | The Potting Shed | nominated |
+| 1957 | Theatre World Award | Carol Lynley | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -429,3 +448,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Potting Shed](https://en.wikipedia.org/wiki/The_Potting_Shed) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

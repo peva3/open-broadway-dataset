@@ -240,7 +240,37 @@ wikipedia:
   summary: "State of the Union is a play by American playwrights Russel Crouse and Howard Lindsay about a fictional Republican presidential candidate."
   plot: "In 1946, several friends gather in the house of James Conover in Washington, DC. James is about 60; with him are Spike MacManus, a long-time political reporter and Grant Matthews, in his 40s, a businessman and Katherine (Kay) Thorndike, late 30s.\nThe Republicans have chosen Grant Matthews to run for President. Grant is estranged from his wife Mary, and he has become romantically involved with Kay Thorndike, a newspaper publisher."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320922-1946-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1946
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Russel Crouse"
+    recipient_type: "person"
+    person_id: "96912"
+    productions:
+      - "State of the Union"
+    production_ids:
+      - "bway-320922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-of-the-union-hudson-theatre-vault-0000005856"
+  - id: "playbill-320922-1946-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1946
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Howard Lindsay"
+    recipient_type: "person"
+    person_id: "47471"
+    productions:
+      - "State of the Union"
+    production_ids:
+      - "bway-320922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-of-the-union-hudson-theatre-vault-0000005856"
 source_material:
   work: null
   author: null
@@ -256,7 +286,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -270,6 +299,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # State of the Union
@@ -396,7 +428,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Pulitzer Prize for Drama | Russel Crouse | won |
+| 1946 | Pulitzer Prize for Drama | Howard Lindsay | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -415,7 +454,6 @@ The Republicans have chosen Grant Matthews to run for President. Grant is estran
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -423,3 +461,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [State of the Union (play)](https://en.wikipedia.org/wiki/State_of_the_Union_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

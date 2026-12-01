@@ -796,6 +796,81 @@ awards:
     note: "Music and lyrics by Michael John LaChiusa"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-7858-2000-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2000
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Toni Collette"
+    recipient_type: "person"
+    person_id: "105789"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
+  - id: "playbill-7858-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Eartha Kitt"
+    recipient_type: "person"
+    person_id: "26495"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
+  - id: "playbill-7858-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
+  - id: "playbill-7858-2000-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2000
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Wild Party"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
+  - id: "playbill-7858-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Toni Collette"
+    recipient_type: "person"
+    person_id: "105789"
+    productions:
+      - "The Wild Party"
+    production_ids:
+      - "bway-7858"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wild-party-virginia-theatre-vault-0000005235"
 source_material:
   work: null
   author: null
@@ -824,6 +899,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1080,9 +1158,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Musical) | Mandy Patinkin | nominated |
 | 2000 | Actress (Musical) | Toni Collette | nominated |
@@ -1091,8 +1169,13 @@ Tony Awards: 0 wins, 7 nominations.
 | 2000 | Lighting Designer | Jules Fisher & Peggy Eisenhauer | nominated |
 | 2000 | Musical | The Wild Party | nominated |
 | 2000 | Original Musical Score | The Wild Party | nominated |
+| 2000 | Outstanding Actress in a Musical | Toni Collette | nominated |
+| 2000 | Outstanding Featured Actress in a Musical | Eartha Kitt | nominated |
+| 2000 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
+| 2000 | Distinguished Production of a Musical | The Wild Party | nominated |
+| 2000 | Theatre World Award | Toni Collette | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1115,3 +1198,4 @@ No plot summary recorded.
 - `wikipedia` — [The Wild Party](https://en.wikipedia.org/wiki/The_Wild_Party) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

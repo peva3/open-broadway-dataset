@@ -1557,6 +1557,351 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2026
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Ellenore Scott"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2026
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2026
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Adam Honoré"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lighting-design-of-a-musical-01"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2026
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2026
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Lear deBessonet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2026
+    category: "Outstanding Featured Performance in a Musical"
+    result: "won"
+    recipient: "Ben Levi Ross"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2026
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "Caissie Levy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2026
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2026
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Caissie Levy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Lear deBessonet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-special-citation-00"
+    award: "Special Citation"
+    year: 2026
+    category: "Special Citation"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-video-projection-design-00"
+    award: "Outstanding Video/Projection Design"
+    year: 2026
+    category: "Outstanding Video/Projection Design"
+    result: "won"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Ben Levi Ross"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Lear deBessonet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-ragtime-2025-09-28-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "pb-ragtime-2025-09-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-broadway-vivian-beaumont-theater-2025"
 source_material:
   work: null
   author: null
@@ -1582,6 +1927,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1902,9 +2250,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 7 nominations.
+Awards: 18 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Musical | Ragtime | won |
 | 2026 | Best Performance by an Actor in a Leading Role in a Musical | Joshua Henry | won |
@@ -1917,8 +2265,31 @@ Tony Awards: 4 wins, 7 nominations.
 | 2026 | Best Sound Design of a Musical | Kai Harada | won |
 | 2026 | Best Direction of a Musical | Lear deBessonet | nominated |
 | 2026 | Best Choreography | Ellenore Scott | nominated |
+| 2026 | Outstanding Choreography in a Broadway Show | Ellenore Scott | nominated |
+| 2026 | Outstanding Ensemble in a Broadway Show | Ragtime | nominated |
+| 2026 | Outstanding Lighting Design of a Musical | Adam Honoré | nominated |
+| 2026 | Outstanding Lighting Design of a Musical | Donald Holder | nominated |
+| 2026 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
+| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
+| 2026 | Outstanding Featured Performance in a Musical | Ben Levi Ross | won |
+| 2026 | Outstanding Lead Performance in a Musical | Caissie Levy | won |
+| 2026 | Outstanding Lead Performance in a Musical | Joshua Henry | won |
+| 2026 | Outstanding Lead Performance in a Musical | Brandon Uranowitz | nominated |
+| 2026 | Outstanding Revival of a Musical | Ragtime | won |
+| 2026 | Outstanding Revival of a Musical | Ragtime | won |
+| 2026 | Distinguished Performance | Caissie Levy | nominated |
+| 2026 | Distinguished Performance | Brandon Uranowitz | nominated |
+| 2026 | Distinguished Performance | Joshua Henry | won |
+| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
+| 2026 | Special Citation | Ragtime | won |
+| 2026 | Outstanding Video/Projection Design | 59 Studio | won |
+| 2026 | Outstanding Featured Performer in a Broadway Musical | Ben Levi Ross | won |
+| 2026 | Outstanding Lead Performer in a Broadway Musical | Brandon Uranowitz | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Musical | Joshua Henry | won |
+| 2026 | Outstanding Direction of a Musical | Lear deBessonet | won |
+| 2026 | Outstanding Revival of a Musical | Ragtime | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1944,3 +2315,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

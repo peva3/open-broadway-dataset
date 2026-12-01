@@ -537,7 +537,22 @@ wikipedia:
   summary: "Rain: A Tribute to the Beatles, styled RAIN, is a Beatles tribute and later a theatrical production. It predates the popular Broadway show Beatlemania by several years Rain and has played Broadway, and toured for years.\nThe show takes the form of a roughly chronological history of the Beatles via their music. About 30 songs are performed during the show. Other than some onstage banter, there is very little dialogue during the production, which consists mostly of exact re-enactments of the Beatles' music. The multimedia production uses high-definition backdrops that feature psychedelic effects, vintage television commercials, and video footage of Rain cast members recreating iconic Beatle moments. For legal reasons, Rain never calls its performers the names of the actual members of the Beatles.\nEach production of Rain features two performers for each member of the Beatles, who alternate shows; plus an off-stage keyboardist to replicate the studio sounds familiar from later Beatles records."
   plot: "The show begins with the four actors portraying an early version of the Beatles' appearance at the Cavern Club in 1962. When this scene closes, the Beatles journey to America, beginning their tour at The Ed Sullivan Show. Moving forward, the Beatles' directions are changing musically while their band grows in popularity performing their largest concert at New York City's Shea Stadium. Subsequent scenes use hallucinogenic and psychedelic designs to represent the Beatles' ever increasing experimentation with substances and Eastern philosophies. The show culminates with the breakup of the group and the end of the 1960s."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329804-2011-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 2011
+    category: "Outstanding Musical Revue"
+    result: "won"
+    recipient: "Rain: A Tribute to the Beatles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rain: A Tribute to the Beatles"
+    production_ids:
+      - "bway-329804"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rain-a-tribute-to-the-beatles-neil-simon-theatre-vault-0000013655"
 source_material:
   work: null
   author: null
@@ -551,7 +566,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -568,6 +582,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Rain: A Tribute to the Beatles
@@ -736,7 +753,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Outstanding Musical Revue | Rain: A Tribute to the Beatles | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -753,7 +776,6 @@ The show begins with the four actors portraying an early version of the Beatles'
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -762,3 +784,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rain: A Tribute to the Beatles](https://en.wikipedia.org/wiki/Rain%3A_A_Tribute_to_the_Beatles) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

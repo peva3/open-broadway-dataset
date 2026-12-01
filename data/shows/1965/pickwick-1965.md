@@ -1062,13 +1062,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Actor (Musical) | Harry Secombe | nominated |
 | 1966 | Actor (Featured Role – Musical) | Roy Castle | nominated |
 | 1966 | Actress (Featured Role – Musical) | Charlotte Rae | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

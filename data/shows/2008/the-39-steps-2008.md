@@ -1014,6 +1014,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11384-2008-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 2008
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "Huntington Theatre Company"
+    recipient_type: "person"
+    person_id: "pbp-huntingtontheatrecompany"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 2008
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "Bob Boyett"
+    recipient_type: "person"
+    person_id: "11941"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2008
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mic Pool"
+    recipient_type: "person"
+    person_id: "78391"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2008
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The 39 Steps"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2008
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The 39 Steps"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2008
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
+  - id: "playbill-11384-2008-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2008
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Maria Aitken"
+    recipient_type: "person"
+    person_id: "73049"
+    productions:
+      - "The 39 Steps"
+    production_ids:
+      - "bway-11384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-39-steps-american-airlines-theatre-vault-0000010372"
 source_material:
   work: null
   author: null
@@ -1042,6 +1162,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1250,9 +1373,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 5 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Costume Design (Play) | Peter McKintosh | nominated |
 | 2008 | Director (Play) | Maria Aitken | nominated |
@@ -1260,8 +1383,16 @@ Tony Awards: 2 wins, 4 nominations.
 | 2008 | Play | The 39 Steps | nominated |
 | 2008 | Scenic Design (Play) | Peter McKintosh | nominated |
 | 2008 | Sound Design (Play) | Mic Pool | won |
+| 2008 | Unique Theatrical Experience | Huntington Theatre Company | won |
+| 2008 | Unique Theatrical Experience | Bob Boyett | won |
+| 2008 | Outstanding Sound Design | Mic Pool | nominated |
+| 2008 | Outstanding Lighting Design | Kevin Adams | won |
+| 2008 | Distinguished Production of a Play | The 39 Steps | nominated |
+| 2008 | Outstanding New Broadway Play | The 39 Steps | nominated |
+| 2008 | Outstanding Lighting Design | Kevin Adams | nominated |
+| 2008 | Outstanding Director of a Play | Maria Aitken | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1284,3 +1415,4 @@ No plot summary recorded.
 - `wikipedia` — [The 39 Steps (play)](https://en.wikipedia.org/wiki/The_39_Steps_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

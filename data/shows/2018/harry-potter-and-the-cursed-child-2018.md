@@ -3559,6 +3559,411 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-331875-2018-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2018
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Gareth Fry"
+    recipient_type: "person"
+    person_id: "37592"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2018
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "John Tiffany"
+    recipient_type: "person"
+    person_id: "58679"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2018
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Anthony Boyle"
+    recipient_type: "person"
+    person_id: "6132"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2018
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Imogen Heap"
+    recipient_type: "person"
+    person_id: "48181"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-projection-design-01"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Ash J Woodward"
+    recipient_type: "person"
+    person_id: "7456"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2018
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Carole Hancock"
+    recipient_type: "person"
+    person_id: "14866"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2018
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2018
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "won"
+    recipient: "Sonia Friedman Productions"
+    recipient_type: "person"
+    person_id: "100523"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "won"
+    recipient: "John Tiffany"
+    recipient_type: "person"
+    person_id: "58679"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-production-of-a-broadway-or-off-broadway-play-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "won"
+    recipient: "Jack Thorne"
+    recipient_type: "person"
+    person_id: "50705"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Noma Dumezweni"
+    recipient_type: "person"
+    person_id: "85140"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Anthony Boyle"
+    recipient_type: "person"
+    person_id: "6132"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2018
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Anthony Boyle"
+    recipient_type: "person"
+    person_id: "6132"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2018
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-projection-design-01"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Ash J Woodward"
+    recipient_type: "person"
+    person_id: "7456"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2018
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Gareth Fry"
+    recipient_type: "person"
+    person_id: "37592"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2018
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Jack Thorne"
+    recipient_type: "person"
+    person_id: "50705"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2018
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2018
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Christine Jones"
+    recipient_type: "person"
+    person_id: "17932"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2018
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Steven Hoggett"
+    recipient_type: "person"
+    person_id: "101660"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2018
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "John Tiffany"
+    recipient_type: "person"
+    person_id: "58679"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Imogen Heap"
+    recipient_type: "person"
+    person_id: "48181"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Anthony Boyle"
+    recipient_type: "person"
+    person_id: "6132"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
+  - id: "playbill-331875-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Noma Dumezweni"
+    recipient_type: "person"
+    person_id: "85140"
+    productions:
+      - "Harry Potter and the Cursed Child"
+    production_ids:
+      - "bway-331875"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/harry-potter-and-the-cursed-childlyric-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -3590,6 +3995,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4012,9 +4420,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 6 wins, 4 nominations.
+Awards: 24 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Play) | Jamie Parker | nominated |
 | 2018 | Actor (Featured Role – Play) | Anthony Boyle | nominated |
@@ -4026,8 +4434,35 @@ Tony Awards: 6 wins, 4 nominations.
 | 2018 | Play | Harry Potter and the Cursed Child, Parts One and Two | won |
 | 2018 | Scenic Design (Play) | Christine Jones | won |
 | 2018 | Sound Design (Play) | Gareth Fry | won |
+| 2018 | Outstanding Sound Design of a Play | Gareth Fry | won |
+| 2018 | Outstanding Director of a Play | John Tiffany | won |
+| 2018 | Outstanding Featured Actor in a Play | Anthony Boyle | nominated |
+| 2018 | Outstanding Music in a Play | Imogen Heap | won |
+| 2018 | Outstanding Projection Design | Finn Ross | won |
+| 2018 | Outstanding Projection Design | Ash J Woodward | won |
+| 2018 | Outstanding Wig and Hair Design | Carole Hancock | nominated |
+| 2018 | Outstanding Lighting Design for a Play | Neil Austin | won |
+| 2018 | Outstanding Costume Design of a Play | Katrina Lindsay | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Sonia Friedman Productions | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | John Tiffany | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Jack Thorne | won |
+| 2018 | Distinguished Performance | Noma Dumezweni | nominated |
+| 2018 | Distinguished Performance | Anthony Boyle | nominated |
+| 2018 | Outstanding Featured Actor in a Play | Anthony Boyle | nominated |
+| 2018 | Outstanding Lighting Design | Neil Austin | won |
+| 2018 | Outstanding Projection Design | Finn Ross | won |
+| 2018 | Outstanding Projection Design | Ash J Woodward | won |
+| 2018 | Outstanding Sound Design | Gareth Fry | won |
+| 2018 | Outstanding New Broadway Play | Jack Thorne | won |
+| 2018 | Outstanding Costume Design | Katrina Lindsay | nominated |
+| 2018 | Outstanding Set Design | Christine Jones | won |
+| 2018 | Outstanding Choreographer | Steven Hoggett | nominated |
+| 2018 | Outstanding Director of a Play | John Tiffany | won |
+| 2018 | Outstanding New Score | Imogen Heap | nominated |
+| 2018 | Outstanding Debut Performance | Anthony Boyle | won |
+| 2018 | Outstanding Debut Performance | Noma Dumezweni | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -4054,3 +4489,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Harry Potter and the Cursed Child](https://en.wikipedia.org/wiki/Harry_Potter_and_the_Cursed_Child) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

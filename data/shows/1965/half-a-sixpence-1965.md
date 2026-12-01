@@ -904,6 +904,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-4983-1965-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1965
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Tommy Steele"
+    recipient_type: "person"
+    person_id: "105766"
+    productions:
+      - "Half a Sixpence"
+    production_ids:
+      - "bway-4983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/half-a-sixpence-broadhurst-theatre-vault-0000002058"
 source_material:
   work: null
   author: null
@@ -931,6 +946,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1181,9 +1199,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 9 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Musical) | Tommy Steele | nominated |
 | 1965 | Actor (Featured Role – Musical) | James Grout | nominated |
@@ -1194,8 +1212,9 @@ Tony Awards: 0 wins, 9 nominations.
 | 1965 | Musical | Half a Sixpence | nominated |
 | 1965 | Original Musical Score | David Heneker | nominated |
 | 1965 | Producer (Musical) | Allen-Hodgdon, Stevens Productions and Harold Fielding | nominated |
+| 1965 | Outstanding Performance | Tommy Steele | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1220,3 +1239,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Half a Sixpence](https://en.wikipedia.org/wiki/Half_a_Sixpence) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

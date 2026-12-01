@@ -321,7 +321,22 @@ wikipedia:
   summary: "Jimmy Shine is a play with music. It was written by Murray Schisgal with music and lyrics by John Sebastian. The plot centers on its title character who is a struggling artist in Greenwich Village during the 1960s. Much of the story follows Jimmy's relationships with various women in his life and how he copes with love, sex, death, and rejection in relation to both himself and his art."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323198-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Dustin Hoffman"
+    recipient_type: "person"
+    person_id: "25953"
+    productions:
+      - "Jimmy Shine"
+    production_ids:
+      - "bway-323198"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jimmy-shine-brooks-atkinson-theatre-vault-0000008047"
 source_material:
   work: null
   author: null
@@ -336,7 +351,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -350,6 +364,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jimmy Shine
@@ -495,7 +512,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Outstanding Performance | Dustin Hoffman | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -513,7 +536,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -521,3 +543,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jimmy Shine](https://en.wikipedia.org/wiki/Jimmy_Shine) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

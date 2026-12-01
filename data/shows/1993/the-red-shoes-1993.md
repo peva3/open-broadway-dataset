@@ -900,7 +900,52 @@ wikipedia:
   summary: "The Red Shoes is a musical with a book by Marsha Norman, lyrics by Norman and Bob Merrill (credited as Paul Stryker) and music by Jule Styne.  Based on Powell and Pressburger's 1948 film, it tells the tale of a young ballerina who performs in an adaptation of the 1845 Hans Christian Andersen story."
   plot: "In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and Monte Carlo. Victoria Page is a ballet dancer with the company, which is led by Boris Lermontov. Julian Craster is an idealistic but egocentric young composer, who is in love with Victoria. Lermontov is a middle-aged impresario who wants to control Victoria, both on-stage and off. She is torn between the two men and her desire to dance, and ultimately commits suicide."
   awards_text: "Drama Desk Award for Outstanding Actress in a Musical (Illmann, nominee)\nDrama Desk Award for Outstanding Supporting Actor in a Musical (De la Peña, nominee)\nTheatre World Award (Illmann, winner)"
-awards: []
+awards:
+  - id: "playbill-6847-1994-outstanding-supporting-actor-in-a-musical-00"
+    award: "Outstanding Supporting Actor in a Musical"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Musical"
+    result: "nominated"
+    recipient: "George de la Peña"
+    recipient_type: "person"
+    person_id: "pbp-georgedelapena"
+    productions:
+      - "The Red Shoes"
+    production_ids:
+      - "bway-6847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-red-shoes-george-gershwin-theatre-vault-0000011033"
+  - id: "playbill-6847-1994-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1994
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Margaret Illmann"
+    recipient_type: "person"
+    person_id: "72478"
+    productions:
+      - "The Red Shoes"
+    production_ids:
+      - "bway-6847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-red-shoes-george-gershwin-theatre-vault-0000011033"
+  - id: "playbill-6847-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Margaret Illmann"
+    recipient_type: "person"
+    person_id: "72478"
+    productions:
+      - "The Red Shoes"
+    production_ids:
+      - "bway-6847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-red-shoes-george-gershwin-theatre-vault-0000011033"
 source_material:
   work: null
   author: null
@@ -911,7 +956,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -928,6 +972,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Red Shoes
@@ -1192,7 +1239,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Outstanding Supporting Actor in a Musical | George de la Peña | nominated |
+| 1994 | Outstanding Actress in a Musical | Margaret Illmann | nominated |
+| 1994 | Theatre World Award | Margaret Illmann | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1207,10 +1262,10 @@ In 1921-1922 the Russian Ballet Lermontov company performs in London, Paris and 
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Red Shoes (musical)](https://en.wikipedia.org/wiki/The_Red_Shoes_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

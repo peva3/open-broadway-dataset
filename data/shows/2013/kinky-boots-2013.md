@@ -3222,6 +3222,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330410-2013-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Billy Porter"
+    recipient_type: "person"
+    person_id: "11600"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Charlie Sutton"
+    recipient_type: "person"
+    person_id: "17243"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2013
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Billy Porter"
+    recipient_type: "person"
+    person_id: "11600"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2013
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Kinky Boots"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2013
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Billy Porter"
+    recipient_type: "person"
+    person_id: "11600"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Stewart Sherman"
+    recipient_type: "person"
+    person_id: "21068"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2013
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Kinky Boots"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2013
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Cyndi Lauper"
+    recipient_type: "person"
+    person_id: "20173"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2013
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
+  - id: "playbill-330410-2013-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2013
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Kinky Boots"
+    production_ids:
+      - "bway-330410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kinky-boots-al-hirschfeld-theatre-vault-0000013982"
 source_material:
   work: null
   author: null
@@ -3249,6 +3474,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3631,9 +3859,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 7 nominations.
+Awards: 11 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Musical) | Billy Porter | won |
 | 2013 | Actor (Musical) | Stark Sands | nominated |
@@ -3648,8 +3876,23 @@ Tony Awards: 6 wins, 7 nominations.
 | 2013 | Original Musical Score | Kinky Boots | won |
 | 2013 | Scenic Design (Musical) | David Rockwell | nominated |
 | 2013 | Sound Design (Musical) | John Shivers | won |
+| 2013 | Outstanding Choreographer in a Broadway Show | Jerry Mitchell | nominated |
+| 2013 | Outstanding Male Dancer in a Broadway Show | Billy Porter | nominated |
+| 2013 | Outstanding Male Dancer in a Broadway Show | Charlie Sutton | nominated |
+| 2013 | Outstanding Actor in a Musical | Billy Porter | won |
+| 2013 | Outstanding Featured Actress in a Musical | Annaleigh Ashford | nominated |
+| 2013 | Distinguished Production of a Musical | Kinky Boots | won |
+| 2013 | Outstanding Costume Design | Gregg Barnes | nominated |
+| 2013 | Outstanding Actor in a Musical | Billy Porter | won |
+| 2013 | Outstanding Featured Actor in a Musical | Daniel Stewart Sherman | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Annaleigh Ashford | nominated |
+| 2013 | Outstanding New Broadway Musical | Kinky Boots | won |
+| 2013 | Outstanding Book of a Musical | Harvey Fierstein | nominated |
+| 2013 | Outstanding New Score | Cyndi Lauper | won |
+| 2013 | Outstanding Director of a Musical | Jerry Mitchell | nominated |
+| 2013 | Outstanding Choreographer | Jerry Mitchell | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -3678,3 +3921,4 @@ Nicola and her boss Richard Bailey arrive from London and present Charlie with a
 - `wikipedia` — [Kinky Boots (musical)](https://en.wikipedia.org/wiki/Kinky_Boots_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

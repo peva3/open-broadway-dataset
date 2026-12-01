@@ -312,6 +312,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330024-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "The Road to Mecca"
+    production_ids:
+      - "bway-330024"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-road-to-mecca-american-airlines-theatre-vault-0000013756"
 source_material:
   work: null
   author: null
@@ -339,6 +354,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -495,13 +513,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Lighting Design (Play) | Peter Kaczorowski | nominated |
+| 2012 | Outstanding Featured Actor in a Play | Jim Dale | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -523,3 +542,4 @@ Miss Helen, a senior South African widow, has been working on an overgrown sculp
 - `wikipedia` — [The Road to Mecca (play)](https://en.wikipedia.org/wiki/The_Road_to_Mecca_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

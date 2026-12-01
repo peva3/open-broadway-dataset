@@ -219,7 +219,22 @@ wikipedia:
   summary: "Blood, Sweat and Stanley Poole is a 1961 play by American brothers and playwrights James Goldman and William Goldman near the beginning of their careers. Both had served in the army in the 1950s. The comedy is about a supply sergeant at an army post in the South.\nWilliam Goldman later recalled \"we had both been in the army at the same time and it seemed like a decent enough idea and magically we got it on.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321402-1962-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1962
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Fonda"
+    recipient_type: "person"
+    person_id: "89152"
+    productions:
+      - "Blood, Sweat and Stanley Poole"
+    production_ids:
+      - "bway-321402"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blood-sweat-and-stanley-poole-morosco-theatre-vault-0000002425"
 source_material:
   work: null
   author: null
@@ -235,7 +250,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -249,6 +263,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Blood, Sweat and Stanley Poole
@@ -367,7 +384,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1962 | Theatre World Award | Peter Fonda | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -385,7 +408,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -393,3 +415,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blood, Sweat and Stanley Poole](https://en.wikipedia.org/wiki/Blood%2C_Sweat_and_Stanley_Poole) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -304,6 +304,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323334-1977-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1977
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1977
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ron Wallace"
+    recipient_type: "person"
+    person_id: "95705"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1977
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "John Gunter"
+    recipient_type: "person"
+    person_id: "57606"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Alexander H. Cohen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-01"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Roy A. Somlyo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-02"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Hildy Parks"
+    recipient_type: "person"
+    person_id: "47057"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-03"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Gabriel Katzka"
+    recipient_type: "person"
+    person_id: "37440"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-04"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Edward L. Schuman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-outstanding-new-play-foreign-05"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Trevor Griffiths"
+    recipient_type: "person"
+    person_id: "106139"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
+  - id: "playbill-323334-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Comedians"
+    production_ids:
+      - "bway-323334"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/comedians-music-box-theatre-vault-0000002600"
 source_material:
   work: null
   author: null
@@ -330,6 +495,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,14 +645,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Featured Role – Play) | Jonathan Pryce | won |
 | 1977 | Director (Play) | Mike Nichols | nominated |
+| 1977 | Outstanding Director of a Play | Mike Nichols | won |
+| 1977 | Outstanding Lighting Design | Ron Wallace | nominated |
+| 1977 | Outstanding Costume Design | John Gunter | nominated |
+| 1977 | Outstanding Actor in a Play | Jonathan Pryce | nominated |
+| 1977 | Outstanding New Play (Foreign) | Alexander H. Cohen | nominated |
+| 1977 | Outstanding New Play (Foreign) | Roy A. Somlyo | nominated |
+| 1977 | Outstanding New Play (Foreign) | Hildy Parks | nominated |
+| 1977 | Outstanding New Play (Foreign) | Gabriel Katzka | nominated |
+| 1977 | Outstanding New Play (Foreign) | Edward L. Schuman | nominated |
+| 1977 | Outstanding New Play (Foreign) | Trevor Griffiths | nominated |
+| 1977 | Theatre World Award | Jonathan Pryce | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -512,3 +691,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Comedians (play)](https://en.wikipedia.org/wiki/Comedians_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

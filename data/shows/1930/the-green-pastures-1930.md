@@ -874,7 +874,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2173-1930-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1930
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Marc Connelly"
+    recipient_type: "person"
+    person_id: "71990"
+    productions:
+      - "The Green Pastures"
+    production_ids:
+      - "bway-2173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-green-pastures-mansfield-theatre-vault-0000008145"
 source_material:
   work: null
   author: null
@@ -892,7 +907,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -901,6 +915,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Green Pastures
@@ -1121,7 +1138,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1930 | Pulitzer Prize for Drama | Marc Connelly | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1140,10 +1163,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

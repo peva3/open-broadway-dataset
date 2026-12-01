@@ -710,6 +710,36 @@ awards:
     note: "by Howard Ashman"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-7210-1987-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1987
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael O'Gorman"
+    recipient_type: "person"
+    person_id: "79022"
+    productions:
+      - "Smile"
+    production_ids:
+      - "bway-7210"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032"
+  - id: "playbill-7210-1987-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1987
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Smile"
+    production_ids:
+      - "bway-7210"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/smile-lunt-fontanne-theatre-vault-0000005032"
 source_material:
   work: null
   author: null
@@ -738,6 +768,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -963,13 +996,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Book (Musical) | Smile | nominated |
+| 1987 | Outstanding Featured Actor in a Musical | Michael O'Gorman | nominated |
+| 1987 | Outstanding Costume Design | William Ivey Long | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -992,3 +1027,4 @@ Synopsis follows the plot of the revised licensed version.
 - `wikipedia` — [Smile (musical)](https://en.wikipedia.org/wiki/Smile_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

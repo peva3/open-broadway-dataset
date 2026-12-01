@@ -1090,6 +1090,141 @@ awards:
     note: "Music: Matthew Sklar Lyrics: Chad Beguelin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-10006-2006-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2006
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2006
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Matthew Sklar"
+    recipient_type: "person"
+    person_id: "76775"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2006
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Amy Spanger"
+    recipient_type: "person"
+    person_id: "4439"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2006
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Gregory Gale"
+    recipient_type: "person"
+    person_id: "41967"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Stephen Lynch"
+    recipient_type: "person"
+    person_id: "101328"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2006
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Wedding Singer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2006
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
+  - id: "playbill-10006-2006-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2006
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Wedding Singer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wedding Singer"
+    production_ids:
+      - "bway-10006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wedding-singer-al-hirschfeld-theatre-vault-0000008204"
 source_material:
   work: null
   author: null
@@ -1117,6 +1252,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1394,17 +1532,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Musical) | Stephen Lynch | nominated |
 | 2006 | Book (Musical) | Chad Beguelin and Tim Herlihy | nominated |
 | 2006 | Choreographer | Rob Ashford | nominated |
 | 2006 | Musical | The Wedding Singer | nominated |
 | 2006 | Original Musical Score | The Wedding Singer | nominated |
+| 2006 | Outstanding Set Design for a Musical | Scott Pask | nominated |
+| 2006 | Outstanding Music | Matthew Sklar | nominated |
+| 2006 | Outstanding Lyrics | Chad Beguelin | nominated |
+| 2006 | Outstanding Featured Actress in a Musical | Amy Spanger | nominated |
+| 2006 | Outstanding Costume Design | Gregory Gale | nominated |
+| 2006 | Outstanding Actor in a Musical | Stephen Lynch | nominated |
+| 2006 | Outstanding Musical | The Wedding Singer | nominated |
+| 2006 | Outstanding Choreography | Rob Ashford | nominated |
+| 2006 | Distinguished Production of a Musical | The Wedding Singer | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1431,3 +1578,4 @@ Robbie realizes what he's done and drinks his sorrows away at a local bar ("All 
 - `wikipedia` — [The Wedding Singer (musical)](https://en.wikipedia.org/wiki/The_Wedding_Singer_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

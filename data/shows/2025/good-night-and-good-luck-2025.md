@@ -643,6 +643,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "George Clooney"
+    recipient_type: "person"
+    person_id: "pbp-georgeclooney"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-outstanding-production-of-a-play-01"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Grant Heslov"
+    recipient_type: "person"
+    person_id: "pbp-grantheslov"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "David Cromer"
+    recipient_type: "person"
+    person_id: "21645"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "George Clooney"
+    recipient_type: "person"
+    person_id: "pbp-georgeclooney"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2025
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "George Clooney"
+    recipient_type: "person"
+    person_id: "pbp-georgeclooney"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-john-gassner-award-01"
+    award: "John Gassner Award"
+    year: 2025
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Grant Heslov"
+    recipient_type: "person"
+    person_id: "pbp-grantheslov"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
+  - id: "playbill-pb-goodnightandgoodluck-2025-03-16-2025-twa-special-award-for-outstanding-broadway-debut-as-performe-00"
+    award: "TWA Special Award for Outstanding Broadway Debut as Performer & Playwright"
+    year: 2025
+    category: "TWA Special Award for Outstanding Broadway Debut as Performer & Playwright"
+    result: "won"
+    recipient: "George Clooney"
+    recipient_type: "person"
+    person_id: "pbp-georgeclooney"
+    productions:
+      - "Good Night, and Good Luck"
+    production_ids:
+      - "pb-goodnightandgoodluck-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-and-good-luck-broadway-winter-garden-theatre-2025"
 source_material:
   work: null
   author: null
@@ -668,6 +773,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -849,17 +957,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 3 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Leading Role in a Play | George Clooney | nominated |
 | 2025 | Best Scenic Design of a Play | Scott Pask | nominated |
 | 2025 | Best Costume Design of a Play | Brenda Abbandandolo | nominated |
 | 2025 | Best Lighting Design of a Play | Heather Gilbert and David Bengali | nominated |
 | 2025 | Best Sound Design of a Play | Daniel Kluger | nominated |
+| 2025 | Outstanding Production of a Play | George Clooney | nominated |
+| 2025 | Outstanding Production of a Play | Grant Heslov | nominated |
+| 2025 | Outstanding Direction of a Play | David Cromer | nominated |
+| 2025 | Distinguished Performance | George Clooney | nominated |
+| 2025 | John Gassner Award | George Clooney | won |
+| 2025 | John Gassner Award | Grant Heslov | won |
+| 2025 | TWA Special Award for Outstanding Broadway Debut as Performer & Playwright | George Clooney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -885,3 +1000,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

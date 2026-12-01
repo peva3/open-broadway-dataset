@@ -376,6 +376,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "playbill-4107-1950-best-musical-00"
+    award: "Best Musical"
+    year: 1950
+    category: "Best Musical"
+    result: "won"
+    recipient: "Gian-Carlo Menotti"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Consul"
+    production_ids:
+      - "bway-4107"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-consul-ethel-barrymore-theatre-vault-0000004396"
+  - id: "playbill-4107-1950-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1950
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Consul"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Consul"
+    production_ids:
+      - "bway-4107"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-consul-ethel-barrymore-theatre-vault-0000004396"
 source_material:
   work: null
   author: null
@@ -400,6 +430,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -555,13 +588,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 3 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Conductor and Musical Director | Lehman Engel | won |
+| 1950 | Best Musical | Gian-Carlo Menotti | won |
+| 1950 | Outstanding Musical | The Consul | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -586,3 +621,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

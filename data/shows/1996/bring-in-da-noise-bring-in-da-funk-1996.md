@@ -1449,6 +1449,111 @@ awards:
     note: "Music by Daryl Waters, Zane Mark and Ann Duquesnay/Lyrics by Reg E. Gaines, George C. Wolfe and Ann Duquesnay"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-3713-1996-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1996
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1996
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Bring in 'da Noise, Bring in 'da Funk"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1996
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1996
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
+  - id: "playbill-3713-1996-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1996
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Bring in 'da Noise, Bring in 'da Funk"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bring in 'da Noise, Bring in 'da Funk"
+    production_ids:
+      - "bway-3713"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bring-in-da-noise-bring-in-da-funk-ambassador-theatre-vault-0000000977"
 source_material:
   work: null
   author: null
@@ -1477,6 +1582,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1716,9 +1824,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 5 nominations.
+Awards: 7 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Musical) | Savion Glover | nominated |
 | 1996 | Actress (Featured Role – Musical) | Ann Duquesnay | won |
@@ -1729,8 +1837,15 @@ Tony Awards: 4 wins, 5 nominations.
 | 1996 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | won |
 | 1996 | Musical | Bring in 'da Noise/Bring in 'da Funk | nominated |
 | 1996 | Original Musical Score | Bring in 'da Noise/Bring in 'da Funk | nominated |
+| 1996 | Outstanding Director of a Musical | George C. Wolfe | nominated |
+| 1996 | Outstanding Musical | Bring in 'da Noise, Bring in 'da Funk | nominated |
+| 1996 | Outstanding Lighting Design | Jules Fisher | won |
+| 1996 | Outstanding Lighting Design | Peggy Eisenhauer | won |
+| 1996 | Outstanding Choreography | Savion Glover | won |
+| 1996 | Outstanding Actor in a Musical | Savion Glover | nominated |
+| 1996 | Distinguished Production of a Musical | Bring in 'da Noise, Bring in 'da Funk | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1753,3 +1868,4 @@ No plot summary recorded.
 - `wikipedia` — [Bring in 'da Noise, Bring in 'da Funk](https://en.wikipedia.org/wiki/Bring_in_%27da_Noise%2C_Bring_in_%27da_Funk) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

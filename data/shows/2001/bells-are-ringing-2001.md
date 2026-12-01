@@ -866,6 +866,51 @@ awards:
     note: "Producers: Mitchell Maxwell, Mark Balsam, Victoria Maxwell, Robert Barandes, Mark Goldberg, Anthony R. Russo, James L. Simon, Fred H. Krones, Allen M. Shore, Momentum Productions, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-3469-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Bells Are Ringing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3469"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550"
+  - id: "playbill-3469-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Bells Are Ringing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3469"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550"
+  - id: "playbill-3469-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3469"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bells-are-ringing-plymouth-theatre-vault-0000009550"
 source_material:
   work: null
   author: null
@@ -892,6 +937,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1159,14 +1207,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Faith Prince | nominated |
 | 2001 | Revival (Musical) | Bells Are Ringing | nominated |
+| 2001 | Outstanding Revival of a Musical | Bells Are Ringing | nominated |
+| 2001 | Outstanding Revival of a Musical | Bells Are Ringing | nominated |
+| 2001 | Outstanding Actress in a Musical | Faith Prince | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1194,3 +1245,4 @@ Carl, a music nerd, thwarts Sandor's operation when he receives an order for "Be
 - `wikipedia` — [Bells Are Ringing (musical)](https://en.wikipedia.org/wiki/Bells_Are_Ringing_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

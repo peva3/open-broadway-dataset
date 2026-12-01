@@ -370,6 +370,36 @@ awards:
     note: "Produced by Zev Bufman, Donald C. Carter and Jon Cultler"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-324308-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Taylor"
+    recipient_type: "person"
+    person_id: "29774"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-martin-beck-theatre-vault-0000008227"
+  - id: "playbill-324308-1981-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1981
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Elizabeth Taylor"
+    recipient_type: "person"
+    person_id: "29774"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-martin-beck-theatre-vault-0000008227"
 source_material:
   work: null
   author: null
@@ -396,6 +426,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -552,17 +585,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actress (Play) | Elizabeth Taylor | nominated |
 | 1981 | Actor (Featured Role – Play) | Tom Aldredge | nominated |
 | 1981 | Actress (Featured Role – Play) | Maureen Stapleton | nominated |
 | 1981 | Director (Play) | Austin Pendleton | nominated |
 | 1981 | Revival | The Little Foxes | nominated |
+| 1981 | Outstanding Actress in a Play | Elizabeth Taylor | nominated |
+| 1981 | Outstanding Debut Performance | Elizabeth Taylor | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -588,3 +623,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

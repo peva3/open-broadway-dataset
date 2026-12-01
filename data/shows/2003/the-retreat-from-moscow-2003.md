@@ -409,6 +409,51 @@ awards:
     note: "Author: William Nicholson; Producers: Susan Quint Gallin, Stuart Thompson, Ron Kastner, True Love Productions, Mary Lu Roffe, Jam Theatricals"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11473-2004-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2004
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
+  - id: "playbill-11473-2004-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2004
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Retreat from Moscow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
+  - id: "playbill-11473-2004-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2004
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "The Retreat from Moscow"
+    production_ids:
+      - "bway-11473"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-retreat-from-moscow-booth-theatre-vault-0000001663"
 source_material:
   work: null
   author: null
@@ -437,6 +482,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -603,15 +651,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Play) | Eileen Atkins | nominated |
 | 2004 | Actor (Featured Role – Play) | Ben Chaplin | nominated |
 | 2004 | Play | The Retreat from Moscow | nominated |
+| 2004 | Outstanding Actress in a Play | Eileen Atkins | nominated |
+| 2004 | Distinguished Production of a Play | The Retreat from Moscow | nominated |
+| 2004 | Outstanding Actress in a Play | Eileen Atkins | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -634,3 +685,4 @@ No plot summary recorded.
 - `wikipedia` — [The Retreat from Moscow](https://en.wikipedia.org/wiki/The_Retreat_from_Moscow) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

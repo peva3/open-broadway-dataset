@@ -612,6 +612,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11472-2003-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2003
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Tovah Feldshuh"
+    recipient_type: "person"
+    person_id: "106033"
+    productions:
+      - "Golda's Balcony"
+    production_ids:
+      - "bway-11472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
+  - id: "playbill-11472-2003-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2003
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mark Bennett"
+    recipient_type: "person"
+    person_id: "74580"
+    productions:
+      - "Golda's Balcony"
+    production_ids:
+      - "bway-11472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
+  - id: "playbill-11472-2003-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2003
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Golda's Balcony"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golda's Balcony"
+    production_ids:
+      - "bway-11472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
+  - id: "playbill-11472-2003-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2003
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Tovah Feldshuh"
+    recipient_type: "person"
+    person_id: "106033"
+    productions:
+      - "Golda's Balcony"
+    production_ids:
+      - "bway-11472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/goldas-balcony-helen-hayes-theatre-vault-0000006702"
 source_material:
   work: null
   author: null
@@ -641,6 +701,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -812,13 +875,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Play) | Tovah Feldshuh | nominated |
+| 2003 | Outstanding Solo Performance | Tovah Feldshuh | won |
+| 2003 | Outstanding Sound Design | Mark Bennett | nominated |
+| 2003 | Distinguished Production of a Play | Golda's Balcony | nominated |
+| 2003 | Outstanding Solo Performance | Tovah Feldshuh | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -844,3 +911,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Golda's Balcony](https://en.wikipedia.org/wiki/Golda%27s_Balcony) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

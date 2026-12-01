@@ -664,6 +664,111 @@ awards:
     note: "Music by Elmer Bernstein, lyrics by Don Black"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Jim Steinmeyer"
+    recipient_type: "person"
+    person_id: "55566"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "John Gaughan"
+    recipient_type: "person"
+    person_id: "pbp-johngaughan"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Charles Reynolds"
+    recipient_type: "person"
+    person_id: "16895"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Doug Henning"
+    recipient_type: "person"
+    person_id: "25584"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1983
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Glen Priest"
+    recipient_type: "person"
+    person_id: "40933"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
+  - id: "playbill-5976-1983-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1983
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Wright"
+    recipient_type: "person"
+    person_id: "91914"
+    productions:
+      - "Merlin"
+    production_ids:
+      - "bway-5976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merlin-mark-hellinger-theatre-vault-0000005780"
 source_material:
   work: null
   author: null
@@ -690,6 +795,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -902,17 +1010,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actress (Musical) | Chita Rivera | nominated |
 | 1983 | Book (Musical) | Merlin | nominated |
 | 1983 | Director (Musical) | Ivan Reitman | nominated |
 | 1983 | Musical | Merlin | nominated |
 | 1983 | Original Musical Score | Merlin | nominated |
+| 1983 | Outstanding Special Effects | Jim Steinmeyer | nominated |
+| 1983 | Outstanding Special Effects | John Gaughan | nominated |
+| 1983 | Outstanding Special Effects | Charles Reynolds | nominated |
+| 1983 | Outstanding Special Effects | Robin Wagner | nominated |
+| 1983 | Outstanding Special Effects | Doug Henning | nominated |
+| 1983 | Outstanding Special Effects | Glen Priest | nominated |
+| 1983 | Outstanding Featured Actress in a Musical | Rebecca Wright | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -936,3 +1051,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merlin (musical)](https://en.wikipedia.org/wiki/Merlin_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

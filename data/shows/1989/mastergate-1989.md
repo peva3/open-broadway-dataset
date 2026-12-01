@@ -405,7 +405,37 @@ wikipedia:
   summary: "Mastergate is a play by Larry Gelbart, which he describes as \"A Play On Words\". The title refers to a fictional political scandal enacted on \"Master Pictures Studios\", a fictional movie company that is actually a cover for arms trading. The title of the play also references other real-life political scandals, such as Watergate and others subsequently given the suffix -gate."
   plot: "The play is set in the Sherman Adams Room at the John Mitchell Building in Washington, D.C. The \"Select Joint Congressional Committee Investigating Alleged Covert Arms Assistance to Alleged Other Americas\" investigates the CIA's attempt to divert arms to Central American guerrillas through a motion picture company's high-budget action film, entitled \"Tet.\" (a reference to the Tet Offensive)\nMastergate is a satire on congressional investigative committee hearings that took place during the McCarthy Era, on the Watergate investigation, and on the Iran-Contra affair. In his opening address, the chairman explains that the purpose of the hearings is to find out what the president knew and if he had any idea of the affair.\nThe satire employs many aspects of rhetoric and word-play, including puns, malapropism, mixed metaphors, tautology and Washington double-speak. The playwright said of his work that it is \"First and foremost...a play about language. It's not for me to discover that politicians are corrupt or full of hot air. It's really about what they and television have done to the way we speak and the way we listen.\" The play uncovers aspects of the absurd in the working life of government employees; for example, it portrays a non-meeting, a non-discussion, and people being present in the minutes of the meeting despite not attending.\nIt has been argued  that several of the characters have real-life counterparts, for example, Major Manley Battle may be based on Oliver North."
   awards_text: "Outer Critics Circle 1990 Special Award: Larry Gelbart - (Winner)\n1990 Theatre World Award: Daniel von Bargen - (Winner)"
-awards: []
+awards:
+  - id: "playbill-312408-1990-special-award-00"
+    award: "Special Award"
+    year: 1990
+    category: "Special Award"
+    result: "won"
+    recipient: "Larry Gelbart"
+    recipient_type: "person"
+    person_id: "64702"
+    productions:
+      - "Mastergate"
+    production_ids:
+      - "bway-312408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mastergate-criterion-center-stage-right-vault-0000003842"
+  - id: "playbill-312408-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Daniel von Bargen"
+    recipient_type: "person"
+    person_id: "21104"
+    productions:
+      - "Mastergate"
+    production_ids:
+      - "bway-312408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mastergate-criterion-center-stage-right-vault-0000003842"
 source_material:
   work: null
   author: null
@@ -416,7 +446,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -433,6 +462,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mastergate
@@ -598,7 +630,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Special Award | Larry Gelbart | won |
+| 1990 | Theatre World Award | Daniel von Bargen | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -616,10 +655,10 @@ It has been argued  that several of the characters have real-life counterparts, 
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mastergate](https://en.wikipedia.org/wiki/Mastergate) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

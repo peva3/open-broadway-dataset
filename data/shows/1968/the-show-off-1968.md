@@ -177,7 +177,22 @@ wikipedia:
   summary: "The Show-Off is a 1924 stage play by George Kelly about a working-class North Philadelphian family's reluctance to accept their daughter's suitor Aubrey Piper, an overly confident Socialist buffoon. The play has been revived five times on Broadway and adapted for film four times; it is Kelly's most frequently produced play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322096-1968-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1968
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Helen Hayes"
+    recipient_type: "person"
+    person_id: "pbp-helenhayes"
+    productions:
+      - "The Show Off"
+    production_ids:
+      - "bway-322096"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-show-off-lyceum-theatre-vault-0000007145"
 source_material:
   work: null
   author: null
@@ -194,7 +209,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +222,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Show Off
@@ -317,7 +334,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1968 | Outstanding Performance | Helen Hayes | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -336,7 +359,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -344,3 +366,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Show-Off](https://en.wikipedia.org/wiki/The_Show-Off) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

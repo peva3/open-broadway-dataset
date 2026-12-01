@@ -264,7 +264,52 @@ wikipedia:
   summary: "No Man's Land is a play by Harold Pinter written in 1974 and first produced and published in 1975. Its original production was at the Old Vic theatre in London by the National Theatre on 23 April 1975, and it later transferred to Wyndham's Theatre, July 1975 – January 1976, the Lyttelton Theatre April–May 1976, and New York's Longacre Theatre from October – December 1976. It returned to the Lyttelton from January – February 1977. It is a two-act play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330636-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Ian McKellen"
+    recipient_type: "person"
+    person_id: "47943"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-330636"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
+  - id: "playbill-330636-2014-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2014
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "No Man's Land"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-330636"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
+  - id: "playbill-330636-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Ian McKellen"
+    recipient_type: "person"
+    person_id: "47943"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-330636"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-cort-theatre-vault-0000014012"
 source_material:
   work: null
   author: null
@@ -278,7 +323,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -292,6 +336,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # No Man's Land
@@ -448,7 +495,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Outstanding Actor in a Play | Ian McKellen | nominated |
+| 2014 | Outstanding Revival of a Play | No Man's Land | nominated |
+| 2014 | Outstanding Actor in a Play | Ian McKellen | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -465,7 +520,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -473,3 +527,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

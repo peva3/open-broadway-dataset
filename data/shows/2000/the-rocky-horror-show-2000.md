@@ -995,6 +995,141 @@ awards:
     note: "Producers: Jordan Roth, Christopher Malcolm, Howard Panter, Richard O'Brien, The Rocky Horror Company Ltd"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-6930-2001-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2001
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tom Hewitt"
+    recipient_type: "person"
+    person_id: "105440"
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2001
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
+  - id: "playbill-6930-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "bway-6930"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-circle-in-the-square-theatre-vault-0000003223"
 source_material:
   work: null
   author: null
@@ -1021,6 +1156,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1271,16 +1409,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Musical) | Tom Hewitt | nominated |
 | 2001 | Costume Designer | David C. Woolard | nominated |
 | 2001 | Director (Musical) | Christopher Ashley | nominated |
 | 2001 | Revival (Musical) | The Rocky Horror Show | nominated |
+| 2001 | Outstanding Set Design for a Musical | David Rockwell | nominated |
+| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2001 | Outstanding Director of a Musical | Christopher Ashley | nominated |
+| 2001 | Outstanding Actor in a Musical | Tom Hewitt | nominated |
+| 2001 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
+| 2001 | Distinguished Production of a Revival | The Rocky Horror Show | nominated |
+| 2001 | Outstanding Director of a Musical | Christopher Ashley | nominated |
+| 2001 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
+| 2001 | Theatre World Award | Raúl Esparza | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1306,3 +1453,4 @@ Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Fran
 - `wikipedia` — [The Rocky Horror Show](https://en.wikipedia.org/wiki/The_Rocky_Horror_Show) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

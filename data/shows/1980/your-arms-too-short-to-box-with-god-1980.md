@@ -435,7 +435,22 @@ wikipedia:
   summary: "Your Arms Too Short to Box with God: A Soaring Celebration in Song and Dance is a Broadway musical based on the Biblical Book of Matthew, with music and lyrics by Alex Bradford and a book by Vinnette Carroll, who also directed. Micki Grant was credited for \"additional music and lyrics\".\nA 1980 revival was the Broadway debut of star Jennifer Holliday, then billed as Jennifer-Yvette Holliday."
   plot: null
   awards_text: "Delores Hall won the 1977 Tony Award for Best Featured Actress in a Musical. Carroll earned Tony nominations for Best Book of a Musical and Best Direction of a Musical, with Talley Beatty nominated for Best Choreography."
-awards: []
+awards:
+  - id: "playbill-2870-1981-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1981
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jennifer Holliday"
+    recipient_type: "person"
+    person_id: "54542"
+    productions:
+      - "Your Arms Too Short to Box with God"
+    production_ids:
+      - "bway-2870"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/your-arms-too-short-to-box-with-god-ambassador-theatre-vault-0000000990"
 source_material:
   work: null
   author: null
@@ -450,7 +465,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -464,6 +478,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Your Arms Too Short to Box With God
@@ -651,7 +668,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Outstanding Featured Actress in a Musical | Jennifer Holliday | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -668,7 +691,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -676,3 +698,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Your Arms Too Short to Box with God](https://en.wikipedia.org/wiki/Your_Arms_Too_Short_to_Box_with_God) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

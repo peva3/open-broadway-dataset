@@ -534,6 +534,81 @@ awards:
     note: "Produced by Lincoln Center Theatre, Gregory Mosher, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-11495-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kevin Rigdon"
+    recipient_type: "person"
+    person_id: "63705"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
+  - id: "playbill-11495-1989-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1989
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Penelope Ann Miller"
+    recipient_type: "person"
+    person_id: "88746"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
+  - id: "playbill-11495-1989-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1989
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Eric Stoltz"
+    recipient_type: "person"
+    person_id: "31259"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
+  - id: "playbill-11495-1989-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1989
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Our Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
+  - id: "playbill-11495-1989-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1989
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Eric Stoltz"
+    recipient_type: "person"
+    person_id: "31259"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11495"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-lyceum-theatre-vault-0000007113"
 source_material:
   work: null
   author: null
@@ -563,6 +638,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -720,17 +798,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Featured Role – Play) | Eric Stoltz | nominated |
 | 1989 | Actress (Featured Role – Play) | Penelope Ann Miller | nominated |
 | 1989 | Costume Designer | Jane Greenwood | nominated |
 | 1989 | Director (Play) | Gregory Mosher | nominated |
 | 1989 | Revival | Our Town | won |
+| 1989 | Outstanding Lighting Design | Kevin Rigdon | nominated |
+| 1989 | Outstanding Featured Actress in a Play | Penelope Ann Miller | nominated |
+| 1989 | Outstanding Featured Actor in a Play | Eric Stoltz | nominated |
+| 1989 | Outstanding Revival | Our Town | won |
+| 1989 | Theatre World Award | Eric Stoltz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -765,3 +848,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1367,6 +1367,261 @@ awards:
     note: "Producers: Broadway Across America, Craig Zadan, Neil Meron, Joseph Smith, Michael McCabe, Candy Spelling, Takonkiet Viravan/Scenario Thailand, Hilary A. Williams, Jen Namoff/Fakston Productions, Two Left Feet Productions/Power Arts, Hop Theatricals, LLC/Paul Chau/Daniel Frishwasser/Michael Jackowitz, Michael Speyer-Bernie Abrams/Jacki Barlia Florin-Adam Blanshay/Arlene Scanlan/TBS Service"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329757-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Daniel Radcliffe"
+    recipient_type: "person"
+    person_id: "21046"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Megan Sikora"
+    recipient_type: "person"
+    person_id: "77974"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Samantha Zack"
+    recipient_type: "person"
+    person_id: "98260"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2011
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2011
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Radcliffe"
+    recipient_type: "person"
+    person_id: "21046"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "John Larroquette"
+    recipient_type: "person"
+    person_id: "57949"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2011
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2011
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2011
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Radcliffe"
+    recipient_type: "person"
+    person_id: "21046"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Larroquette"
+    recipient_type: "person"
+    person_id: "57949"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2011
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2011
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rose Hemingway"
+    recipient_type: "person"
+    person_id: "96125"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
+  - id: "playbill-329757-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Larroquette"
+    recipient_type: "person"
+    person_id: "57949"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-329757"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-al-hirschfeld-theatre-vault-0000013723"
 source_material:
   work: null
   author: null
@@ -1393,6 +1648,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1664,9 +1922,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 4 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Featured Role – Musical) | John Larroquette | won |
 | 2011 | Actress (Featured Role – Musical) | Tammy Blanchard | nominated |
@@ -1676,8 +1934,25 @@ Tony Awards: 1 win, 7 nominations.
 | 2011 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2011 | Orchestrations | Doug Besterman | nominated |
 | 2011 | Revival (Musical) | How to Succeed in Business Without Really Trying | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Rob Ashford | nominated |
+| 2011 | Outstanding Male Dancer in a Broadway Show | Daniel Radcliffe | nominated |
+| 2011 | Outstanding Female Dancer in a Broadway Show | Megan Sikora | nominated |
+| 2011 | Outstanding Female Dancer in a Broadway Show | Samantha Zack | nominated |
+| 2011 | Outstanding Revival of a Musical | How to Succeed in Business Without Really Trying | nominated |
+| 2011 | Outstanding Actor in a Musical | Daniel Radcliffe | nominated |
+| 2011 | Outstanding Featured Actor in a Musical | John Larroquette | won |
+| 2011 | Outstanding Director of a Musical | Rob Ashford | nominated |
+| 2011 | Outstanding Choreography | Rob Ashford | nominated |
+| 2011 | Distinguished Revival of a Musical | How to Succeed in Business Without Really Trying | nominated |
+| 2011 | Outstanding Actor in a Musical | Daniel Radcliffe | nominated |
+| 2011 | Outstanding Featured Actor in a Musical | John Larroquette | nominated |
+| 2011 | Outstanding Revival of a Musical | How to Succeed in Business Without Really Trying | nominated |
+| 2011 | Outstanding Director of a Musical | Rob Ashford | nominated |
+| 2011 | Outstanding Choreographer | Rob Ashford | nominated |
+| 2011 | Theatre World Award | Rose Hemingway | won |
+| 2011 | Theatre World Award | John Larroquette | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1705,3 +1980,4 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

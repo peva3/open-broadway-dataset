@@ -360,6 +360,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11475-2005-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2005
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Sight Unseen"
+    production_ids:
+      - "bway-11475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sight-unseen-biltmore-theatre-vault-0000001523"
+  - id: "playbill-11475-2005-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2005
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Sight Unseen"
+    production_ids:
+      - "bway-11475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sight-unseen-biltmore-theatre-vault-0000001523"
 source_material:
   work: null
   author: null
@@ -388,6 +418,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -561,13 +594,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Play) | Laura Linney | nominated |
+| 2005 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2005 | Outstanding Actress in a Play | Laura Linney | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -590,3 +625,4 @@ No plot summary recorded.
 - `wikipedia` — [Sight Unseen (play)](https://en.wikipedia.org/wiki/Sight_Unseen_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

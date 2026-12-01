@@ -2666,6 +2666,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324618-2009-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2009
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Rock of Ages"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
+  - id: "playbill-324618-2009-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2009
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Rock of Ages"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
+  - id: "playbill-324618-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Wesley Taylor"
+    recipient_type: "person"
+    person_id: "109761"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
+  - id: "playbill-324618-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Wesley Taylor"
+    recipient_type: "person"
+    person_id: "109761"
+    productions:
+      - "Rock of Ages"
+    production_ids:
+      - "bway-324618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rock-of-ages-brooks-atkinson-theatre-vault-0000007981"
 source_material:
   work: null
   author: null
@@ -2693,6 +2753,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3032,17 +3095,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Musical) | Constantine Maroulis | nominated |
 | 2009 | Costume Design (Musical) | Gregory Gale | nominated |
 | 2009 | Director (Musical) | Kristin Hanggi | nominated |
 | 2009 | Musical | Rock of Ages | nominated |
 | 2009 | Sound Design (Musical) | Peter Hylenski | nominated |
+| 2009 | Distinguished Production of a Musical | Rock of Ages | nominated |
+| 2009 | Outstanding New Broadway Musical | Rock of Ages | nominated |
+| 2009 | Outstanding Featured Actor in a Musical | Wesley Taylor | nominated |
+| 2009 | Theatre World Award | Wesley Taylor | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -3070,3 +3137,4 @@ Hertz and Franz begin demolition on the Sunset Strip, alienating them from each 
 - `wikipedia` — [Rock of Ages (musical)](https://en.wikipedia.org/wiki/Rock_of_Ages_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

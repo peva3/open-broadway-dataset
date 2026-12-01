@@ -309,7 +309,37 @@ wikipedia:
   summary: "Gemini is a 1976 American play by Albert Innaurato that became the fourth longest-running non-musical play in Broadway history."
   plot: "Set in the backyard of a blue-collar neighborhood in South Philadelphia early in the summer of 1973, the comedy-drama focuses on the 21st birthday celebration of Harvard student Francis Geminiani. In attendance are his divorced father Fran and Fran's widowed girlfriend Lucille, next-door neighbor Bunny Weinberger and her overweight son Herschel, and Francis' classmates, the wealthy WASP Hastings siblings; Judith (who seeks romance with Francis) and Randy (the object of Francis' unexpressed affection), who have arrived unexpectedly, much to their friend's dismay. All are dysfunctional to varying degrees, and the interactions among them provide the play with its comic and dramatic moments."
   awards_text: "1977 Off-Broadway\nObie Award\nAnne DeSalvo – performance – winner\nDanny Aiello- performance – winner\nAlbert Innaurato – playwriting – winner\n1977 Broadway\nDrama Desk Award for Outstanding New American Play – nomination"
-awards: []
+awards:
+  - id: "playbill-323748-1977-outstanding-new-play-american-00"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "The Circle Repertory Company"
+    recipient_type: "person"
+    person_id: "pbp-thecirclerepertorycompany"
+    productions:
+      - "Gemini"
+    production_ids:
+      - "bway-323748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gemini-little-theatre-vault-0000006735"
+  - id: "playbill-323748-1977-outstanding-new-play-american-01"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "Albert Innaurato"
+    recipient_type: "person"
+    person_id: "2119"
+    productions:
+      - "Gemini"
+    production_ids:
+      - "bway-323748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gemini-little-theatre-vault-0000006735"
 source_material:
   work: null
   author: null
@@ -323,7 +353,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -337,6 +366,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Gemini
@@ -490,7 +522,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Outstanding New Play (American) | The Circle Repertory Company | nominated |
+| 1977 | Outstanding New Play (American) | Albert Innaurato | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -507,7 +546,6 @@ Set in the backyard of a blue-collar neighborhood in South Philadelphia early in
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -515,3 +553,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gemini (play)](https://en.wikipedia.org/wiki/Gemini_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

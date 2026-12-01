@@ -214,7 +214,22 @@ wikipedia:
   summary: "The Traitor is a Caroline era stage play, a tragedy written by James Shirley. Along with The Cardinal, The Traitor is widely considered to represent the finest of Shirley's efforts in the genre, and to be among the best tragedies of its period. \"It is impossible to find a more successful drama of its type than Shirley's Traitor.\"\nThe Traitor was licensed for performance by Sir Henry Herbert, the Master of the Revels, on 4 May 1631, and was acted by Queen Henrietta's Men at the Cockpit Theatre. The play was entered in the Stationers' Register on 30 November 1634, and published in 1635 by the printer William Cooke, with a dedication by Shirley to William Cavendish, 1st Duke of Newcastle.\nIn creating the character of Sciarrha, Shirley may have been influenced by Foreste in Sir William Davenant's The Cruel Brother (1627). Shirley's source for the play's subplot was the account of the murder of Buondelmonte in Le istoire fiorentine by Niccolò Machiavelli.\nThe play was revived during the Restoration era, in November 1660. King Charles II saw a public performance on 10 October 1661, a performance witnessed by Samuel Pepys. An adaptation of The Traitor was published in 1692, under its …"
   plot: "The protagonist of the play is Lorenzo, a character based on the historical figure Lorenzino de' Medici, cousin and favorite of Alessandro de' Medici, Duke of Florence. Because of his political ambition to supplant the Duke, Lorenzo sets up his own faction and begins two plots. One is to frustrate the fortunes of his rival Cosmo by impeding his marriage to the wealthy Oriana; the second is to bring down the Duke by embroiling him in a quarrel with the violent nobleman Sciarrha.\nAt first, Lorenzo's schemes bear fruit. He defends himself successfully against accusations of conspiracy; and he encourages the Duke to take Sciarrha's sister Amidea as his lover, and incites Sciarrha's ire in response. When Sciarrha tells his sister that he plans to kill the Duke, Amidea prevails upon him to let her deal with their problem. The Duke comes to Amidea's apartments, not realizing that Sciarrha is hidden behind the arras of her bedchamber. Amidea tries to appeal to the Duke, but he is determined to have her; before he can force her to submit, Amidea draws a poniard, wounds her own arm, and threatens to kill herself. This forces to Duke to back down and turn penitent. Sciarrha emerges from hiding, admits he planned to kill the Duke, and tries to enlighten him as to Lorenzo's plotting. The Duke hides behind the tapestries to overhear Sciarrha's talk with Lorenzo. Lorenzo, however, is too crafty to fall into Sciarrha's trap, and feigns ignorance of the matter and pretends to call for the Duke's guards. The Duke decides to treat the matter as a misunderstanding, and has the two men reconcile.\nThough one of his plots is frustrated, Lorenzo has better luck with his other scheme. Cosmo, fearful of Lorenzo as the Duke's favorite, surrenders his interest in Oriana to another nobleman, Pisano; Pisano, in turn, breaks his engagement with Amidea and wins the consent of Oriana's mother. Lorenzo manipulates Sciarrha's anger at Pisano's treatment of Amidea; Sciarrha kills Pisano on the morning of his marriage, and Lorenzo sets him up to murder the Duke as well. Sciarrha tells Amidea that she will have to yield to the Duke, if he does not kill her; playing for time, Amidea suggests that she will satisfy the Duke – and Sciarrha stabs her. Dying, she confesses that she was not serious in what she'd said.\nSciarrha places his sister's body in her bed; the Duke enters, kisses the corpse, and realizes that she is dead. As he raises an alarm, Lorenzo and a confederate enter and stab the Duke. Sciarrha enters, and Lorenzo and Sciarrha fight and kill each other.\nThe play's element of comic relief is supplied by the character Depazzi."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321069-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Derr"
+    recipient_type: "person"
+    person_id: "92656"
+    productions:
+      - "The Traitor"
+    production_ids:
+      - "bway-321069"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-traitor-broadway-48th-street-theatre-1949"
 source_material:
   work: null
   author: null
@@ -231,7 +246,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -245,6 +259,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Traitor
@@ -360,7 +377,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1949 | Theatre World Award | Richard Derr | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -383,7 +406,6 @@ The play's element of comic relief is supplied by the character Depazzi.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -391,3 +413,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Traitor (play)](https://en.wikipedia.org/wiki/The_Traitor_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

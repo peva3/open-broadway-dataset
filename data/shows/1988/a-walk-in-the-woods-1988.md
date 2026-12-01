@@ -315,6 +315,36 @@ awards:
     note: "by Lee Blessing. Produced by Lucille Lortel, American Playhouse Theatre Productions, and Yale Repertory Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-311773-1987-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1987
+    category: "Pulitzer Prize for Drama"
+    result: "nominated"
+    recipient: "Lee Blessing"
+    recipient_type: "person"
+    person_id: "65569"
+    productions:
+      - "A Walk in the Woods"
+    production_ids:
+      - "bway-311773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-walk-in-the-woods-booth-theatre-vault-0000001685"
+  - id: "playbill-311773-1988-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1988
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Robert Prosky"
+    recipient_type: "person"
+    person_id: "94683"
+    productions:
+      - "A Walk in the Woods"
+    production_ids:
+      - "bway-311773"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-walk-in-the-woods-booth-theatre-vault-0000001685"
 source_material:
   work: null
   author: null
@@ -342,6 +372,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -497,14 +530,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Play) | Robert Prosky | nominated |
 | 1988 | Play | A Walk in the Woods | nominated |
+| 1987 | Pulitzer Prize for Drama | Lee Blessing | nominated |
+| 1988 | Outstanding Actor in a Play | Robert Prosky | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -527,3 +562,4 @@ Note: the play is suggested by a real-life incident, which occurred in 1982. "Ne
 - `wikipedia` — [A Walk in the Woods (play)](https://en.wikipedia.org/wiki/A_Walk_in_the_Woods_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

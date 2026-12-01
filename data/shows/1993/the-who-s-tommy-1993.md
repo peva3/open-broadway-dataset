@@ -1777,6 +1777,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-7588-1993-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1993
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1993
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Chris Parry"
+    recipient_type: "person"
+    person_id: "17754"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1993
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Steve Canyon Kennedy"
+    recipient_type: "person"
+    person_id: "101493"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1993
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Steve Margoshes"
+    recipient_type: "person"
+    person_id: "101546"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1993
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Wendall K. Harrington"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 1993
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Arnone"
+    recipient_type: "person"
+    person_id: "56788"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1993
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1993
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1993
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1993
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1993
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1993
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1993
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
+  - id: "playbill-7588-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "bway-7588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-st-james-theatre-vault-0000004177"
 source_material:
   work: null
   author: null
@@ -1804,6 +2029,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2129,9 +2357,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 6 nominations.
+Awards: 18 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Featured Role – Musical) | Michael Cerveris | nominated |
 | 1993 | Actor (Featured Role – Musical) | Paul Kandel | nominated |
@@ -2144,8 +2372,23 @@ Tony Awards: 5 wins, 6 nominations.
 | 1993 | Musical | The Who's Tommy | nominated |
 | 1993 | Original Musical Score | The Who's Tommy | won |
 | 1993 | Scenic Designer | John Arnone | won |
+| 1993 | Outstanding Choreography | Wayne Cilento | won |
+| 1993 | Outstanding Lighting Design | Chris Parry | won |
+| 1993 | Outstanding Sound Design | Steve Canyon Kennedy | won |
+| 1993 | Outstanding Orchestrations | Steve Margoshes | won |
+| 1993 | Outstanding Set Design | Wendall K. Harrington | won |
+| 1993 | Outstanding Set Design | John Arnone | won |
+| 1993 | Outstanding Musical | The Who's Tommy | nominated |
+| 1993 | Outstanding Director of a Musical | Des McAnuff | won |
+| 1993 | Outstanding Set Design | The Who's Tommy | won |
+| 1993 | Outstanding Costume Design | The Who's Tommy | won |
+| 1993 | Outstanding Lighting Design | The Who's Tommy | won |
+| 1993 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
+| 1993 | Outstanding New Broadway Musical | The Who's Tommy | won |
+| 1993 | Outstanding Director of a Musical | Des McAnuff | won |
+| 1993 | Theatre World Award | Michael Cerveris | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2167,3 +2410,4 @@ Note that there are several plot differences between the album, the film, and th
 - `wikipedia` — [The Who's Tommy](https://en.wikipedia.org/wiki/The_Who%27s_Tommy) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

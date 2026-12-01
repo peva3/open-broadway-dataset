@@ -563,7 +563,37 @@ wikipedia:
   summary: "Our Town is a three-act play written by American playwright Thornton Wilder in 1938. Described by Edward Albee as \"the greatest American play ever written\", it presents the fictional American town of Grover's Corners between 1901 and 1913 through the everyday lives of its citizens. \nWilder uses metatheatrical devices, setting the play in the actual theater where it is being performed. The main character is the stage manager of the theater who directly addresses the audience, brings in guest lecturers, fields questions from the audience, and fills in playing some of the roles. The play is performed without a set on a mostly bare stage. With a few exceptions, the actors mime actions without the use of props.\nThe first performance of Our Town was at the McCarter Theatre in Princeton, New Jersey, on January 22, 1938. It went on to success on Broadway and received the Pulitzer Prize for Drama, and remains popular today with frequent revivals."
   plot: "The Stage Manager introduces the audience to the small town of Grover's Corners, New Hampshire, its geography and main buildings and institutions, as well as the people living there, as morning breaks on May 7, 1901. Joe Crowell delivers the paper to Doc Gibbs, Howie Newsome delivers the milk, and the Webb and Gibbs households send their children (Emily and Wally Webb, George and Rebecca Gibbs) off to school on a beautifully simple morning. \nThe Stage Manager introduces Professor Willard, who speaks to the audience about the history of the town. Next, Editor Webb speaks to the audience about the town's socioeconomic status, political and religious demographics, and the accessibility and proliferation (or lack thereof) of culture and art in Grover's Corners. The Stage Manager then leads the audience through a series of pivotal moments throughout the afternoon and evening, revealing the characters' relationships and challenges. \nSimon Stimson, an organist and choir director at the Congregational Church, is introduced. It is learned from Mrs. Louella Soames that Simon Stimson is an alcoholic when she, Mrs. Gibbs, and Mrs. Webb stop on the corner after choir practice and \"gossip like a bunch of old hens\", according to Doc Gibbs, discussing Simon's alcoholism. It seems to be a well known fact amongst everyone in town that Simon Stimson has a problem with alcohol; all the characters speak of his issue as if they are aware of it and his having \"seen a peck of trouble\", a phrase repeated by more than one character throughout the show. While the majority of townsfolk choose to \"look the other way\", including the town policeman, Constable Warren, it is Mrs. Gibbs who takes Simon's struggles with addiction to heart, and has a conversation with her husband, Doc Gibbs, about Simon's drinking.\nUnderneath a glowing full moon, Act I ends with siblings George and Rebecca, and Emily gazing out of their respective bedroom windows, enjoying the smell of heliotrope in the \"wonderful (or terrible) moonlight\", with the self-discovery of Emily and George liking each other, and the realization that they are both straining to grow up in their own way.\nThe audience is dismissed to the first intermission by the Stage Manager who quips, \"That's the end of the First Act, friends. You can go and smoke now, those that smoke.\"\n\nThe Stage Manager sets the scene by explaining three years have passed, and describing the many changes that can take place when \"the sun's come up over a thousand times\". The Stage Manager notes the themes of Acts I and II – daily life, then marriage – and adds with portent, \"There's another act coming after this: I reckon you can guess what that's about.\"\nGeorge and Emily prepare to wed. The day is filled with stress. Howie Newsome is delivering milk in the pouring rain while Si Crowell, younger brother of Joe, laments how George's baseball talents will be squandered. George pays an impulsive and awkward visit to his soon-to-be in-laws. \nHere, the Stage Manager interrupts the scene and takes the audience back a year, to the end of Emily and George's junior year. Emily confronts George about his pride and, over an ice cream soda, they discuss the future and confess their love for each other. George decides not to go to college, as he had planned, but to work and eventually take over his uncle's farm. \nBack in the present, George and Emily say that they are not ready to marry – George to his mother, Emily to her father – but they both calm down and happily go through with the wedding. The Stage Manager, as officiant of the wedding, delivers a monologue on the institution of marriage: \"people were made to live two by two\" – but concludes, \"I've married over two hundred couples in my day. Do I believe in it? I don't know.\"\nNonetheless, the wedding completes and George and Emily leave, ending Act II, as Mrs. Soames exclaims, \"I'm sure they'll be happy. I always say: happiness, that's the great thing! The important thing is to be …"
   awards_text: "1938 Pulitzer Prize for Drama. On May 2, 1938, Thornton Wilder won the prize of $1,000 \"for the original American play ... which shall represent in marked fashion the educational value and power of the stage, preferably dealing with the American life\".\n1938 New York Drama Critics' Circle Award for Best American Play (runner-up)\n1989 Drama Desk Award for Outstanding Revival of a Play\n1989 Tony Award for Best Revival of a Play"
-awards: []
+awards:
+  - id: "playbill-314533-1939-best-american-play-00"
+    award: "Best American Play"
+    year: 1939
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Thornton Wilder"
+    recipient_type: "person"
+    person_id: "104851"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-314533"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-henry-millers-theatre-vault-0000002470"
+  - id: "playbill-314533-1938-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1938
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Thornton Wilder"
+    recipient_type: "person"
+    person_id: "104851"
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-314533"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-henry-millers-theatre-vault-0000002470"
 source_material:
   work: null
   author: null
@@ -577,7 +607,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -591,6 +620,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Our Town
@@ -767,7 +799,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1939 | Best American Play | Thornton Wilder | nominated |
+| 1938 | Pulitzer Prize for Drama | Thornton Wilder | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -794,7 +833,6 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -802,3 +840,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

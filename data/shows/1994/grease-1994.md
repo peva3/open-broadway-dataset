@@ -2212,6 +2212,36 @@ awards:
     note: "Produced by Barry and Fran Weissler and Jujamcyn Theaters"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-4905-1994-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1994
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jeff Calhoun"
+    recipient_type: "person"
+    person_id: "54150"
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-4905"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grease-eugene-oneill-theatre-vault-0000004699"
+  - id: "playbill-4905-1994-outstanding-supporting-actor-in-a-musical-00"
+    award: "Outstanding Supporting Actor in a Musical"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Musical"
+    result: "nominated"
+    recipient: "Sam Harris"
+    recipient_type: "person"
+    person_id: "98102"
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-4905"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grease-eugene-oneill-theatre-vault-0000004699"
 source_material:
   work: null
   author: null
@@ -2239,6 +2269,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2586,15 +2619,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Featured Role – Musical) | Marcia Lewis | nominated |
 | 1994 | Choreographer | Jeff Calhoun | nominated |
 | 1994 | Revival (Musical) | Grease | nominated |
+| 1994 | Outstanding Choreography | Jeff Calhoun | nominated |
+| 1994 | Outstanding Supporting Actor in a Musical | Sam Harris | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2616,3 +2651,4 @@ Because of changes to the musical that have been made since the 1978 film adapta
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

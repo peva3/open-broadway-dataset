@@ -371,6 +371,21 @@ awards:
     note: "by Robert Shaw. Produced by Glasshouse Productions and Peter Bridge, Ivor David Balding Associates Ltd., and Edward M. Meyers with Leslie Ogden"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "playbill-321628-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Donald Pleasence"
+    recipient_type: "person"
+    person_id: "24352"
+    productions:
+      - "The Man in the Glass Booth"
+    production_ids:
+      - "bway-321628"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-man-in-the-glass-boothbroadway-bernard-b-jacobs-theatre-1968"
 source_material:
   work: null
   author: null
@@ -398,6 +413,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -540,15 +558,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actor (Play) | Donald Pleasence | nominated |
 | 1969 | Director (Play) | Harold Pinter | nominated |
 | 1969 | Play | The Man in the Glass Booth | nominated |
+| 1969 | Outstanding Performance | Donald Pleasence | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -574,3 +593,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Man in the Glass Booth](https://en.wikipedia.org/wiki/The_Man_in_the_Glass_Booth) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

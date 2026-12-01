@@ -707,6 +707,81 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11126-2007-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2007
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-11126"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
+  - id: "playbill-11126-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-11126"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
+  - id: "playbill-11126-2007-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2007
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Apple Tree"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-11126"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
+  - id: "playbill-11126-2007-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2007
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Apple Tree"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-11126"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
+  - id: "playbill-11126-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "The Apple Tree"
+    production_ids:
+      - "bway-11126"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-apple-tree-studio-54-vault-0000004921"
 source_material:
   work: null
   author: null
@@ -734,6 +809,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -990,13 +1068,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Revival (Musical) | The Apple Tree | nominated |
+| 2007 | Outstanding Orchestrations | Jonathan Tunick | nominated |
+| 2007 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
+| 2007 | Outstanding Revival of a Musical | The Apple Tree | nominated |
+| 2007 | Outstanding Revival of a Musical | The Apple Tree | nominated |
+| 2007 | Outstanding Actress in a Musical | Kristin Chenoweth | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1018,3 +1101,4 @@ No plot summary recorded.
 - `wikipedia` — [The Apple Tree](https://en.wikipedia.org/wiki/The_Apple_Tree) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

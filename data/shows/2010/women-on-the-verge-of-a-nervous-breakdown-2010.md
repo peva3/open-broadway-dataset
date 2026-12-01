@@ -859,6 +859,171 @@ awards:
     note: "Music & Lyrics: David Yazbek"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329669-2011-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2011
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Simon Hale"
+    recipient_type: "person"
+    person_id: "100284"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2011
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jim Abbott"
+    recipient_type: "person"
+    person_id: "55429"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2011
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sherie Rene Scott"
+    recipient_type: "person"
+    person_id: "99772"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2011
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Women on the Verge of a Nervous Breakdown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2011
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Women on the Verge of a Nervous Breakdown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
+  - id: "playbill-329669-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Women on the Verge of a Nervous Breakdown"
+    production_ids:
+      - "bway-329669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/women-on-the-verge-of-a-nervous-breakdown-belasco-theatre-vault-0000013663"
 source_material:
   work: null
   author: null
@@ -886,6 +1051,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1180,15 +1348,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Featured Role – Musical) | Laura Benanti | nominated |
 | 2011 | Actress (Featured Role – Musical) | Patti LuPone | nominated |
 | 2011 | Original Musical Score | Women on the Verge of a Nervous Breakdown | nominated |
+| 2011 | Outstanding Orchestrations | Simon Hale | nominated |
+| 2011 | Outstanding Orchestrations | Jim Abbott | nominated |
+| 2011 | Outstanding Music | David Yazbek | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Patti LuPone | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
+| 2011 | Outstanding Featured Actor in a Musical | Brian Stokes Mitchell | nominated |
+| 2011 | Outstanding Actress in a Musical | Sherie Rene Scott | nominated |
+| 2011 | Outstanding New Broadway Musical | Women on the Verge of a Nervous Breakdown | nominated |
+| 2011 | Outstanding New Score | Women on the Verge of a Nervous Breakdown | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Patti LuPone | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1216,3 +1395,4 @@ Sometime during the intermission, Candela has changed her mind; she can't go thr
 - `wikipedia` — [Women on the Verge of a Nervous Breakdown (musical)](https://en.wikipedia.org/wiki/Women_on_the_Verge_of_a_Nervous_Breakdown_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

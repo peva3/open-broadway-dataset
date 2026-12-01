@@ -1880,6 +1880,81 @@ awards:
     note: "Produced by David Merrick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-4629-1981-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1981
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "42nd Street"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4629"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
+  - id: "playbill-4629-1981-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1981
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4629"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
+  - id: "playbill-4629-1981-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1981
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Lee Roy Reams"
+    recipient_type: "person"
+    person_id: "65718"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4629"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
+  - id: "playbill-4629-1981-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1981
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4629"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
+  - id: "playbill-4629-1981-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1981
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Wanda Richert"
+    recipient_type: "person"
+    person_id: "109408"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4629"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-winter-garden-theatre-vault-0000011531"
 source_material:
   work: null
   author: null
@@ -1907,6 +1982,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2167,9 +2245,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 6 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actor (Featured Role – Musical) | Lee Roy Reams | nominated |
 | 1981 | Actress (Featured Role – Musical) | Wanda Richert | nominated |
@@ -2179,8 +2257,13 @@ Tony Awards: 2 wins, 6 nominations.
 | 1981 | Director (Musical) | Gower Champion | nominated |
 | 1981 | Lighting Designer | Tharon Musser | nominated |
 | 1981 | Musical | 42nd Street | won |
+| 1981 | Outstanding Musical | 42nd Street | nominated |
+| 1981 | Outstanding Choreography | Gower Champion | won |
+| 1981 | Outstanding Featured Actor in a Musical | Lee Roy Reams | nominated |
+| 1981 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1981 | Theatre World Award | Wanda Richert | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2209,3 +2292,4 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 - `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

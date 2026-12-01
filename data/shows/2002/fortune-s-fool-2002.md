@@ -493,6 +493,96 @@ awards:
     note: "adapted by: Mike Poulton. Producers: Julian Schlossberg, Roy Furman, Ben Sprecher, Ted Tulchin, Aaron Levy, Peter May, Bob Boyett, James Fantaci"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
+  - id: "playbill-311840-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Alan Bates"
+    recipient_type: "person"
+    person_id: "1758"
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
+  - id: "playbill-311840-2002-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2002
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Fortune's Fool"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
+  - id: "playbill-311840-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Alan Bates"
+    recipient_type: "person"
+    person_id: "1758"
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
+  - id: "playbill-311840-2002-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2002
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Fortune's Fool"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
+  - id: "playbill-311840-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Fortune's Fool"
+    production_ids:
+      - "bway-311840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fortunes-fool-music-box-theatre-vault-0000002572"
 source_material:
   work: null
   author: null
@@ -521,6 +611,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -701,15 +794,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 6 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Play) | Alan Bates | won |
 | 2002 | Actor (Featured Role – Play) | Frank Langella | won |
 | 2002 | Play | Fortune's Fool | nominated |
+| 2002 | Outstanding Featured Actor in a Play | Frank Langella | won |
+| 2002 | Outstanding Actor in a Play | Alan Bates | won |
+| 2002 | Distinguished Production of a Play | Fortune's Fool | nominated |
+| 2002 | Outstanding Actor in a Play | Alan Bates | won |
+| 2002 | Outstanding New Broadway Play | Fortune's Fool | nominated |
+| 2002 | Outstanding Featured Actor in a Play | Frank Langella | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -732,3 +831,4 @@ No plot summary recorded.
 - `wikipedia` — [Fortune's Fool](https://en.wikipedia.org/wiki/Fortune%27s_Fool) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

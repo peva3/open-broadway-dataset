@@ -1063,6 +1063,126 @@ awards:
     note: "Music by Andrew Lloyd Webber, Lyrics by Don Black and Charles Hart"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-3304-1990-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1990
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Aspects of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1990
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1990
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 1990
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "David Cullen"
+    recipient_type: "person"
+    person_id: "21650"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1990
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Danielle DuClos"
+    recipient_type: "person"
+    person_id: "21116"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1990
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Aspects of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
+  - id: "playbill-3304-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kathleen Rowe McAllen"
+    recipient_type: "person"
+    person_id: "62552"
+    productions:
+      - "Aspects of Love"
+    production_ids:
+      - "bway-3304"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aspects-of-love-broadhurst-theatre-vault-0000002010"
 source_material:
   work: null
   author: null
@@ -1090,6 +1210,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1350,9 +1473,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Featured Role – Musical) | Kevin Colson | nominated |
 | 1990 | Actress (Featured Role – Musical) | Kathleen Rowe McAllen | nominated |
@@ -1360,8 +1483,16 @@ Tony Awards: 0 wins, 6 nominations.
 | 1990 | Director (Musical) | Trevor Nunn | nominated |
 | 1990 | Musical | Aspects of Love | nominated |
 | 1990 | Original Musical Score | Aspects of Love | nominated |
+| 1990 | Outstanding Musical | Aspects of Love | nominated |
+| 1990 | Outstanding Music | Andrew Lloyd Webber | nominated |
+| 1990 | Outstanding Orchestrations | Andrew Lloyd Webber | nominated |
+| 1990 | Outstanding Orchestrations | David Cullen | nominated |
+| 1990 | Outstanding Lighting Design | Andrew Bridge | nominated |
+| 1990 | Outstanding Featured Actress in a Musical | Danielle DuClos | nominated |
+| 1990 | Outstanding New Broadway Musical | Aspects of Love | nominated |
+| 1990 | Theatre World Award | Kathleen Rowe McAllen | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1392,3 +1523,4 @@ Two years later, Alex suggests that Jenny needs a Paris education, which upsets 
 - `wikipedia` — [Aspects of Love](https://en.wikipedia.org/wiki/Aspects_of_Love) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

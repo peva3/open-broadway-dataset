@@ -397,6 +397,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-3189-1978-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Joel Higgins"
+    recipient_type: "person"
+    person_id: "56584"
+    productions:
+      - "Angel"
+    production_ids:
+      - "bway-3189"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angel-minskoff-theatre-vault-0000002359"
 source_material:
   work: null
   author: null
@@ -424,6 +439,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -604,13 +622,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actress (Musical) | Frances Sternhagen | nominated |
+| 1978 | Outstanding Featured Actor in a Musical | Joel Higgins | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -635,3 +654,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Angel (musical)](https://en.wikipedia.org/wiki/Angel_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

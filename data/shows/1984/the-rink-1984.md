@@ -505,6 +505,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-6884-1984-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1984
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Rink"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
+  - id: "playbill-6884-1984-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1984
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Liza Minnelli"
+    recipient_type: "person"
+    person_id: "68158"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
+  - id: "playbill-6884-1984-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1984
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
+  - id: "playbill-6884-1984-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1984
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "A. J. Antoon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
+  - id: "playbill-6884-1984-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1984
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
+  - id: "playbill-6884-1984-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1984
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Marc B. Weiss"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rink"
+    production_ids:
+      - "bway-6884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rink-martin-beck-theatre-vault-0000008222"
 source_material:
   work: null
   author: null
@@ -533,6 +623,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -738,17 +831,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actress (Musical) | Chita Rivera | won |
 | 1984 | Actress (Musical) | Liza Minnelli | nominated |
 | 1984 | Choreographer | Graciela Daniele | nominated |
 | 1984 | Original Musical Score | The Rink | nominated |
 | 1984 | Scenic Designer | Peter Larkin | nominated |
+| 1984 | Outstanding Musical | The Rink | nominated |
+| 1984 | Outstanding Actress in a Musical | Liza Minnelli | nominated |
+| 1984 | Outstanding Actress in a Musical | Chita Rivera | won |
+| 1984 | Outstanding Director of a Musical | A. J. Antoon | nominated |
+| 1984 | Outstanding Set Design | Peter Larkin | nominated |
+| 1984 | Outstanding Lighting Design | Marc B. Weiss | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -774,3 +873,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rink (musical)](https://en.wikipedia.org/wiki/The_Rink_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

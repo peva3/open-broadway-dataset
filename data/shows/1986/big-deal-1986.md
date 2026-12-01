@@ -692,6 +692,96 @@ awards:
     note: "Produced by The Shubert Organization, Roger Berlind, Jerome Minskoff, and Jonathan Farkas"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-3513-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
+  - id: "playbill-3513-1986-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1986
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
+  - id: "playbill-3513-1986-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1986
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Cleavant Derricks"
+    recipient_type: "person"
+    person_id: "18944"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
+  - id: "playbill-3513-1986-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1986
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Big Deal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
+  - id: "playbill-3513-1986-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Desiree Coleman"
+    recipient_type: "person"
+    person_id: "23166"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
+  - id: "playbill-3513-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Big Deal"
+    production_ids:
+      - "bway-3513"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-deal-broadway-theatre-vault-0000012259"
 source_material:
   work: null
   author: null
@@ -719,6 +809,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -980,17 +1073,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Musical) | Cleavant Derricks | nominated |
 | 1986 | Book (Musical) | Big Deal | nominated |
 | 1986 | Choreographer | Bob Fosse | won |
 | 1986 | Director (Musical) | Bob Fosse | nominated |
 | 1986 | Musical | Big Deal | nominated |
+| 1986 | Outstanding Choreography | Bob Fosse | won |
+| 1986 | Outstanding Director of a Musical | Bob Fosse | nominated |
+| 1986 | Outstanding Actor in a Musical | Cleavant Derricks | nominated |
+| 1986 | Outstanding Musical | Big Deal | nominated |
+| 1986 | Outstanding Featured Actress in a Musical | Desiree Coleman | nominated |
+| 1986 | Outstanding Choreography | Bob Fosse | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1012,3 +1111,4 @@ In Chicago in the 1930s a group of small-time unemployed African-American men pl
 - `wikipedia` — [Big Deal (musical)](https://en.wikipedia.org/wiki/Big_Deal_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

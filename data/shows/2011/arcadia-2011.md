@@ -500,6 +500,51 @@ awards:
     note: "Producers: Sonia Friedman Productions, Roger Berlind, Stephanie P. McClelland, Scott M. Delman, Nicholas Quinn Rosenkranz, Disney Theatrical Group, Robert G. Bartner, Olympus Theatricals, Douglas Smith, Janine Safer Whitney"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329906-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Riley"
+    recipient_type: "person"
+    person_id: "105582"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-329906"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712"
+  - id: "playbill-329906-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Arcadia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-329906"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712"
+  - id: "playbill-329906-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Grace Gummer"
+    recipient_type: "person"
+    person_id: "41537"
+    productions:
+      - "Arcadia"
+    production_ids:
+      - "bway-329906"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/arcadia-ethel-barrymore-theatre-vault-0000013712"
 source_material:
   work: null
   author: null
@@ -527,6 +572,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -710,14 +758,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Featured Role – Play) | Billy Crudup | nominated |
 | 2011 | Revival (Play) | Arcadia | nominated |
+| 2011 | Outstanding Featured Actor in a Play | Tom Riley | nominated |
+| 2011 | Distinguished Revival of a Play | Arcadia | nominated |
+| 2011 | Theatre World Award | Grace Gummer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -739,3 +790,4 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 - `wikipedia` — [Arcadia (play)](https://en.wikipedia.org/wiki/Arcadia_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

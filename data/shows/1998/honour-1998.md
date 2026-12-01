@@ -318,6 +318,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-324087-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Enid Graham"
+    recipient_type: "person"
+    person_id: "31029"
+    productions:
+      - "Honour"
+    production_ids:
+      - "bway-324087"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honour-belasco-theatre-vault-0000010764"
 source_material:
   work: null
   author: null
@@ -342,6 +357,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -493,14 +511,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Play) | Jane Alexander | nominated |
 | 1998 | Actress (Featured Role – Play) | Enid Graham | nominated |
+| 1998 | Theatre World Award | Enid Graham | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -524,3 +543,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

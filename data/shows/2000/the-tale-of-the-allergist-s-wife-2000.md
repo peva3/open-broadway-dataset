@@ -872,6 +872,36 @@ awards:
     note: "by Charles Busch. Producer: Manhattan Theatre Club, Lynne Meadow, Barry Grove,Carole Shorenstein Hays, Daryl Roth, Stuart Thompson, Douglas S. Cramer"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311576-2000-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2000
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Tale of the Allergist's Wife"
+    production_ids:
+      - "bway-311576"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tale-of-the-allergists-wife-ethel-barrymore-theatre-vault-0000004297"
+  - id: "playbill-311576-2000-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2000
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Charles Busch"
+    recipient_type: "person"
+    person_id: "16028"
+    productions:
+      - "The Tale of the Allergist's Wife"
+    production_ids:
+      - "bway-311576"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tale-of-the-allergists-wife-ethel-barrymore-theatre-vault-0000004297"
 source_material:
   work: null
   author: null
@@ -900,6 +930,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1077,15 +1110,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Play) | Linda Lavin | nominated |
 | 2001 | Actress (Featured Role – Play) | Michele Lee | nominated |
 | 2001 | Play | The Tale of the Allergist's Wife | nominated |
+| 2000 | Outstanding Actress in a Play | Linda Lavin | nominated |
+| 2000 | Outstanding Play | Charles Busch | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1108,3 +1143,4 @@ No plot summary recorded.
 - `wikipedia` — [The Tale of the Allergist's Wife](https://en.wikipedia.org/wiki/The_Tale_of_the_Allergist%27s_Wife) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

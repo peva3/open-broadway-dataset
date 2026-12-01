@@ -504,6 +504,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-311607-2003-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2003
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Long Day's Journey Into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
+  - id: "playbill-311607-2003-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2003
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Robert Falls"
+    recipient_type: "person"
+    person_id: "94085"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
+  - id: "playbill-311607-2003-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2003
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Philip Seymour Hoffman"
+    recipient_type: "person"
+    person_id: "89845"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
+  - id: "playbill-311607-2003-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2003
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Vanessa Redgrave"
+    recipient_type: "person"
+    person_id: "106714"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
+  - id: "playbill-311607-2003-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2003
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Dennehy"
+    recipient_type: "person"
+    person_id: "12837"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
+  - id: "playbill-311607-2003-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2003
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Long Day's Journey Into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-311607"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-plymouth-theatre-vault-0000009547"
 source_material:
   work: null
   author: null
@@ -531,6 +621,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -698,9 +791,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 6 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Brian Dennehy | won |
 | 2003 | Actress (Play) | Vanessa Redgrave | won |
@@ -709,8 +802,14 @@ Tony Awards: 3 wins, 4 nominations.
 | 2003 | Director (Play) | Robert Falls | nominated |
 | 2003 | Revival (Play) | Long Day's Journey into Night | won |
 | 2003 | Scenic Designer | Santo Loquasto | nominated |
+| 2003 | Outstanding Revival of a Play | Long Day's Journey Into Night | won |
+| 2003 | Outstanding Director of a Play | Robert Falls | won |
+| 2003 | Outstanding Featured Actor in a Play | Philip Seymour Hoffman | nominated |
+| 2003 | Outstanding Actress in a Play | Vanessa Redgrave | won |
+| 2003 | Outstanding Actor in a Play | Brian Dennehy | nominated |
+| 2003 | Distinguished Production of a Revival | Long Day's Journey Into Night | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -740,3 +839,4 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

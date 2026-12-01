@@ -787,6 +787,81 @@ awards:
     note: "Produced by Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-5644-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
+  - id: "playbill-5644-1999-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
+  - id: "playbill-5644-1999-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
+  - id: "playbill-5644-1999-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1999
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Little Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
+  - id: "playbill-5644-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-criterion-center-stage-right-vault-0000003801"
 source_material:
   work: null
   author: null
@@ -813,6 +888,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1056,16 +1134,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Musical) | Martin Short | won |
 | 1999 | Choreographer | Rob Marshall | nominated |
 | 1999 | Orchestrations | Harold Wheeler | nominated |
 | 1999 | Revival (Musical) | Little Me | nominated |
+| 1999 | Outstanding Actor in a Musical | Martin Short | nominated |
+| 1999 | Outstanding Choreography | Rob Marshall | nominated |
+| 1999 | Outstanding Choreography | Rob Marshall | nominated |
+| 1999 | Outstanding Revival of a Musical | Little Me | nominated |
+| 1999 | Outstanding Actor in a Musical | Martin Short | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1095,3 +1178,4 @@ Five …
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

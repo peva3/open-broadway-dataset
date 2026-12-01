@@ -1095,6 +1095,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Julius \"iGlide\" Chisolm"
+    recipient_type: "person"
+    person_id: "pbp-juliusiglidechisolm"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Virgil Gadson"
+    recipient_type: "person"
+    person_id: "pbp-virgilgadson"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Jared Grimes"
+    recipient_type: "person"
+    person_id: "53066"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Desmond Richardson"
+    recipient_type: "person"
+    person_id: "23187"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Dormeshia Sumbry-Edwards"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Karine Plantadit"
+    recipient_type: "person"
+    person_id: "61873"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Monique Smith"
+    recipient_type: "person"
+    person_id: "81680"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Adriane Lenox"
+    recipient_type: "person"
+    person_id: "1188"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2014
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 2014
+    category: "Outstanding Musical Revue"
+    result: "won"
+    recipient: "After Midnight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2014
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "After Midnight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2014
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "After Midnight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2014
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2014
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2014
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Isabel Toledo"
+    recipient_type: "person"
+    person_id: "48944"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
+  - id: "playbill-330751-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "After Midnight"
+    production_ids:
+      - "bway-330751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-midnight-brooks-atkinson-theatre-vault-0000014028"
 source_material:
   work: null
   author: null
@@ -1122,6 +1377,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1394,9 +1652,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 8 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Featured Role – Musical) | Adriane Lenox | nominated |
 | 2014 | Choreographer | Warren Carlyle | won |
@@ -1405,8 +1663,25 @@ Tony Awards: 1 win, 6 nominations.
 | 2014 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2014 | Musical | After Midnight | nominated |
 | 2014 | Sound Design (Musical) | Peter Hylenski | nominated |
+| 2014 | Outstanding Male Dancer in a Broadway Show | Julius "iGlide" Chisolm | nominated |
+| 2014 | Outstanding Male Dancer in a Broadway Show | Virgil Gadson | nominated |
+| 2014 | Outstanding Male Dancer in a Broadway Show | Jared Grimes | won |
+| 2014 | Outstanding Male Dancer in a Broadway Show | Desmond Richardson | nominated |
+| 2014 | Outstanding Female Dancer in a Broadway Show | Dormeshia Sumbry-Edwards | won |
+| 2014 | Outstanding Female Dancer in a Broadway Show | Karine Plantadit | won |
+| 2014 | Outstanding Female Dancer in a Broadway Show | Monique Smith | nominated |
+| 2014 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | won |
+| 2014 | Outstanding Featured Actress in a Musical | Adriane Lenox | nominated |
+| 2014 | Outstanding Choreography | Warren Carlyle | won |
+| 2014 | Outstanding Musical Revue | After Midnight | won |
+| 2014 | Distinguished Production of a Musical | After Midnight | nominated |
+| 2014 | Outstanding New Broadway Musical | After Midnight | nominated |
+| 2014 | Outstanding Choreographer | Warren Carlyle | won |
+| 2014 | Outstanding Lighting Design | Howell Binkley | nominated |
+| 2014 | Outstanding Costume Design | Isabel Toledo | nominated |
+| 2014 | Outstanding Director of a Musical | Warren Carlyle | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1428,3 +1703,4 @@ No plot summary recorded.
 - `wikipedia` — [After Midnight (musical)](https://en.wikipedia.org/wiki/After_Midnight_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

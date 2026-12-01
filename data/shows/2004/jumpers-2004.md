@@ -530,6 +530,66 @@ awards:
     note: "Producers: Boyett Ostar Productions, Nederlander Presentations Inc., Freddy DeMann, Jean Doumanian, Stephanie McClelland, Arielle Tepper, The National Theatre of Great Britain"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11484-2004-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2004
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Jumpers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
+  - id: "playbill-11484-2004-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2004
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Simon Russell Beale"
+    recipient_type: "person"
+    person_id: "100303"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
+  - id: "playbill-11484-2004-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2004
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Vicki Mortimer"
+    recipient_type: "person"
+    person_id: "107102"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
+  - id: "playbill-11484-2004-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2004
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Jumpers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11484"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jumpers-brooks-atkinson-theatre-vault-0000007989"
 source_material:
   work: null
   author: null
@@ -557,6 +617,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -753,16 +816,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Play) | Simon Russell Beale | nominated |
 | 2004 | Actress (Featured Role – Play) | Essie Davis | nominated |
 | 2004 | Director (Play) | David Leveaux | nominated |
 | 2004 | Revival (Play) | Jumpers | nominated |
+| 2004 | Distinguished Revival of a Play | Jumpers | nominated |
+| 2004 | Outstanding Actor in a Play | Simon Russell Beale | nominated |
+| 2004 | Outstanding Set Design | Vicki Mortimer | nominated |
+| 2004 | Outstanding Revival of a Play | Jumpers | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -786,3 +853,4 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 - `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

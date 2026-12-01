@@ -471,6 +471,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11458-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
+  - id: "playbill-11458-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
+  - id: "playbill-11458-2005-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2005
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Gem of the Ocean"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gem of the Ocean"
+    production_ids:
+      - "bway-11458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gem-of-the-ocean-walter-kerr-theatre-vault-0000010038"
 source_material:
   work: null
   author: null
@@ -498,6 +543,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,17 +729,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Play) | Phylicia Rashad | nominated |
 | 2005 | Costume Design (Play) | Constanza Romero | nominated |
 | 2005 | Lighting Design (Play) | Donald Holder | nominated |
 | 2005 | Play | Gem of the Ocean | nominated |
 | 2005 | Scenic Design (Play) | David Gallo | nominated |
+| 2005 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2005 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2005 | Outstanding New Broadway Play | Gem of the Ocean | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -713,3 +764,4 @@ The play is set in 1904 at 1839 Wylie Avenue in Pittsburgh's Hill District. Aunt
 - `wikipedia` — [Gem of the Ocean](https://en.wikipedia.org/wiki/Gem_of_the_Ocean) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

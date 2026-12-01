@@ -493,13 +493,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actor (Featured Role – Play) | Anthony Roberts | nominated |
 | 1969 | Actress (Featured Role – Play) | Diane Keaton | nominated |
 | 1969 | Director (Play) | Joseph Hardy | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

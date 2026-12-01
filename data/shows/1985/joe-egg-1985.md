@@ -311,6 +311,96 @@ awards:
     note: "Produced by The Shubert Organization, Emanuel Azenberg, Roger Berlind, Ivan Bloch and MTM Enterprises, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-11507-1985-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1985
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
+  - id: "playbill-11507-1985-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1985
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
+  - id: "playbill-11507-1985-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1985
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
+  - id: "playbill-11507-1985-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1985
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
+  - id: "playbill-11507-1985-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1985
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
+  - id: "playbill-11507-1985-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1985
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11507"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-longacre-theatre-vault-0000006876"
 source_material:
   work: null
   author: null
@@ -333,6 +423,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -475,16 +568,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 5 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Play) | Jim Dale | nominated |
 | 1985 | Actress (Play) | Stockard Channing | won |
 | 1985 | Actress (Featured Role – Play) | Joanna Gleason | nominated |
 | 1985 | Revival | Joe Egg | won |
+| 1985 | Outstanding Featured Actress in a Play | Joanna Gleason | nominated |
+| 1985 | Outstanding Actress in a Play | Stockard Channing | nominated |
+| 1985 | Outstanding Actor in a Play | Jim Dale | nominated |
+| 1985 | Outstanding Revival | A Day in the Death of Joe Egg | won |
+| 1985 | Outstanding Revival | A Day in the Death of Joe Egg | won |
+| 1985 | Outstanding Actor in a Play | Jim Dale | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -507,3 +606,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

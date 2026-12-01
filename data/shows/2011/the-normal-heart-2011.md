@@ -455,6 +455,171 @@ awards:
     note: "Producers: Daryl Roth, Paul Boskind, Martian Entertainment, Gregory Rae, Jayne Baron Sherman/Alexander Fraser"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329956-2011-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2011
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-outstanding-director-of-a-play-01"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-special-citation-00"
+    award: "Special Citation"
+    year: 2011
+    category: "Special Citation"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Normal Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2011
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Ellen Barkin"
+    recipient_type: "person"
+    person_id: "29896"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jim Parsons"
+    recipient_type: "person"
+    person_id: "55535"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
+  - id: "playbill-329956-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ellen Barkin"
+    recipient_type: "person"
+    person_id: "29896"
+    productions:
+      - "The Normal Heart"
+    production_ids:
+      - "bway-329956"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-normal-heart-john-golden-theatre-vault-0000013734"
 source_material:
   work: null
   author: null
@@ -482,6 +647,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -655,17 +823,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 13 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Play) | Joe Mantello | nominated |
 | 2011 | Actor (Featured Role – Play) | John Benjamin Hickey | won |
 | 2011 | Actress (Featured Role – Play) | Ellen Barkin | won |
 | 2011 | Director (Play) | Joel Grey & George C. Wolfe | nominated |
 | 2011 | Revival (Play) | The Normal Heart | won |
+| 2011 | Outstanding Ensemble Performance | The Normal Heart | won |
+| 2011 | Outstanding Director of a Play | George C. Wolfe | won |
+| 2011 | Outstanding Director of a Play | Joel Grey | won |
+| 2011 | Outstanding Revival of a Play | The Normal Heart | won |
+| 2011 | Distinguished Revival of a Play | The Normal Heart | won |
+| 2011 | Special Citation | The Normal Heart | won |
+| 2011 | Outstanding Actor in a Play | Joe Mantello | nominated |
+| 2011 | Outstanding Revival of a Play | The Normal Heart | won |
+| 2011 | Special Achievement Award | Ellen Barkin | won |
+| 2011 | Theatre World Award | Jim Parsons | won |
+| 2011 | Theatre World Award | Ellen Barkin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -691,3 +870,4 @@ As Felix's condition worsens, he visits Ben in order to make his will, and in th
 - `wikipedia` — [The Normal Heart](https://en.wikipedia.org/wiki/The_Normal_Heart) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

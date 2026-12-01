@@ -282,7 +282,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-mikebirbigliatheoldmanthepool-2022-10-30-2023-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2023
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Mike Birbiglia"
+    recipient_type: "person"
+    person_id: "79570"
+    productions:
+      - "Mike Birbiglia: The Old Man & the Pool"
+    production_ids:
+      - "pb-mikebirbigliatheoldmanthepool-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mike-birbiglia-the-old-man---the-pool-broadway-vivian-beaumont-theater-2022"
 source_material:
   work: null
   author: null
@@ -298,7 +313,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -310,6 +324,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mike Birbiglia: The Old Man & the Pool
@@ -439,7 +456,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Solo Performance | Mike Birbiglia | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -456,7 +479,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -466,3 +488,4 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

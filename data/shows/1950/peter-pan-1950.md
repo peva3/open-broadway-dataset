@@ -526,7 +526,22 @@ wikipedia:
   summary: "Peter Pan is a 1950 musical adaptation of J. M. Barrie's 1904 play Peter Pan, or The Boy Who Wouldn't Grow Up with music and lyrics by Leonard Bernstein; it opened on Broadway on April 24, 1950.  This version starred Jean Arthur as Peter Pan, Boris Karloff in the dual roles of George Darling and Captain Hook, and Marcia Henderson as Wendy. The show was orchestrated by Trude Rittmann and Hershy Kay and conducted by Benjamin Steinberg. The show ran for 321 performances, closing on January 27, 1951.\nThe production was initially intended as a full-blown musical, with Bernstein composing a complete score for it, but was staged with only five songs – \"Who Am I?\", \"Pirate's Song\", \"Plank Round\", \"Build My House\", and \"Peter Peter\" – to accommodate the limited vocal ranges of the principals.\nIn 1998, conductor Alexander Frey began research into whether there may have existed more material that Bernstein had composed for Peter Pan. Over the next seven years, as his schedule allowed, he discovered and restored almost an hour of previously unheard music, much of the material found (and not yet orchestrated) in the archives of the composer's manuscripts. The restored songs included \"Captain …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2537-1950-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1950
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marcia Henderson"
+    recipient_type: "person"
+    person_id: "72155"
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-2537"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/peter-pan-imperial-theatre-vault-0000006063"
 source_material:
   work: null
   author: null
@@ -541,7 +556,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -555,6 +569,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Peter Pan
@@ -742,7 +759,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1950 | Theatre World Award | Marcia Henderson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -760,7 +783,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -768,3 +790,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Peter Pan (1950 musical)](https://en.wikipedia.org/wiki/Peter_Pan_%281950_musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

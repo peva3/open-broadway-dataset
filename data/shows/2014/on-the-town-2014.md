@@ -1313,6 +1313,216 @@ awards:
     note: "Producers: Howard and Janet Kagan, Severn Partners Entertainment, Bruce Robert Harris and Jack W. Batman, Paula Marie Black, Nigel Lythgoe, Michael J. Moritz, Jr., Mahoney/Alden/Badway, Ambassador Theatre Group, Margie and Bryan Weingarten, Kim Schall, Michael Rubenstein, Terry/Louise/Chris Lingner, Brunish & Trinchero, Stephanie Rosenberg, Laruffa & Hinderliter, Rubinstein/Handleman, Lizbeth Bin…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-330869-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "nominated"
+    recipient: "Megan Fairchild"
+    recipient_type: "person"
+    person_id: "77957"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-best-male-dancer-00"
+    award: "Best Male Dancer"
+    year: 2015
+    category: "Best Male Dancer"
+    result: "nominated"
+    recipient: "Clyde Alves"
+    recipient_type: "person"
+    person_id: "19197"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-best-male-dancer-00"
+    award: "Best Male Dancer"
+    year: 2015
+    category: "Best Male Dancer"
+    result: "won"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-best-male-dancer-00"
+    award: "Best Male Dancer"
+    year: 2015
+    category: "Best Male Dancer"
+    result: "nominated"
+    recipient: "Jay Armstrong Johnson"
+    recipient_type: "person"
+    person_id: "53235"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-best-choreographer-00"
+    award: "Best Choreographer"
+    year: 2015
+    category: "Best Choreographer"
+    result: "won"
+    recipient: "Joshua Bergasse"
+    recipient_type: "person"
+    person_id: "60338"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2015
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Joshua Bergasse"
+    recipient_type: "person"
+    person_id: "60338"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2015
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "On the Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2015
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "On the Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Megan Fairchild"
+    recipient_type: "person"
+    person_id: "77957"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2015
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "On the Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2015
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Joshua Bergasse"
+    recipient_type: "person"
+    person_id: "60338"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
+  - id: "playbill-330869-2015-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2015
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Megan Fairchild"
+    recipient_type: "person"
+    person_id: "77957"
+    productions:
+      - "On the Town"
+    production_ids:
+      - "bway-330869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-the-town-lyric-theatre-vault-0000014058"
 source_material:
   work: null
   author: null
@@ -1339,6 +1549,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1608,16 +1821,30 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Musical) | Tony Yazbeck | nominated |
 | 2015 | Choreographer | Joshua Bergasse | nominated |
 | 2015 | Director (Musical) | John Rando | nominated |
 | 2015 | Revival (Musical) | On the Town | nominated |
+| 2015 | Best Female Dancer | Megan Fairchild | nominated |
+| 2015 | Best Male Dancer | Clyde Alves | nominated |
+| 2015 | Best Male Dancer | Tony Yazbeck | won |
+| 2015 | Best Male Dancer | Jay Armstrong Johnson | nominated |
+| 2015 | Best Choreographer | Joshua Bergasse | won |
+| 2015 | Outstanding Choreography | Joshua Bergasse | nominated |
+| 2015 | Outstanding Revival of a Musical | On the Town | nominated |
+| 2015 | Distinguished Revival of a Musical | On the Town | nominated |
+| 2015 | Distinguished Performance | Tony Yazbeck | nominated |
+| 2015 | Outstanding Actor in a Musical | Tony Yazbeck | nominated |
+| 2015 | Outstanding Featured Actress in a Musical | Megan Fairchild | nominated |
+| 2015 | Outstanding Revival of a Musical | On the Town | nominated |
+| 2015 | Outstanding Choreographer | Joshua Bergasse | nominated |
+| 2015 | Theatre World Award | Megan Fairchild | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1645,3 +1872,4 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 - `wikipedia` — [On the Town (musical)](https://en.wikipedia.org/wiki/On_the_Town_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

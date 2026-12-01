@@ -1297,6 +1297,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2008
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2008
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Shuler Hensley"
+    recipient_type: "person"
+    person_id: "100002"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2008
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Mel Brooks"
+    recipient_type: "person"
+    person_id: "78002"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2008
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2008
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2008
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Young Frankenstein"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Shuler Hensley"
+    recipient_type: "person"
+    person_id: "100002"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2008
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2008
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2008
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2008
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2008
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2008
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: "95350"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2008
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Young Frankenstein"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
+  - id: "playbill-7969-2008-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2008
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Young Frankenstein"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Young Frankenstein"
+    production_ids:
+      - "bway-7969"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/young-frankenstein-hilton-theatre-vault-0000004676"
 source_material:
   work: null
   author: null
@@ -1325,6 +1610,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1643,15 +1931,34 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2008 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
 | 2008 | Scenic Design (Musical) | Robin Wagner | nominated |
+| 2008 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
+| 2008 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
+| 2008 | Outstanding Choreography | Susan Stroman | nominated |
+| 2008 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2008 | Outstanding Featured Actor in a Musical | Shuler Hensley | nominated |
+| 2008 | Outstanding Lyrics | Mel Brooks | nominated |
+| 2008 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2008 | Outstanding Set Design for a Musical | Robin Wagner | nominated |
+| 2008 | Distinguished Production of a Musical | Young Frankenstein | nominated |
+| 2008 | Outstanding Featured Actor in a Musical | Shuler Hensley | nominated |
+| 2008 | Outstanding Director of a Musical | Susan Stroman | nominated |
+| 2008 | Outstanding Choreographer | Susan Stroman | nominated |
+| 2008 | Outstanding Set Design | Robin Wagner | nominated |
+| 2008 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2008 | Outstanding Lighting Design | Peter Kaczorowski | nominated |
+| 2008 | Outstanding Actor in a Musical | Roger Bart | nominated |
+| 2008 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
+| 2008 | Outstanding New Broadway Musical | Young Frankenstein | won |
+| 2008 | Outstanding New Score | Young Frankenstein | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1674,3 +1981,4 @@ No plot summary recorded.
 - `wikipedia` — [Young Frankenstein (musical)](https://en.wikipedia.org/wiki/Young_Frankenstein_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

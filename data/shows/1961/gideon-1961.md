@@ -476,6 +476,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "playbill-323056-1962-best-american-play-00"
+    award: "Best American Play"
+    year: 1962
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Paddy Chayefsky"
+    recipient_type: "person"
+    person_id: "86543"
+    productions:
+      - "Gideon"
+    production_ids:
+      - "bway-323056"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gideon-plymouth-theatre-vault-0000009609"
 source_material:
   work: null
   author: null
@@ -503,6 +518,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,16 +683,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actor (Play) | Fredric March | nominated |
 | 1962 | Director (Play) | Tyrone Guthrie | nominated |
 | 1962 | Play | Gideon | nominated |
 | 1962 | Producer (Play) | Fred Coe and Arthur Cantor | nominated |
+| 1962 | Best American Play | Paddy Chayefsky | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -699,3 +718,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gideon (play)](https://en.wikipedia.org/wiki/Gideon_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

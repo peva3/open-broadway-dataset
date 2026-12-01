@@ -787,6 +787,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-3950-1988-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1988
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1988
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Carroll"
+    recipient_type: "person"
+    person_id: "21604"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Harry Goz"
+    recipient_type: "person"
+    person_id: "44000"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1988
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Björn Ulvaeus"
+    recipient_type: "person"
+    person_id: "pbp-bjornulvaeus"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Benny Andersson"
+    recipient_type: "person"
+    person_id: "pbp-bennyandersson"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
+  - id: "playbill-3950-1988-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1988
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Philip Casnoff"
+    recipient_type: "person"
+    person_id: "89686"
+    productions:
+      - "Chess"
+    production_ids:
+      - "bway-3950"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chess-imperial-theatre-vault-0000006035"
 source_material:
   work: null
   author: null
@@ -814,6 +919,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1063,14 +1171,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Musical) | David Carroll | nominated |
 | 1988 | Actress (Musical) | Judy Kuhn | nominated |
+| 1988 | Outstanding Actress in a Musical | Judy Kuhn | nominated |
+| 1988 | Outstanding Actor in a Musical | David Carroll | nominated |
+| 1988 | Outstanding Featured Actor in a Musical | Harry Goz | nominated |
+| 1988 | Outstanding Lighting Design | David Hersey | nominated |
+| 1988 | Outstanding Music | Björn Ulvaeus | nominated |
+| 1988 | Outstanding Music | Benny Andersson | nominated |
+| 1988 | Theatre World Award | Philip Casnoff | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1092,3 +1207,4 @@ The musical's American incarnation has noticeably different settings, lyrics, so
 - `wikipedia` — [Chess (musical)](https://en.wikipedia.org/wiki/Chess_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

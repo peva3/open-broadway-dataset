@@ -1225,6 +1225,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Thomas Kail"
+    recipient_type: "person"
+    person_id: "104579"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2023
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Josh Groban"
+    recipient_type: "person"
+    person_id: "60305"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Annaleigh Ashford"
+    recipient_type: "person"
+    person_id: "5763"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Thomas Kail"
+    recipient_type: "person"
+    person_id: "104579"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2023
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2023
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Mimi Lien"
+    recipient_type: "person"
+    person_id: "80182"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
+  - id: "playbill-pb-sweeneytodd-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "pb-sweeneytodd-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-broadway-lunt-fontanne-theatre-2023"
 source_material:
   work: null
   author: null
@@ -1250,6 +1415,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1489,9 +1657,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 6 nominations.
+Awards: 6 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Musical | Sweeney Todd: The Demon Barber of Fleet Street | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Musical | Josh Groban | nominated |
@@ -1501,8 +1669,19 @@ Tony Awards: 2 wins, 6 nominations.
 | 2023 | Best Lighting Design of a Musical | Natasha Katz | won |
 | 2023 | Best Sound Design of a Musical | Nevin Steinberg | won |
 | 2023 | Best Choreography | Steven Hoggett | nominated |
+| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
+| 2023 | Outstanding Lead Performance in a Musical | Annaleigh Ashford | won |
+| 2023 | Outstanding Direction of a Musical | Thomas Kail | won |
+| 2023 | Outstanding Lighting Design of a Musical | Natasha Katz | won |
+| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
+| 2023 | Distinguished Performance | Josh Groban | nominated |
+| 2023 | Distinguished Performance | Annaleigh Ashford | won |
+| 2023 | Outstanding Direction of a Musical | Thomas Kail | nominated |
+| 2023 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2023 | Outstanding Scenic Design | Mimi Lien | nominated |
+| 2023 | Outstanding Revival of a Musical | Sweeney Todd | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1528,3 +1707,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

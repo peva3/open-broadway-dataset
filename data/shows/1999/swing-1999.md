@@ -1152,6 +1152,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-7450-2000-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2000
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Lynne Taylor-Corbett"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2000
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Swing!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2000
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Swing!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Lynne Taylor-Corbett"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2000
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Swing!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ann Hampton Callaway"
+    recipient_type: "person"
+    person_id: "5285"
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
+  - id: "playbill-7450-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Everett Bradley"
+    recipient_type: "person"
+    person_id: "33054"
+    productions:
+      - "Swing!"
+    production_ids:
+      - "bway-7450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swing-st-james-theatre-vault-0000004171"
 source_material:
   work: null
   author: null
@@ -1179,6 +1299,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1487,9 +1610,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actress (Featured Role – Musical) | Laura Benanti | nominated |
 | 2000 | Actress (Featured Role – Musical) | Ann Hampton Callaway | nominated |
@@ -1497,8 +1620,16 @@ Tony Awards: 0 wins, 6 nominations.
 | 2000 | Director (Musical) | Lynne Taylor-Corbett | nominated |
 | 2000 | Musical | Swing! | nominated |
 | 2000 | Orchestrations | Harold Wheeler | nominated |
+| 2000 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 2000 | Outstanding Choreography | Lynne Taylor-Corbett | nominated |
+| 2000 | Outstanding Musical | Swing! | nominated |
+| 2000 | Distinguished Production of a Musical | Swing! | nominated |
+| 2000 | Outstanding Choreography | Lynne Taylor-Corbett | nominated |
+| 2000 | Outstanding New Broadway Musical | Swing! | nominated |
+| 2000 | Theatre World Award | Ann Hampton Callaway | won |
+| 2000 | Theatre World Award | Everett Bradley | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1523,3 +1654,4 @@ Some of the songs have new lyrics, but most are well-known swing-era hits, inclu
 - `wikipedia` — [Swing!](https://en.wikipedia.org/wiki/Swing%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

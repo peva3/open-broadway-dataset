@@ -472,6 +472,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-324378-1990-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1990
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Charles Durning"
+    recipient_type: "person"
+    person_id: "16205"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-324378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
+  - id: "playbill-324378-1990-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1990
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Cat on a Hot Tin Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-324378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
+  - id: "playbill-324378-1990-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1990
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Cat on a Hot Tin Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-324378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
+  - id: "playbill-324378-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Kathleen Turner"
+    recipient_type: "person"
+    person_id: "62558"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-324378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
+  - id: "playbill-324378-1990-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1990
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Charles Durning"
+    recipient_type: "person"
+    person_id: "16205"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-324378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-eugene-oneill-theatre-vault-0000004704"
 source_material:
   work: null
   author: null
@@ -499,6 +574,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -673,15 +751,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actress (Play) | Kathleen Turner | nominated |
 | 1990 | Actor (Featured Role – Play) | Charles Durning | won |
 | 1990 | Actress (Featured Role – Play) | Polly Holliday | nominated |
+| 1990 | Outstanding Featured Actor in a Play | Charles Durning | won |
+| 1990 | Outstanding Revival | Cat on a Hot Tin Roof | nominated |
+| 1990 | Outstanding Revival of a Play | Cat on a Hot Tin Roof | won |
+| 1990 | Outstanding Actress in a Play | Kathleen Turner | nominated |
+| 1990 | Outstanding Actor in a Play | Charles Durning | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -708,3 +791,4 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

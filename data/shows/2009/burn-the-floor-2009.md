@@ -777,7 +777,22 @@ wikipedia:
   summary: "Burn the Floor is a live dance show which has performed around the world, including on Broadway in New York City and the West End in London. Since 1997, Burn the Floor has performed in over 130 countries worldwide. The show has also featured several alumni of various international versions of Strictly Come Dancing and So You Think You Can Dance."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324657-2010-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Maksim Chmerkovskiy"
+    recipient_type: "person"
+    person_id: "71731"
+    productions:
+      - "Burn the Floor"
+    production_ids:
+      - "bway-324657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/burn-the-floor-longacre-theatre-vault-0000006848"
 source_material:
   work: null
   author: null
@@ -790,7 +805,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -807,6 +821,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Burn the Floor
@@ -1025,7 +1042,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Outstanding Male Dancer in a Broadway Show | Maksim Chmerkovskiy | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1041,7 +1064,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -1050,3 +1072,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burn the Floor](https://en.wikipedia.org/wiki/Burn_the_Floor) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -322,7 +322,52 @@ wikipedia:
   summary: "Billy Budd is a play by Louis O. Coxe and Robert H. Chapman based on Herman Melville's novella of the same name. Originally titled Uniform of Flesh, the play premiered Off-Broadway in 1949. Coxe and Chapman restructured and retitled the work for its Broadway debut in 1951. The revised version was a critical success, winning the Donaldson Award for Best First Play and the Outer Critics Circle Award for Best Play in 1951. In 1952 the play was adapted for the television anthology series Schlitz Playhouse of Stars, and Peter Ustinov later adapted it into a film that premiered in 1962."
   plot: "The play is set aboard the British naval vessel HMS Indomitable in 1798. Billy Budd is a handsome, young, and pure-hearted sailor who sees only good in other people. His counter is John Claggart, the Master-at-Arms, who is sadistic, bitter, and hateful of life.\nClaggart becomes envious of Budd's popularity with the crew and falsely accuses him of mutiny. Unable to verbally defend himself due to a stutter which renders him speechless, Budd physically lashes out at Claggart in frustration and accidentally kills him. Although Captain Vere and his fellow officers comprehend that Claggart's death was not motivated by murderous intent, under the law Budd is guilty of killing a superior officer and must be hanged."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322795-1951-best-american-play-00"
+    award: "Best American Play"
+    year: 1951
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Louis O. Coxe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Billy Budd"
+    production_ids:
+      - "bway-322795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-budd-biltmore-theatre-vault-0000001561"
+  - id: "playbill-322795-1951-best-american-play-01"
+    award: "Best American Play"
+    year: 1951
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Robert Chapman"
+    recipient_type: "person"
+    person_id: "pbp-robertchapman"
+    productions:
+      - "Billy Budd"
+    production_ids:
+      - "bway-322795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-budd-biltmore-theatre-vault-0000001561"
+  - id: "playbill-322795-1951-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1951
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Billy Budd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Budd"
+    production_ids:
+      - "bway-322795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-budd-biltmore-theatre-vault-0000001561"
 source_material:
   work: null
   author: null
@@ -338,7 +383,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -352,6 +396,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Billy Budd
@@ -498,7 +545,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Best American Play | Louis O. Coxe | nominated |
+| 1951 | Best American Play | Robert Chapman | nominated |
+| 1951 | Outstanding Play | Billy Budd | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -517,7 +572,6 @@ Claggart becomes envious of Budd's popularity with the crew and falsely accuses 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -525,3 +579,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Budd (play)](https://en.wikipedia.org/wiki/Billy_Budd_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

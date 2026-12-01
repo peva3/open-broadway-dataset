@@ -340,7 +340,22 @@ wikipedia:
   summary: "Don Juan (Spanish: [doŋ ˈxwan]), also known as Don Giovanni (Italian), is a legendary fictional Spanish libertine who devotes his life to seducing women. \nThe original version of the story of Don Juan appears in the 1630 play El burlador de Sevilla y convidado de piedra (The Trickster of Seville and the Stone Guest) by Tirso de Molina. The play includes most of the elements found and later adapted in subsequent works, including the setting (Seville), the characters (Don Juan, his servant, his love interest, and her father, whom he kills), moralistic themes (honor, violence and seduction, vice and retribution), and the dramatic, supernatural ending in which Don Juan dines with and is then dragged down to hell by the stone statue of the father he had previously slain. Tirso de Molina's play was subsequently adapted into numerous plays and poems, of which the most famous include a 1665 play, Dom Juan, by Molière; a 1787 opera, Don Giovanni, with music by Mozart and a libretto by Lorenzo da Ponte largely adapting Tirso de Molina's play; a satirical and epic poem, Don Juan, by Lord Byron; and Don Juan Tenorio, a romantic play by José Zorrilla.\nBy linguistic extension, from the name of …"
   plot: "There have been many versions of the Don Juan story, but the basic outline remains the same: Don Juan is a wealthy Andalusian libertine who devotes his life to seducing women. He takes great pride in his ability to seduce women of all ages and stations in life, and he often disguises himself and assumes other identities in order to seduce women. The aphorism that Don Juan lives by is: \"Tan largo me lo fiáis\" (translated as \"What a long term you are giving me!\"). This is his way of indicating that he is young and that death is still distant—he thinks he has plenty of time to repent later for his sins.\nHis life is also punctuated with violence and gambling, and in most versions he kills a man: Don Gonzalo (the Commendatore), the father of Doña Ana, a girl he has seduced. This murder leads to the famous \"last supper\" scene, where Don Juan invites a statue of Don Gonzalo to dinner. There are different versions of the outcome: in some versions Don Juan dies, having been denied salvation by God; in other versions he willingly goes to Hell, having refused to repent; in some versions Don Juan asks for and receives a divine pardon."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322133-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "Don Juan"
+    production_ids:
+      - "bway-322133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/don-juan-lyceum-theatre-vault-0000007132"
 source_material:
   work: null
   author: null
@@ -353,7 +368,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -367,6 +381,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Don Juan
@@ -511,7 +528,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1973 | Outstanding Performance | John McMartin | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -528,7 +551,6 @@ His life is also punctuated with violence and gambling, and in most versions he 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -536,3 +558,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Don Juan](https://en.wikipedia.org/wiki/Don_Juan) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1038,6 +1038,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Dava Huesca"
+    recipient_type: "person"
+    person_id: "pbp-davahuesca"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2026
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cats: The Jellicle Ball"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Robert “Silk” Mason"
+    recipient_type: "person"
+    person_id: "pbp-robertsilkmason"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Sydney James Harcourt"
+    recipient_type: "person"
+    person_id: "102546"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Baby Byrne"
+    recipient_type: "person"
+    person_id: "pbp-babybyrne"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jonathan Burke"
+    recipient_type: "person"
+    person_id: "59104"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2026
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Omari Wiles"
+    recipient_type: "person"
+    person_id: "pbp-omariwiles"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2026
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Arturo Lyons"
+    recipient_type: "person"
+    person_id: "pbp-arturolyons"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2026
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "Nikiya Mathis"
+    recipient_type: "person"
+    person_id: "pbp-nikiyamathis"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2026
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Qween Jean"
+    recipient_type: "person"
+    person_id: "pbp-qweenjean"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2026
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Rachel Hauck"
+    recipient_type: "person"
+    person_id: "90844"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Omari Wiles"
+    recipient_type: "person"
+    person_id: "pbp-omariwiles"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Arturo Lyons"
+    recipient_type: "person"
+    person_id: "pbp-arturolyons"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cats: The Jellicle Ball"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Zhailon Levingston"
+    recipient_type: "person"
+    person_id: "pbp-zhailonlevingston"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-direction-of-a-musical-01"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Bill Rauch"
+    recipient_type: "person"
+    person_id: "11246"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2026
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Adam Honoré"
+    recipient_type: "person"
+    person_id: "pbp-adamhonore"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
+  - id: "playbill-pb-catsthejellicleball-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Robert “Silk” Mason"
+    recipient_type: "person"
+    person_id: "pbp-robertsilkmason"
+    productions:
+      - "Cats: The Jellicle Ball"
+    production_ids:
+      - "pb-catsthejellicleball-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cats-the-jellicle-ball-broadway-broadhurst-theatre-2026"
 source_material:
   work: null
   author: null
@@ -1063,6 +1348,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1303,9 +1591,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 6 nominations.
+Awards: 9 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Musical | Cats: The Jellicle Ball | nominated |
 | 2026 | Best Performance by an Actor in a Featured Role in a Musical | André De Shields | nominated |
@@ -1316,8 +1604,27 @@ Tony Awards: 3 wins, 6 nominations.
 | 2026 | Best Direction of a Musical | Zhailon Levingston and Bill Rauch | won |
 | 2026 | Best Choreography | Omari Wiles and Arturo Lyons | won |
 | 2026 | Best Orchestrations | Andrew Lloyd Webber, David Wilson, Trevor Holder and Doug Schadt | nominated |
+| 2026 | Outstanding Dancer in a Broadway Show | Dava Huesca | nominated |
+| 2026 | Outstanding Ensemble in a Broadway Show | Cats: The Jellicle Ball | nominated |
+| 2026 | Outstanding Dancer in a Broadway Show | Robert “Silk” Mason | won |
+| 2026 | Outstanding Dancer in a Broadway Show | Sydney James Harcourt | nominated |
+| 2026 | Outstanding Dancer in a Broadway Show | Baby Byrne | nominated |
+| 2026 | Outstanding Dancer in a Broadway Show | Jonathan Burke | nominated |
+| 2026 | Outstanding Choreography in a Broadway Show | Omari Wiles | nominated |
+| 2026 | Outstanding Choreography in a Broadway Show | Arturo Lyons | nominated |
+| 2026 | Outstanding Wig and Hair Design | Nikiya Mathis | won |
+| 2026 | Outstanding Costume Design of a Musical | Qween Jean | won |
+| 2026 | Outstanding Scenic Design of a Musical | Rachel Hauck | nominated |
+| 2026 | Outstanding Choreography | Omari Wiles | won |
+| 2026 | Outstanding Choreography | Arturo Lyons | won |
+| 2026 | Outstanding Revival of a Musical | Cats: The Jellicle Ball | nominated |
+| 2026 | Distinguished Performance | André De Shields | nominated |
+| 2026 | Outstanding Direction of a Musical | Zhailon Levingston | nominated |
+| 2026 | Outstanding Direction of a Musical | Bill Rauch | nominated |
+| 2026 | Outstanding Lighting Design | Adam Honoré | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Robert “Silk” Mason | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1343,3 +1650,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

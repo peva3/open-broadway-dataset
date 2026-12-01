@@ -1485,6 +1485,276 @@ awards:
     note: "Music & Lyrics: David Yazbek"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-4251-2005-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2005
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jeffrey Lane"
+    recipient_type: "person"
+    person_id: "54317"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sherie Rene Scott"
+    recipient_type: "person"
+    person_id: "99772"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2005
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Dirty Rotten Scoundrels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregory Jbara"
+    recipient_type: "person"
+    person_id: "41982"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2005
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2005
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Dirty Rotten Scoundrels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2005
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Dirty Rotten Scoundrels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Dirty Rotten Scoundrels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sherie Rene Scott"
+    recipient_type: "person"
+    person_id: "99772"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
+  - id: "playbill-4251-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Dirty Rotten Scoundrels"
+    production_ids:
+      - "bway-4251"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-rotten-scoundrels-imperial-theatre-vault-0000006031"
 source_material:
   work: null
   author: null
@@ -1512,6 +1782,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1804,9 +2077,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 10 nominations.
+Awards: 5 wins, 24 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Musical) | Norbert Leo Butz | won |
 | 2005 | Actor (Musical) | John Lithgow | nominated |
@@ -1819,8 +2092,26 @@ Tony Awards: 1 win, 10 nominations.
 | 2005 | Musical | Dirty Rotten Scoundrels | nominated |
 | 2005 | Orchestrations | Harold Wheeler | nominated |
 | 2005 | Original Musical Score | Dirty Rotten Scoundrels | nominated |
+| 2005 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 2005 | Outstanding Book of a Musical | Jeffrey Lane | nominated |
+| 2005 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Joanna Gleason | nominated |
+| 2005 | Outstanding Actor in a Musical | Norbert Leo Butz | won |
+| 2005 | Outstanding Actress in a Musical | Sherie Rene Scott | nominated |
+| 2005 | Outstanding Musical | Dirty Rotten Scoundrels | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Gregory Jbara | nominated |
+| 2005 | Outstanding Lyrics | David Yazbek | nominated |
+| 2005 | Outstanding Music | David Yazbek | nominated |
+| 2005 | Outstanding New Broadway Musical | Dirty Rotten Scoundrels | won |
+| 2005 | Distinguished Production of a Musical | Dirty Rotten Scoundrels | won |
+| 2005 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2005 | Outstanding New Broadway Musical | Dirty Rotten Scoundrels | nominated |
+| 2005 | Outstanding Actor in a Musical | Norbert Leo Butz | won |
+| 2005 | Outstanding Actress in a Musical | Sherie Rene Scott | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Joanna Gleason | nominated |
+| 2005 | Outstanding Director of a Musical | Jack O'Brien | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1846,3 +2137,4 @@ Freddy meets with Christine at the hotel where he tells her his condition isn't 
 - `wikipedia` — [Dirty Rotten Scoundrels (musical)](https://en.wikipedia.org/wiki/Dirty_Rotten_Scoundrels_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -270,6 +270,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "playbill-8593-1959-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1959
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Oliver Messel"
+    recipient_type: "person"
+    person_id: "85981"
+    productions:
+      - "Rashomon"
+    production_ids:
+      - "bway-8593"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rashomon-music-box-theatre-vault-0000002634"
 source_material:
   work: null
   author: null
@@ -297,6 +312,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -429,15 +447,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Costume Designer | Oliver Messel | nominated |
 | 1959 | Director [Play or Musical] | Peter Glenville | nominated |
 | 1959 | Scenic Designer | Oliver Messel | nominated |
+| 1959 | Outstanding Set Design | Oliver Messel | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -469,3 +488,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Rashomon](https://en.wikipedia.org/wiki/Rashomon) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

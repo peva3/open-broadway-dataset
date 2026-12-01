@@ -519,6 +519,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329980-2012-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2012
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Daphne Rubin-Vega"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-329980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-broadhurst-theatre-vault-0000013873"
+  - id: "playbill-329980-2012-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2012
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Nicole Ari Parker"
+    recipient_type: "person"
+    person_id: "84766"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-329980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-broadhurst-theatre-vault-0000013873"
 source_material:
   work: null
   author: null
@@ -546,6 +576,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -719,13 +752,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Costume Design (Play) | Paul Tazewell | nominated |
+| 2012 | Outstanding Featured Actress in a Play | Daphne Rubin-Vega | nominated |
+| 2012 | Outstanding Actress in a Play | Nicole Ari Parker | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -754,3 +789,4 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

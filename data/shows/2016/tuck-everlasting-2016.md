@@ -695,6 +695,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-330662-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Deanna Doyle"
+    recipient_type: "person"
+    person_id: "22612"
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Tuck Everlasting"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Terrence Mann"
+    recipient_type: "person"
+    person_id: "103492"
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2016
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Tuck Everlasting"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2016
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Walt Spangler"
+    recipient_type: "person"
+    person_id: "108898"
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
+  - id: "playbill-330662-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sarah Charles Lewis"
+    recipient_type: "person"
+    person_id: "98704"
+    productions:
+      - "Tuck Everlasting"
+    production_ids:
+      - "bway-330662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tuck-everlasting-broadhurst-theatre-vault-0000014120"
 source_material:
   work: null
   author: null
@@ -722,6 +827,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -951,13 +1059,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Costume Design (Musical) | Gregg Barnes | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Deanna Doyle | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Casey Nicholaw | nominated |
+| 2016 | Distinguished Production of a Musical | Tuck Everlasting | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Terrence Mann | nominated |
+| 2016 | Outstanding New Broadway Musical | Tuck Everlasting | nominated |
+| 2016 | Outstanding Set Design | Walt Spangler | nominated |
+| 2016 | Theatre World Award | Sarah Charles Lewis | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -989,3 +1104,4 @@ The Man in the Yellow Suit blackmails the Fosters into signing over ownership of
 - `wikipedia` — [Tuck Everlasting (musical)](https://en.wikipedia.org/wiki/Tuck_Everlasting_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

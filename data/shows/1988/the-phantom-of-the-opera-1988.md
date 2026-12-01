@@ -12141,6 +12141,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-6624-1988-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1988
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Michael Crawford"
+    recipient_type: "person"
+    person_id: "78553"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1988
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1988
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 1988
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "David Cullen"
+    recipient_type: "person"
+    person_id: "21650"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1988
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Maria Björnson"
+    recipient_type: "person"
+    person_id: "pbp-mariabjornson"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1988
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Maria Björnson"
+    recipient_type: "person"
+    person_id: "pbp-mariabjornson"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1988
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sarah Brightman"
+    recipient_type: "person"
+    person_id: "98693"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1988
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Gillian Lynne"
+    recipient_type: "person"
+    person_id: "40560"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1988
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1988
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-best-musical-00"
+    award: "Best Musical"
+    year: 1988
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-best-musical-01"
+    award: "Best Musical"
+    year: 1988
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Charles Hart"
+    recipient_type: "person"
+    person_id: "16450"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-best-musical-02"
+    award: "Best Musical"
+    year: 1988
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Richard Stilgoe"
+    recipient_type: "person"
+    person_id: "93172"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1988
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Michael Crawford"
+    recipient_type: "person"
+    person_id: "78553"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1988
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1988
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
+  - id: "playbill-6624-1988-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1988
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "The Phantom of the Opera"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Phantom of the Opera"
+    production_ids:
+      - "bway-6624"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-phantom-of-the-opera-majestic-theatre-vault-0000007818"
 source_material:
   work: null
   author: null
@@ -12168,6 +12453,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -12883,9 +13171,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 7 wins, 3 nominations.
+Awards: 19 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Musical) | Michael Crawford | won |
 | 1988 | Actress (Featured Role – Musical) | Judy Kaye | won |
@@ -12897,8 +13185,27 @@ Tony Awards: 7 wins, 3 nominations.
 | 1988 | Musical | The Phantom of the Opera | won |
 | 1988 | Original Musical Score | The Phantom of the Opera | nominated |
 | 1988 | Scenic Designer | Maria Björnson | won |
+| 1988 | Outstanding Actor in a Musical | Michael Crawford | won |
+| 1988 | Outstanding Lighting Design | Andrew Bridge | won |
+| 1988 | Outstanding Orchestrations | Andrew Lloyd Webber | won |
+| 1988 | Outstanding Orchestrations | David Cullen | won |
+| 1988 | Outstanding Music | Andrew Lloyd Webber | won |
+| 1988 | Outstanding Set Design | Maria Björnson | won |
+| 1988 | Outstanding Costume Design | Maria Björnson | won |
+| 1988 | Outstanding Actress in a Musical | Sarah Brightman | nominated |
+| 1988 | Outstanding Choreography | Gillian Lynne | nominated |
+| 1988 | Outstanding Musical | The Phantom of the Opera | nominated |
+| 1988 | Outstanding Featured Actress in a Musical | Judy Kaye | nominated |
+| 1988 | Outstanding Director of a Musical | Harold Prince | won |
+| 1988 | Best Musical | Andrew Lloyd Webber | nominated |
+| 1988 | Best Musical | Charles Hart | nominated |
+| 1988 | Best Musical | Richard Stilgoe | nominated |
+| 1988 | Outstanding Actor in a Musical | Michael Crawford | won |
+| 1988 | Outstanding New Broadway Musical | The Phantom of the Opera | won |
+| 1988 | Outstanding Lighting Design | Andrew Bridge | won |
+| 1988 | Outstanding Set Design | The Phantom of the Opera | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -12927,3 +13234,4 @@ The première of Il Muto goes well until the Phantom enchants Carlotta's voice, 
 - `wikipedia` — [The Phantom of the Opera (musical)](https://en.wikipedia.org/wiki/The_Phantom_of_the_Opera_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

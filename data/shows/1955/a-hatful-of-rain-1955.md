@@ -227,6 +227,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322916-1956-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1956
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Anthony Franciosa"
+    recipient_type: "person"
+    person_id: "6169"
+    productions:
+      - "A Hatful of Rain"
+    production_ids:
+      - "bway-322916"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-hatful-of-rain-lyceum-theatre-vault-0000007178"
+  - id: "playbill-322916-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anthony Franciosa"
+    recipient_type: "person"
+    person_id: "6169"
+    productions:
+      - "A Hatful of Rain"
+    production_ids:
+      - "bway-322916"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-hatful-of-rain-lyceum-theatre-vault-0000007178"
 source_material:
   work: null
   author: null
@@ -255,6 +285,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -381,14 +414,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actor (Play) | Ben Gazzara | nominated |
 | 1956 | Actor (Featured Role – Play) | Anthony Franciosa | nominated |
+| 1956 | Outstanding Actor in a Play | Anthony Franciosa | won |
+| 1956 | Theatre World Award | Anthony Franciosa | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -418,3 +453,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Hatful of Rain](https://en.wikipedia.org/wiki/A_Hatful_of_Rain) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

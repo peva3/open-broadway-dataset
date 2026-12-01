@@ -721,6 +721,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11363-2008-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2008
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Cyrano de Bergerac"
+    production_ids:
+      - "bway-11363"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065"
+  - id: "playbill-11363-2008-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2008
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Cyrano de Bergerac"
+    production_ids:
+      - "bway-11363"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065"
+  - id: "playbill-11363-2008-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2008
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Cyrano de Bergerac"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cyrano de Bergerac"
+    production_ids:
+      - "bway-11363"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cyrano-de-bergerac-richard-rodgers-theatre-vault-0000003065"
 source_material:
   work: null
   author: null
@@ -747,6 +792,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -980,13 +1028,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Costume Design (Play) | Gregory Gale | nominated |
+| 2008 | Outstanding Actor in a Play | Kevin Kline | nominated |
+| 2008 | Outstanding Actor in a Play | Kevin Kline | won |
+| 2008 | Outstanding Revival of a Play | Cyrano de Bergerac | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1007,3 +1058,4 @@ Hercule Savinien de Cyrano de Bergerac, a cadet (nobleman serving as a soldier) 
 - `wikipedia` — [Cyrano de Bergerac (play)](https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1433,6 +1433,471 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331011-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ana Villafañe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Carlos E. Gonzalez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Luis Salgado"
+    recipient_type: "person"
+    person_id: "70143"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Luis Salgado"
+    recipient_type: "person"
+    person_id: "70143"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Lee Zarrett"
+    recipient_type: "person"
+    person_id: "65775"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Tanairi Sade Vazquez"
+    recipient_type: "person"
+    person_id: "103031"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Nina Lafarga"
+    recipient_type: "person"
+    person_id: "84945"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Omar Lopez-Cepero"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Marielys Molina"
+    recipient_type: "person"
+    person_id: "73781"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Marcos Santana"
+    recipient_type: "person"
+    person_id: "72215"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Doreen Montalvo"
+    recipient_type: "person"
+    person_id: "24584"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Eliseo Román"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-09"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jennifer Sánchez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-10"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Liz Ramos"
+    recipient_type: "person"
+    person_id: "68141"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-11"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Eric Ulloa"
+    recipient_type: "person"
+    person_id: "31275"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-12"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Brett Sturgis"
+    recipient_type: "person"
+    person_id: "12783"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-13"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Genny Lis Padilla"
+    recipient_type: "person"
+    person_id: "38158"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-14"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Carlos E. Gonzalez"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-15"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Linedy Genao"
+    recipient_type: "person"
+    person_id: "67873"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-16"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Henry Gainza"
+    recipient_type: "person"
+    person_id: "46137"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-ensemble-in-a-broadway-show-17"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "David Baida"
+    recipient_type: "person"
+    person_id: "21515"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "On Your Feet!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Ana Villafañe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2016
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Emilio Sosa"
+    recipient_type: "person"
+    person_id: "30660"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2016
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Andréa Burns"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2016
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "On Your Feet!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2016
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2016
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "On Your Feet!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
+  - id: "playbill-331011-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ana Villafañe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "On Your Feet!"
+    production_ids:
+      - "bway-331011"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-feet-marquis-theatre-vault-0000014080"
 source_material:
   work: null
   author: null
@@ -1461,6 +1926,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1750,13 +2218,44 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 29 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Choreographer | Sergio Trujillo | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Ana Villafañe | nominated |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Carlos E. Gonzalez | nominated |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Luis Salgado | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Sergio Trujillo | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Luis Salgado | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Lee Zarrett | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Tanairi Sade Vazquez | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Nina Lafarga | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Omar Lopez-Cepero | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Marielys Molina | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Marcos Santana | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Doreen Montalvo | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Eliseo Román | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jennifer Sánchez | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Liz Ramos | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Eric Ulloa | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Brett Sturgis | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Genny Lis Padilla | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Carlos E. Gonzalez | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Linedy Genao | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Henry Gainza | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | David Baida | nominated |
+| 2016 | Distinguished Production of a Musical | On Your Feet! | nominated |
+| 2016 | Outstanding Actress in a Musical | Ana Villafañe | nominated |
+| 2016 | Outstanding Costume Design | Emilio Sosa | nominated |
+| 2016 | Outstanding Choreographer | Sergio Trujillo | won |
+| 2016 | Outstanding Featured Actress in a Musical | Andréa Burns | nominated |
+| 2016 | Outstanding New Broadway Musical | On Your Feet! | nominated |
+| 2016 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2016 | Outstanding Book of a Musical | On Your Feet! | nominated |
+| 2016 | Theatre World Award | Ana Villafañe | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1779,3 +2278,4 @@ No plot summary recorded.
 - `wikipedia` — [On Your Feet](https://en.wikipedia.org/wiki/On_Your_Feet) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

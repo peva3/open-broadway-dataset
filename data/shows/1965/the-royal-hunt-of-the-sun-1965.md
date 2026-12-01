@@ -528,7 +528,37 @@ wikipedia:
   summary: "The Royal Hunt of the Sun is a 1964 play by Peter Shaffer that dramatizes the relation of two worlds entering into conflict by portraying two characters: Atahuallpa and Francisco Pizarro."
   plot: "The play begins in Spain, where Pizarro recruits 167 men for an expedition to Peru. He is accompanied by his second-in-command Hernando de Soto, and Vincente de Valverde, a Catholic priest determined to spread the shining light of Christianity. It is narrated or commented upon by Old Martin, a jaded man in his mid-fifties. Young Martin – another character in the play – is his younger counterpart, integrated with the time-frame in which the expedition commences. At the beginning of the voyage he is obsessed with chivalry, glory and honour, but becomes increasingly disillusioned throughout, as Pizarro's crisis of faith also unravels.\nThe Spanish invade Peru, hungry for gold. After many weeks, they climb a mountain to reach the abode of Atahualpa, the king of Incas and also the son of the Sun god. The Spaniards massacre 3,000 Incas and take Atahualpa captive. Instead of killing him, Pizarro makes a deal with Atahualpa whereby, if he fills an entire room with objects made from gold in two months, Atahualpa will be set free and will not harm Pizarro. As the room fills up, Pizarro and Atahualpa become increasingly close. Pizarro, who suffers constant pain from an old wound, has a crisis of faith. He reveals to Martin that he used to dream of the Sun God as a child. When the room is finally filled, Pizarro asks Atahualpa to swear to leave his men unharmed, but the king refuses. The Spaniards urge Pizarro to have Atahualpa executed, and the beginnings of a mutiny against Pizarro stir. Atahualpa tells Pizarro to allow his men to kill him, because, as the son of the Sun, he will revive the morning after anybody kills him. Pizarro agrees to do this, and is inducted into the Incan religion by Atahualpa personally. Atahualpa is decreed to burn at the stake, and Pizarro has this changed to strangling (since Atahualpa's body is required intact for the rebirth to work) if Atahualpa agrees to be baptised. He does so, and is strangled. Pizarro waits until dawn with the body, but it does not re-awake, leading him to hold the body and weep while Old Martin narrates the end of the story."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-9319-1966-best-play-00"
+    award: "Best Play"
+    year: 1966
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Peter Shaffer"
+    recipient_type: "person"
+    person_id: "89429"
+    productions:
+      - "The Royal Hunt of the Sun"
+    production_ids:
+      - "bway-9319"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-hunt-of-the-sun-anta-playhouse-vault-0000005300"
+  - id: "playbill-9319-1966-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1966
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Carradine"
+    recipient_type: "person"
+    person_id: "21603"
+    productions:
+      - "The Royal Hunt of the Sun"
+    production_ids:
+      - "bway-9319"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-hunt-of-the-sun-anta-playhouse-vault-0000005300"
 source_material:
   work: null
   author: null
@@ -541,7 +571,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -555,6 +584,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Royal Hunt of the Sun
@@ -748,7 +780,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Best Play | Peter Shaffer | nominated |
+| 1966 | Theatre World Award | David Carradine | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -765,7 +804,6 @@ The Spanish invade Peru, hungry for gold. After many weeks, they climb a mountai
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -773,3 +811,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Hunt of the Sun](https://en.wikipedia.org/wiki/The_Royal_Hunt_of_the_Sun) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

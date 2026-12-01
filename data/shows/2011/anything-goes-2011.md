@@ -1470,6 +1470,366 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329805-2011-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Colin Donnell"
+    recipient_type: "person"
+    person_id: "19310"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2011
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Colin Donnell"
+    recipient_type: "person"
+    person_id: "19310"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2011
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Anything Goes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Adam Godley"
+    recipient_type: "person"
+    person_id: "776"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2011
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2011
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2011
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Colin Donnell"
+    recipient_type: "person"
+    person_id: "19310"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2011
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Anything Goes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Colin Donnell"
+    recipient_type: "person"
+    person_id: "19310"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Adam Godley"
+    recipient_type: "person"
+    person_id: "776"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2011
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Anything Goes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
+  - id: "playbill-329805-2011-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2011
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Anything Goes"
+    production_ids:
+      - "bway-329805"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anything-goes-stephen-sondheim-theatre-vault-0000013711"
 source_material:
   work: null
   author: null
@@ -1497,6 +1857,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1817,9 +2180,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 6 nominations.
+Awards: 14 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Musical) | Sutton Foster | won |
 | 2011 | Actor (Featured Role – Musical) | Adam Godley | nominated |
@@ -1830,8 +2193,32 @@ Tony Awards: 3 wins, 6 nominations.
 | 2011 | Revival (Musical) | Anything Goes | won |
 | 2011 | Scenic Design (Musical) | Derek McLane | nominated |
 | 2011 | Sound Design (Musical) | Brian Ronan | nominated |
+| 2011 | Outstanding Female Dancer in a Broadway Show | Laura Osnes | nominated |
+| 2011 | Outstanding Female Dancer in a Broadway Show | Sutton Foster | won |
+| 2011 | Outstanding Male Dancer in a Broadway Show | Colin Donnell | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Kathleen Marshall | nominated |
+| 2011 | Outstanding Actor in a Musical | Colin Donnell | nominated |
+| 2011 | Outstanding Revival of a Musical | Anything Goes | won |
+| 2011 | Outstanding Actress in a Musical | Sutton Foster | won |
+| 2011 | Outstanding Featured Actor in a Musical | Adam Godley | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Laura Osnes | nominated |
+| 2011 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2011 | Outstanding Choreography | Kathleen Marshall | won |
+| 2011 | Outstanding Set Design | Derek McLane | won |
+| 2011 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2011 | Outstanding Sound Design of a Musical | Brian Ronan | won |
+| 2011 | Distinguished Performance | Colin Donnell | nominated |
+| 2011 | Distinguished Revival of a Musical | Anything Goes | won |
+| 2011 | Outstanding Actress in a Musical | Sutton Foster | won |
+| 2011 | Outstanding Featured Actor in a Musical | Colin Donnell | nominated |
+| 2011 | Outstanding Featured Actor in a Musical | Adam Godley | won |
+| 2011 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Laura Osnes | nominated |
+| 2011 | Outstanding Revival of a Musical | Anything Goes | won |
+| 2011 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2011 | Outstanding Choreographer | Kathleen Marshall | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1853,3 +2240,4 @@ Five versions of the libretto of Anything Goes exist: the original 1934 libretto
 - `wikipedia` — [Anything Goes](https://en.wikipedia.org/wiki/Anything_Goes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

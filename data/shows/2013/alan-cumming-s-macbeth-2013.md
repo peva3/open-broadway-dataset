@@ -220,7 +220,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330644-2013-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2013
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Fergus O'Hare"
+    recipient_type: "person"
+    person_id: "33675"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-330644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-ethel-barrymore-theatre-vault-0000014000"
+  - id: "playbill-330644-2013-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2013
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Macbeth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-330644"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-ethel-barrymore-theatre-vault-0000014000"
 source_material:
   work: null
   author: null
@@ -236,7 +266,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -245,6 +274,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Alan Cumming's Macbeth
@@ -373,7 +405,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Outstanding Sound Design of a Play | Fergus O'Hare | nominated |
+| 2013 | Distinguished Revival of a Play | Macbeth | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -391,10 +430,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

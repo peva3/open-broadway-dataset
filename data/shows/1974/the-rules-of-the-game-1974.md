@@ -275,7 +275,22 @@ wikipedia:
   summary: "The Rules of the Game (Italian: Il gi(u)oco delle parti [il ˈdʒ(w)ɔːko ˈdelle ˈparti]) is a play by Luigi Pirandello. It was written and first performed during 1918 (and first published in 1919) at the time when his wife was suffering from mental illness, but before she was committed to a mental hospital. It was first performed at the Teatro Quirino in Rome, with Ruggero Ruggeri as Leone. The Italian title means The Game of Roles, but the play is not usually published with that title in English.\nThe characters in Pirandello's better-known work Six Characters in Search of an Author (1921) are rehearsing this play."
   plot: "Leone is estranged from his wife Silia who is having an affair with a man called Guido. Rather than allow himself to feel betrayed and angry, Leone chooses to empty himself of all emotion, becoming — in his own words — like an empty eggshell. He manipulates Guido into taking his place in a duel, in which Guido dies. Other characters include a group of drunken young men, who give Silia the opportunity for her scheming, and one of whom becomes the duellist; two friends of Leone, Barelli and Dr Spiga; and Leone's servant, Philip."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323546-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Dukes"
+    recipient_type: "person"
+    person_id: "21685"
+    productions:
+      - "The Rules of the Game"
+    production_ids:
+      - "bway-323546"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rules-of-the-game-helen-hayes-theatre-vault-0000004478"
 source_material:
   work: null
   author: null
@@ -288,7 +303,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -302,6 +316,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Rules of the Game
@@ -440,7 +457,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Featured Actor in a Play | David Dukes | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -456,7 +479,6 @@ Leone is estranged from his wife Silia who is having an affair with a man called
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -464,3 +486,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rules of the Game (play)](https://en.wikipedia.org/wiki/The_Rules_of_the_Game_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

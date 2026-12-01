@@ -793,6 +793,36 @@ awards:
     note: "Music & Lyrics: Harry Connick, Jr"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Thou Shalt Not"
+    production_ids:
+      - "bway-7525"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549"
+  - id: "playbill-7525-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "Thou Shalt Not"
+    production_ids:
+      - "bway-7525"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thou-shalt-not-plymouth-theatre-vault-0000009549"
 source_material:
   work: null
   author: null
@@ -820,6 +850,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1079,14 +1112,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Featured Role – Musical) | Norbert Leo Butz | nominated |
 | 2002 | Original Musical Score | Thou Shalt Not | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1108,3 +1143,4 @@ The jazz pianist Laurent LeClaire returns to New Orleans from World War II and r
 - `wikipedia` — [Thou Shalt Not (musical)](https://en.wikipedia.org/wiki/Thou_Shalt_Not_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

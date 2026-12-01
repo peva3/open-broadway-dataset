@@ -288,6 +288,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-321692-1971-best-american-play-00"
+    award: "Best American Play"
+    year: 1971
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "The Trial of the Catonsville Nine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trial of the Catonsville Nine"
+    production_ids:
+      - "bway-321692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trial-of-the-catonsville-nine-lyceum-theatre-vault-0000007136"
+  - id: "playbill-321692-1971-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 1971
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "The Trial of the Catonsville Nine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trial of the Catonsville Nine"
+    production_ids:
+      - "bway-321692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trial-of-the-catonsville-nine-lyceum-theatre-vault-0000007136"
 source_material:
   work: null
   author: null
@@ -312,6 +342,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -438,13 +471,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Director (Play) | Gordon Davidson | nominated |
+| 1971 | Best American Play | The Trial of the Catonsville Nine | nominated |
+| 1971 | Special Achievement Award | The Trial of the Catonsville Nine | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -469,3 +504,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

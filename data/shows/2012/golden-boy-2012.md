@@ -681,6 +681,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330280-2013-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2013
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Golden Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2013
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2013
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Golden Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2013
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2013
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2013
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Golden Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2013
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
+  - id: "playbill-330280-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Yvonne Strahovski"
+    recipient_type: "person"
+    person_id: "112444"
+    productions:
+      - "Golden Boy"
+    production_ids:
+      - "bway-330280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-boy-belasco-theatre-vault-0000013877"
 source_material:
   work: null
   author: null
@@ -707,6 +872,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -903,9 +1071,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 8 nominations.
+Awards: 1 win, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Featured Role – Play) | Danny Burstein | nominated |
 | 2013 | Actor (Featured Role – Play) | Tony Shalhoub | nominated |
@@ -915,8 +1083,19 @@ Tony Awards: 0 wins, 8 nominations.
 | 2013 | Revival (Play) | Golden Boy | nominated |
 | 2013 | Scenic Design (Play) | Michael Yeargan | nominated |
 | 2013 | Sound Design (Play) | Peter John Still and Marc Salzberg | nominated |
+| 2013 | Outstanding Set Design | Michael Yeargan | nominated |
+| 2013 | Outstanding Revival of a Play | Golden Boy | nominated |
+| 2013 | Outstanding Featured Actor in a Play | Tony Shalhoub | nominated |
+| 2013 | Distinguished Revival of a Play | Golden Boy | nominated |
+| 2013 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2013 | Outstanding Featured Actor in a Play | Danny Burstein | nominated |
+| 2013 | Outstanding Featured Actor in a Play | Tony Shalhoub | nominated |
+| 2013 | Outstanding Revival of a Play | Golden Boy | nominated |
+| 2013 | Outstanding Director of a Play | Bartlett Sher | nominated |
+| 2013 | Outstanding Set Design | Michael Yeargan | nominated |
+| 2013 | Theatre World Award | Yvonne Strahovski | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -939,3 +1118,4 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 - `wikipedia` — [Golden Boy (play)](https://en.wikipedia.org/wiki/Golden_Boy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

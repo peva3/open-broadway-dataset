@@ -220,6 +220,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-323724-1980-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1980
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Jenkins"
+    recipient_type: "person"
+    person_id: "21887"
+    productions:
+      - "I Ought to Be in Pictures"
+    production_ids:
+      - "bway-323724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-ought-to-be-in-pictures-eugene-oneill-theatre-vault-0000004716"
+  - id: "playbill-323724-1980-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1980
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Dinah Manoff"
+    recipient_type: "person"
+    person_id: "23598"
+    productions:
+      - "I Ought to Be in Pictures"
+    production_ids:
+      - "bway-323724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-ought-to-be-in-pictures-eugene-oneill-theatre-vault-0000004716"
 source_material:
   work: null
   author: null
@@ -247,6 +277,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -382,13 +415,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actress (Featured Role – Play) | Dinah Manoff | won |
+| 1980 | Outstanding Set Design | David Jenkins | nominated |
+| 1980 | Theatre World Award | Dinah Manoff | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -413,3 +448,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Ought to Be in Pictures](https://en.wikipedia.org/wiki/I_Ought_to_Be_in_Pictures) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

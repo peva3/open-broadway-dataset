@@ -283,7 +283,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2708-1966-best-play-00"
+    award: "Best Play"
+    year: 1966
+    category: "Best Play"
+    result: "won"
+    recipient: "Peter Weiss"
+    recipient_type: "person"
+    person_id: "89470"
+    productions:
+      - "The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton Under the Direction of the Marquis de Sade"
+    production_ids:
+      - "bway-2708"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-persecution-and-assassination-of-jean-paul-marat-as-performed-by-the-inmates-of-the-asylum-of-charenton-under-the-direction-of-the-marquis-de-sade-majestic-theatre-vault-0000007837"
 source_material:
   work: null
   author: null
@@ -301,7 +316,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -310,6 +324,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Persecution and Assassination of Jean-Paul Marat as Performed by the Inmates of the Asylum of Charenton under the Direction of the Marquis de Sade
@@ -433,7 +450,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1966 | Best Play | Peter Weiss | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -452,10 +475,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

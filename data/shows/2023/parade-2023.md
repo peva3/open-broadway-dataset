@@ -908,6 +908,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Micaela Diamond"
+    recipient_type: "person"
+    person_id: "78392"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2023
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Heather Gilbert"
+    recipient_type: "person"
+    person_id: "44856"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2023
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Jon Weston"
+    recipient_type: "person"
+    person_id: "59075"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Micaela Diamond"
+    recipient_type: "person"
+    person_id: "78392"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-special-citation-00"
+    award: "Special Citation"
+    year: 2023
+    category: "Special Citation"
+    result: "won"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2023
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2023
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Sven Ortel"
+    recipient_type: "person"
+    person_id: "102425"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Micaela Diamond"
+    recipient_type: "person"
+    person_id: "78392"
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
+  - id: "playbill-pb-parade-2023-02-26-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "pb-parade-2023-02-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/parade-broadway-bernard-b-jacobs-theatre-2023"
 source_material:
   work: null
   author: null
@@ -932,6 +1097,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1146,9 +1314,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 6 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Musical | Parade | won |
 | 2023 | Best Performance by an Actor in a Leading Role in a Musical | Ben Platt | nominated |
@@ -1156,8 +1324,19 @@ Tony Awards: 2 wins, 4 nominations.
 | 2023 | Best Costume Design of a Musical | Susan Hilferty | nominated |
 | 2023 | Best Lighting Design of a Musical | Heather Gilbert | nominated |
 | 2023 | Best Direction of a Musical | Michael Arden | won |
+| 2023 | Outstanding Revival of a Musical | Parade | won |
+| 2023 | Outstanding Lead Performance in a Musical | Micaela Diamond | nominated |
+| 2023 | Outstanding Lighting Design of a Musical | Heather Gilbert | nominated |
+| 2023 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
+| 2023 | Outstanding Revival of a Musical | Parade | nominated |
+| 2023 | Distinguished Performance | Micaela Diamond | nominated |
+| 2023 | Special Citation | Parade | won |
+| 2023 | Outstanding Director of a Musical | Michael Arden | won |
+| 2023 | Outstanding Projection and Video Design | Sven Ortel | nominated |
+| 2023 | Outstanding Lead Performer in a Broadway Musical | Micaela Diamond | nominated |
+| 2023 | Outstanding Revival of a Musical | Parade | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1182,3 +1361,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

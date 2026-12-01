@@ -106,7 +106,37 @@ wikipedia:
   summary: "Hosanna is a 1973 play by French-Canadian writer Michel Tremblay. The story takes place in the Montreal, Quebec, apartment of Hosanna, a drag queen dressed as Elizabeth Taylor's Cleopatra, and centres on the relationship between her and Cuirette, an aging \"stud\" and gay biker, after they have returned from a Halloween party. It became the first Canadian play about and starring a drag queen when it was performed at Théâtre de Quat'Sous in Montreal in 1973.\nThe play deals with several issues including gender identity, sexual identity, the ignorance and acceptance of ageing, and social expressions of homosexuality. Hosanna discusses her relationship with her mother and shows her anxieties over her knowledge of who she really is.  The scholar and activist Viviane Namaste has criticized Hosanna, which ends with its protagonist identifying as a gay man after a series of humiliations, as reinforcing a patriarchal, transphobic ideology in which a \"reliance on the ideas of illusion, deception, and betrayal presupposes that we as transgendered people do not know who we are. [...] It is through such a violently anti-transgendered discourse that Tremblay enables gay male …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321765-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Richard Monette"
+    recipient_type: "person"
+    person_id: "92988"
+    productions:
+      - "Hosanna"
+    production_ids:
+      - "bway-321765"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hosanna-bijou-theatre-vault-0000001387"
+  - id: "playbill-321765-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Hosanna"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hosanna"
+    production_ids:
+      - "bway-321765"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hosanna-bijou-theatre-vault-0000001387"
 source_material:
   work: null
   author: null
@@ -122,7 +152,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -136,6 +165,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Hosanna
@@ -244,7 +276,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Actor in a Play | Richard Monette | nominated |
+| 1975 | Outstanding New Play (Foreign) | Hosanna | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -262,7 +301,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -270,3 +308,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hosanna (play)](https://en.wikipedia.org/wiki/Hosanna_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

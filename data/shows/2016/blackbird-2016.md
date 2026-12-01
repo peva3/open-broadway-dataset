@@ -387,6 +387,51 @@ awards:
     note: "Producers: Scott Rudin, Eli Bush, Roger Berlind, William Berlind, Scott M. Delman, Peter May, Jon B. Platt, Len Blavatnik, Tulchin Bartner Productions, Jay Alix & Una Jackman, Heni Koenigsberg, Stacey Mindich, Wendy Federman, Joey Parnes, Sue Wagner, John Johnson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331396-2016-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2016
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Blackbird"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blackbird"
+    production_ids:
+      - "bway-331396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145"
+  - id: "playbill-331396-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Michelle Williams"
+    recipient_type: "person"
+    person_id: "79455"
+    productions:
+      - "Blackbird"
+    production_ids:
+      - "bway-331396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145"
+  - id: "playbill-331396-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Blackbird"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blackbird"
+    production_ids:
+      - "bway-331396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blackbird-belasco-theatre-vault-0000014145"
 source_material:
   work: null
   author: null
@@ -414,6 +459,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -558,15 +606,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Jeff Daniels | nominated |
 | 2016 | Actress (Play) | Michelle Williams | nominated |
 | 2016 | Revival (Play) | Blackbird | nominated |
+| 2016 | Distinguished Revival of a Play | Blackbird | nominated |
+| 2016 | Outstanding Actress in a Play | Michelle Williams | nominated |
+| 2016 | Outstanding Revival of a Play | Blackbird | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -589,3 +640,4 @@ Ray takes Una to the office break room, where the two engage in a long and diffi
 - `wikipedia` — [Blackbird (play)](https://en.wikipedia.org/wiki/Blackbird_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

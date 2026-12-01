@@ -677,6 +677,111 @@ awards:
     note: "Produced by Kenneth Waissman and Maxine Fox"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "playbill-2780-1974-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1974
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1974
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1974
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1974
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Janie Sell"
+    recipient_type: "person"
+    person_id: "53017"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Driver"
+    recipient_type: "person"
+    person_id: "57314"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
+  - id: "playbill-2780-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Janie Sell"
+    recipient_type: "person"
+    person_id: "53017"
+    productions:
+      - "Over Here!"
+    production_ids:
+      - "bway-2780"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/over-here-shubert-theatre-vault-0000010472"
 source_material:
   work: null
   author: null
@@ -704,6 +809,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -925,17 +1033,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 8 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actress (Featured Role – Musical) | Janie Sell | won |
 | 1974 | Choreographer | Patricia Birch | nominated |
 | 1974 | Costume Designer | Carrie F. Robbins | nominated |
 | 1974 | Director (Musical) | Tom Moore | nominated |
 | 1974 | Musical | Over Here! | nominated |
+| 1974 | Outstanding Set Design | Douglas W. Schmidt | won |
+| 1974 | Outstanding Costume Design | Carrie F. Robbins | won |
+| 1974 | Outstanding Actress in a Musical | Ann Reinking | won |
+| 1974 | Outstanding Actress in a Musical | Janie Sell | won |
+| 1974 | Theatre World Award | Ann Reinking | won |
+| 1974 | Theatre World Award | John Driver | won |
+| 1974 | Theatre World Award | Janie Sell | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -960,3 +1075,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Over Here!](https://en.wikipedia.org/wiki/Over_Here%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

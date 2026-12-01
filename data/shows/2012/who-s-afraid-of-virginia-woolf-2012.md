@@ -449,6 +449,156 @@ awards:
     note: "Producers: Jeffrey Richards, Jerry Frankel, Susan Quint Gallin, Mary Lu Roffe, Kit Seidel, Amy Danis & Mark Johannes, Patty Baker, Mark S. Golub & David S. Golub, Richard Gross, Jam Theatricals, Cheryl Lachowicz, Michael Palitz, Dramatic Forces/Angelina Fiordellisi, Luigi & Rose Caiola, Ken Greiner, Kathleen K. Johnson, Kirmser Ponturo Fund, Will Trice, GFour Productions, Steppenwolf Theatre Comp…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330362-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Pam MacKinnon"
+    recipient_type: "person"
+    person_id: "86599"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2013
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Amy Morton"
+    recipient_type: "person"
+    person_id: "4409"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Who's Afraid of Virginia Woolf?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2013
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "Who's Afraid of Virginia Woolf?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Pam MacKinnon"
+    recipient_type: "person"
+    person_id: "86599"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Who's Afraid of Virginia Woolf?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2013
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Amy Morton"
+    recipient_type: "person"
+    person_id: "4409"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
+  - id: "playbill-330362-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carrie Coon"
+    recipient_type: "person"
+    person_id: "15090"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-330362"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-booth-theatre-vault-0000013954"
 source_material:
   work: null
   author: null
@@ -476,6 +626,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -625,17 +778,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 9 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Play) | Tracy Letts | won |
 | 2013 | Actress (Play) | Amy Morton | nominated |
 | 2013 | Actress (Featured Role – Play) | Carrie Coon | nominated |
 | 2013 | Director (Play) | Pam MacKinnon | won |
 | 2013 | Revival (Play) | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Outstanding Director of a Play | Pam MacKinnon | won |
+| 2013 | Outstanding Actress in a Play | Amy Morton | nominated |
+| 2013 | Outstanding Actor in a Play | Tracy Letts | won |
+| 2013 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Distinguished Revival of a Play | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Outstanding Director of a Play | Pam MacKinnon | nominated |
+| 2013 | Outstanding Revival of a Play | Who's Afraid of Virginia Woolf? | won |
+| 2013 | Outstanding Actress in a Play | Amy Morton | nominated |
+| 2013 | Outstanding Actor in a Play | Tracy Letts | nominated |
+| 2013 | Theatre World Award | Carrie Coon | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -664,3 +827,4 @@ In …
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

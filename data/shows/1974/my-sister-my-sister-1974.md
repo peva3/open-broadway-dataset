@@ -224,7 +224,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321760-1974-outstanding-new-playwright-00"
+    award: "Outstanding New Playwright"
+    year: 1974
+    category: "Outstanding New Playwright"
+    result: "won"
+    recipient: "Ray Aranha"
+    recipient_type: "person"
+    person_id: "91464"
+    productions:
+      - "My Sister, My Sister"
+    production_ids:
+      - "bway-321760"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-sister-my-sister-little-theatre-vault-0000006742"
+  - id: "playbill-321760-1974-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1974
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Seret Scott"
+    recipient_type: "person"
+    person_id: "99276"
+    productions:
+      - "My Sister, My Sister"
+    production_ids:
+      - "bway-321760"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-sister-my-sister-little-theatre-vault-0000006742"
 source_material:
   work: null
   author: null
@@ -240,7 +270,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -249,6 +278,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # My Sister, My Sister
@@ -364,7 +396,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Outstanding New Playwright | Ray Aranha | won |
+| 1974 | Outstanding Performance | Seret Scott | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -382,10 +421,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

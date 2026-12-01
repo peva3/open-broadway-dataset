@@ -485,6 +485,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330871-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Daniel Radcliffe"
+    recipient_type: "person"
+    person_id: "21046"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
+  - id: "playbill-330871-2014-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2014
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Cripple of Inishmaan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
+  - id: "playbill-330871-2014-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2014
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Cripple of Inishmaan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
+  - id: "playbill-330871-2014-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2014
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
+  - id: "playbill-330871-2014-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2014
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Cripple of Inishmaan"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
+  - id: "playbill-330871-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sarah Greene"
+    recipient_type: "person"
+    person_id: "98730"
+    productions:
+      - "The Cripple of Inishmaan"
+    production_ids:
+      - "bway-330871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cripple-of-inishmaan-cort-theatre-vault-0000014054"
 source_material:
   work: null
   author: null
@@ -511,6 +601,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -680,9 +773,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Featured Role – Play) | Sarah Greene | nominated |
 | 2014 | Director (Play) | Michael Grandage | nominated |
@@ -690,8 +783,14 @@ Tony Awards: 0 wins, 6 nominations.
 | 2014 | Revival (Play) | The Cripple of Inishmaan | nominated |
 | 2014 | Scenic Design (Play) | Christopher Oram | nominated |
 | 2014 | Sound Design (Play) | Alex Baranowski | nominated |
+| 2014 | Outstanding Actor in a Play | Daniel Radcliffe | nominated |
+| 2014 | Outstanding Revival of a Play | The Cripple of Inishmaan | nominated |
+| 2014 | Distinguished Revival of a Play | The Cripple of Inishmaan | nominated |
+| 2014 | Outstanding Director of a Play | Michael Grandage | nominated |
+| 2014 | Outstanding Revival of a Play | The Cripple of Inishmaan | nominated |
+| 2014 | Theatre World Award | Sarah Greene | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -716,3 +815,4 @@ Billy is being tended to by Dr. McSharry in his aunts' shop. McSharry discovers 
 - `wikipedia` — [The Cripple of Inishmaan](https://en.wikipedia.org/wiki/The_Cripple_of_Inishmaan) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

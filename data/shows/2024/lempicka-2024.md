@@ -658,6 +658,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-333434-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Carson Kreitzer"
+    recipient_type: "person"
+    person_id: "15186"
+    productions:
+      - "Lempicka"
+    production_ids:
+      - "bway-333434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
+  - id: "playbill-333434-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Matt Gould"
+    recipient_type: "person"
+    person_id: "76584"
+    productions:
+      - "Lempicka"
+    production_ids:
+      - "bway-333434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
+  - id: "playbill-333434-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Eden Espinosa"
+    recipient_type: "person"
+    person_id: "26859"
+    productions:
+      - "Lempicka"
+    production_ids:
+      - "bway-333434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
+  - id: "playbill-333434-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Amber Iman"
+    recipient_type: "person"
+    person_id: "4223"
+    productions:
+      - "Lempicka"
+    production_ids:
+      - "bway-333434"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lempicka-broadway-longacre-theatre-2024"
 source_material:
   work: null
   author: null
@@ -685,6 +745,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -899,15 +962,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Eden Espinosa | nominated |
 | 2024 | Best Performance by an Actress in a Featured Role in a Musical | Amber Iman | nominated |
 | 2024 | Best Scenic Design of a Musical | Riccardo Hernández and Peter Nigrini | nominated |
+| 2024 | Outstanding Production of a Musical | Carson Kreitzer | nominated |
+| 2024 | Outstanding Production of a Musical | Matt Gould | nominated |
+| 2024 | Distinguished Performance | Eden Espinosa | nominated |
+| 2024 | Distinguished Performance | Amber Iman | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -934,3 +1001,4 @@ Tamara returns several times to the Dead Rat Cafe in search of Rafaela. Then, sh
 - `wikipedia` — [Lempicka (musical)](https://en.wikipedia.org/wiki/Lempicka_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

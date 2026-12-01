@@ -428,6 +428,126 @@ awards:
     note: "Produced by Bill Kenwright, Thelma Holt"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-311796-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Janet McTeer"
+    recipient_type: "person"
+    person_id: "52913"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Doll's House"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1997
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "A Doll's House"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Janet McTeer"
+    recipient_type: "person"
+    person_id: "52913"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1997
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Anthony Page"
+    recipient_type: "person"
+    person_id: "6228"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Doll's House"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
+  - id: "playbill-311796-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Janet McTeer"
+    recipient_type: "person"
+    person_id: "52913"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-311796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-belasco-theatre-vault-0000010766"
 source_material:
   work: null
   author: null
@@ -455,6 +575,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -620,16 +743,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 0 nominations.
+Awards: 9 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Play) | Janet McTeer | won |
 | 1997 | Actor (Featured Role – Play) | Owen Teale | won |
 | 1997 | Director (Play) | Anthony Page | won |
 | 1997 | Revival (Play) | A Doll's House | won |
+| 1997 | Outstanding Actress in a Play | Janet McTeer | won |
+| 1997 | Outstanding Revival of a Play | A Doll's House | won |
+| 1997 | Distinguished Production of a Revival | A Doll's House | nominated |
+| 1997 | Outstanding Actress in a Play | Janet McTeer | won |
+| 1997 | Outstanding Featured Actress in a Play | Jan Maxwell | nominated |
+| 1997 | Outstanding Director of a Play | Anthony Page | nominated |
+| 1997 | Outstanding Revival of a Play | A Doll's House | won |
+| 1997 | Theatre World Award | Janet McTeer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -656,3 +787,4 @@ Dr. Rank then arrives. Nora teases him and builds up to ask him for a favour, bu
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -611,6 +611,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11227-2007-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
+  - id: "playbill-11227-2007-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
+  - id: "playbill-11227-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
+  - id: "playbill-11227-2007-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
+  - id: "playbill-11227-2007-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2007
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Martin Short: Fame Becomes Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
+  - id: "playbill-11227-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mary Birdsong"
+    recipient_type: "person"
+    person_id: "75602"
+    productions:
+      - "Martin Short: Fame Becomes Me"
+    production_ids:
+      - "bway-11227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/martin-short-fame-becomes-me-bernard-b-jacobs-theatre-vault-0000010174"
 source_material:
   work: null
   author: null
@@ -635,6 +725,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -854,13 +947,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Featured Role – Musical) | Brooks Ashmanskas | nominated |
+| 2007 | Outstanding Lyrics | Scott Wittman | nominated |
+| 2007 | Outstanding Lyrics | Marc Shaiman | nominated |
+| 2007 | Outstanding Actor in a Musical | Martin Short | nominated |
+| 2007 | Outstanding Featured Actor in a Musical | Brooks Ashmanskas | nominated |
+| 2007 | Distinguished Production of a Musical | Martin Short: Fame Becomes Me | nominated |
+| 2007 | Theatre World Award | Mary Birdsong | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -884,3 +983,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

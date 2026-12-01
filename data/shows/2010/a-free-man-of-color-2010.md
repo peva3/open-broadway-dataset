@@ -785,7 +785,22 @@ wikipedia:
   summary: "A Free Man of Color is a play written by John Guare. The play is set in New Orleans in 1801 as the United States is attempting to purchase Louisiana from France, as well as some scenes taking place in Haiti and France. The story follows main character Jacques Cornet, \"a new world Don Juan\" and the wealthiest colored man in New Orleans. Cornet gains all of his money from his father who is a wealthy plantation owner. With extreme wealth comes much responsibility for which Cornet is not quite ready. Cornet spends his time searching for maps of the New World and sleeping with women all over the city who find Cornet's money very attractive. During the time of the play New Orleans lacked any true law and order and the city is a parade of young men and women. Guare directs the play through the actions of Cornet as he is able to meet with characters Thomas Jefferson and Napoleon Bonaparte throughout the play. By showing these confrontations the reader is able to learn about significant historical data such as the Yellow Fever, Napoleonic tactics, and the slave rebellion that nearly took over Santo Domingo's government. Cornet deals with a significant amount of adversity as the city goes …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329670-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Hould-Ward"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Free Man of Color"
+    production_ids:
+      - "bway-329670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-free-man-of-color-vivian-beaumont-theatre-vault-0000011211"
 source_material:
   work: null
   author: null
@@ -797,7 +812,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -814,6 +828,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Free Man Of Color
@@ -1054,7 +1071,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Outstanding Costume Design | Ann Hould-Ward | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1070,10 +1093,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Free Man of Color](https://en.wikipedia.org/wiki/A_Free_Man_of_Color) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

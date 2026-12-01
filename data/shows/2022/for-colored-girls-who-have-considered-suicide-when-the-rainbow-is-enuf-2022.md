@@ -521,6 +521,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2022
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "for colored girls who have considered suicide/when the rainbow is enuf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Tendayi Kuumba"
+    recipient_type: "person"
+    person_id: "103398"
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2022
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kenita R. Miller"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "for colored girls who have considered suicide/when the rainbow is enuf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2022
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "for colored girls who have considered suicide/when the rainbow is enuf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kenita R. Miller"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2022
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
+  - id: "playbill-pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2022
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "for colored girls who have considered suicide/when the rainbow is enuf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "for colored girls who have considered suicide/when the rainbow is enuf"
+    production_ids:
+      - "pb-forcoloredgirlswhohaveconsideredsuicidew-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enufbooth-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -545,6 +710,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -724,9 +892,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 2 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Kenita R. Miller | nominated |
@@ -735,8 +903,19 @@ Tony Awards: 0 wins, 7 nominations.
 | 2022 | Best Sound Design of a Play | Justin Ellington | nominated |
 | 2022 | Best Direction of a Play | Camille A. Brown | nominated |
 | 2022 | Best Choreography | Camille A. Brown | nominated |
+| 2022 | Outstanding Ensemble in a Broadway Show | for colored girls who have considered suicide/when the rainbow is enuf | won |
+| 2022 | Outstanding Female Dancer in a Broadway Show | Tendayi Kuumba | won |
+| 2022 | Outstanding Choreography in a Broadway Show | Camille A. Brown | nominated |
+| 2022 | Outstanding Featured Actress in a Play | Kenita R. Miller | nominated |
+| 2022 | Outstanding Revival of a Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
+| 2022 | Outstanding Direction of a Play | Camille A. Brown | nominated |
+| 2022 | Outstanding Revival of a Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
+| 2022 | Distinguished Performance | Kenita R. Miller | nominated |
+| 2022 | Outstanding Choreography | Camille A. Brown | nominated |
+| 2022 | Outstanding Director of a Play | Camille A. Brown | nominated |
+| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | for colored girls who have considered suicide/when the rainbow is enuf | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -761,3 +940,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

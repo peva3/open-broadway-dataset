@@ -1147,7 +1147,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Musical) | Ethel Merman | nominated |
 | 1960 | Actor (Featured Role – Musical) | Jack Klugman | nominated |
@@ -1158,7 +1158,7 @@ Tony Awards: 0 wins, 8 nominations.
 | 1960 | Musical | Gypsy | nominated |
 | 1960 | Scenic Design (Musical) | Jo Mielziner | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

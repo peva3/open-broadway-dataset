@@ -1518,6 +1518,381 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331455-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2017
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cameron Adams"
+    recipient_type: "person"
+    person_id: "14034"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2017
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2017
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2017
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2017
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2017
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Campbell Young Associates"
+    recipient_type: "person"
+    person_id: "14111"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2017
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Scott Rudin"
+    recipient_type: "person"
+    person_id: "99051"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bette Midler"
+    recipient_type: "person"
+    person_id: "10420"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gavin Creel"
+    recipient_type: "person"
+    person_id: "37808"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2017
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Hello, Dolly!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Baldwin"
+    recipient_type: "person"
+    person_id: "61985"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2017
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2017
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2017
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2017
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bette Midler"
+    recipient_type: "person"
+    person_id: "10420"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gavin Creel"
+    recipient_type: "person"
+    person_id: "37808"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2017-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2017
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Hello, Dolly!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
+  - id: "playbill-331455-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Charlie Stemp"
+    recipient_type: "person"
+    person_id: "pbp-charliestemp"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-331455"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-vault-0000014156"
 source_material:
   work: null
   author: null
@@ -1545,6 +1920,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1820,9 +2198,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 6 nominations.
+Awards: 14 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Musical) | David Hyde Pierce | nominated |
 | 2017 | Actress (Musical) | Bette Midler | won |
@@ -1834,8 +2212,33 @@ Tony Awards: 4 wins, 6 nominations.
 | 2017 | Orchestrations | Larry Hochman | nominated |
 | 2017 | Revival (Musical) | Hello, Dolly! | won |
 | 2017 | Scenic Design (Musical) | Santo Loquasto | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Warren Carlyle | nominated |
+| 2017 | Outstanding Ensemble in a Broadway Show | Cameron Adams | nominated |
+| 2017 | Outstanding Set Design for a Musical | Santo Loquasto | nominated |
+| 2017 | Outstanding Choreography | Warren Carlyle | nominated |
+| 2017 | Outstanding Costume Design of a Musical | Santo Loquasto | nominated |
+| 2017 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
+| 2017 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
+| 2017 | Outstanding Revival of a Musical | Scott Rudin | won |
+| 2017 | Outstanding Actress in a Musical | Bette Midler | won |
+| 2017 | Outstanding Featured Actor in a Musical | Gavin Creel | won |
+| 2017 | Outstanding Featured Actress in a Musical | Kate Baldwin | nominated |
+| 2017 | Outstanding Director of a Musical | Jerry Zaks | nominated |
+| 2017 | Outstanding Revival of a Musical | Hello, Dolly! | won |
+| 2017 | Distinguished Performance | David Hyde Pierce | nominated |
+| 2017 | Outstanding Featured Actress in a Musical | Kate Baldwin | nominated |
+| 2017 | Outstanding Director of a Musical | Jerry Zaks | nominated |
+| 2017 | Outstanding Choreographer | Warren Carlyle | won |
+| 2017 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 2017 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2017 | Outstanding Orchestrations | Larry Hochman | won |
+| 2017 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
+| 2017 | Outstanding Actress in a Musical | Bette Midler | won |
+| 2017 | Outstanding Featured Actor in a Musical | Gavin Creel | won |
+| 2017 | Outstanding Revival of a Musical | Hello, Dolly! | won |
+| 2018 | Outstanding Debut Performance | Charlie Stemp | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1857,3 +2260,4 @@ Sources: Tams-Witmark Guide to Musical Theatre Masterworks Broadway
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

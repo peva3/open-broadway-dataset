@@ -1445,6 +1445,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-7054-1991-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1991
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Susan H. Schulman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1991
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1991
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Alison Fraser"
+    recipient_type: "person"
+    person_id: "3592"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1991
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1991
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1991
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Daisy Eagan"
+    recipient_type: "person"
+    person_id: "20457"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1991
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Cameron Mitchell"
+    recipient_type: "person"
+    person_id: "57065"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1991
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1991
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Lucy Simon"
+    recipient_type: "person"
+    person_id: "70056"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1991
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1991
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Luker"
+    recipient_type: "person"
+    person_id: "91881"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1991
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Michael Lichtefeld"
+    recipient_type: "person"
+    person_id: "78900"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1991
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-best-musical-00"
+    award: "Best Musical"
+    year: 1991
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-best-musical-01"
+    award: "Best Musical"
+    year: 1991
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Lucy Simon"
+    recipient_type: "person"
+    person_id: "70056"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1991
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Daisy Eagan"
+    recipient_type: "person"
+    person_id: "20457"
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1991
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1991
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1991
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
+  - id: "playbill-7054-1991-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1991
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "The Secret Garden"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Garden"
+    production_ids:
+      - "bway-7054"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-garden-st-james-theatre-vault-0000004178"
 source_material:
   work: null
   author: null
@@ -1472,6 +1802,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1745,9 +2078,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 9 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actress (Featured Role – Musical) | Daisy Eagan | won |
 | 1991 | Actress (Featured Role – Musical) | Alison Fraser | nominated |
@@ -1756,8 +2089,30 @@ Tony Awards: 3 wins, 4 nominations.
 | 1991 | Musical | The Secret Garden | nominated |
 | 1991 | Original Musical Score | The Secret Garden | nominated |
 | 1991 | Scenic Designer | Heidi Landesman | won |
+| 1991 | Outstanding Director of a Musical | Susan H. Schulman | nominated |
+| 1991 | Outstanding Musical | The Secret Garden | nominated |
+| 1991 | Outstanding Featured Actress in a Musical | Alison Fraser | nominated |
+| 1991 | Outstanding Book of a Musical | Marsha Norman | won |
+| 1991 | Outstanding Orchestrations | William David Brohn | won |
+| 1991 | Outstanding Actress in a Musical | Daisy Eagan | nominated |
+| 1991 | Outstanding Featured Actor in a Musical | John Cameron Mitchell | nominated |
+| 1991 | Outstanding Lighting Design | Tharon Musser | nominated |
+| 1991 | Outstanding Music | Lucy Simon | nominated |
+| 1991 | Outstanding Set Design | The Secret Garden | won |
+| 1991 | Outstanding Featured Actress in a Musical | Rebecca Luker | nominated |
+| 1991 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
+| 1991 | Outstanding Choreography | Michael Lichtefeld | nominated |
+| 1991 | Outstanding Lyrics | Marsha Norman | nominated |
+| 1991 | Best Musical | Marsha Norman | nominated |
+| 1991 | Best Musical | Lucy Simon | nominated |
+| 1991 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
+| 1991 | Outstanding Actress in a Musical | Daisy Eagan | nominated |
+| 1991 | Outstanding New Broadway Musical | The Secret Garden | nominated |
+| 1991 | Outstanding Costume Design | The Secret Garden | won |
+| 1991 | Outstanding Lighting Design | The Secret Garden | won |
+| 1991 | Outstanding Set Design | The Secret Garden | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1779,3 +2134,4 @@ This synopsis describes the original Broadway production; the reworked London pr
 - `wikipedia` — [The Secret Garden (musical)](https://en.wikipedia.org/wiki/The_Secret_Garden_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -4689,6 +4689,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-6043-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1991
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Lea Salonga"
+    recipient_type: "person"
+    person_id: "65479"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1991
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1991
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1991
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Lea Salonga"
+    recipient_type: "person"
+    person_id: "65479"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1991
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Miss Saigon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1991
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
+  - id: "playbill-6043-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lea Salonga"
+    recipient_type: "person"
+    person_id: "65479"
+    productions:
+      - "Miss Saigon"
+    production_ids:
+      - "bway-6043"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/miss-saigon-broadway-theatre-vault-0000012256"
 source_material:
   work: null
   author: null
@@ -4716,6 +4851,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -5192,9 +5330,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 8 nominations.
+Awards: 11 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Musical) | Jonathan Pryce | won |
 | 1991 | Actress (Musical) | Lea Salonga | won |
@@ -5207,8 +5345,17 @@ Tony Awards: 3 wins, 8 nominations.
 | 1991 | Musical | Miss Saigon | nominated |
 | 1991 | Original Musical Score | Miss Saigon | nominated |
 | 1991 | Scenic Designer | John Napier | nominated |
+| 1991 | Outstanding Actor in a Musical | Jonathan Pryce | won |
+| 1991 | Outstanding Actress in a Musical | Lea Salonga | won |
+| 1991 | Outstanding Orchestrations | William David Brohn | won |
+| 1991 | Outstanding Lighting Design | David Hersey | won |
+| 1991 | Outstanding Actor in a Musical | Jonathan Pryce | won |
+| 1991 | Outstanding Actress in a Musical | Lea Salonga | won |
+| 1991 | Outstanding New Broadway Musical | Miss Saigon | won |
+| 1991 | Outstanding Director | Nicholas Hytner | nominated |
+| 1991 | Theatre World Award | Lea Salonga | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -5235,3 +5382,4 @@ The Engineer takes Thuy to where Kim has been hiding. Kim refuses Thuy's renewed
 - `wikipedia` — [Miss Saigon](https://en.wikipedia.org/wiki/Miss_Saigon) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

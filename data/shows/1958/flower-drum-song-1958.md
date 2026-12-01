@@ -705,6 +705,21 @@ awards:
     note: "Book by Oscar Hammerstein II and Joseph Fields, lyrics by Oscar Hammerstein II, music by Richard Rodgers. Produced by Joseph Fields, Oscar Hammerstein II and Richard Rodgers"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "playbill-4575-1959-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1959
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Pat Suzuki"
+    recipient_type: "person"
+    person_id: "86872"
+    productions:
+      - "Flower Drum Song"
+    production_ids:
+      - "bway-4575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flower-drum-song-st-james-theatre-vault-0000004207"
 source_material:
   work: null
   author: null
@@ -733,6 +748,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -950,9 +968,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Actor (Musical) | Larry Blyden | nominated |
 | 1959 | Actress (Musical) | Miyoshi Umeki | nominated |
@@ -960,8 +978,9 @@ Tony Awards: 1 win, 5 nominations.
 | 1959 | Conductor and Musical Director | Salvatore Dell'Isola | won |
 | 1959 | Costume Designer | Irene Sharaff | nominated |
 | 1959 | Musical | Flower Drum Song | nominated |
+| 1959 | Theatre World Award | Pat Suzuki | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -987,3 +1006,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Flower Drum Song](https://en.wikipedia.org/wiki/Flower_Drum_Song) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

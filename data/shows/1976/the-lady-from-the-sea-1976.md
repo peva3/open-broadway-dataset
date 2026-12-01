@@ -190,7 +190,22 @@ wikipedia:
   summary: "The Lady from the Sea (Norwegian: Fruen fra havet) is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden. The drama was first translated in English by Eleanor Marx in 1890. The drama introduces the character of Hilde Wangel who is again portrayed in Ibsen's later play The Master Builder. Hilde Wangel has been portrayed twice in contemporary film, most recently in the 2014 film titled A Master Builder."
   plot: "The central character, Ellida, is the daughter of a lighthouse-keeper, and grew up where the fjord met the open sea; she loves the sea. Her husband, Doctor Wangel, is a physician in a small fjord town in northern Norway who has two daughters (Bolette and Hilde) by his previous wife, now deceased. He and Ellida had a son who died as a baby. Ellida is restless and troubled by a former romantic attachment.  Wangel, fearing for Ellida’s mental health, has invited up Arnholm, Bolette’s former tutor, and a former suitor to Ellida, in the hope that he can help Ellida.\nSome years earlier Ellida was deeply in love and engaged to a sailor, but because he murdered his captain he had to escape. Nevertheless, he asked her to wait for him to come and fetch her. She tried to break the engagement, but he had too great a hold over her. The sailor then returns all these years later to claim her. Ellida then has to choose between her former lover or her husband. Dr Wangel finally recognises and accepts her freedom to choose since he comes to realise that he has no other option. This goes in his favour as she then chooses to remain with him. The play ends with the sailor leaving and Ellida and Wangel deciding to take up their lives again together."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323567-1976-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1976
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Vanessa Redgrave"
+    recipient_type: "person"
+    person_id: "106714"
+    productions:
+      - "The Lady from the Sea"
+    production_ids:
+      - "bway-323567"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lady-from-the-sea-circle-in-the-square-theatre-vault-0000003292"
 source_material:
   work: null
   author: null
@@ -205,7 +220,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -219,6 +233,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Lady from the Sea
@@ -342,7 +359,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Outstanding Performance | Vanessa Redgrave | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -360,7 +383,6 @@ Some years earlier Ellida was deeply in love and engaged to a sailor, but becaus
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -368,3 +390,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Lady from the Sea](https://en.wikipedia.org/wiki/The_Lady_from_the_Sea) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

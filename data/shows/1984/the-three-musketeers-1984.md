@@ -495,7 +495,22 @@ wikipedia:
   summary: "The Three Musketeers is a musical with a book by William Anthony McGuire, lyrics by Clifford Grey and P. G. Wodehouse, and music by Rudolf Friml. It is based on the classic 1844 novel by Alexandre Dumas, père.  Set in France and England in 1626, it recounts the adventures of a young man named d'Artagnan after he leaves home to become a Musketeer of the Guard. The three men of the title are his friends Athos, Porthos, and Aramis.\nThe original 1928 production on Broadway, and a 1930 West End run, both starring Dennis King as d'Artagnan, were successful, but a 1984 attempt at a much-revised Broadway revival flopped."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-312447-1985-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Marianne Tatum"
+    recipient_type: "person"
+    person_id: "73293"
+    productions:
+      - "The Three Musketeers"
+    production_ids:
+      - "bway-312447"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-three-musketeers-broadway-theatre-vault-0000012261"
 source_material:
   work: null
   author: null
@@ -509,7 +524,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -523,6 +537,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Three Musketeers
@@ -702,7 +719,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Featured Actress in a Musical | Marianne Tatum | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -719,7 +742,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -727,3 +749,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Three Musketeers (musical)](https://en.wikipedia.org/wiki/The_Three_Musketeers_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

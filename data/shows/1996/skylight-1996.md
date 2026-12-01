@@ -340,6 +340,81 @@ awards:
     note: "by David Hare. Produced by Robert Fox, Roger Berlind, Joan Cullman, Scott Rudin, The Shubert Organization, Capital Cities/ABC, The Royal National Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324062-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Lia Williams"
+    recipient_type: "person"
+    person_id: "67101"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-324062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
+  - id: "playbill-324062-1997-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1997
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Gambon"
+    recipient_type: "person"
+    person_id: "78686"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-324062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
+  - id: "playbill-324062-1997-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1997
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Skylight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-324062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
+  - id: "playbill-324062-1997-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1997
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "David Hare"
+    recipient_type: "person"
+    person_id: "21818"
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-324062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
+  - id: "playbill-324062-1997-theatre-world-special-award-00"
+    award: "Theatre World Special Award"
+    year: 1997
+    category: "Theatre World Special Award"
+    result: "won"
+    recipient: "Skylight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Skylight"
+    production_ids:
+      - "bway-324062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/skylight-royale-theatre-vault-0000010192"
 source_material:
   work: null
   author: null
@@ -368,6 +443,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -512,16 +590,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Play) | Michael Gambon | nominated |
 | 1997 | Actress (Play) | Lia Williams | nominated |
 | 1997 | Director (Play) | Richard Eyre | nominated |
 | 1997 | Play | Skylight | nominated |
+| 1997 | Outstanding Actress in a Play | Lia Williams | nominated |
+| 1997 | Outstanding Actor in a Play | Michael Gambon | nominated |
+| 1997 | Distinguished Production of a Play | Skylight | nominated |
+| 1997 | Best Foreign Play | David Hare | won |
+| 1997 | Theatre World Special Award | Skylight | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -544,3 +627,4 @@ No plot summary recorded.
 - `wikipedia` — [Skylight (play)](https://en.wikipedia.org/wiki/Skylight_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

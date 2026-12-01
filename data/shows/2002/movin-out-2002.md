@@ -1926,6 +1926,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-6097-2003-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2003
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2003
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "John Selya"
+    recipient_type: "person"
+    person_id: "58531"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Elizabeth Parkinson"
+    recipient_type: "person"
+    person_id: "29709"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2003
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2003
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Movin' Out"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2003
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Movin' Out"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2003
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Movin' Out"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2003
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
+  - id: "playbill-6097-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Selya"
+    recipient_type: "person"
+    person_id: "58531"
+    productions:
+      - "Movin' Out"
+    production_ids:
+      - "bway-6097"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/movin-out-richard-rodgers-theatre-vault-0000003067"
 source_material:
   work: null
   author: null
@@ -1950,6 +2100,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2263,9 +2416,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 8 nominations.
+Awards: 5 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Musical) | John Selya | nominated |
 | 2003 | Actress (Musical) | Elizabeth Parkinson | nominated |
@@ -2277,8 +2430,18 @@ Tony Awards: 2 wins, 8 nominations.
 | 2003 | Lighting Designer | Donald Holder | nominated |
 | 2003 | Musical | Movin' Out | nominated |
 | 2003 | Orchestrations | Billy Joel & Stuart Malina | won |
+| 2003 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2003 | Outstanding Actor in a Musical | John Selya | nominated |
+| 2003 | Outstanding Actress in a Musical | Elizabeth Parkinson | nominated |
+| 2003 | Outstanding Director of a Musical | Twyla Tharp | nominated |
+| 2003 | Outstanding Choreography | Twyla Tharp | won |
+| 2003 | Outstanding Musical | Movin' Out | nominated |
+| 2003 | Distinguished Production of a Musical | Movin' Out | nominated |
+| 2003 | Outstanding New Broadway Musical | Movin' Out | nominated |
+| 2003 | Outstanding Choreography | Twyla Tharp | won |
+| 2003 | Theatre World Award | John Selya | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2302,3 +2465,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

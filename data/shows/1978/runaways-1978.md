@@ -569,6 +569,66 @@ awards:
     note: "Music and lyrics by Elizabeth Swados"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-2835-1978-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1978
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Elizabeth Swados"
+    recipient_type: "person"
+    person_id: "29770"
+    productions:
+      - "Runaways"
+    production_ids:
+      - "bway-2835"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
+  - id: "playbill-2835-1978-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1978
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Runaways"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Runaways"
+    production_ids:
+      - "bway-2835"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
+  - id: "playbill-2835-1978-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1978
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Elizabeth Swados"
+    recipient_type: "person"
+    person_id: "29770"
+    productions:
+      - "Runaways"
+    production_ids:
+      - "bway-2835"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
+  - id: "playbill-2835-1978-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1978
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Elizabeth Swados"
+    recipient_type: "person"
+    person_id: "29770"
+    productions:
+      - "Runaways"
+    production_ids:
+      - "bway-2835"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/runaways-plymouth-theatre-vault-0000009573"
 source_material:
   work: null
   author: null
@@ -595,6 +655,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -794,17 +857,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Book (Musical) | Runaways | nominated |
 | 1978 | Choreographer | Elizabeth Swados | nominated |
 | 1978 | Director (Musical) | Elizabeth Swados | nominated |
 | 1978 | Musical | Runaways | nominated |
 | 1978 | Original Musical Score | Runaways | nominated |
+| 1978 | Outstanding Director of a Musical | Elizabeth Swados | nominated |
+| 1978 | Outstanding Musical | Runaways | nominated |
+| 1978 | Outstanding Music | Elizabeth Swados | nominated |
+| 1978 | Outstanding Lyrics | Elizabeth Swados | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -828,3 +895,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Runaways (musical)](https://en.wikipedia.org/wiki/Runaways_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

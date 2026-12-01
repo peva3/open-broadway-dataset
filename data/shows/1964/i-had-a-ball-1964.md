@@ -611,6 +611,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-5181-1965-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1965
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Luba Lisa"
+    recipient_type: "person"
+    person_id: "69719"
+    productions:
+      - "I Had a Ball"
+    production_ids:
+      - "bway-5181"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-had-a-ball-martin-beck-theatre-vault-0000008247"
 source_material:
   work: null
   author: null
@@ -639,6 +654,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -845,13 +863,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actress (Featured Role – Musical) | Luba Lisa | nominated |
+| 1965 | Theatre World Award | Luba Lisa | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -877,3 +896,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Had a Ball](https://en.wikipedia.org/wiki/I_Had_a_Ball) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

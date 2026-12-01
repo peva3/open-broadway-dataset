@@ -349,6 +349,21 @@ awards:
     note: "by Martin McDonagh. Produced by Randall L. Wreghitt, Steven M. Levy, Norma Langworthy, Gayle Francis, Dani Davis & Jason Howland, Joan Stein & Susan Dietz, Everett King, The Druid Theatre Company/Royal Court Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311871-1999-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1999
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Lonesome West"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lonesome West"
+    production_ids:
+      - "bway-311871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lonesome-west-lyceum-theatre-vault-0000007096"
 source_material:
   work: null
   author: null
@@ -376,6 +391,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -533,16 +551,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Play) | Brí­an F. O'Byrne | nominated |
 | 1999 | Actress (Featured Role – Play) | Dawn Bradfield | nominated |
 | 1999 | Director (Play) | Garry Hynes | nominated |
 | 1999 | Play | The Lonesome West | nominated |
+| 1999 | Distinguished Production of a Play | The Lonesome West | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -567,3 +586,4 @@ Girleen, a young lady who briefly appears earlier in the story to sell poteen to
 - `wikipedia` — [The Lonesome West](https://en.wikipedia.org/wiki/The_Lonesome_West) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

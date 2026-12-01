@@ -479,6 +479,51 @@ awards:
     note: "Music and lyrics by Stephen Sondheim"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-5979-1982-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1982
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Merrily We Roll Along"
+    production_ids:
+      - "bway-5979"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877"
+  - id: "playbill-5979-1982-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1982
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Merrily We Roll Along"
+    production_ids:
+      - "bway-5979"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877"
+  - id: "playbill-5979-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ann Morrison"
+    recipient_type: "person"
+    person_id: "5369"
+    productions:
+      - "Merrily We Roll Along"
+    production_ids:
+      - "bway-5979"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/merrily-we-roll-along-alvin-theatre-vault-0000000877"
 source_material:
   work: null
   author: null
@@ -506,6 +551,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -694,13 +742,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Original Musical Score | Merrily We Roll Along | nominated |
+| 1982 | Outstanding Music | Stephen Sondheim | nominated |
+| 1982 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1982 | Theatre World Award | Ann Morrison | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -725,3 +776,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Merrily We Roll Along (musical)](https://en.wikipedia.org/wiki/Merrily_We_Roll_Along_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

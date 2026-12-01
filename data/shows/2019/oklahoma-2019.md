@@ -752,7 +752,322 @@ wikipedia:
   summary: "Oklahoma! is a musical written by the duo of Rodgers and Hammerstein. Based on Lynn Riggs's 1931 play Green Grow the Lilacs, it is set in farm country outside the town of Claremore, Indian Territory, in 1906, and tells the story of farm girl Laurey Williams and her courtship by  rival suitors, cowboy Curly McLain and the frightening farmhand Jud Fry. A secondary romance concerns cowboy Will Parker and his flirtatious fiancée, Ado Annie.\nThe original Broadway production opened on March 31, 1943. It was a box office hit and ran for an unprecedented 2,212 performances, later enjoying award-winning revivals, national tours, foreign productions and an Oscar-winning 1955 film adaptation. It has long been a popular choice for school and community productions. Oklahoma! was Rodgers and Hammerstein's first pairing on a musical, and won a special Pulitzer Prize in 1944.\nThis musical, building on the innovations of the earlier Show Boat, epitomized the development of the \"book musical\", a musical play in which the songs and dances are fully integrated into a well-made story, with serious dramatic goals, that evokes genuine emotions other than amusement. In addition, Oklahoma! features …"
   plot: "In Oklahoma Territory, in 1906, cowboy Curly McLain looks forward to a beautiful day as he visits farm girl Laurey Williams's yard (\"Oh, What a Beautiful Mornin'\"). He and Laurey tease each other, while her Aunt Eller looks on. There will be a box social dance that night, which includes an auction of lunch baskets prepared by the local women to raise funds for a schoolhouse. Each man who wins a basket will eat lunch with the lady who prepared it. Curly asks Laurey to go with him, but she refuses, feeling that he has waited too long. To persuade her, he says he will take her in the finest carriage money can buy (\"The Surrey with the Fringe on Top\"), but she teases him about it until he says he made it up to get back at her. She flounces off, not realizing that he really has rented such a surrey.\nThe lonely, disturbed farmhand Jud Fry has become obsessed with Laurey and asks her to the dance. She accepts to spite Curly, although she is afraid of Jud. Meanwhile, cowboy Will Parker returns from a trip to modern Kansas City, and shows off his souvenirs (\"Kansas City\"). He won $50 ($1,800 today) at the fair, which, according to his girlfriend Ado Annie's father, Andrew Carnes, is the amount he needs to marry Ado Annie. Unfortunately, he spent all the money on gifts for her and one for her father: a Little Wonder (a metal tube used for looking at pictures, but with a hidden blade inside). He is unaware of its deadly secret. Later, Ado Annie confesses to Laurey that while Will was away, she has spent a lot of time with Ali Hakim, a Persian peddler. Laurey says she'll have to choose between them, but Ado Annie insists she loves them both (\"I Cain't Say No\").  Laurey and her friends prepare for the social, while Gertie Cummings flirts with Curly. Laurey notices and tells her friends that she doesn't really care about Curly (\"Many a New Day\").\nAndrew Carnes sees Annie with Ali Hakim; he forces Hakim at gunpoint to agree to marry her. Hakim and the other men lament the unfairness of the situation (\"It's a Scandal! It's a Outrage!\"). Curly discovers that Laurey is going to the box social with Jud and tries to convince her to go with him instead. Afraid to tell Jud she won't go with him, Laurey protests that she does not love Curly (\"People Will Say We're in Love\"). Hurt by her refusal, Curly goes to the smokehouse where Jud lives to talk with him. Curly jokingly suggests that since Jud does not feel appreciated, he could hang himself, and everyone would realize how much they care about him (\"Pore Jud Is Daid\"). Their talk turns into an ominous confrontation about Laurey. After Curly leaves, Jud's resolve to win Laurey becomes even stronger, and he vows to make her his bride (\"Lonely Room\").\nConfused by her feelings for Curly and her fear of Jud, Laurey purchases a \"magic potion\" (laudanum) from Ali Hakim, which the unscrupulous peddler guarantees will reveal her true love. She muses on leaving her dreams of love behind and joining the man she loves (\"Out of My Dreams\"). Soon asleep under the influence of the opiate, in an extended ballet sequence, Laurey first dreams of marriage with Curly. Her dream takes a nightmarish turn when Jud appears and kills Curly; she cannot escape him, confused by her desires (\"Dream Ballet\"). Awakening, she realizes that Curly is the right man for her, but it is too late to change her mind about going to the dance with Jud, who arrives, and they leave for the box social.\n\nAt the social, during a square dance (\"The Farmer and the Cowman\"), the rivalry between the local farmers and cowboys over fences and water rights leads to fighting, which Aunt Eller ends by firing a gun to silence everyone. Laurey is upset when she sees Curly at the dance with Gertie. To rid himself of Ado Annie, Ali Hakim buys Will's souvenirs from Kansas City for $50. Jud also contributes to this by purchasing Will's Little Wonder, knowing of the blade concealed within it. The auction starts and Will bids $50 on Ado Annie's basket, not …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332978-2019-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2019
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Daniel Fish"
+    recipient_type: "person"
+    person_id: "20917"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Joshua Thorson"
+    recipient_type: "person"
+    person_id: "60377"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2019
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Scott Zielinski"
+    recipient_type: "person"
+    person_id: "99093"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2019
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Lee Jellinek"
+    recipient_type: "person"
+    person_id: "pbp-leejellinek"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Patrick Vaill"
+    recipient_type: "person"
+    person_id: "87267"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2019
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Oklahoma!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2019
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Drew Levy"
+    recipient_type: "person"
+    person_id: "25825"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2019
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Daniel Kluger"
+    recipient_type: "person"
+    person_id: "20970"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Ali Stroker"
+    recipient_type: "person"
+    person_id: "3111"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Naomi Jones"
+    recipient_type: "person"
+    person_id: "91884"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mary Testa"
+    recipient_type: "person"
+    person_id: "76296"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Damon Daunno"
+    recipient_type: "person"
+    person_id: "20586"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ali Stroker"
+    recipient_type: "person"
+    person_id: "3111"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Eva Price"
+    recipient_type: "person"
+    person_id: "32660"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2019
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Daniel Fish"
+    recipient_type: "person"
+    person_id: "20917"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ali Stroker"
+    recipient_type: "person"
+    person_id: "3111"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Damon Daunno"
+    recipient_type: "person"
+    person_id: "20586"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2019
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Daniel Kluger"
+    recipient_type: "person"
+    person_id: "20970"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2019
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Drew Levy"
+    recipient_type: "person"
+    person_id: "25825"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2019
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Oklahoma!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
+  - id: "playbill-332978-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "James Davis"
+    recipient_type: "person"
+    person_id: "51398"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-332978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-circle-in-the-square-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -763,7 +1078,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -780,6 +1094,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Oklahoma!
@@ -995,7 +1312,33 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 4 wins, 17 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Outstanding Director of a Musical | Daniel Fish | nominated |
+| 2019 | Outstanding Projection Design | Joshua Thorson | nominated |
+| 2019 | Outstanding Lighting Design for a Musical | Scott Zielinski | nominated |
+| 2019 | Outstanding Set Design for a Musical | Lee Jellinek | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | Patrick Vaill | nominated |
+| 2019 | Outstanding Revival of a Musical | Oklahoma! | nominated |
+| 2019 | Outstanding Sound Design of a Musical | Drew Levy | nominated |
+| 2019 | Outstanding Orchestrations | Daniel Kluger | won |
+| 2019 | Outstanding Featured Actress in a Musical | Ali Stroker | won |
+| 2019 | Outstanding Actress in a Musical | Rebecca Naomi Jones | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Mary Testa | nominated |
+| 2019 | Outstanding Actor in a Musical | Damon Daunno | nominated |
+| 2019 | Distinguished Performance | Ali Stroker | nominated |
+| 2019 | Outstanding Revival of a Broadway or Off-Broadway Musical | Eva Price | nominated |
+| 2019 | Outstanding Director of a Musical | Daniel Fish | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Ali Stroker | nominated |
+| 2019 | Outstanding Actor in a Musical | Damon Daunno | nominated |
+| 2019 | Outstanding Orchestrations | Daniel Kluger | won |
+| 2019 | Outstanding Sound Design | Drew Levy | nominated |
+| 2019 | Outstanding Revival of a Musical | Oklahoma! | nominated |
+| 2019 | Outstanding Debut Performance | James Davis | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1015,10 +1358,10 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -754,12 +754,12 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Featured Role – Play) | Dana Ivey | nominated |
 | 2005 | Costume Design (Play) | Jess Goldstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

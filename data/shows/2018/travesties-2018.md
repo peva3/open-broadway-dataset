@@ -423,6 +423,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332285-2018-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2018
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2018
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Hollander"
+    recipient_type: "person"
+    person_id: "105445"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tom Hollander"
+    recipient_type: "person"
+    person_id: "105445"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2018
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2018
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
+  - id: "playbill-332285-2018-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2018
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Hollander"
+    recipient_type: "person"
+    person_id: "105445"
+    productions:
+      - "Travesties"
+    production_ids:
+      - "bway-332285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/travesties-american-airlines-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -450,6 +570,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -621,16 +744,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Play) | Tom Hollander | nominated |
 | 2018 | Director (Play) | Patrick Marber | nominated |
 | 2018 | Revival (Play) | Travesties | nominated |
 | 2018 | Sound Design (Play) | Adam Cork | nominated |
+| 2018 | Outstanding Revival of a Play | Roundabout Theatre Company | nominated |
+| 2018 | Outstanding Actor in a Play | Tom Hollander | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Patrick Marber | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Roundabout Theatre Company | nominated |
+| 2018 | Distinguished Performance | Tom Hollander | nominated |
+| 2018 | Outstanding Revival of a Play | Roundabout Theatre Company | nominated |
+| 2018 | Outstanding Director of a Play | Patrick Marber | nominated |
+| 2018 | Outstanding Actor in a Play | Tom Hollander | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -658,3 +789,4 @@ Great days ... Zurich during the war. Refugees, spies, exiles, painters, poets, 
 - `wikipedia` — [Travesties](https://en.wikipedia.org/wiki/Travesties) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

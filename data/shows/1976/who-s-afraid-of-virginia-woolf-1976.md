@@ -227,6 +227,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323569-1976-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1976
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Ben Gazzara"
+    recipient_type: "person"
+    person_id: "9187"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
+  - id: "playbill-323569-1976-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1976
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Who's Afraid of Virginia Woolf?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
+  - id: "playbill-323569-1976-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1976
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
+  - id: "playbill-323569-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Kelton"
+    recipient_type: "person"
+    person_id: "92872"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-music-box-theatre-vault-0000002601"
 source_material:
   work: null
   author: null
@@ -253,6 +313,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -387,14 +450,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Ben Gazzara | nominated |
 | 1977 | Actress (Play) | Colleen Dewhurst | nominated |
+| 1976 | Outstanding Actor in a Play | Ben Gazzara | nominated |
+| 1976 | Outstanding Revival | Who's Afraid of Virginia Woolf? | nominated |
+| 1976 | Outstanding Director of a Play | Edward Albee | nominated |
+| 1976 | Theatre World Award | Richard Kelton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -425,3 +492,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

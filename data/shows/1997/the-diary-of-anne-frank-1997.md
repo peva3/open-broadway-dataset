@@ -546,6 +546,96 @@ awards:
     note: "Produced by David Stone, Amy Nederlander-Case, Jon B. Platt, Jujamcyn Theaters, Hal Luftig, Harriet Newman Leve, James D. Stern"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1998
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Harris Yulin"
+    recipient_type: "person"
+    person_id: "43663"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
+  - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
+  - id: "playbill-11532-1998-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1998
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The Diary of Anne Frank"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
+  - id: "playbill-11532-1998-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1998
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Harris Yulin"
+    recipient_type: "person"
+    person_id: "43663"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
+  - id: "playbill-11532-1998-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1998
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Diary of Anne Frank"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
+  - id: "playbill-11532-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11532"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-music-box-theatre-vault-0000002577"
 source_material:
   work: null
   author: null
@@ -574,6 +664,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -761,14 +854,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Featured Role – Play) | Linda Lavin | nominated |
 | 1998 | Revival (Play) | The Diary of Anne Frank | nominated |
+| 1998 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
+| 1998 | Outstanding Featured Actress in a Play | Linda Lavin | nominated |
+| 1998 | Distinguished Production of a Revival | The Diary of Anne Frank | nominated |
+| 1998 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
+| 1998 | Outstanding Revival of a Play | The Diary of Anne Frank | nominated |
+| 1998 | Outstanding Featured Actress in a Play | Linda Lavin | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -791,3 +890,4 @@ No plot summary recorded.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

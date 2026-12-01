@@ -536,6 +536,96 @@ awards:
     note: "Producers: Jeffrey Richards, Jerry Frankel, Jam Theatricals, Francis Finlay, Ronald Frankel, James Fuld, Jr., Steve Green, Judith Hansen, Patty Ann Lacerte, James Riley, Mary Lu Roffe/Mort Swinsky, Sheldon Stein, Terri & Timothy Childs/Stylefour Productions, Irving Welzer/Herb Blodgett"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11374-2007-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2007
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Richard Woodbury"
+    recipient_type: "person"
+    person_id: "93270"
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
+  - id: "playbill-11374-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
+  - id: "playbill-11374-2007-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2007
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Talk Radio"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
+  - id: "playbill-11374-2007-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2007
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Talk Radio"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
+  - id: "playbill-11374-2007-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2007
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Talk Radio"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
+  - id: "playbill-11374-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "Talk Radio"
+    production_ids:
+      - "bway-11374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talk-radio-longacre-theatre-vault-0000006850"
 source_material:
   work: null
   author: null
@@ -563,6 +653,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -750,14 +843,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Liev Schreiber | nominated |
 | 2007 | Revival (Play) | Talk Radio | nominated |
+| 2007 | Outstanding Sound Design | Richard Woodbury | nominated |
+| 2007 | Outstanding Actor in a Play | Liev Schreiber | nominated |
+| 2007 | Outstanding Revival of a Play | Talk Radio | nominated |
+| 2007 | Distinguished Revival of a Play | Talk Radio | nominated |
+| 2007 | Outstanding Revival of a Play | Talk Radio | nominated |
+| 2007 | Outstanding Actor in a Play | Liev Schreiber | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -779,3 +878,4 @@ The story follows Barry Champlain, a Cleveland-area shock jock, on the eve of hi
 - `wikipedia` — [Talk Radio (play)](https://en.wikipedia.org/wiki/Talk_Radio_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

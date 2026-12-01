@@ -165,7 +165,22 @@ wikipedia:
   summary: "The Love of Four Colonels is a play by the British writer Peter Ustinov, first performed in 1951. It is a fantasy set around military officers from the four Allied Occupation Powers (American, British, French and Soviet) of postwar Germany.\nIt premiered at The Alexandra, Birmingham before transferring to London's West End where it ran for 816 performances between 23 June 1951 and 9 May 1953, initially at Wyndham's Theatre before transferring to the Winter Garden Theare.The original West End cast included Ustinov, Moira Lister, Alan Gifford, Colin Gordon, Eugene Deckers, Theodore Bikel, Paul Hardtmuth, Patricia Jessel and Mary Hignett. Due to the length of the run, a number of replacements took the roles of original cast members including Cyril Luckham, Clifford Mollison, Ruth Trouncer.\nIt subsequently ran for 141 performances at the Shubert Theatre on Broadway in 1953 with a cast that included Rex Harrison and Lilli Palmer. That year it was chosen as the Best Foreign Play by the New York Drama Critics' Circle and won a Donaldson Award."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322838-1953-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1953
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Peter Ustinov"
+    recipient_type: "person"
+    person_id: "89452"
+    productions:
+      - "The Love of Four Colonels"
+    production_ids:
+      - "bway-322838"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-love-of-four-colonels-shubert-theatre-vault-0000010510"
 source_material:
   work: null
   author: null
@@ -182,7 +197,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -196,6 +210,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Love of Four Colonels
@@ -318,7 +335,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Best Foreign Play | Peter Ustinov | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -337,7 +360,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -345,3 +367,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Love of Four Colonels](https://en.wikipedia.org/wiki/The_Love_of_Four_Colonels) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

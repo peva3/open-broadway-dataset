@@ -710,6 +710,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-323995-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Trevor Dawson"
+    recipient_type: "person"
+    person_id: "106136"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1992
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Patrick Mason"
+    recipient_type: "person"
+    person_id: "87224"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Joe Vanek"
+    recipient_type: "person"
+    person_id: "56530"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1992
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Catherine Byrne"
+    recipient_type: "person"
+    person_id: "15324"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1992
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Brian Friel"
+    recipient_type: "person"
+    person_id: "12854"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-best-play-00"
+    award: "Best Play"
+    year: 1992
+    category: "Best Play"
+    result: "won"
+    recipient: "Brian Friel"
+    recipient_type: "person"
+    person_id: "12854"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1992
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Dancing at Lughnasa"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Joe Vanek"
+    recipient_type: "person"
+    person_id: "56530"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Joe Vanek"
+    recipient_type: "person"
+    person_id: "56530"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Trevor Dawson"
+    recipient_type: "person"
+    person_id: "106136"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1992
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Patrick Mason"
+    recipient_type: "person"
+    person_id: "87224"
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
+  - id: "playbill-323995-1992-theatre-world-special-award-00"
+    award: "Theatre World Special Award"
+    year: 1992
+    category: "Theatre World Special Award"
+    result: "won"
+    recipient: "Dancing at Lughnasa"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancing at Lughnasa"
+    production_ids:
+      - "bway-323995"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancing-at-lughnasa-plymouth-theatre-vault-0000009559"
 source_material:
   work: null
   author: null
@@ -737,6 +917,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -905,9 +1088,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 5 nominations.
+Awards: 9 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Featured Role – Play) | Brid Brennan | won |
 | 1992 | Actress (Featured Role – Play) | Rosaleen Linehan | nominated |
@@ -917,8 +1100,20 @@ Tony Awards: 3 wins, 5 nominations.
 | 1992 | Director (Play) | Patrick Mason | won |
 | 1992 | Play | Dancing at Lughnasa | won |
 | 1992 | Scenic Designer | Joe Vanek | nominated |
+| 1992 | Outstanding Lighting Design | Trevor Dawson | nominated |
+| 1992 | Outstanding Director of a Play | Patrick Mason | won |
+| 1992 | Outstanding Set Design | Joe Vanek | nominated |
+| 1992 | Outstanding Ensemble Performance | Catherine Byrne | won |
+| 1992 | Outstanding New Play | Brian Friel | nominated |
+| 1992 | Best Play | Brian Friel | won |
+| 1992 | Outstanding New Broadway Play | Dancing at Lughnasa | won |
+| 1992 | Outstanding Set Design | Joe Vanek | nominated |
+| 1992 | Outstanding Costume Design | Joe Vanek | nominated |
+| 1992 | Outstanding Lighting Design | Trevor Dawson | nominated |
+| 1992 | Outstanding Director | Patrick Mason | won |
+| 1992 | Theatre World Special Award | Dancing at Lughnasa | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -948,3 +1143,4 @@ There is a sense that the close home life the women have known since childhood i
 - `wikipedia` — [Dancing at Lughnasa](https://en.wikipedia.org/wiki/Dancing_at_Lughnasa) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -829,6 +829,96 @@ awards:
     note: "Music: Andrew Lloyd Webber Lyrics: David Zippel"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-7904-2006-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2006
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Woman in White"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
+  - id: "playbill-7904-2006-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2006
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Pyant"
+    recipient_type: "person"
+    person_id: "87923"
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
+  - id: "playbill-7904-2006-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2006
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Dudley"
+    recipient_type: "person"
+    person_id: "110522"
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
+  - id: "playbill-7904-2006-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2006
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "William Dudley"
+    recipient_type: "person"
+    person_id: "110522"
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
+  - id: "playbill-7904-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Ball"
+    recipient_type: "person"
+    person_id: "78440"
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
+  - id: "playbill-7904-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Maria Friedman"
+    recipient_type: "person"
+    person_id: "73086"
+    productions:
+      - "The Woman in White"
+    production_ids:
+      - "bway-7904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-woman-in-white-marquis-theatre-vault-0000008181"
 source_material:
   work: null
   author: null
@@ -856,6 +946,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1130,13 +1223,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Original Musical Score | The Woman in White | nominated |
+| 2006 | Outstanding New Broadway Musical | The Woman in White | nominated |
+| 2006 | Outstanding Lighting Design | Paul Pyant | nominated |
+| 2006 | Outstanding Costume Design | William Dudley | nominated |
+| 2006 | Outstanding Set Design | William Dudley | nominated |
+| 2006 | Outstanding Featured Actor in a Musical | Michael Ball | nominated |
+| 2006 | Theatre World Award | Maria Friedman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1166,3 +1265,4 @@ Marian shortly is woken up by Count Fosco, who tells her that Laura was walking 
 - `wikipedia` — [The Woman in White (musical)](https://en.wikipedia.org/wiki/The_Woman_in_White_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

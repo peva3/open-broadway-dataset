@@ -622,6 +622,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-5385-1997-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-set-design-for-a-musical-01"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "G.W. Mercier"
+    recipient_type: "person"
+    person_id: "pbp-gwmercier"
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "G.W. Mercier"
+    recipient_type: "person"
+    person_id: "pbp-gwmercier"
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Juan Darien"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1997
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Juan Darien"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
+  - id: "playbill-5385-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Juan Darien"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Juan Darien"
+    production_ids:
+      - "bway-5385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juan-darien-vivian-beaumont-theatre-vault-0000011238"
 source_material:
   work: null
   author: null
@@ -648,6 +768,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -865,17 +988,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Director (Musical) | Julie Taymor | nominated |
 | 1997 | Lighting Designer | Donald Holder | nominated |
 | 1997 | Musical | Juan Darien | nominated |
 | 1997 | Original Musical Score | Juan Darien | nominated |
 | 1997 | Scenic Designer | G. W. Mercier and Julie Taymor | nominated |
+| 1997 | Outstanding Set Design for a Musical | Julie Taymor | nominated |
+| 1997 | Outstanding Set Design for a Musical | G.W. Mercier | nominated |
+| 1997 | Outstanding Lighting Design | Donald Holder | nominated |
+| 1997 | Outstanding Costume Design | Julie Taymor | nominated |
+| 1997 | Outstanding Costume Design | G.W. Mercier | nominated |
+| 1997 | Outstanding Revival of a Musical | Juan Darien | nominated |
+| 1997 | Distinguished Production of a Revival | Juan Darien | nominated |
+| 1997 | Outstanding Revival of a Musical | Juan Darien | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -896,3 +1027,4 @@ The musical, based on a modern fable of the same name by Horacio Quiroga, is set
 - `wikipedia` — [Juan Darién: A Carnival Mass](https://en.wikipedia.org/wiki/Juan_Dari%C3%A9n%3A_A_Carnival_Mass) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

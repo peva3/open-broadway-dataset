@@ -863,6 +863,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-6720-1977-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1977
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Clamma Dale"
+    recipient_type: "person"
+    person_id: "18441"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Porgy and Bess"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1977
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Larry Marshall"
+    recipient_type: "person"
+    person_id: "64748"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1977
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Gilbert V. Hemsley, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Delores Ivory-Davis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1977
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Nancy Potts"
+    recipient_type: "person"
+    person_id: "83569"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1977
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Esther Hinds"
+    recipient_type: "person"
+    person_id: "31851"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
+  - id: "playbill-6720-1977-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1977
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Robert Randolph"
+    recipient_type: "person"
+    person_id: "94704"
+    productions:
+      - "Porgy and Bess"
+    production_ids:
+      - "bway-6720"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/porgy-and-bess-uris-theatre-vault-0000011066"
 source_material:
   work: null
   author: null
@@ -889,6 +1024,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1121,9 +1259,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 2 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Musical) | Clamma Dale | nominated |
 | 1977 | Actor (Featured Role – Musical) | Larry Marshall | nominated |
@@ -1131,8 +1269,17 @@ Tony Awards: 1 win, 5 nominations.
 | 1977 | Director (Musical) | Jack O'Brien | nominated |
 | 1977 | Revival | Porgy and Bess | won |
 | 1977 | Scenic Designer | Robert Randolph | nominated |
+| 1977 | Outstanding Actress in a Musical | Clamma Dale | won |
+| 1977 | Outstanding Musical | Porgy and Bess | nominated |
+| 1977 | Outstanding Director of a Musical | Jack O'Brien | nominated |
+| 1977 | Outstanding Featured Actor in a Musical | Larry Marshall | nominated |
+| 1977 | Outstanding Lighting Design | Gilbert V. Hemsley, Jr. | nominated |
+| 1977 | Outstanding Featured Actress in a Musical | Delores Ivory-Davis | nominated |
+| 1977 | Outstanding Costume Design | Nancy Potts | nominated |
+| 1977 | Outstanding Actress in a Musical | Esther Hinds | nominated |
+| 1977 | Outstanding Set Design | Robert Randolph | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1157,3 +1304,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Porgy and Bess](https://en.wikipedia.org/wiki/Porgy_and_Bess) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

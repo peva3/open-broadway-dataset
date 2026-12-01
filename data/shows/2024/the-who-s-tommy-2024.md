@@ -811,6 +811,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Lorin Latarro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2024
+    category: "Outstanding Fight Choreography"
+    result: "nominated"
+    recipient: "Steve Rankin"
+    recipient_type: "person"
+    person_id: "101574"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ali Louis Bourzgui"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Who's Tommy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Ali Louis Bourzgui"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Lorin Latarro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2024
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Amanda Zieve"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2024
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2024
+    category: "Outstanding Video/Projections"
+    result: "won"
+    recipient: "Peter Nigrini"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
+  - id: "playbill-pb-thewhostommy-2024-03-10-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ali Louis Bourzgui"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Who's Tommy"
+    production_ids:
+      - "pb-thewhostommy-2024-03-10"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-whos-tommy-broadway-nederlander-theatre-2024"
 source_material:
   work: null
   author: null
@@ -836,6 +1016,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1072,13 +1255,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Musical | The Who's Tommy | nominated |
+| 2024 | Outstanding Choreography in a Broadway Show | Lorin Latarro | nominated |
+| 2024 | Outstanding Fight Choreography | Steve Rankin | nominated |
+| 2024 | Outstanding Revival of a Musical | The Who's Tommy | nominated |
+| 2024 | Outstanding Direction of a Musical | Des McAnuff | nominated |
+| 2024 | Distinguished Performance | Ali Louis Bourzgui | nominated |
+| 2024 | Outstanding Revival of a Musical | The Who's Tommy | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Musical | Ali Louis Bourzgui | nominated |
+| 2024 | Outstanding Choreography | Lorin Latarro | nominated |
+| 2024 | Outstanding Lighting Design | Amanda Zieve | nominated |
+| 2024 | Outstanding Sound Design | Gareth Owen | nominated |
+| 2024 | Outstanding Video/Projections | Peter Nigrini | won |
+| 2024 | Theatre World Award | Ali Louis Bourzgui | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1104,3 +1299,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

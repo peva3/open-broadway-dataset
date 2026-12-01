@@ -469,6 +469,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-thefearof13-2026-03-22-2026-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2026
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bryan Carter"
+    recipient_type: "person"
+    person_id: "pbp-bryancarter"
+    productions:
+      - "The Fear of 13"
+    production_ids:
+      - "pb-thefearof13-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-fear-of-13-broadway-james-earl-jones-theatre-2026"
+  - id: "playbill-pb-thefearof13-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Adrien Brody"
+    recipient_type: "person"
+    person_id: "pbp-adrienbrody"
+    productions:
+      - "The Fear of 13"
+    production_ids:
+      - "pb-thefearof13-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-fear-of-13-broadway-james-earl-jones-theatre-2026"
 source_material:
   work: null
   author: null
@@ -495,6 +525,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -649,14 +682,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Lighting Design of a Play | Heather Gilbert | nominated |
 | 2026 | Best Sound Design of a Play | Lee Kinney | nominated |
+| 2026 | Outstanding Orchestrations | Bryan Carter | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Adrien Brody | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -683,3 +718,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

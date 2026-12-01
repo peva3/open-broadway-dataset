@@ -278,6 +278,51 @@ awards:
     note: "by Arthur Kopit. Produced by the Kennedy Center"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-323384-1979-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1979
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Constance Cummings"
+    recipient_type: "person"
+    person_id: "19543"
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wings-lyceum-theatre-vault-0000007121"
+  - id: "playbill-323384-1979-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1979
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Wings"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wings-lyceum-theatre-vault-0000007121"
+  - id: "playbill-323384-1979-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "John Madden"
+    recipient_type: "person"
+    person_id: "58043"
+    productions:
+      - "Wings"
+    production_ids:
+      - "bway-323384"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wings-lyceum-theatre-vault-0000007121"
 source_material:
   work: null
   author: null
@@ -305,6 +350,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -448,15 +496,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actress (Play) | Constance Cummings | won |
 | 1979 | Actress (Featured Role – Play) | Mary-Joan Negro | nominated |
 | 1979 | Play | Wings | nominated |
+| 1979 | Outstanding Actress in a Play | Constance Cummings | won |
+| 1979 | Outstanding New Play | Wings | nominated |
+| 1979 | Outstanding Director of a Play | John Madden | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -481,3 +532,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wings (play)](https://en.wikipedia.org/wiki/Wings_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -892,7 +892,82 @@ wikipedia:
   summary: "Big Fish is a musical with music and lyrics by Andrew Lippa and book by John August. It is based on Daniel Wallace's 1998 novel, Big Fish: A Novel of Mythic Proportions, and the 2003 film Big Fish written by John August and directed by Tim Burton.\nBig Fish revolves around the relationship between Edward Bloom, a traveling salesman, and his adult son Will. The story shifts between two timelines. In the present-day real world, sixty-year-old Edward Bloom faces his mortality while his son, Will, prepares to become a father himself. In the storybook past, Edward ages from a teenager, encountering a Witch, a Giant, a Mermaid, and the love of his life, Sandra. The stories meet as Will discovers the secret his father never revealed."
   plot: "Act 1\nIn Alabama, Edward Bloom and his son, Will, discuss Will's impending wedding. Entering a flashback to when Will was a child, Edward tells him a story. Edward is walking down the river when he meets a man trying to catch fish to no avail. So Edward teaches him the proper way to catch fish (\"Be the Hero\"). When he finishes his story, Edward's wife, Sandra, tells them it's time for Will to go to bed. Edward refuses behind her back and tells Will another story of a witch that Edward met as a teenager (\"The Witch\").\nThe story returns to the present day, where Edward suspects that Will's fiancée, Josephine, is pregnant. He reveals this at the wedding, angering Will and as Josephine takes the shocked crowd to catch the bouquet, Will and Edward argue. After the reception, Edward's doctor notices that Edward seems to be in pain and suggests that he come in for an examination. Edward and Sandra discover that the cancer Edward has been fighting has spread beyond where they had thought. Will and Josephine discover that their child is a boy (\"Take Another Look\"). Later that day, Will promises to strengthen his relationship with his father, who he sees as a \"Stranger\".\nSandra tells Will that although he and Edward can be a handful, she loves them both (\"Two Men in My Life\"). Edward tells her another story about how he was the hero of his small town, Ashton, and was the boyfriend of the head cheerleader, Jenny Hill (\"Ashton's Favorite Son\"). \nThe town of Ashton, Alabama, is scared by a giant living in a nearby cave, so Edward volunteers to go talk to him. He introduces himself to the giant, named Karl, and convinces him to join him on a journey away from Ashton (\"Out There on the Road\").\nBack in the present, Josephine finds a deed to a house in Ashton signed by Jenny Hill and Edward. She thinks this proves that Edward must be telling the truth, but Will denies it. However, Josephine's interest sparks a conversation of Edward and Sandra's meeting. While Will believes they met in college, Josephine explains that is not what Edward told her. Will asks which version of the story she was told, and there is another flashback.\nEdward has taken Karl to try out for a circus. When they get there, three girls are auditioning with their song and dance routine (\"Little Lamb from Alabama\"). Edward notices one of the girls, Sandra, and it is love at first sight (\"Time Stops\"). He convinces the ringmaster, Amos Calloway, to hire Karl, and then agrees to work for the circus for free in exchange for one clue about Sandra each month (\"Closer to Her\"). After three years of working at the circus, Edward finds Amos in his true form: a werewolf. Upon learning Amos' big secret, Edward finally convinces him to tell him what he wants to know: Her name is Sandra Templeton, she goes to Auburn University, and she loves daffodils.\nEdward finds Sandra only to discover that she is engaged to Don Price, Edward's high school rival. When Don sees Edward talking to Sandra, he beats him to the ground. Undaunted, Edward proposes to Sandra, and promises her a life full of \"Daffodils\".\n\nAct 2\nThe show continues as Edward leads young Will and some other boys in a boy scouts troop to make a bonfire. He tells them the story of when he was in the war (\"Red, White, and True\"). Edward tells Sandra and Will he has to travel for a while for his work as a traveling salesman. Will is upset, but Edward tells him he must be brave and \"Fight the Dragons\".\nIn the present, Will prepares to confront Edward about the deed he and Josephine found (\"Stranger\" (Reprise)). Edward is lying in bed when Will comes in and asks about the Ashton deed, but Edward grows angry and yells at him to get out. He falls into an uneasy sleep and has a dream that he and Will have a Western-style duel and trial over the issue (\"The Showdown\"). He wakes up screaming, and as Sandra comforts him, it begins to rain. Edward says the roof should hold up for another ten years after he's gone, and Sandra tells him \"I …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330111-2014-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Big Fish"
+    production_ids:
+      - "bway-330111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
+  - id: "playbill-330111-2014-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Krystal Joy Brown"
+    recipient_type: "person"
+    person_id: "64197"
+    productions:
+      - "Big Fish"
+    production_ids:
+      - "bway-330111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
+  - id: "playbill-330111-2014-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2014
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Big Fish"
+    production_ids:
+      - "bway-330111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
+  - id: "playbill-330111-2014-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2014
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lippa"
+    recipient_type: "person"
+    person_id: "4749"
+    productions:
+      - "Big Fish"
+    production_ids:
+      - "bway-330111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
+  - id: "playbill-330111-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Bobby Steggert"
+    recipient_type: "person"
+    person_id: "12340"
+    productions:
+      - "Big Fish"
+    production_ids:
+      - "bway-330111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/big-fish-neil-simon-theatre-vault-0000013997"
 source_material:
   work: null
   author: null
@@ -903,7 +978,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -920,6 +994,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Big Fish
@@ -1205,7 +1282,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Outstanding Choreographer in a Broadway Show | Susan Stroman | nominated |
+| 2014 | Outstanding Female Dancer in a Broadway Show | Krystal Joy Brown | nominated |
+| 2014 | Outstanding Orchestrations | Larry Hochman | nominated |
+| 2014 | Outstanding Music | Andrew Lippa | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1231,10 +1318,10 @@ In the present, Will prepares to confront Edward about the deed he and Josephine
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Big Fish (musical)](https://en.wikipedia.org/wiki/Big_Fish_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

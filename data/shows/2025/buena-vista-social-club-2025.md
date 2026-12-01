@@ -1305,6 +1305,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2025
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Buena Vista Social Club"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ilda Mason"
+    recipient_type: "person"
+    person_id: "48125"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Héctor Juan Maisonet"
+    recipient_type: "person"
+    person_id: "pbp-hectorjuanmaisonet"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Carlos Falú"
+    recipient_type: "person"
+    person_id: "pbp-carlosfalu"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Angélica Beliard"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Patricia Delgado"
+    recipient_type: "person"
+    person_id: "pbp-patriciadelgado"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Justin Peck"
+    recipient_type: "person"
+    person_id: "61592"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Marco Ramirez"
+    recipient_type: "person"
+    person_id: "pbp-marcoramirez"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
+  - id: "playbill-pb-buenavistasocialclub-2025-02-23-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Natalie Venetia Belcon"
+    recipient_type: "person"
+    person_id: "83857"
+    productions:
+      - "Buena Vista Social Club"
+    production_ids:
+      - "pb-buenavistasocialclub-2025-02-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buena-vista-social-club-broadway-gerald-schoenfeld-theatre-2025"
 source_material:
   work: null
   author: null
@@ -1330,6 +1465,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1540,9 +1678,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 4 wins, 6 nominations.
+Awards: 7 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Musical | Buena Vista Social Club | nominated |
 | 2025 | Best Book of a Musical | Buena Vista Social Club | nominated |
@@ -1554,8 +1692,17 @@ Tony Awards: 4 wins, 6 nominations.
 | 2025 | Best Direction of a Musical | Saheem Ali | nominated |
 | 2025 | Best Choreography | Patricia Delgado and Justin Peck | won |
 | 2025 | Best Orchestrations | Marco Paguia | won |
+| 2025 | Outstanding Ensemble in a Broadway Show | Buena Vista Social Club | won |
+| 2025 | Outstanding Dancer in a Broadway Show | Ilda Mason | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Héctor Juan Maisonet | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Carlos Falú | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Angélica Beliard | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | Patricia Delgado | won |
+| 2025 | Outstanding Choreography in a Broadway Show | Justin Peck | won |
+| 2025 | Outstanding Production of a Musical | Marco Ramirez | nominated |
+| 2025 | Distinguished Performance | Natalie Venetia Belcon | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1581,3 +1728,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

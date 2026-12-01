@@ -754,6 +754,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329808-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "On a Clear Day You Can See Forever"
+    production_ids:
+      - "bway-329808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-a-clear-day-you-can-see-forever-st-james-theatre-vault-0000013746"
+  - id: "playbill-329808-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "On a Clear Day You Can See Forever"
+    production_ids:
+      - "bway-329808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-a-clear-day-you-can-see-forever-st-james-theatre-vault-0000013746"
 source_material:
   work: null
   author: null
@@ -780,6 +810,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1010,13 +1043,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Featured Role – Musical) | Jessie Mueller | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Jessie Mueller | nominated |
+| 2012 | Theatre World Award | Jessie Mueller | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1043,3 +1078,4 @@ Daisy goes to the airport, ready to return home. Her ESP powers warn her that th
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

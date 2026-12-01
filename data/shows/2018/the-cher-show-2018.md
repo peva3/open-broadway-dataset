@@ -1056,6 +1056,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332373-2019-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Ashley Blair Fitzgerald"
+    recipient_type: "person"
+    person_id: "7468"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2019
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Marija Abney"
+    recipient_type: "person"
+    person_id: "73801"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2019
+    category: "Outstanding Costume Design for a Musical"
+    result: "won"
+    recipient: "Bob Mackie"
+    recipient_type: "person"
+    person_id: "12077"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2019
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Daryl Waters"
+    recipient_type: "person"
+    person_id: "21371"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2019
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Rick Elice"
+    recipient_type: "person"
+    person_id: "93317"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2019
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2019
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Bob Mackie"
+    recipient_type: "person"
+    person_id: "12077"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
+  - id: "playbill-332373-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Micaela Diamond"
+    recipient_type: "person"
+    person_id: "78392"
+    productions:
+      - "The Cher Show"
+    production_ids:
+      - "bway-332373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cher-showneil-simon-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1084,6 +1264,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1349,15 +1532,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 9 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Stephanie J. Block | won |
 | 2019 | Best Costume Design of a Musical | Bob Mackie | won |
 | 2019 | Best Lighting Design of a Musical | Kevin Adams | nominated |
+| 2019 | Outstanding Female Dancer in a Broadway Show | Ashley Blair Fitzgerald | won |
+| 2019 | Outstanding Ensemble in a Broadway Show | Marija Abney | nominated |
+| 2019 | Outstanding Actress in a Musical | Stephanie J. Block | won |
+| 2019 | Outstanding Costume Design for a Musical | Bob Mackie | won |
+| 2019 | Outstanding Orchestrations | Daryl Waters | nominated |
+| 2019 | Outstanding Wig and Hair Design | Charles G. LaPointe | won |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Rick Elice | nominated |
+| 2019 | Distinguished Performance | Stephanie J. Block | nominated |
+| 2019 | Outstanding Choreographer | Christopher Gattelli | nominated |
+| 2019 | Outstanding Costume Design | Bob Mackie | won |
+| 2019 | Outstanding Actress in a Musical | Stephanie J. Block | won |
+| 2019 | Outstanding Debut Performance | Micaela Diamond | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1380,3 +1575,4 @@ No plot summary recorded.
 - `wikipedia` — [The Cher Show (musical)](https://en.wikipedia.org/wiki/The_Cher_Show_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

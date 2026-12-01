@@ -924,6 +924,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-10733-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Erin Davie"
+    recipient_type: "person"
+    person_id: "31372"
+    productions:
+      - "Grey Gardens"
+    production_ids:
+      - "bway-10733"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/grey-gardens-walter-kerr-theatre-vault-0000010036"
 source_material:
   work: null
   author: null
@@ -952,6 +967,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1186,9 +1204,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 4 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Musical) | Christine Ebersole | won |
 | 2007 | Actress (Featured Role – Musical) | Mary Louise Wilson | won |
@@ -1200,8 +1218,9 @@ Tony Awards: 3 wins, 7 nominations.
 | 2007 | Orchestrations | Bruce Coughlin | nominated |
 | 2007 | Original Musical Score | Grey Gardens | nominated |
 | 2007 | Scenic Design (Musical) | Allen Moyer | nominated |
+| 2007 | Theatre World Award | Erin Davie | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1224,3 +1243,4 @@ No plot summary recorded.
 - `wikipedia` — [Grey Gardens (musical)](https://en.wikipedia.org/wiki/Grey_Gardens_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

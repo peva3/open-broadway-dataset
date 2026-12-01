@@ -1514,6 +1514,81 @@ awards:
     note: "Music by Andrew Lloyd Webber, lyrics by Richard Stilgoe"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-7305-1987-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1987
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Starlight Express"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
+  - id: "playbill-7305-1987-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1987
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
+  - id: "playbill-7305-1987-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
+  - id: "playbill-7305-1987-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1987
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
+  - id: "playbill-7305-1987-musical-00"
+    award: "Musical"
+    year: 1987
+    category: "Musical"
+    result: "nominated"
+    recipient: "Starlight Express"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Starlight Express"
+    production_ids:
+      - "bway-7305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/starlight-express-george-gershwin-theatre-vault-0000011045"
 source_material:
   work: null
   author: null
@@ -1541,6 +1616,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1815,9 +1893,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 3 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Featured Role – Musical) | Robert Torti | nominated |
 | 1987 | Choreographer | Arlene Philips | nominated |
@@ -1826,8 +1904,13 @@ Tony Awards: 1 win, 6 nominations.
 | 1987 | Lighting Designer | David Hersey | nominated |
 | 1987 | Musical | Starlight Express | nominated |
 | 1987 | Original Musical Score | Starlight Express | nominated |
+| 1987 | Outstanding Musical | Starlight Express | nominated |
+| 1987 | Outstanding Set Design | John Napier | won |
+| 1987 | Outstanding Music | Andrew Lloyd Webber | nominated |
+| 1987 | Outstanding Costume Design | John Napier | won |
+| 1987 | Musical | Starlight Express | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1850,3 +1933,4 @@ This synopsis reflects the show as it was first produced, in the West End in 198
 - `wikipedia` — [Starlight Express](https://en.wikipedia.org/wiki/Starlight_Express) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

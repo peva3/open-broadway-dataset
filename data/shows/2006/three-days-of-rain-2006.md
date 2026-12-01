@@ -328,6 +328,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11429-2006-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2006
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Three Days of Rain"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Three Days of Rain"
+    production_ids:
+      - "bway-11429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-days-of-rain-bernard-b-jacobs-theatre-vault-0000010175"
 source_material:
   work: null
   author: null
@@ -355,6 +370,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -515,14 +533,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Lighting Design (Play) | Paul Gallo | nominated |
 | 2006 | Scenic Design (Play) | Santo Loquasto | nominated |
+| 2006 | Distinguished Revival of a Play | Three Days of Rain | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -547,3 +566,4 @@ A few days later, Ned runs into Lina during a rainstorm, and they return to the 
 - `wikipedia` — [Three Days of Rain](https://en.wikipedia.org/wiki/Three_Days_of_Rain) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

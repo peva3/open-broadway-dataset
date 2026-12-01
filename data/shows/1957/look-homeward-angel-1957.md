@@ -517,6 +517,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "playbill-322952-1958-best-american-play-00"
+    award: "Best American Play"
+    year: 1958
+    category: "Best American Play"
+    result: "won"
+    recipient: "Ketti Frings"
+    recipient_type: "person"
+    person_id: "63574"
+    productions:
+      - "Look Homeward, Angel"
+    production_ids:
+      - "bway-322952"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/look-homeward-angel-ethel-barrymore-theatre-vault-0000004377"
+  - id: "playbill-322952-1958-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1958
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Look Homeward, Angel"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Look Homeward, Angel"
+    production_ids:
+      - "bway-322952"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/look-homeward-angel-ethel-barrymore-theatre-vault-0000004377"
+  - id: "playbill-322952-1958-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1958
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Ketti Frings"
+    recipient_type: "person"
+    person_id: "63574"
+    productions:
+      - "Look Homeward, Angel"
+    production_ids:
+      - "bway-322952"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/look-homeward-angel-ethel-barrymore-theatre-vault-0000004377"
 source_material:
   work: null
   author: null
@@ -541,6 +586,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -701,9 +749,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actor (Play) | Hugh Griffith | nominated |
 | 1958 | Actor (Play) | Anthony Perkins | nominated |
@@ -712,8 +760,11 @@ Tony Awards: 0 wins, 7 nominations.
 | 1958 | Director [Play or Musical] | George Roy Hill | nominated |
 | 1958 | Play | Look Homeward, Angel | nominated |
 | 1958 | Scenic Designer | Jo Mielziner | nominated |
+| 1958 | Best American Play | Ketti Frings | won |
+| 1958 | Outstanding Play | Look Homeward, Angel | won |
+| 1958 | Pulitzer Prize for Drama | Ketti Frings | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -738,3 +789,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

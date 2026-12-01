@@ -451,6 +451,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "playbill-4318-1966-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1966
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lesley Ann Warren"
+    recipient_type: "person"
+    person_id: "66619"
+    productions:
+      - "Drat! The Cat!"
+    production_ids:
+      - "bway-4318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/drat-the-cat-martin-beck-theatre-vault-0000008245"
 source_material:
   work: null
   author: null
@@ -480,6 +495,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -640,13 +658,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Scenic Designer | David Hays | nominated |
+| 1966 | Theatre World Award | Lesley Ann Warren | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -672,3 +691,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Drat! The Cat!](https://en.wikipedia.org/wiki/Drat%21_The_Cat%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

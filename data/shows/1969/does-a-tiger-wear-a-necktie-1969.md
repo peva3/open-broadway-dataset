@@ -358,6 +358,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "playbill-321642-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
+  - id: "playbill-321642-1969-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1969
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Schultz"
+    recipient_type: "person"
+    person_id: "79149"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
+  - id: "playbill-321642-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lauren Jones"
+    recipient_type: "person"
+    person_id: "65075"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
+  - id: "playbill-321642-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "Does a Tiger Wear a Necktie?"
+    production_ids:
+      - "bway-321642"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/does-a-tiger-wear-a-necktie-belasco-theatre-vault-0000010796"
 source_material:
   work: null
   author: null
@@ -385,6 +445,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -523,15 +586,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 5 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actor (Featured Role – Play) | Al Pacino | won |
 | 1969 | Actress (Featured Role – Play) | Lauren Jones | nominated |
 | 1969 | Director (Play) | Michael A. Schultz | nominated |
+| 1969 | Outstanding Performance | Al Pacino | won |
+| 1969 | Outstanding Director | Michael Schultz | won |
+| 1969 | Theatre World Award | Lauren Jones | won |
+| 1969 | Theatre World Award | Al Pacino | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -560,3 +627,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Does a Tiger Wear a Necktie?](https://en.wikipedia.org/wiki/Does_a_Tiger_Wear_a_Necktie%3F) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

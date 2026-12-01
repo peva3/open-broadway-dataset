@@ -184,7 +184,22 @@ wikipedia:
   summary: "Beyond Therapy is a 1981 American play written by Christopher Durang."
   plot: "This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are seeking stable romantic relationships with the help of their psychiatrists, each of whom suggests their patient place a personal ad in the newspaper. Bruce is a highly emotional bisexual who tends to cry easily, a trait Prudence sees as a weakness. Their first meeting proves to be disastrous and the two report back to their respective therapists—libidinous Stuart, who once seduced Prudence, and eccentric Charlotte, who stumbles over the simplest of words, who references the play Equus as a good source of advice, and who interacts with her patients with the help of a stuffed Snoopy doll. Clearly the two therapists are more troubled than their patients. Charlotte suggests a revised ad, which once again attracts Prudence, but this time Prudence and Bruce manage to get past their initial loathing and discover they actually like each other. Complications ensue when Bruce's jealous live-in lover Bob decides to assert himself and do everything possible to maintain his status quo."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323778-1983-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1983
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kate McGregor-Stewart"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beyond Therapy"
+    production_ids:
+      - "bway-323778"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beyond-therapy-brooks-atkinson-theatre-vault-0000008023"
 source_material:
   work: null
   author: null
@@ -197,7 +212,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +225,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Beyond Therapy
@@ -341,7 +358,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Outstanding Featured Actress in a Play | Kate McGregor-Stewart | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -357,7 +380,6 @@ This farcical comedy focuses on Prudence and Bruce, two Manhattanites who are se
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -365,3 +387,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beyond Therapy](https://en.wikipedia.org/wiki/Beyond_Therapy) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

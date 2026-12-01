@@ -258,7 +258,37 @@ wikipedia:
   summary: "The Secret Rapture is a 1988 British play by David Hare. Its premiere in the Lyttelton auditorium of the Royal National Theatre was directed by Howard Davies. British revivals of the play have included one at the Salisbury Playhouse in 2001 and at the Lyric Theatre, London in 2003. Hare later adapted it as 1993 film of the same title, also directed by Davies.\nIt is set in 1980s Britain and examines the impact of Thatcherism on personal relationships within the family of a junior government minister after her father's death. Hare states that its title refers to a nun's feeling of ecstasy on being received by God at the moment of her death, rather than the Protestant concept of the Rapture."
   plot: "Isobel is sitting with the body of her father Robert, who has just died. Her elder sister Marion arrives to claim a ring she had given him and the two sisters begin to argue. Marion's husband Tom arrives and Marion leaves, angry with Isobel, then Tom and Isobel talk before leaving.\n\nIsobel and her father's second wife, the alcoholic Katherine, sit in the garden of Robert's house just after his funeral. Marion and Tom arrive and an argument begins when Katherine suddenly introduces her idea that she would like to join Isobel's small design firm. Katherine storms out and finds a hidden bottle of drink before returning, whereupon the previously doubtful Isobel agrees that Katherine can join the firm.\n\nIn the office of Isobel's firm she and her lover Irwin attempt to enjoy a rare evening without Katherine, until Katherine arrives to tell them how she has taken Isobel's friend Max out to dinner. Katherine criticises Irwin's design work before leaving and Irwin tries to convince Isobel to get rid of her. Katherine returns and, when Isobel proves unable or unwilling to eject Katherine, Irwin intervenes and asks Katherine to leave in the morning. Katherine leaves temporarily and Isobel refuses to agree to her ejection from the firm.\n\nBack at Robert's house, Marion and Tom try to convince Isobel to let them invest in her firm to help it expand, with Irwin betraying Isobel by supporting them rather than her.\n\nMarion's secretary Rhonda comes round to Isobel's firm's new offices for a shower, and she and Irwin flirt over a bottle of champagne until Isobel arrives back unexpectedly. Rhonda leaves for the shower and Isobel reveals that Katherine has stabbed one of the firm's clients and so has had to be put into a rehab clinic. Isobel and Irwin argue and Rhonda returns to the office before leaving to go to the cinema. Isobel surprises her and Irwin by suggesting that they come too and the three leave together.\n\nThe expansion of Isobel's firm having failed, Marion and Tom wait in Tom's office, to which Irwin comes for a business meeting. He tells them how Isobel left the cinema halfway through the film and took a spur-of-the-moment holiday to Lanzarote, before returning to care for Katherine. He also admits how he is still in love with Isobel despite the friction that now exists between them and Marion criticises her sister's handling of the situation. Isobel arrives and refuses to come into the office until Irwin leaves. Irwin leaves, Isobel enters and she and Marion argue until Isobel finally leaves. A born-again evangelical Christian, Tom then criticises Marion and leaves to pray for Isobel and Irwin.\n\nIn the lounge of Katherine's flat, Isobel attempts to make her dinner and the two talk before preparing a sofa-bed for Isobel to stay the night. Katherine leaves for her bedroom and Isobel settles down to read, before Irwin arrives, thanks to Katherine who has secretly disobeyed Isobel and unbolted the door so he can get in. Irwin has brought a gun with him and begs Isobel to sleep with him - she refuses and the pair argue. Katherine returns and Isobel fails to convince her to go out to get the police to eject Irwin. Isobel then prepares to go out and Irwin shoots her just as she leaves.\n\nBack at Robert's house, Marion, Tom and Katherine reinstate its furniture and prepare for Isobel's funeral. Katherine leaves and Tom and Marion discuss her emotional difficulties. They then kiss and Tom leaves, before Marion ends the play with an emotional appeal to her dead sister."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323938-1990-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1990
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "The Secret Rapture"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Secret Rapture"
+    production_ids:
+      - "bway-323938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-rapture-ethel-barrymore-theatre-vault-0000004310"
+  - id: "playbill-323938-1990-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1990
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Frances Conroy"
+    recipient_type: "person"
+    person_id: "34578"
+    productions:
+      - "The Secret Rapture"
+    production_ids:
+      - "bway-323938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-secret-rapture-ethel-barrymore-theatre-vault-0000004310"
 source_material:
   work: null
   author: null
@@ -269,7 +299,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -286,6 +315,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Secret Rapture
@@ -442,7 +474,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Outstanding New Play | The Secret Rapture | nominated |
+| 1990 | Outstanding Featured Actress in a Play | Frances Conroy | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -471,10 +510,10 @@ Back at Robert's house, Marion, Tom and Katherine reinstate its furniture and pr
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Secret Rapture (play)](https://en.wikipedia.org/wiki/The_Secret_Rapture_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

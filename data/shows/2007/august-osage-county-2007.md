@@ -1175,6 +1175,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11348-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Deanna Dunagan"
+    recipient_type: "person"
+    person_id: "22615"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Amy Morton"
+    recipient_type: "person"
+    person_id: "4409"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2008
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Rondi Reed"
+    recipient_type: "person"
+    person_id: "95835"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2008
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jeff Perry"
+    recipient_type: "person"
+    person_id: "54212"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2008
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2008
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2008
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "August: Osage County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "August: Osage County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-best-play-00"
+    award: "Best Play"
+    year: 2008
+    category: "Best Play"
+    result: "won"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2008
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Anna D. Shapiro"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2008
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Deanna Dunagan"
+    recipient_type: "person"
+    person_id: "22615"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2008
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "August: Osage County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
+  - id: "playbill-11348-2008-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2008
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "August: Osage County"
+    production_ids:
+      - "bway-11348"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/august-osage-county-imperial-theatre-vault-0000006028"
 source_material:
   work: null
   author: null
@@ -1202,6 +1397,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1429,9 +1627,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 15 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Play) | Deanna Dunagan | won |
 | 2008 | Actress (Play) | Deanna Dunagan | nominated |
@@ -1442,8 +1640,21 @@ Tony Awards: 5 wins, 4 nominations.
 | 2008 | Lighting Design (Play) | Ann G. Wrightson | nominated |
 | 2008 | Play | August: Osage County | won |
 | 2008 | Scenic Design (Play) | Todd Rosenthal | won |
+| 2009 | Outstanding Actress in a Play | Deanna Dunagan | won |
+| 2009 | Outstanding Actress in a Play | Amy Morton | nominated |
+| 2008 | Outstanding Featured Actress in a Play | Rondi Reed | nominated |
+| 2008 | Outstanding Featured Actor in a Play | Jeff Perry | nominated |
+| 2008 | Outstanding Play | Tracy Letts | won |
+| 2008 | Outstanding Director of a Play | Anna D. Shapiro | won |
+| 2008 | Outstanding New Broadway Play | August: Osage County | won |
+| 2008 | Distinguished Production of a Play | August: Osage County | won |
+| 2008 | Best Play | Tracy Letts | won |
+| 2008 | Outstanding Director of a Play | Anna D. Shapiro | won |
+| 2008 | Outstanding Actress in a Play | Deanna Dunagan | won |
+| 2008 | Outstanding New Broadway Play | August: Osage County | won |
+| 2008 | Pulitzer Prize for Drama | Tracy Letts | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1465,3 +1676,4 @@ The action takes place over the course of several weeks in August inside the thr
 - `wikipedia` — [August: Osage County](https://en.wikipedia.org/wiki/August%3A_Osage_County) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1137,6 +1137,501 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2023
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2023
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "J. Harrison Ghee"
+    recipient_type: "person"
+    person_id: "pbp-jharrisonghee"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2023
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Charlie Rosen"
+    recipient_type: "person"
+    person_id: "17233"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Bryan Carter"
+    recipient_type: "person"
+    person_id: "pbp-bryancarter"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Matthew López"
+    recipient_type: "person"
+    person_id: "pbp-matthewlopez"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Amber Ruffin"
+    recipient_type: "person"
+    person_id: "pbp-amberruffin"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2023
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2023
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2023
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "won"
+    recipient: "Kevin Del Aguila"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "J. Harrison Ghee"
+    recipient_type: "person"
+    person_id: "pbp-jharrisonghee"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2023
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "J. Harrison Ghee"
+    recipient_type: "person"
+    person_id: "pbp-jharrisonghee"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Matthew López"
+    recipient_type: "person"
+    person_id: "pbp-matthewlopez"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Amber Ruffin"
+    recipient_type: "person"
+    person_id: "pbp-amberruffin"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-production-of-a-musical-03"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "NaTasha Yvette Williams"
+    recipient_type: "person"
+    person_id: "83277"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2023
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2023
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Matthew López"
+    recipient_type: "person"
+    person_id: "pbp-matthewlopez"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Amber Ruffin"
+    recipient_type: "person"
+    person_id: "pbp-amberruffin"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2023
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Bryan Carter"
+    recipient_type: "person"
+    person_id: "pbp-bryancarter"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Charlie Rosen"
+    recipient_type: "person"
+    person_id: "17233"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2023
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2023
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Kevin Del Aguila"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2023
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Some Like It Hot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
+  - id: "playbill-pb-somelikeithot-2022-11-06-2023-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "won"
+    recipient: "J. Harrison Ghee"
+    recipient_type: "person"
+    person_id: "pbp-jharrisonghee"
+    productions:
+      - "Some Like It Hot"
+    production_ids:
+      - "pb-somelikeithot-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-like-it-hot-2022-2023"
 source_material:
   work: null
   author: null
@@ -1162,6 +1657,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1386,9 +1884,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 9 nominations.
+Awards: 26 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Musical | Some Like It Hot | nominated |
 | 2023 | Best Book of a Musical | Some Like It Hot | nominated |
@@ -1403,8 +1901,41 @@ Tony Awards: 4 wins, 9 nominations.
 | 2023 | Best Direction of a Musical | Casey Nicholaw | nominated |
 | 2023 | Best Choreography | Casey Nicholaw | won |
 | 2023 | Best Orchestrations | Charlie Rosen & Bryan Carter | won |
+| 2023 | Outstanding Ensemble in a Broadway Show | Some Like It Hot | nominated |
+| 2023 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
+| 2023 | Outstanding Dancer in a Broadway Show | J. Harrison Ghee | nominated |
+| 2023 | Outstanding Costume Design of a Musical | Gregg Barnes | won |
+| 2023 | Outstanding Orchestrations | Charlie Rosen | won |
+| 2023 | Outstanding Orchestrations | Bryan Carter | won |
+| 2023 | Outstanding Book of a Musical | Matthew López | won |
+| 2023 | Outstanding Book of a Musical | Amber Ruffin | won |
+| 2023 | Outstanding Lyrics | Scott Wittman | won |
+| 2023 | Outstanding Lyrics | Marc Shaiman | won |
+| 2023 | Outstanding Choreography | Casey Nicholaw | won |
+| 2023 | Outstanding Featured Performance in a Musical | Kevin Del Aguila | won |
+| 2023 | Outstanding Lead Performance in a Musical | J. Harrison Ghee | won |
+| 2023 | Outstanding Musical | Some Like It Hot | won |
+| 2023 | Outstanding Direction of a Musical | Casey Nicholaw | nominated |
+| 2023 | Distinguished Performance | J. Harrison Ghee | nominated |
+| 2023 | Outstanding Production of a Musical | Matthew López | won |
+| 2023 | Outstanding Production of a Musical | Amber Ruffin | won |
+| 2023 | Outstanding Production of a Musical | Marc Shaiman | won |
+| 2023 | Outstanding Production of a Musical | Scott Wittman | won |
+| 2023 | Outstanding Featured Performer in a Broadway Musical | NaTasha Yvette Williams | nominated |
+| 2023 | Outstanding New Score | Marc Shaiman | won |
+| 2023 | Outstanding New Score | Scott Wittman | won |
+| 2023 | Outstanding Book of a Musical | Matthew López | nominated |
+| 2023 | Outstanding Book of a Musical | Amber Ruffin | nominated |
+| 2023 | Outstanding Costume Design | Gregg Barnes | won |
+| 2023 | Outstanding Orchestrations | Bryan Carter | won |
+| 2023 | Outstanding Orchestrations | Charlie Rosen | won |
+| 2023 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
+| 2023 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Musical | Kevin Del Aguila | nominated |
+| 2023 | Outstanding New Broadway Musical | Some Like It Hot | won |
+| 2023 | Outstanding Lead Performer in a Broadway Musical | J. Harrison Ghee | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1430,3 +1961,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

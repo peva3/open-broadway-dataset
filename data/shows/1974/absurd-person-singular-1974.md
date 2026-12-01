@@ -307,6 +307,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323281-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Absurd Person Singular"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Absurd Person Singular"
+    production_ids:
+      - "bway-323281"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
+  - id: "playbill-323281-1975-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1975
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "Absurd Person Singular"
+    production_ids:
+      - "bway-323281"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
+  - id: "playbill-323281-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Larry Blyden"
+    recipient_type: "person"
+    person_id: "64651"
+    productions:
+      - "Absurd Person Singular"
+    production_ids:
+      - "bway-323281"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
+  - id: "playbill-323281-1975-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1975
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Geraldine Page"
+    recipient_type: "person"
+    person_id: "40003"
+    productions:
+      - "Absurd Person Singular"
+    production_ids:
+      - "bway-323281"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/absurd-person-singular-music-box-theatre-vault-0000002602"
 source_material:
   work: null
   author: null
@@ -334,6 +394,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,15 +540,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Play) | Larry Blyden | nominated |
 | 1975 | Actress (Featured Role – Play) | Gerladine Page | nominated |
 | 1975 | Actress (Featured Role – Play) | Carole Shelley | nominated |
+| 1975 | Outstanding New Play (Foreign) | Absurd Person Singular | nominated |
+| 1975 | Outstanding Featured Actress in a Play | Carole Shelley | nominated |
+| 1975 | Outstanding Featured Actor in a Play | Larry Blyden | nominated |
+| 1975 | Outstanding Performance | Geraldine Page | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -510,3 +577,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Absurd Person Singular](https://en.wikipedia.org/wiki/Absurd_Person_Singular) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -396,7 +396,247 @@ wikipedia:
   summary: "Three Tall Women is a two-act play by Edward Albee that premiered at Vienna's English Theatre in 1991. The three unnamed women, one in her 90s, one in her 50s, and one in her 20s, are referred to in the script as A, B, and C. The character of A, the oldest woman, is based in part on Albee's mother. In the first act, B is the caretaker and C is the lawyer for A, while in the second act they become personifications of A from earlier in her life.\nAn off-Broadway production of Three Tall Women in 1994 won numerous awards, including the Pulitzer Prize for Drama, Albee's third Pulitzer. Critics widely considered the play a return to form for Albee, after a string of critically derided plays in the 1980s. Three Tall Women premiered on Broadway in 2018, again earning significant acclaim, including star Glenda Jackson winning the Tony Award for Best Actress."
   plot: "The play opens with the three major characters together in A's bedroom. Throughout the scene, A does most of the talking, frequently reminiscing and telling stories about her life. B humors her, while helping her do everyday things that have become difficult to do alone (sitting down, going to the bathroom, getting into bed). C, while getting a rare word in edgewise about the duties she is there to accomplish, is most often deterred by A's slipping into long-winded storytelling. C often challenges A's contradictory and nonsensical statements, but she is discouraged by B, who is clearly used to A and her habits. Act 1 ends when A, in the middle of one of her stories, has a stroke.\n\nThe play picks up with a mannequin of A lying in a bed. A, B, and C are no longer the separate entities of Act 1, but represent A at different times in her life (their ages corresponding to those of A, B, and C in Act 1). Since A, B, and C in this act are all very coherent (unlike the senile A of Act 1), the audience gets a much clearer insight into the woman's past.\nAt one point, the son comes in to sit by the mannequin. A and B (who are invisible to him) are not happy to see him, because of the rift between them. C (also unseen by the son) is none the wiser, because she is from a period in the woman's life before her marriage. He says nothing throughout, and leaves before the end of the play.\nThe play ends with A, B, and C debating about the happiest moment in their life. A has the last word, saying, \"That's the happiest moment. When it's all done. When we stop. When we can stop.\""
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2018
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2018
+    category: "Outstanding Lighting Design for a Play"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2018
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2018
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Miriam Buether"
+    recipient_type: "person"
+    person_id: "80375"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2018
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2018
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Glenda Jackson"
+    recipient_type: "person"
+    person_id: "40943"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2018
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Scott Rudin"
+    recipient_type: "person"
+    person_id: "99051"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Scott Rudin"
+    recipient_type: "person"
+    person_id: "99051"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Glenda Jackson"
+    recipient_type: "person"
+    person_id: "40943"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2018
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2018
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Glenda Jackson"
+    recipient_type: "person"
+    person_id: "40943"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2018
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Miriam Buether"
+    recipient_type: "person"
+    person_id: "80375"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2018
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
+  - id: "playbill-332100-2018-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2018
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Scott Rudin"
+    recipient_type: "person"
+    person_id: "99051"
+    productions:
+      - "Three Tall Women"
+    production_ids:
+      - "bway-332100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/three-tall-women-john-golden-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -407,7 +647,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -424,6 +663,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Three Tall Women
@@ -572,7 +814,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 5 wins, 11 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
+| 2018 | Outstanding Lighting Design for a Play | Paul Gallo | nominated |
+| 2018 | Outstanding Costume Design of a Play | Ann Roth | nominated |
+| 2018 | Outstanding Set Design for a Play | Miriam Buether | won |
+| 2018 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2018 | Outstanding Actress in a Play | Glenda Jackson | won |
+| 2018 | Outstanding Revival of a Play | Scott Rudin | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Scott Rudin | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Joe Mantello | nominated |
+| 2018 | Distinguished Performance | Laurie Metcalf | nominated |
+| 2018 | Distinguished Performance | Glenda Jackson | won |
+| 2018 | Outstanding Featured Actress in a Play | Laurie Metcalf | won |
+| 2018 | Outstanding Actress in a Play | Glenda Jackson | won |
+| 2018 | Outstanding Set Design | Miriam Buether | nominated |
+| 2018 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2018 | Outstanding Revival of a Play | Scott Rudin | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -591,10 +854,10 @@ The play ends with A, B, and C debating about the happiest moment in their life.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Three Tall Women](https://en.wikipedia.org/wiki/Three_Tall_Women) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

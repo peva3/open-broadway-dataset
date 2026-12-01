@@ -769,6 +769,141 @@ awards:
     note: "Producers: Marc Routh, Richard Frankel, Tom Viertel, Steven Baruch, Ambassador Theatre Group, Tulchin/Bartner Productions, Darren Bagert, Cincinnati Playhouse in the Park"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-10737-2007-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2007
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Mary-Mitchell Campbell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Barbara Walsh"
+    recipient_type: "person"
+    person_id: "8411"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2007
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2007
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2007
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
+  - id: "playbill-10737-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-10737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-ethel-barrymore-theatre-vault-0000004292"
 source_material:
   work: null
   author: null
@@ -797,6 +932,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1015,15 +1153,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 7 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Musical) | Raul Esparza | nominated |
 | 2007 | Director (Musical) | John Doyle | nominated |
 | 2007 | Revival (Musical) | Company | won |
+| 2007 | Outstanding Orchestrations | Mary-Mitchell Campbell | won |
+| 2007 | Outstanding Featured Actress in a Musical | Barbara Walsh | nominated |
+| 2007 | Outstanding Director of a Musical | John Doyle | nominated |
+| 2007 | Outstanding Actor in a Musical | Raúl Esparza | won |
+| 2007 | Outstanding Revival of a Musical | Company | won |
+| 2007 | Distinguished Revival of a Musical | Company | won |
+| 2007 | Outstanding Revival of a Musical | Company | won |
+| 2007 | Outstanding Actor in a Musical | Raúl Esparza | won |
+| 2007 | Outstanding Director of a Musical | John Doyle | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1046,3 +1193,4 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -263,7 +263,37 @@ wikipedia:
   summary: "The Misanthrope, or the Cantankerous Lover (French: Le Misanthrope ou l'Atrabilaire amoureux; French pronunciation: [lə mizɑ̃tʁɔp u latʁabilɛːʁ amuʁø]) is a 17th-century comedy in verse written by Molière. It was first performed on 4 June 1666 at the Théâtre du Palais-Royal, Paris by the King's Players.\nThe play satirizes the hypocrisies of French aristocratic society, but it also engages a more serious tone when pointing out the flaws that afflict all humans. The play differs from other farces of the time by employing dynamic characters like Alceste and Célimène as opposed to the flat caricatures of traditional social satire. It also differs from most of Molière's other works by focusing more on character development and nuances than on plot progression. The play, though not a commercial success in its time, survives as Molière's best-known work today.\nBecause both Tartuffe and Don Juan, two of Molière's previous plays, had already been banned by the French government, Molière may have softened his ideas to make the play more socially acceptable. As a result, there is much ambiguity about whether the main character Alceste is intended as a hero for his uncompromising honesty, or …"
   plot: "Much to the horror of his friends and companions, Alceste rejects la politesse, the social conventions of the 17th-century French ruelles (later called salons in the 18th century). His refusal to \"make nice\" makes him tremendously unpopular and he laments his isolation in a world he sees as superficial and base, saying early in Act I, \"... Mankind has grown so base, / I mean to break with the whole human race.\"\nDespite his convictions, however, Alceste cannot help but love the coquettish and playful Célimène, a consummate flirt whose wit and frivolity epitomize the courtly manners that Alceste despises. Though he constantly reprimands her, Célimène refuses to change, charging Alceste with being unfit for society because he hates humanity.\nDespite his sour reputation as the misanthrope, Alceste does have women pining for him, particularly the prudish Arsinoé and the honest Éliante. Though he acknowledges their superior virtues, his heart still lies with Célimène. His deep feelings for her primarily serve to counter his negative expressions about mankind, since the fact that he has such feelings includes him amongst those he so fiercely criticizes.\nWhen Alceste insults a sonnet written by the powerful noble Oronte, he is called to stand trial. Refusing to dole out false compliments, he is charged and humiliated and resolves on self-imposed exile.\nArsinoé, in trying to win his affection, shows him a love letter Célimène wrote to another suitor. He discovers that Célimène has been leading him on. She has written identical love letters to numerous suitors (including to Oronte) and broken her vow to favor him above all others. He gives her an ultimatum: he will forgive her and marry her if she runs away with him to exile. Célimène refuses, believing herself too young and beautiful to leave society and all her suitors behind. Philinte, for his part, becomes betrothed to Éliante. Alceste then decides to exile himself from society, and the play ends with Philinte and Éliante running off to convince him to return."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324320-1983-special-award-00"
+    award: "Special Award"
+    year: 1983
+    category: "Special Award"
+    result: "won"
+    recipient: "Richard Wilbur"
+    recipient_type: "person"
+    person_id: "93263"
+    productions:
+      - "The Misanthrope"
+    production_ids:
+      - "bway-324320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-misanthrope-circle-in-the-square-theatre-vault-0000003268"
+  - id: "playbill-324320-1983-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1983
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Stephen D. Newman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Misanthrope"
+    production_ids:
+      - "bway-324320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-misanthrope-circle-in-the-square-theatre-vault-0000003268"
 source_material:
   work: null
   author: null
@@ -276,7 +306,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -290,6 +319,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Misanthrope
@@ -430,7 +462,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Special Award | Richard Wilbur | won |
+| 1983 | Outstanding Featured Actor in a Play | Stephen D. Newman | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -450,7 +489,6 @@ Arsinoé, in trying to win his affection, shows him a love letter Célimène wro
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -458,3 +496,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

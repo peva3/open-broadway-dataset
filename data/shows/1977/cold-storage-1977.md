@@ -187,7 +187,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323363-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Martin Balsam"
+    recipient_type: "person"
+    person_id: "75212"
+    productions:
+      - "Cold Storage"
+    production_ids:
+      - "bway-323363"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cold-storage-lyceum-theatre-vault-0000007123"
+  - id: "playbill-323363-1978-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1978
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Martin Balsam"
+    recipient_type: "person"
+    person_id: "75212"
+    productions:
+      - "Cold Storage"
+    production_ids:
+      - "bway-323363"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cold-storage-lyceum-theatre-vault-0000007123"
 source_material:
   work: null
   author: null
@@ -202,7 +232,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -211,6 +240,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Cold Storage
@@ -335,7 +367,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Outstanding Actor in a Play | Martin Balsam | nominated |
+| 1978 | Outstanding Actor in a Play | Martin Balsam | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -352,10 +391,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

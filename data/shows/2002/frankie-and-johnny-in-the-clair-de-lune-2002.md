@@ -447,6 +447,21 @@ awards:
     note: "Producers: The Araca Group, Jean Doumanian Productions, USA Ostar Theatricals, Jam Theatricals, Ray and Kit Sawyer"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-311694-2003-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2003
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Frankie and Johnny in the Clair de Lune"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frankie and Johnny in the Clair de Lune"
+    production_ids:
+      - "bway-311694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lune-belasco-theatre-vault-0000010757"
 source_material:
   work: null
   author: null
@@ -471,6 +486,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,14 +644,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Stanley Tucci | nominated |
 | 2003 | Revival (Play) | Frankie and Johnny in the Clair de Lune | nominated |
+| 2003 | Distinguished Production of a Revival | Frankie and Johnny in the Clair de Lune | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -657,3 +676,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

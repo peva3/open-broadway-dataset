@@ -7530,6 +7530,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-6031-1987-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1987
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Claude-Michel Schönberg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1987
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "John Cameron"
+    recipient_type: "person"
+    person_id: "57064"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1987
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1987
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1987
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Colm Wilkinson"
+    recipient_type: "person"
+    person_id: "19385"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael Maguire"
+    recipient_type: "person"
+    person_id: "78928"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Frances Ruffelle"
+    recipient_type: "person"
+    person_id: "34809"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1987
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael Maguire"
+    recipient_type: "person"
+    person_id: "78928"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1987
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-best-musical-00"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "won"
+    recipient: "Alain Boublil"
+    recipient_type: "person"
+    person_id: "1729"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-best-musical-01"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "won"
+    recipient: "Herbert Kretzmer"
+    recipient_type: "person"
+    person_id: "46650"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-best-musical-02"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "won"
+    recipient: "Claude-Michel Schönberg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1987
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "John Caird"
+    recipient_type: "person"
+    person_id: "57058"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-director-01"
+    award: "Outstanding Director"
+    year: 1987
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1987
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1987
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Frances Ruffelle"
+    recipient_type: "person"
+    person_id: "34809"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1987
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Colm Wilkinson"
+    recipient_type: "person"
+    person_id: "19385"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1987
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Frances Ruffelle"
+    recipient_type: "person"
+    person_id: "34809"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael Maguire"
+    recipient_type: "person"
+    person_id: "78928"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
+  - id: "playbill-6031-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Colm Wilkinson"
+    recipient_type: "person"
+    person_id: "19385"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-6031"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-broadway-theatre-vault-0000012257"
 source_material:
   work: null
   author: null
@@ -7557,6 +7887,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -8295,9 +8628,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 8 wins, 4 nominations.
+Awards: 27 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Musical) | Terrence Mann | nominated |
 | 1987 | Actor (Musical) | Colm Wilkinson | nominated |
@@ -8311,8 +8644,30 @@ Tony Awards: 8 wins, 4 nominations.
 | 1987 | Musical | Les Misérables | won |
 | 1987 | Original Musical Score | Les Misérables | won |
 | 1987 | Scenic Designer | John Napier | won |
+| 1987 | Outstanding Lighting Design | David Hersey | nominated |
+| 1987 | Outstanding Music | Claude-Michel Schönberg | won |
+| 1987 | Outstanding Orchestrations | John Cameron | won |
+| 1987 | Outstanding Set Design | John Napier | won |
+| 1987 | Outstanding Musical | Les Misérables | won |
+| 1987 | Outstanding Actor in a Musical | Colm Wilkinson | nominated |
+| 1987 | Theatre World Award | Michael Maguire | won |
+| 1987 | Theatre World Award | Frances Ruffelle | won |
+| 1987 | Outstanding Featured Actor in a Musical | Michael Maguire | won |
+| 1987 | Outstanding Featured Actress in a Musical | Judy Kuhn | nominated |
+| 1987 | Best Musical | Alain Boublil | won |
+| 1987 | Best Musical | Herbert Kretzmer | won |
+| 1987 | Best Musical | Claude-Michel Schönberg | won |
+| 1987 | Outstanding Director | John Caird | won |
+| 1987 | Outstanding Director | Trevor Nunn | won |
+| 1987 | Outstanding New Broadway Musical | Les Misérables | won |
+| 1987 | Outstanding Debut Performance | Frances Ruffelle | won |
+| 1987 | Outstanding Debut Performance | Colm Wilkinson | won |
+| 1987 | Outstanding Set Design | John Napier | won |
+| 1987 | Theatre World Award | Frances Ruffelle | won |
+| 1987 | Theatre World Award | Michael Maguire | won |
+| 1987 | Theatre World Award | Colm Wilkinson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -8342,3 +8697,4 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

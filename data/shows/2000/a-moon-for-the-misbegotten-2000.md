@@ -363,6 +363,126 @@ awards:
     note: "Produced by Elliot Martin, Chase Mishkin, Max Cooper, Jujamcyn Theaters, Anita Waxman, Elizabeth Williams, The Goodman Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-11502-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Gabriel Byrne"
+    recipient_type: "person"
+    person_id: "37429"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Roy Dotrice"
+    recipient_type: "person"
+    person_id: "96517"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Eugene O'Neill"
+    recipient_type: "person"
+    person_id: "32404"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2000
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "A Moon for the Misbegotten"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Roy Dotrice"
+    recipient_type: "person"
+    person_id: "96517"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2000
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Moon for the Misbegotten"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
+  - id: "playbill-11502-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gabriel Byrne"
+    recipient_type: "person"
+    person_id: "37429"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11502"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-walter-kerr-theatre-vault-0000010042"
 source_material:
   work: null
   author: null
@@ -390,6 +510,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,16 +662,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 6 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Play) | Gabriel Byrne | nominated |
 | 2000 | Actress (Play) | Cherry Jones | nominated |
 | 2000 | Actor (Featured Role – Play) | Roy Dotrice | won |
 | 2000 | Revival (Play) | A Moon for the Misbegotten | nominated |
+| 2000 | Outstanding Actor in a Play | Gabriel Byrne | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Roy Dotrice | won |
+| 2000 | Outstanding Revival of a Play | Eugene O'Neill | nominated |
+| 2000 | Distinguished Production of a Revival | A Moon for the Misbegotten | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Roy Dotrice | won |
+| 2000 | Outstanding Director of a Play | Daniel Sullivan | won |
+| 2000 | Outstanding Revival of a Play | A Moon for the Misbegotten | won |
+| 2000 | Theatre World Award | Gabriel Byrne | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -573,3 +704,4 @@ The four-act play ends with James Tyrone leaving for New York to handle his moth
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

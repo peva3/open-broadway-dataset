@@ -1874,6 +1874,366 @@ awards:
     note: "Music & Lyrics: Irene Sankoff and David Hein"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331483-2017-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2017
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Petrina Bromley"
+    recipient_type: "person"
+    person_id: "89507"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Kelly Devine"
+    recipient_type: "person"
+    person_id: "63080"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "David Hein"
+    recipient_type: "person"
+    person_id: "pbp-davidhein"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Irene Sankoff"
+    recipient_type: "person"
+    person_id: "48547"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2017
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "David Hein"
+    recipient_type: "person"
+    person_id: "pbp-davidhein"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2017
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Irene Sankoff"
+    recipient_type: "person"
+    person_id: "48547"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2017
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "August Eriksmoen"
+    recipient_type: "person"
+    person_id: "7666"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2017
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Hein"
+    recipient_type: "person"
+    person_id: "pbp-davidhein"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2017
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Irene Sankoff"
+    recipient_type: "person"
+    person_id: "48547"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2017
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kelly Devine"
+    recipient_type: "person"
+    person_id: "63080"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jenn Colella"
+    recipient_type: "person"
+    person_id: "54409"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Junkyard Dog Productions"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Come From Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2017
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Come From Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jenn Colella"
+    recipient_type: "person"
+    person_id: "54409"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2017
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: "37598"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2017
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Kelly Devine"
+    recipient_type: "person"
+    person_id: "63080"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "David Hein"
+    recipient_type: "person"
+    person_id: "pbp-davidhein"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Irene Sankoff"
+    recipient_type: "person"
+    person_id: "48547"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "David Hein"
+    recipient_type: "person"
+    person_id: "pbp-davidhein"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
+  - id: "playbill-331483-2017-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Irene Sankoff"
+    recipient_type: "person"
+    person_id: "48547"
+    productions:
+      - "Come From Away"
+    production_ids:
+      - "bway-331483"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-from-awaygerald-schoenfeld-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -1901,6 +2261,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2128,9 +2491,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 11 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Featured Role – Musical) | Jenn Colella | nominated |
 | 2017 | Book (Musical) | Irene Sankoff and David Hein | nominated |
@@ -2139,8 +2502,32 @@ Tony Awards: 1 win, 6 nominations.
 | 2017 | Lighting Design (Musical) | Howell Binkley | nominated |
 | 2017 | Musical | Come From Away | nominated |
 | 2017 | Original Musical Score | Come From Away | nominated |
+| 2017 | Outstanding Ensemble in a Broadway Show | Petrina Bromley | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Kelly Devine | nominated |
+| 2017 | Outstanding Book of a Musical | David Hein | won |
+| 2017 | Outstanding Book of a Musical | Irene Sankoff | won |
+| 2017 | Outstanding Music | David Hein | nominated |
+| 2017 | Outstanding Music | Irene Sankoff | nominated |
+| 2017 | Outstanding Costume Design of a Musical | Toni-Leslie James | nominated |
+| 2017 | Outstanding Orchestrations | August Eriksmoen | nominated |
+| 2017 | Outstanding Lyrics | David Hein | nominated |
+| 2017 | Outstanding Lyrics | Irene Sankoff | nominated |
+| 2017 | Outstanding Choreography | Kelly Devine | nominated |
+| 2017 | Outstanding Director of a Musical | Christopher Ashley | nominated |
+| 2017 | Outstanding Featured Actress in a Musical | Jenn Colella | won |
+| 2017 | Outstanding Musical | Junkyard Dog Productions | won |
+| 2017 | Outstanding Musical | Come From Away | nominated |
+| 2017 | Outstanding New Broadway Musical | Come From Away | won |
+| 2017 | Outstanding Featured Actress in a Musical | Jenn Colella | won |
+| 2017 | Outstanding Sound Design | Gareth Owen | won |
+| 2017 | Outstanding Choreographer | Kelly Devine | nominated |
+| 2017 | Outstanding Director of a Musical | Christopher Ashley | won |
+| 2017 | Outstanding New Score | David Hein | nominated |
+| 2017 | Outstanding New Score | Irene Sankoff | nominated |
+| 2017 | Outstanding Book of a Musical | David Hein | won |
+| 2017 | Outstanding Book of a Musical | Irene Sankoff | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2166,3 +2553,4 @@ Ten years after the attacks, the townspeople and the passengers reunite in Gande
 - `wikipedia` — [Come from Away](https://en.wikipedia.org/wiki/Come_from_Away) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

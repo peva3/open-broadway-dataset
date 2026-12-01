@@ -1425,6 +1425,276 @@ awards:
     note: "Produced by Lincoln Center Theater, André Bishop, Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-4110-2000-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2000
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Contact"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Jason Antoon"
+    recipient_type: "person"
+    person_id: "53104"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2000
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2000
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Thomas Lynch"
+    recipient_type: "person"
+    person_id: "104615"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2000
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Contact"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2000
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Contact"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-best-musical-00"
+    award: "Best Musical"
+    year: 2000
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "John Weidman"
+    recipient_type: "person"
+    person_id: "58806"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Deborah Yates"
+    recipient_type: "person"
+    person_id: "22720"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2000
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2000
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Contact"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
+  - id: "playbill-4110-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Contact"
+    production_ids:
+      - "bway-4110"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/contact-vivian-beaumont-theatre-vault-0000011229"
 source_material:
   work: null
   author: null
@@ -1454,6 +1724,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1687,9 +1960,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 3 nominations.
+Awards: 15 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Featured Role – Musical) | Boyd Gaines | won |
 | 2000 | Actress (Featured Role – Musical) | Karen Ziemba | won |
@@ -1698,8 +1971,26 @@ Tony Awards: 4 wins, 3 nominations.
 | 2000 | Choreographer | Susan Stroman | won |
 | 2000 | Director (Musical) | Susan Stroman | nominated |
 | 2000 | Musical | Contact | won |
+| 2000 | Outstanding Musical | Contact | won |
+| 2000 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
+| 2000 | Outstanding Choreography | Susan Stroman | won |
+| 2000 | Outstanding Director of a Musical | Susan Stroman | nominated |
+| 2000 | Outstanding Actor in a Musical | Boyd Gaines | nominated |
+| 2000 | Outstanding Featured Actor in a Musical | Jason Antoon | nominated |
+| 2000 | Outstanding Lighting Design | Peter Kaczorowski | won |
+| 2000 | Outstanding Set Design for a Musical | Thomas Lynch | nominated |
+| 2000 | Outstanding New Broadway Musical | Contact | won |
+| 2000 | Distinguished Production of a Musical | Contact | won |
+| 2000 | Best Musical | John Weidman | nominated |
+| 2000 | Outstanding Featured Actress in a Musical | Deborah Yates | nominated |
+| 2000 | Outstanding Lighting Design | Peter Kaczorowski | won |
+| 2000 | Outstanding New Broadway Musical | Contact | won |
+| 2000 | Outstanding Featured Actor in a Musical | Boyd Gaines | nominated |
+| 2000 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
+| 2000 | Outstanding Choreography | Susan Stroman | won |
+| 2000 | Outstanding Director of a Musical | Susan Stroman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1723,3 +2014,4 @@ No plot summary recorded.
 - `wikipedia` — [Contact (musical)](https://en.wikipedia.org/wiki/Contact_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

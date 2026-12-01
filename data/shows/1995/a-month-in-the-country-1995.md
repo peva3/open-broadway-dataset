@@ -457,6 +457,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-311791-1995-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1995
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
+  - id: "playbill-311791-1995-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1995
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Alessandro Nivola"
+    recipient_type: "person"
+    person_id: "2438"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
+  - id: "playbill-311791-1995-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1995
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
+  - id: "playbill-311791-1995-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1995
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
+  - id: "playbill-311791-1995-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1995
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Helen Mirren"
+    recipient_type: "person"
+    person_id: "45461"
+    productions:
+      - "A Month in the Country"
+    production_ids:
+      - "bway-311791"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-month-in-the-country-criterion-center-stage-right-vault-0000003816"
 source_material:
   work: null
   author: null
@@ -484,6 +559,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -662,13 +740,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actress (Play) | Helen Mirren | nominated |
+| 1995 | Outstanding Set Design | Santo Loquasto | nominated |
+| 1995 | Outstanding Featured Actor in a Play | Alessandro Nivola | nominated |
+| 1995 | Outstanding Actress in a Play | Helen Mirren | nominated |
+| 1995 | Outstanding Debut Performance | Helen Mirren | won |
+| 1995 | Theatre World Award | Helen Mirren | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -692,3 +775,4 @@ Rakitin struggles with his love for Natalya, and she wrestles with hers for Alek
 - `wikipedia` — [A Month in the Country (play)](https://en.wikipedia.org/wiki/A_Month_in_the_Country_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

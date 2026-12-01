@@ -343,7 +343,22 @@ wikipedia:
   summary: "Dinner at Eight is a 1932 American play by George S. Kaufman and Edna Ferber. The plot deals with the Jordan family, who are planning a society dinner, and what they, as well as various friends and acquaintances—all of whom have their own problems and ambitions—do as they prepare for the event. The film adaptation Dinner at Eight followed, and Mentone Productions released a spoof, Supper at Six. Several revivals, a made-for-TV movie, and an opera followed."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322078-1967-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1967
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Pamela Tiffin"
+    recipient_type: "person"
+    person_id: "86689"
+    productions:
+      - "Dinner at Eight"
+    production_ids:
+      - "bway-322078"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dinner-at-eight-alvin-theatre-vault-0000000890"
 source_material:
   work: null
   author: null
@@ -357,7 +372,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -371,6 +385,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Dinner at Eight
@@ -508,7 +525,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1967 | Theatre World Award | Pamela Tiffin | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -525,7 +548,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -533,3 +555,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dinner at Eight (play)](https://en.wikipedia.org/wiki/Dinner_at_Eight_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

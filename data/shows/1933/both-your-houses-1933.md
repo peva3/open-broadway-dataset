@@ -177,7 +177,22 @@ wikipedia:
   summary: "Both Your Houses is a 1933 play written by American playwright Maxwell Anderson. It was produced by the Theatre Guild and staged by Worthington Miner with scenic design by Arthur P. Segal. It opened at the Royale Theatre on March 5, 1933 and ran for 72 performances closing May 6, 1933. It was awarded the 1933 Pulitzer Prize for Drama, and included in Burns Mantle's The Best Plays of 1932–1933.\nThe title is an allusion to Mercutio's line \"a plague on both your houses\" in Romeo and Juliet."
   plot: "A magnificent ironic comedy, and a daring and forthright commentary on national politics. Here we have the story of a hard-fighting young and idealistic Congressman suddenly up against a group of old-time politicians, all at work on a big appropriations bill. The young idealist tries to draw up a relatively honest bill, but realizing that the fight seems hopeless, he turns around and makes the bill so ridiculously dishonest that he can only imagine it will be instantly killed. However, it is so pleasing to all parties that it goes through both Houses."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320438-1933-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1933
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Maxwell Anderson"
+    recipient_type: "person"
+    person_id: "77521"
+    productions:
+      - "Both Your Houses"
+    production_ids:
+      - "bway-320438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/both-your-housesbroadway-ethel-barrymore-theatre-1933"
 source_material:
   work: null
   author: null
@@ -194,7 +209,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -208,6 +222,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Both Your Houses
@@ -313,7 +330,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1933 | Pulitzer Prize for Drama | Maxwell Anderson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -332,7 +355,6 @@ A magnificent ironic comedy, and a daring and forthright commentary on national 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -340,3 +362,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Both Your Houses](https://en.wikipedia.org/wiki/Both_Your_Houses) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -582,6 +582,141 @@ awards:
     note: "Music and Lyrics: Benj Pasek and Justin Paul"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330369-2013-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2013
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "A Christmas Story, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2013
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Justin Paul"
+    recipient_type: "person"
+    person_id: "61590"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2013
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Benj Pasek"
+    recipient_type: "person"
+    person_id: "pbp-benjpasek"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2013
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Bolton"
+    recipient_type: "person"
+    person_id: "56925"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2013
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Joseph Robinette"
+    recipient_type: "person"
+    person_id: "59967"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2013
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Christmas Story, The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
+  - id: "playbill-330369-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Dan Lauria"
+    recipient_type: "person"
+    person_id: "20681"
+    productions:
+      - "A Christmas Story, The Musical"
+    production_ids:
+      - "bway-330369"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-story-the-musical-lunt-fontanne-theatre-vault-0000013957"
 source_material:
   work: null
   author: null
@@ -609,6 +744,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -854,15 +992,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Book (Musical) | Joseph Robinette | nominated |
 | 2013 | Musical | A Christmas Story, The Musical | nominated |
 | 2013 | Original Musical Score | A Christmas Story, The Musical | nominated |
+| 2013 | Outstanding Musical | A Christmas Story, The Musical | nominated |
+| 2013 | Outstanding Music | Justin Paul | nominated |
+| 2013 | Outstanding Music | Benj Pasek | nominated |
+| 2013 | Outstanding Choreography | Warren Carlyle | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | John Bolton | nominated |
+| 2013 | Outstanding Orchestrations | Larry Blank | nominated |
+| 2013 | Outstanding Book of a Musical | Joseph Robinette | nominated |
+| 2013 | Outstanding New Broadway Musical | A Christmas Story, The Musical | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | Dan Lauria | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -896,3 +1043,4 @@ When the neighbor's dogs eat the family's Christmas turkey, they go to a Chinese
 - `wikipedia` — [A Christmas Story: The Musical](https://en.wikipedia.org/wiki/A_Christmas_Story%3A_The_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

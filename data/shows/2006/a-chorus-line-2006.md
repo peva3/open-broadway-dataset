@@ -1547,6 +1547,51 @@ awards:
     note: "Producer: Vienna Waits Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-9570-2007-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2007
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "A Chorus Line"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Chorus Line"
+    production_ids:
+      - "bway-9570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540"
+  - id: "playbill-9570-2007-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2007
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "A Chorus Line"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Chorus Line"
+    production_ids:
+      - "bway-9570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540"
+  - id: "playbill-9570-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Charlotte d'Amboise"
+    recipient_type: "person"
+    person_id: "17405"
+    productions:
+      - "A Chorus Line"
+    production_ids:
+      - "bway-9570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-chorus-line-gerald-schoenfeld-theatre-vault-0000009540"
 source_material:
   work: null
   author: null
@@ -1574,6 +1619,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1904,14 +1952,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Featured Role – Musical) | Charlotte d'Amboise | nominated |
 | 2007 | Revival (Musical) | A Chorus Line | nominated |
+| 2007 | Distinguished Revival of a Musical | A Chorus Line | nominated |
+| 2007 | Outstanding Revival of a Musical | A Chorus Line | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Charlotte d'Amboise | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1938,3 +1989,4 @@ Zach calls Paul San Marco, who has been reluctant to share his past, onstage for
 - `wikipedia` — [A Chorus Line](https://en.wikipedia.org/wiki/A_Chorus_Line) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

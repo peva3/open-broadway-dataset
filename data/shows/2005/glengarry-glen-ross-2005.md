@@ -474,6 +474,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Alan Alda"
+    recipient_type: "person"
+    person_id: "1743"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jeffrey Tambor"
+    recipient_type: "person"
+    person_id: "54361"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Tom Wopat"
+    recipient_type: "person"
+    person_id: "105682"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Frederick Weller"
+    recipient_type: "person"
+    person_id: "37094"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-04"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Gordon Clapp"
+    recipient_type: "person"
+    person_id: "41255"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-05"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-ensemble-performance-06"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jordan Lage"
+    recipient_type: "person"
+    person_id: "59258"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2005
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2005
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Glengarry Glen Ross"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2005
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2005
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Glengarry Glen Ross"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2005
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2005
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Alan Alda"
+    recipient_type: "person"
+    person_id: "1743"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2005
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Glengarry Glen Ross"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
+  - id: "playbill-11443-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gordon Clapp"
+    recipient_type: "person"
+    person_id: "41255"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11443"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-royale-theatre-vault-0000010177"
 source_material:
   work: null
   author: null
@@ -501,6 +726,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -667,9 +895,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 11 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Featured Role – Play) | Liev Schreiber | won |
 | 2005 | Actor (Featured Role – Play) | Alan Alda | nominated |
@@ -677,8 +905,23 @@ Tony Awards: 2 wins, 4 nominations.
 | 2005 | Director (Play) | Joe Mantello | nominated |
 | 2005 | Revival (Play) | Glengarry Glen Ross | won |
 | 2005 | Scenic Design (Play) | Santo Loquasto | nominated |
+| 2005 | Outstanding Ensemble Performance | Alan Alda | won |
+| 2005 | Outstanding Ensemble Performance | Jeffrey Tambor | won |
+| 2005 | Outstanding Ensemble Performance | Tom Wopat | won |
+| 2005 | Outstanding Ensemble Performance | Frederick Weller | won |
+| 2005 | Outstanding Ensemble Performance | Gordon Clapp | won |
+| 2005 | Outstanding Ensemble Performance | Liev Schreiber | won |
+| 2005 | Outstanding Ensemble Performance | Jordan Lage | won |
+| 2005 | Outstanding Set Design for a Play | Santo Loquasto | won |
+| 2005 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
+| 2005 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2005 | Distinguished Revival of a Play | Glengarry Glen Ross | nominated |
+| 2005 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2005 | Outstanding Actor in a Play | Alan Alda | nominated |
+| 2005 | Outstanding Revival of a Play | Glengarry Glen Ross | nominated |
+| 2005 | Theatre World Award | Gordon Clapp | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -709,3 +952,4 @@ Roma, unaware of Levene's fate, reveals his true intentions behind the partnersh
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -641,6 +641,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331522-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Scott Rudin"
+    recipient_type: "person"
+    person_id: "99051"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2017
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2017
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2017
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Front Page"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2017
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2017
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
+  - id: "playbill-331522-2017-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2017
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Front Page"
+    production_ids:
+      - "bway-331522"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/15001"
 source_material:
   work: null
   author: null
@@ -668,6 +788,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -857,14 +980,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Featured Role – Play) | Nathan Lane | nominated |
 | 2017 | Scenic Design (Play) | Douglas W. Schmidt | nominated |
+| 2017 | Outstanding Revival of a Play | Scott Rudin | nominated |
+| 2017 | Outstanding Featured Actor in a Play | Nathan Lane | nominated |
+| 2017 | Outstanding Set Design for a Play | Douglas W. Schmidt | nominated |
+| 2017 | Outstanding Costume Design of a Play | Ann Roth | nominated |
+| 2017 | Outstanding Revival of a Play | The Front Page | nominated |
+| 2017 | Outstanding Director of a Play | Jack O'Brien | nominated |
+| 2017 | Outstanding Set Design | Douglas W. Schmidt | nominated |
+| 2017 | Outstanding Featured Actor in a Play | Nathan Lane | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -886,3 +1017,4 @@ The play's single set is the dingy press room of Chicago's Criminal Courts Build
 - `wikipedia` — [The Front Page](https://en.wikipedia.org/wiki/The_Front_Page) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

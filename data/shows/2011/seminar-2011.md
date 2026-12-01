@@ -419,7 +419,52 @@ wikipedia:
   summary: "Seminar is a play by Theresa Rebeck which premiered on Broadway in 2011."
   plot: "Set in present-day New York City, Seminar follows four young writers — Kate, Martin, Douglas, and Izzy — and their professor, Leonard. Each student has paid Leonard $5,000 for a ten-week writing seminar to be held in Kate's Upper West Side apartment. As tensions arise and romance falls, they clash over their writing, their relations, and their futures."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329989-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Seminar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seminar"
+    production_ids:
+      - "bway-329989"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seminar-john-golden-theatre-vault-0000013759"
+  - id: "playbill-329989-2012-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2012
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Seminar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seminar"
+    production_ids:
+      - "bway-329989"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seminar-john-golden-theatre-vault-0000013759"
+  - id: "playbill-329989-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Hettienne Park"
+    recipient_type: "person"
+    person_id: "46927"
+    productions:
+      - "Seminar"
+    production_ids:
+      - "bway-329989"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seminar-john-golden-theatre-vault-0000013759"
 source_material:
   work: null
   author: null
@@ -430,7 +475,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -447,6 +491,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Seminar
@@ -594,7 +641,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Distinguished Production of a Play | Seminar | nominated |
+| 2012 | Outstanding New Broadway Play | Seminar | nominated |
+| 2012 | Theatre World Award | Hettienne Park | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -609,10 +664,10 @@ Set in present-day New York City, Seminar follows four young writers — Kate, M
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seminar (play)](https://en.wikipedia.org/wiki/Seminar_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

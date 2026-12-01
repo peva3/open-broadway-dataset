@@ -403,6 +403,21 @@ awards:
     note: "Produced by Roundabout Theatre Co., Todd Haimes, Artistic Director"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-4895-1994-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 1994
+    category: "Outstanding Musical Revue"
+    result: "nominated"
+    recipient: "A Grand Night for Singing"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Grand Night for Singing"
+    production_ids:
+      - "bway-4895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-grand-night-for-singing-criterion-center-stage-right-vault-0000003825"
 source_material:
   work: null
   author: null
@@ -430,6 +445,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -618,14 +636,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Book (Musical) | A Grand Night for Singing | nominated |
 | 1994 | Musical | A Grand Night for Singing | nominated |
+| 1994 | Outstanding Musical Revue | A Grand Night for Singing | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -647,3 +666,4 @@ No plot summary recorded.
 - `wikipedia` — [A Grand Night for Singing](https://en.wikipedia.org/wiki/A_Grand_Night_for_Singing) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

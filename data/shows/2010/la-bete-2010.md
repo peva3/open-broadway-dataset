@@ -458,6 +458,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329765-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "La Bête"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Bête"
+    production_ids:
+      - "bway-329765"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-bete-music-box-theatre-vault-0000013664"
 source_material:
   work: null
   author: null
@@ -486,6 +501,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -673,14 +691,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Featured Role – Play) | Joanna Lumley | nominated |
 | 2011 | Costume Design (Play) | Mark Thompson | nominated |
+| 2011 | Distinguished Revival of a Play | La Bête | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -703,3 +722,4 @@ No plot summary recorded.
 - `wikipedia` — [La Bête (play)](https://en.wikipedia.org/wiki/La_B%C3%AAte_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

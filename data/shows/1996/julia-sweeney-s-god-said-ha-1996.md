@@ -183,7 +183,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323653-1997-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 1997
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Julia Sweeney"
+    recipient_type: "person"
+    person_id: "61035"
+    productions:
+      - "Julia Sweeney's God Said \"Ha!\""
+    production_ids:
+      - "bway-323653"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/julia-sweeneys-god-said-ha-lyceum-theatre-vault-0000007100"
 source_material:
   work: null
   author: null
@@ -198,7 +213,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -210,6 +224,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Julia Sweeney's God Said "Ha!"
@@ -339,7 +356,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Outstanding Solo Performance | Julia Sweeney | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -356,7 +379,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -364,3 +386,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -783,6 +783,186 @@ awards:
     note: "by Alfred Uhry. Produced by Jane Harmon, Nina Keneally, Liz Oliver"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324088-1997-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1997
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Celia Weston"
+    recipient_type: "person"
+    person_id: "15740"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1997
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Last Night of Ballyhoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1997
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "The Last Night of Ballyhoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1997
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Last Night of Ballyhoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Celia Weston"
+    recipient_type: "person"
+    person_id: "15740"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1997
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Terry Beaver"
+    recipient_type: "person"
+    person_id: "103517"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1997
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Ron Lagomarsino"
+    recipient_type: "person"
+    person_id: "95641"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
+  - id: "playbill-324088-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Terry Beaver"
+    recipient_type: "person"
+    person_id: "103517"
+    productions:
+      - "The Last Night of Ballyhoo"
+    production_ids:
+      - "bway-324088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-night-of-ballyhoo-helen-hayes-theatre-vault-0000006714"
 source_material:
   work: null
   author: null
@@ -810,6 +990,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -990,16 +1173,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 8 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Featured Role – Play) | Terry Beaver | nominated |
 | 1997 | Actress (Featured Role – Play) | Dana Ivey | nominated |
 | 1997 | Actress (Featured Role – Play) | Celia Weston | nominated |
 | 1997 | Play | The Last Night of Ballyhoo | won |
+| 1997 | Outstanding New Play | Alfred Uhry | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Celia Weston | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Dana Ivey | won |
+| 1997 | Outstanding New Broadway Play | The Last Night of Ballyhoo | won |
+| 1997 | Distinguished Production of a Play | The Last Night of Ballyhoo | won |
+| 1997 | Outstanding New Broadway Play | The Last Night of Ballyhoo | won |
+| 1997 | Outstanding Actress in a Play | Dana Ivey | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Celia Weston | won |
+| 1997 | Outstanding Featured Actor in a Play | Terry Beaver | won |
+| 1997 | Outstanding Director of a Play | Ron Lagomarsino | nominated |
+| 1997 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 1997 | Theatre World Award | Terry Beaver | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1021,3 +1216,4 @@ The play is set in the upper class German-Jewish community living in Atlanta, Ge
 - `wikipedia` — [The Last Night of Ballyhoo](https://en.wikipedia.org/wiki/The_Last_Night_of_Ballyhoo) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

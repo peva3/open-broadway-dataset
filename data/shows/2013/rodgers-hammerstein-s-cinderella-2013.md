@@ -1277,6 +1277,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330230-2013-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Josh Rhodes"
+    recipient_type: "person"
+    person_id: "60323"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Andy Mills"
+    recipient_type: "person"
+    person_id: "4891"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2013
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2013
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cinderella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2013
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2013
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Josh Rhodes"
+    recipient_type: "person"
+    person_id: "60323"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2013
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Cinderella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2013
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2013
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2013
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Douglas Carter Beane"
+    recipient_type: "person"
+    person_id: "25646"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2013
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cinderella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2013
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Josh Rhodes"
+    recipient_type: "person"
+    person_id: "60323"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
+  - id: "playbill-330230-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Cinderella"
+    production_ids:
+      - "bway-330230"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cinderella-broadway-theatre-vault-0000013978"
 source_material:
   work: null
   author: null
@@ -1300,6 +1555,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1620,9 +1878,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 5 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Musical) | Santino Fontana | nominated |
 | 2013 | Actress (Musical) | Laura Osnes | nominated |
@@ -1633,8 +1891,25 @@ Tony Awards: 1 win, 8 nominations.
 | 2013 | Orchestrations | Danny Troob | nominated |
 | 2013 | Revival (Musical) | Rodgers + Hammerstein's Cinderella | nominated |
 | 2013 | Sound Design (Musical) | Nevin Steinberg | nominated |
+| 2013 | Outstanding Choreographer in a Broadway Show | Josh Rhodes | nominated |
+| 2013 | Outstanding Female Dancer in a Broadway Show | Laura Osnes | nominated |
+| 2013 | Outstanding Male Dancer in a Broadway Show | Andy Mills | nominated |
+| 2013 | Outstanding Costume Design | William Ivey Long | won |
+| 2013 | Outstanding Orchestrations | Danny Troob | won |
+| 2013 | Outstanding Revival of a Musical | Cinderella | nominated |
+| 2013 | Outstanding Actress in a Musical | Laura Osnes | won |
+| 2013 | Outstanding Choreography | Josh Rhodes | nominated |
+| 2013 | Distinguished Revival of a Musical | Cinderella | nominated |
+| 2013 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2013 | Outstanding Actor in a Musical | Santino Fontana | nominated |
+| 2013 | Outstanding Actress in a Musical | Laura Osnes | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Victoria Clark | nominated |
+| 2013 | Outstanding Book of a Musical | Douglas Carter Beane | nominated |
+| 2013 | Outstanding Revival of a Musical | Cinderella | nominated |
+| 2013 | Outstanding Choreographer | Josh Rhodes | nominated |
+| 2013 | Outstanding Costume Design | William Ivey Long | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1658,3 +1933,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

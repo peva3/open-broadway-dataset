@@ -455,6 +455,156 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Sydney Beers, Ryan Murphy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331279-2016-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2016
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Michael Shannon"
+    recipient_type: "person"
+    person_id: "79165"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jessica Lange"
+    recipient_type: "person"
+    person_id: "55176"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Long Day's Journey Into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2016
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jessica Lange"
+    recipient_type: "person"
+    person_id: "55176"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2016
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Long Day's Journey Into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Long Day's Journey Into Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2016
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2016
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Michael Shannon"
+    recipient_type: "person"
+    person_id: "79165"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jessica Lange"
+    recipient_type: "person"
+    person_id: "55176"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
+  - id: "playbill-331279-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Gabriel Byrne"
+    recipient_type: "person"
+    person_id: "37429"
+    productions:
+      - "Long Day's Journey Into Night"
+    production_ids:
+      - "bway-331279"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/long-days-journey-into-night-american-airlines-theatre-vault-0000014129"
 source_material:
   work: null
   author: null
@@ -482,6 +632,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -650,9 +803,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 7 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Gabriel Byrne | nominated |
 | 2016 | Actress (Play) | Jessica Lange | won |
@@ -661,8 +814,18 @@ Tony Awards: 2 wins, 5 nominations.
 | 2016 | Director (Play) | Jonathan Kent | nominated |
 | 2016 | Lighting Design (Play) | Natasha Katz | won |
 | 2016 | Revival (Play) | Long Day's Journey Into Night | nominated |
+| 2016 | Outstanding Featured Actor in a Play | Michael Shannon | won |
+| 2016 | Outstanding Actress in a Play | Jessica Lange | won |
+| 2016 | Outstanding Revival of a Play | Long Day's Journey Into Night | nominated |
+| 2016 | Distinguished Performance | Jessica Lange | nominated |
+| 2016 | Distinguished Revival of a Play | Long Day's Journey Into Night | nominated |
+| 2016 | Outstanding Revival of a Play | Long Day's Journey Into Night | won |
+| 2016 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2016 | Outstanding Featured Actor in a Play | Michael Shannon | won |
+| 2016 | Outstanding Actress in a Play | Jessica Lange | won |
+| 2016 | Outstanding Actor in a Play | Gabriel Byrne | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -692,3 +855,4 @@ Mary speaks of her frustration with their summer home, its impermanence and shab
 - `wikipedia` — [Long Day's Journey into Night](https://en.wikipedia.org/wiki/Long_Day%27s_Journey_into_Night) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1213,6 +1213,186 @@ awards:
     note: "Producers: Ben Gannon, Robert Fox"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Mitchel Federan"
+    recipient_type: "person"
+    person_id: "pbp-mitchelfederan"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Hugh Jackman"
+    recipient_type: "person"
+    person_id: "47684"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Isabel Keating"
+    recipient_type: "person"
+    person_id: "48910"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 2004
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Hugh Jackman"
+    recipient_type: "person"
+    person_id: "47684"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Joey McKneely"
+    recipient_type: "person"
+    person_id: "56662"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Mitchel Federan"
+    recipient_type: "person"
+    person_id: "pbp-mitchelfederan"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Isabel Keating"
+    recipient_type: "person"
+    person_id: "48910"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Hugh Jackman"
+    recipient_type: "person"
+    person_id: "47684"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2004
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Boy from Oz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mitchel Federan"
+    recipient_type: "person"
+    person_id: "pbp-mitchelfederan"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Hugh Jackman"
+    recipient_type: "person"
+    person_id: "47684"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
+  - id: "playbill-3670-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Isabel Keating"
+    recipient_type: "person"
+    person_id: "48910"
+    productions:
+      - "The Boy from Oz"
+    production_ids:
+      - "bway-3670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-boy-from-oz-imperial-theatre-vault-0000006032"
 source_material:
   work: null
   author: null
@@ -1240,6 +1420,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1539,17 +1722,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 8 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Musical) | Hugh Jackman | won |
 | 2004 | Actress (Featured Role – Musical) | Beth Fowler | nominated |
 | 2004 | Actress (Featured Role – Musical) | Isabel Keating | nominated |
 | 2004 | Book (Musical) | Martin Sherman/Nick Enright | nominated |
 | 2004 | Musical | The Boy from Oz | nominated |
+| 2004 | Outstanding Featured Actor in a Musical | Mitchel Federan | nominated |
+| 2004 | Outstanding Actor in a Musical | Hugh Jackman | won |
+| 2004 | Outstanding Featured Actress in a Musical | Isabel Keating | won |
+| 2004 | Outstanding Performance | Hugh Jackman | won |
+| 2004 | Outstanding Choreography | Joey McKneely | nominated |
+| 2004 | Outstanding Featured Actor in a Musical | Mitchel Federan | nominated |
+| 2004 | Outstanding Featured Actress in a Musical | Isabel Keating | nominated |
+| 2004 | Outstanding Actor in a Musical | Hugh Jackman | won |
+| 2004 | Outstanding New Broadway Musical | The Boy from Oz | nominated |
+| 2004 | Theatre World Award | Mitchel Federan | won |
+| 2004 | Theatre World Award | Hugh Jackman | won |
+| 2004 | Theatre World Award | Isabel Keating | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1582,3 +1777,4 @@ Peter returns to Australia and tries to tell his mother about his illness, but u
 - `wikipedia` — [The Boy from Oz](https://en.wikipedia.org/wiki/The_Boy_from_Oz) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

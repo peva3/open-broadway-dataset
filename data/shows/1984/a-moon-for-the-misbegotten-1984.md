@@ -271,6 +271,21 @@ awards:
     note: "Produced by The Shubert Organization and Emanuel Azenberg"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-11501-1984-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1984
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Kate Nelligan"
+    recipient_type: "person"
+    person_id: "62097"
+    productions:
+      - "A Moon for the Misbegotten"
+    production_ids:
+      - "bway-11501"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-moon-for-the-misbegotten-cort-theatre-vault-0000003492"
 source_material:
   work: null
   author: null
@@ -297,6 +312,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -432,16 +450,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actress (Play) | Kate Nelligan | nominated |
 | 1984 | Director (Play) | David Leveaux | nominated |
 | 1984 | Lighting Designer | Marc B. Weiss | nominated |
 | 1984 | Revival | A Moon for the Misbegotten | nominated |
+| 1984 | Outstanding Actress in a Play | Kate Nelligan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -468,3 +487,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Moon for the Misbegotten](https://en.wikipedia.org/wiki/A_Moon_for_the_Misbegotten) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

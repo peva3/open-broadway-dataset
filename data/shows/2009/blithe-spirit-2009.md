@@ -465,6 +465,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311893-2009-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2009
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2009
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Blithe Spirit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2009
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "Blithe Spirit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Blithe Spirit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2009
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Susan Louise O'Connor"
+    recipient_type: "person"
+    person_id: "102131"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2009
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
+  - id: "playbill-311893-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Susan Louise O'Connor"
+    recipient_type: "person"
+    person_id: "102131"
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-311893"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-shubert-theatre-vault-0000010461"
 source_material:
   work: null
   author: null
@@ -492,6 +642,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,14 +818,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 5 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actress (Featured Role – Play) | Angela Lansbury | won |
 | 2009 | Costume Design (Play) | Martin Pakledinaz | nominated |
+| 2009 | Outstanding Director of a Play | Michael Blakemore | nominated |
+| 2009 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2009 | Outstanding Featured Actress in a Play | Angela Lansbury | won |
+| 2009 | Outstanding Revival of a Play | Blithe Spirit | nominated |
+| 2009 | Distinguished Revival of a Play | Blithe Spirit | won |
+| 2009 | Outstanding Revival of a Play | Blithe Spirit | nominated |
+| 2009 | Outstanding Featured Actress in a Play | Susan Louise O'Connor | nominated |
+| 2009 | Outstanding Featured Actress in a Play | Angela Lansbury | won |
+| 2009 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2009 | Theatre World Award | Susan Louise O'Connor | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -696,3 +859,4 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

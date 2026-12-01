@@ -664,6 +664,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-3118-1983-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1983
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Alice in Wonderland"
+    production_ids:
+      - "bway-3118"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alice-in-wonderland-virginia-theatre-vault-0000005247"
+  - id: "playbill-3118-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kate Burton"
+    recipient_type: "person"
+    person_id: "62001"
+    productions:
+      - "Alice in Wonderland"
+    production_ids:
+      - "bway-3118"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alice-in-wonderland-virginia-theatre-vault-0000005247"
 source_material:
   work: null
   author: null
@@ -687,6 +717,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -907,13 +940,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Costume Designer | Patricia Zipprodt | nominated |
+| 1983 | Outstanding Costume Design | Patricia Zipprodt | nominated |
+| 1983 | Theatre World Award | Kate Burton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -937,3 +972,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

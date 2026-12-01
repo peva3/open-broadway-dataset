@@ -685,6 +685,36 @@ awards:
     note: "Produced by Luther Davis"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-7566-1978-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1978
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Geoffrey Holder"
+    recipient_type: "person"
+    person_id: "38199"
+    productions:
+      - "Timbuktu!"
+    production_ids:
+      - "bway-7566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786"
+  - id: "playbill-7566-1978-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1978
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Geoffrey Holder"
+    recipient_type: "person"
+    person_id: "38199"
+    productions:
+      - "Timbuktu!"
+    production_ids:
+      - "bway-7566"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/timbuktu-mark-hellinger-theatre-vault-0000005786"
 source_material:
   work: null
   author: null
@@ -713,6 +743,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -926,16 +959,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Musical) | Gilbert Price | nominated |
 | 1978 | Actress (Musical) | Eartha Kitt | nominated |
 | 1978 | Costume Designer | Geoffrey Holder | nominated |
 | 1978 | Revival | Timbuktu! | nominated |
+| 1978 | Outstanding Costume Design | Geoffrey Holder | nominated |
+| 1978 | Outstanding Choreography | Geoffrey Holder | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -961,3 +996,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Timbuktu!](https://en.wikipedia.org/wiki/Timbuktu%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

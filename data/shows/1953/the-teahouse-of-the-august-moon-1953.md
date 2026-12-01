@@ -459,6 +459,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1954/category/any/show/any/"
+  - id: "playbill-322854-1954-best-american-play-00"
+    award: "Best American Play"
+    year: 1954
+    category: "Best American Play"
+    result: "won"
+    recipient: "John Patrick"
+    recipient_type: "person"
+    person_id: "58308"
+    productions:
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-teahouse-of-the-august-moon-martin-beck-theatre-vault-0000008274"
+  - id: "playbill-322854-1954-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1954
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "John Patrick"
+    recipient_type: "person"
+    person_id: "58308"
+    productions:
+      - "The Teahouse of the August Moon"
+    production_ids:
+      - "bway-322854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-teahouse-of-the-august-moon-martin-beck-theatre-vault-0000008274"
 source_material:
   work: null
   author: null
@@ -488,6 +518,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -657,16 +690,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1954 | Actor (Play) | David Wayne | won |
 | 1954 | Play | The Teahouse of the August Moon | won |
 | 1954 | Producer (Play) | Maurice Evans and George Schaefer | won |
 | 1954 | Scenic Designer | Peter Larkin | won |
+| 1954 | Best American Play | John Patrick | won |
+| 1954 | Pulitzer Prize for Drama | John Patrick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -696,3 +731,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Teahouse of the August Moon (play)](https://en.wikipedia.org/wiki/The_Teahouse_of_the_August_Moon_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

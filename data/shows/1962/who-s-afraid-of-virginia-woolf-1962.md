@@ -347,6 +347,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "playbill-323071-1963-best-play-00"
+    award: "Best Play"
+    year: 1963
+    category: "Best Play"
+    result: "won"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
+  - id: "playbill-323071-1963-special-award-00"
+    award: "Special Award"
+    year: 1963
+    category: "Special Award"
+    result: "won"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
+  - id: "playbill-323071-1963-special-award-00"
+    award: "Special Award"
+    year: 1963
+    category: "Special Award"
+    result: "won"
+    recipient: "Alan Schneider"
+    recipient_type: "person"
+    person_id: "1926"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
+  - id: "playbill-323071-1963-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1963
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Melinda Dillon"
+    recipient_type: "person"
+    person_id: "78075"
+    productions:
+      - "Who's Afraid of Virginia Woolf?"
+    production_ids:
+      - "bway-323071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whos-afraid-of-virginia-woolf-billy-rose-theatre-vault-0000002773"
 source_material:
   work: null
   author: null
@@ -373,6 +433,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -510,9 +573,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 1 nomination.
+Awards: 9 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Actor (Play) | Arthur Hill | won |
 | 1963 | Actress (Play) | Uta Hagen | won |
@@ -520,8 +583,12 @@ Tony Awards: 5 wins, 1 nomination.
 | 1963 | Director (Play) | Alan Schneider | won |
 | 1963 | Play | Who's Afraid of Virginia Woolf? | won |
 | 1963 | Producer (Play) | Richard Barr and Clinton Wilder, Theatre 1963 | won |
+| 1963 | Best Play | Edward Albee | won |
+| 1963 | Special Award | Edward Albee | won |
+| 1963 | Special Award | Alan Schneider | won |
+| 1963 | Theatre World Award | Melinda Dillon | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -552,3 +619,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Who's Afraid of Virginia Woolf?](https://en.wikipedia.org/wiki/Who%27s_Afraid_of_Virginia_Woolf%3F) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -386,6 +386,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-311820-1982-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1982
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-cort-theatre-vault-0000003496"
+  - id: "playbill-311820-1982-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1982
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Pauline Flanagan"
+    recipient_type: "person"
+    person_id: "88248"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-cort-theatre-vault-0000003496"
 source_material:
   work: null
   author: null
@@ -412,6 +442,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -565,9 +598,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actress (Play) | Zoe Caldwell | won |
 | 1982 | Actress (Featured Role – Play) | Judith Anderson | nominated |
@@ -575,8 +608,10 @@ Tony Awards: 1 win, 5 nominations.
 | 1982 | Lighting Designer | Martin Aronstein | nominated |
 | 1982 | Revival | Medea | nominated |
 | 1982 | Scenic Designer | Ben Edwards | nominated |
+| 1982 | Outstanding Actress in a Play | Zoe Caldwell | won |
+| 1982 | Outstanding Featured Actress in a Play | Pauline Flanagan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -607,3 +642,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

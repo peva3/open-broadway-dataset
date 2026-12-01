@@ -191,7 +191,22 @@ wikipedia:
   summary: "Venus Observed is a play in blank verse by the English dramatist and poet Christopher Fry. The play concerns a Duke who decides to remarry for a third time. He gets his son Edgar to pick the bride. The Duke likes Perpetua but Edgar wants her for himself."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322820-1952-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1952
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Christopher Fry"
+    recipient_type: "person"
+    person_id: "18073"
+    productions:
+      - "Venus Observed"
+    production_ids:
+      - "bway-322820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/venus-observed-new-century-theatre-vault-0000006177"
 source_material:
   work: null
   author: null
@@ -208,7 +223,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -222,6 +236,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Venus Observed
@@ -352,7 +369,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1952 | Best Foreign Play | Christopher Fry | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -371,7 +394,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -379,3 +401,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Venus Observed](https://en.wikipedia.org/wiki/Venus_Observed) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

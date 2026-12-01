@@ -1509,6 +1509,51 @@ awards:
     note: "Music and lyrics by Tom Snow, Dean Pitchford, Eric Carmen, Sammy Hagar, Kenny Loggins and Jim Steinman"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-4612-1999-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1999
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Footloose"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/footloose-richard-rodgers-theatre-vault-0000003071"
+  - id: "playbill-4612-1999-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "A.C. Ciulla"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/footloose-richard-rodgers-theatre-vault-0000003071"
+  - id: "playbill-4612-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jeremy Kushnier"
+    recipient_type: "person"
+    person_id: "54739"
+    productions:
+      - "Footloose"
+    production_ids:
+      - "bway-4612"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/footloose-richard-rodgers-theatre-vault-0000003071"
 source_material:
   work: null
   author: null
@@ -1536,6 +1581,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1851,16 +1899,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actress (Musical) | Dee Hoty | nominated |
 | 1999 | Book (Musical) | Dean Pichford and Walter Bobbie | nominated |
 | 1999 | Choreographer | A. C. Ciulla | nominated |
 | 1999 | Original Musical Score | Footloose. | nominated |
+| 1999 | Distinguished Production of a Musical | Footloose | nominated |
+| 1999 | Outstanding Choreography | A.C. Ciulla | nominated |
+| 1999 | Outstanding Actor in a Musical | Jeremy Kushnier | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1886,3 +1937,4 @@ After school the next day, Ariel, Rusty, Wendy Jo, and Urleen do their homework 
 - `wikipedia` — [Footloose (musical)](https://en.wikipedia.org/wiki/Footloose_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

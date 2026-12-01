@@ -714,6 +714,81 @@ awards:
     note: "by Craig Lucas. Produced by Christopher Gould, Suzanne Golden, and Dodger Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-11373-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
+  - id: "playbill-11373-1990-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1990
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Prelude to a Kiss"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
+  - id: "playbill-11373-1990-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1990
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Norman René"
+    recipient_type: "person"
+    person_id: "85478"
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
+  - id: "playbill-11373-1990-best-play-00"
+    award: "Best Play"
+    year: 1990
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Craig Lucas"
+    recipient_type: "person"
+    person_id: "19977"
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
+  - id: "playbill-11373-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Prelude to a Kiss"
+    production_ids:
+      - "bway-11373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prelude-to-a-kiss-helen-hayes-theatre-vault-0000006721"
 source_material:
   work: null
   author: null
@@ -742,6 +817,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,14 +1005,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actress (Play) | Mary-Louise Parker | nominated |
 | 1990 | Play | Prelude to a Kiss | nominated |
+| 1990 | Outstanding Actress in a Play | Mary-Louise Parker | nominated |
+| 1990 | Outstanding New Play | Prelude to a Kiss | nominated |
+| 1990 | Outstanding Director of a Play | Norman René | nominated |
+| 1990 | Best Play | Craig Lucas | nominated |
+| 1990 | Theatre World Award | Mary-Louise Parker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -957,3 +1040,4 @@ No plot summary recorded.
 - `wikipedia` — [Prelude to a Kiss (play)](https://en.wikipedia.org/wiki/Prelude_to_a_Kiss_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

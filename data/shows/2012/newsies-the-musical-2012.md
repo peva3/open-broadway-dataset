@@ -780,7 +780,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Musical) | Jeremy Jordan | nominated |
 | 2012 | Book (Musical) | Harvey Fierstein | nominated |
@@ -791,7 +791,7 @@ Tony Awards: 2 wins, 6 nominations.
 | 2012 | Original Musical Score | Newsies | won |
 | 2012 | Scenic Design (Musical) | Tobin Ost and Sven Ortel | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

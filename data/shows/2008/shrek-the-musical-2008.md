@@ -1196,6 +1196,366 @@ awards:
     note: "Music: Jeanine Tesori Lyrics: David Lindsay-Abaire"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-11552-2009-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2009
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2009
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Shrek the Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2009
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Sieber"
+    recipient_type: "person"
+    person_id: "18151"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "John Clancy"
+    recipient_type: "person"
+    person_id: "57126"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2009
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Breaker"
+    recipient_type: "person"
+    person_id: "20869"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jason Moore"
+    recipient_type: "person"
+    person_id: "53166"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2009
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2009
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2009
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2009
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Shrek the Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jason Moore"
+    recipient_type: "person"
+    person_id: "53166"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Sieber"
+    recipient_type: "person"
+    person_id: "18151"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Breaker"
+    recipient_type: "person"
+    person_id: "20869"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2009
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Shrek the Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2009
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Shrek the Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2009
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2009
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brian d'Arcy James"
+    recipient_type: "person"
+    person_id: "12974"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
+  - id: "playbill-11552-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Josh Prince"
+    recipient_type: "person"
+    person_id: "60320"
+    productions:
+      - "Shrek the Musical"
+    production_ids:
+      - "bway-11552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shrek-the-musical-broadway-theatre-vault-0000012248"
 source_material:
   work: null
   author: null
@@ -1224,6 +1584,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1530,9 +1893,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 7 wins, 24 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Musical) | Brian d'Arcy James | nominated |
 | 2009 | Actress (Musical) | Sutton Foster | nominated |
@@ -1541,8 +1904,32 @@ Tony Awards: 0 wins, 7 nominations.
 | 2009 | Musical | Shrek The Musical | nominated |
 | 2009 | Orchestrations | Danny Troob and John Clancy | nominated |
 | 2009 | Original Musical Score | Shrek The Musical | nominated |
+| 2009 | Outstanding Book of a Musical | David Lindsay-Abaire | nominated |
+| 2009 | Outstanding Musical | Shrek the Musical | nominated |
+| 2009 | Outstanding Actor in a Musical | Brian d'Arcy James | won |
+| 2009 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2009 | Outstanding Featured Actor in a Musical | Christopher Sieber | nominated |
+| 2009 | Outstanding Orchestrations | Danny Troob | nominated |
+| 2009 | Outstanding Orchestrations | John Clancy | nominated |
+| 2009 | Outstanding Actor in a Musical | Daniel Breaker | nominated |
+| 2009 | Outstanding Costume Design | Tim Hatley | won |
+| 2009 | Outstanding Director of a Musical | Jason Moore | nominated |
+| 2009 | Outstanding Lyrics | David Lindsay-Abaire | nominated |
+| 2009 | Outstanding Music | Jeanine Tesori | nominated |
+| 2009 | Outstanding Set Design for a Musical | Tim Hatley | won |
+| 2009 | Distinguished Production of a Musical | Shrek the Musical | nominated |
+| 2009 | Outstanding Costume Design | Tim Hatley | won |
+| 2009 | Outstanding Director of a Musical | Jason Moore | nominated |
+| 2009 | Outstanding Featured Actor in a Musical | Christopher Sieber | nominated |
+| 2009 | Outstanding Featured Actor in a Musical | Daniel Breaker | nominated |
+| 2009 | Outstanding New Broadway Musical | Shrek the Musical | nominated |
+| 2009 | Outstanding New Score | Shrek the Musical | nominated |
+| 2009 | Outstanding Set Design | Tim Hatley | won |
+| 2009 | Outstanding Actor in a Musical | Brian d'Arcy James | won |
+| 2009 | Outstanding Actress in a Musical | Sutton Foster | won |
+| 2009 | Outstanding Choreography | Josh Prince | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1565,3 +1952,4 @@ No plot summary recorded.
 - `wikipedia` — [Shrek the Musical](https://en.wikipedia.org/wiki/Shrek_the_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

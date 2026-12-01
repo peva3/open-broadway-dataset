@@ -245,7 +245,37 @@ wikipedia:
   summary: "The Heiress is a 1949 American romantic drama film directed and produced by William Wyler, from a screenplay written by Ruth and Augustus Goetz, adapted from their 1947 stage play of the same title, which was itself adapted from Henry James' 1880 novel Washington Square. The film stars Olivia de Havilland as Catherine Sloper, a naive young woman who falls in love with a handsome young man despite the objections of her emotionally abusive father who suspects the man of being a fortune hunter. Montgomery Clift stars as Morris Townsend and Ralph Richardson as Dr. Sloper.\nThe Heiress premiered in Los Angeles on October 6, 1949, and was theatrically released by Paramount Pictures on December 28, 1949. Although a box office failure, grossing $2.3 million on a $2.6 million budget, the film garnered critical acclaim, with reviewers praising Wyler's direction, its screenplay, and the performances of the cast. The film received a leading eight nominations at the 22nd Academy Awards, including for the Best Picture, and won four awards (more than any other film nominated that year): Best Actress (for de Havilland), Best Original Score, composed by Aaron Copland, Best Production Design, and …"
   plot: "In 1849 New York City, Catherine Sloper, an inhibited, plain young woman, lives with her father, Dr. Austin Sloper, at Washington Square. Catherine's beautiful and accomplished mother died in childbirth, and Dr. Sloper often compares his daughter unfavorably with the memory of her mother, regarding Catherine as a poor exchange for his beloved wife. Widowed Aunt Lavinia Penniman, on an extended visit with her brother, helps Catherine improve her social skills.\nAt a ball, Catherine meets the handsome, charming Morris Townsend. Encouraged by Aunt Penniman, Morris artfully pursues Catherine, who he knows through her family connections will inherit $80,000. At first Catherine is overwhelmed by his persistence; starved for affection, however, she quickly falls in love. \nBefore approaching Sloper to formally request Catherine's hand in marriage, Morris improperly makes Catherine pledge herself to him. Pointing out the impropriety, Sloper is disposed to reject him. Suspecting Morris is a fortune hunter, Dr. Sloper consults with Morris's widowed sister, who confirms that Morris squandered a small inheritance on a European Grand Tour, did not use any money to help her or her children, and has no further assets or prospects.\nWhen Catherine persists, Sloper insists on taking her on an extended European trip to separate the pair as a test. Catherine informs Morris that she already has a substantial $10,000 inheritance from her mother and does not need her father's approval. Morris claims he is loath to estrange her from her father, and she should appease him.\nWhile Catherine and her father are away, Morris frequents the Sloper home like a private club, enjoying Aunt Penniman’s hospitality and Sloper’s cigars and brandy. Disappointed with his daughter's intransigence in her devotion to Morris, Sloper cuts the trip short. Upon returning home, he reveals to Catherine his low opinion of her merits, believing her dim for thinking any suitor would have an interest in her beyond her inheritance. He threatens to cut her out of his will if she marries Morris. Catherine now fully realizes the depth of her father's disdain.\nWounded and angry, Catherine is convinced Morris's love is compensation for her father's coldness. She begs Morris to arrange their immediate elopement, not wanting to spend another night in her father's home. Morris holds out hope her father will eventually relent, but Catherine insists that even if her father relents, she will never accept anything from him again. Reluctantly, Morris agrees to elope and leaves to pack his belongings.\nCatherine waits with her bags packed, and Aunt Penniman stays with her, dismayed that Catherine revealed to Morris there would be no money from her father. As the appointed time passes without his arrival, Catherine realizes Morris has abandoned her. Pondering why Morris was not satisfied with her substantial $10,000, her aunt explains it is a disappointment when expecting $80,000.\nDays afterward, Sloper reveals he is dying and asks Catherine when she plans to leave with Morris. When Catherine admits the elopement is off, Sloper expresses pride that Catherine has rejected Morris, but Catherine bitterly informs him that she was jilted. Catherine accuses her father of denying her even the chance to \"buy\" a husband to pretend to love her. She tells her father that if he leaves her his money, he will never know whether she wastes it on Morris or another fortune hunter. Sloper admits he does not want to disinherit her and accepts that she can do as she pleases when he is gone. Hardened, Catherine refuses to come to his bedside as he dies. \nYears later, wealthy, independent, and single, Catherine still lives in the Washington Square house with her aunt. Aunt Penniman informs Catherine that Morris has returned from California and wishes to explain himself. Initially reluctant, Catherine eventually agrees to see him. Now destitute, Morris attempts to win Catherine back, saying he left, selflessly, not to …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323572-1976-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1976
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Richard Kiley"
+    recipient_type: "person"
+    person_id: "92876"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-323572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-broadhurst-theatre-vault-0000002025"
+  - id: "playbill-323572-1976-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1976
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Toni Darnay"
+    recipient_type: "person"
+    person_id: "105791"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-323572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-broadhurst-theatre-vault-0000002025"
 source_material:
   work: null
   author: null
@@ -258,7 +288,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -272,6 +301,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Heiress
@@ -407,7 +439,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Outstanding Actor in a Play | Richard Kiley | nominated |
+| 1976 | Outstanding Featured Actress in a Play | Toni Darnay | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -431,7 +470,6 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -439,3 +477,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

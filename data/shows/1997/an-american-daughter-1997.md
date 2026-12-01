@@ -539,6 +539,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-311797-1997-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1997
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "An American Daughter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An American Daughter"
+    production_ids:
+      - "bway-311797"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
+  - id: "playbill-311797-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Kate Nelligan"
+    recipient_type: "person"
+    person_id: "62097"
+    productions:
+      - "An American Daughter"
+    production_ids:
+      - "bway-311797"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
+  - id: "playbill-311797-1997-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1997
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "An American Daughter"
+    production_ids:
+      - "bway-311797"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-daughter-cort-theatre-vault-0000003482"
 source_material:
   work: null
   author: null
@@ -566,6 +611,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -754,13 +802,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Featured Role – Play) | Lynne Thigpen | won |
+| 1997 | Outstanding New Broadway Play | An American Daughter | nominated |
+| 1997 | Outstanding Actress in a Play | Kate Nelligan | nominated |
+| 1997 | Outstanding Director of a Play | Daniel Sullivan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -782,3 +833,4 @@ Dr. Lyssa Dent Hughes is the daughter of a U.S. Senator. She appears to be heade
 - `wikipedia` — [An American Daughter](https://en.wikipedia.org/wiki/An_American_Daughter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

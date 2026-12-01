@@ -525,7 +525,22 @@ wikipedia:
   summary: "The Day Before Spring is a musical with a book and lyrics by Alan Jay Lerner and music by Frederick Loewe."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2465-1946-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1946
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Patricia Marshall"
+    recipient_type: "person"
+    person_id: "87043"
+    productions:
+      - "The Day Before Spring"
+    production_ids:
+      - "bway-2465"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-day-before-spring-national-theatre-vault-0000002824"
 source_material:
   work: null
   author: null
@@ -542,7 +557,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -556,6 +570,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Day Before Spring
@@ -732,7 +749,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Theatre World Award | Patricia Marshall | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -751,7 +774,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -759,3 +781,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Day Before Spring](https://en.wikipedia.org/wiki/The_Day_Before_Spring) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

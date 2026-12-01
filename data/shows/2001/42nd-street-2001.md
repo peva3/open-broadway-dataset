@@ -2565,6 +2565,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-4633-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "42nd Street"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Roger Kirk"
+    recipient_type: "person"
+    person_id: "95406"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2001
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2001
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "42nd Street"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Roger Kirk"
+    recipient_type: "person"
+    person_id: "95406"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "David Elder"
+    recipient_type: "person"
+    person_id: "21698"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Levering"
+    recipient_type: "person"
+    person_id: "62070"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mary Testa"
+    recipient_type: "person"
+    person_id: "76296"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cumpsty"
+    recipient_type: "person"
+    person_id: "78564"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "42nd Street"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Mark Bramble"
+    recipient_type: "person"
+    person_id: "74590"
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
+  - id: "playbill-4633-2001-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2001
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "42nd Street"
+    production_ids:
+      - "bway-4633"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/42nd-street-ford-center-for-the-performing-arts-vault-0000004681"
 source_material:
   work: null
   author: null
@@ -2592,6 +2847,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2983,9 +3241,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 7 nominations.
+Awards: 5 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Christine Ebersole | won |
 | 2001 | Actress (Featured Role – Musical) | Kate Levering | nominated |
@@ -2996,8 +3254,25 @@ Tony Awards: 2 wins, 7 nominations.
 | 2001 | Lighting Designer | Paul Gallo | nominated |
 | 2001 | Revival (Musical) | 42nd Street | won |
 | 2001 | Scenic Designer | Douglas W. Schmidt | nominated |
+| 2001 | Outstanding Revival of a Musical | 42nd Street | won |
+| 2001 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
+| 2001 | Outstanding Choreography | Randy Skinner | nominated |
+| 2001 | Outstanding Costume Design | Roger Kirk | nominated |
+| 2001 | Outstanding Set Design for a Musical | Douglas W. Schmidt | nominated |
+| 2001 | Distinguished Production of a Revival | 42nd Street | nominated |
+| 2001 | Outstanding Costume Design | Roger Kirk | nominated |
+| 2001 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 2001 | Outstanding Featured Actor in a Musical | David Elder | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Kate Levering | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Mary Testa | nominated |
+| 2001 | Outstanding Actor in a Musical | Michael Cumpsty | nominated |
+| 2001 | Outstanding Actress in a Musical | Christine Ebersole | won |
+| 2001 | Outstanding Revival of a Musical | 42nd Street | won |
+| 2001 | Outstanding Choreography | Randy Skinner | nominated |
+| 2001 | Outstanding Director of a Musical | Mark Bramble | nominated |
+| 2001 | Outstanding Set Design | Douglas W. Schmidt | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -3026,3 +3301,4 @@ Dorothy's ankle is broken, and the show may close, but the chorus kids will not 
 - `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

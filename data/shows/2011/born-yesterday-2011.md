@@ -486,6 +486,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329904-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Nina Arianda"
+    recipient_type: "person"
+    person_id: "84896"
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-329904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
+  - id: "playbill-329904-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Born Yesterday"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-329904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
+  - id: "playbill-329904-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Born Yesterday"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-329904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
+  - id: "playbill-329904-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Nina Arianda"
+    recipient_type: "person"
+    person_id: "84896"
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-329904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
+  - id: "playbill-329904-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Born Yesterday"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Born Yesterday"
+    production_ids:
+      - "bway-329904"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/born-yesterday-cort-theatre-vault-0000013716"
 source_material:
   work: null
   author: null
@@ -513,6 +588,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -704,14 +782,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Nina Arianda | nominated |
 | 2011 | Costume Design (Play) | Catherine Zuber | nominated |
+| 2011 | Outstanding Actress in a Play | Nina Arianda | nominated |
+| 2011 | Outstanding Revival of a Play | Born Yesterday | nominated |
+| 2011 | Distinguished Revival of a Play | Born Yesterday | nominated |
+| 2011 | Outstanding Actress in a Play | Nina Arianda | won |
+| 2011 | Outstanding Revival of a Play | Born Yesterday | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -733,3 +816,4 @@ An uncouth, corrupt rich junk dealer, Harry Brock, brings his showgirl mistress 
 - `wikipedia` — [Born Yesterday (play)](https://en.wikipedia.org/wiki/Born_Yesterday_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

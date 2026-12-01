@@ -479,6 +479,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "playbill-322732-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ralph Meeker"
+    recipient_type: "person"
+    person_id: "91123"
+    productions:
+      - "Mister Roberts"
+    production_ids:
+      - "bway-322732"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mister-roberts-alvin-theatre-vault-0000000923"
 source_material:
   work: null
   author: null
@@ -509,6 +524,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -671,17 +689,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1948 | Actor (Play) | Henry Fonda | won |
 | 1948 | Author (Play) | Thomas Heggen and Joshua Logan | won |
 | 1948 | Director [Play or Musical] | Joshua Logan | won |
 | 1948 | Play | Mister Roberts | won |
 | 1948 | Producer (Play) | Leland Hayward | won |
+| 1948 | Theatre World Award | Ralph Meeker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -708,3 +727,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Roberts (play)](https://en.wikipedia.org/wiki/Mister_Roberts_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

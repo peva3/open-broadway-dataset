@@ -395,7 +395,22 @@ wikipedia:
   summary: "Operation Sidewinder may refer to:\n\nOperation Sidewinder, a coalition military operation of the Iraq War\nOperation Sidewinder (play), by Sam Shepard, 1970"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2738-1970-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1970
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Operation Sidewinder"
+    production_ids:
+      - "bway-2738"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-sidewinder-vivian-beaumont-theatre-vault-0000011292"
 source_material:
   work: null
   author: null
@@ -410,7 +425,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -424,6 +438,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Operation Sidewinder
@@ -571,7 +588,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Outstanding Costume Design | Willa Kim | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -589,7 +612,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -597,3 +619,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Operation Sidewinder](https://en.wikipedia.org/wiki/Operation_Sidewinder) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -732,6 +732,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1969/category/any/show/any/"
+  - id: "playbill-8004-1969-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1969
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Zorba"
+    production_ids:
+      - "bway-8004"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
+  - id: "playbill-8004-1969-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1969
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Fred Ebb"
+    recipient_type: "person"
+    person_id: "36386"
+    productions:
+      - "Zorba"
+    production_ids:
+      - "bway-8004"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
+  - id: "playbill-8004-1969-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1969
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Patricia Zipprodt"
+    recipient_type: "person"
+    person_id: "87134"
+    productions:
+      - "Zorba"
+    production_ids:
+      - "bway-8004"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
+  - id: "playbill-8004-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Lorraine Serabian"
+    recipient_type: "person"
+    person_id: "68760"
+    productions:
+      - "Zorba"
+    production_ids:
+      - "bway-8004"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/zorba-imperial-theatre-vault-0000006050"
 source_material:
   work: null
   author: null
@@ -759,6 +819,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -969,9 +1032,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 5 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1969 | Actor (Musical) | Herschel Bernardi | nominated |
 | 1969 | Actress (Musical) | Maria Karnilova | nominated |
@@ -981,8 +1044,12 @@ Tony Awards: 1 win, 7 nominations.
 | 1969 | Director (Musical) | Harold Prince | nominated |
 | 1969 | Musical | Zorba | nominated |
 | 1969 | Scenic Designer | Boris Aronson | won |
+| 1969 | Outstanding Set Design | Boris Aronson | won |
+| 1969 | Outstanding Lyrics | Fred Ebb | won |
+| 1969 | Outstanding Costume Design | Patricia Zipprodt | won |
+| 1969 | Outstanding Performance | Lorraine Serabian | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1008,3 +1075,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Zorba (musical)](https://en.wikipedia.org/wiki/Zorba_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

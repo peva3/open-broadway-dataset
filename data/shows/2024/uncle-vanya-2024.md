@@ -315,6 +315,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-unclevanya-2024-04-07-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Uncle Vanya"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "pb-unclevanya-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
+  - id: "playbill-pb-unclevanya-2024-04-07-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Lila Neugebauer"
+    recipient_type: "person"
+    person_id: "pbp-lilaneugebauer"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "pb-unclevanya-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
+  - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Steve Carell"
+    recipient_type: "person"
+    person_id: "pbp-stevecarell"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "pb-unclevanya-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
+  - id: "playbill-pb-unclevanya-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "William Jackson Harper"
+    recipient_type: "person"
+    person_id: "110946"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "pb-unclevanya-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-broadway-vivian-beaumont-theater-2024"
 source_material:
   work: null
   author: null
@@ -341,6 +401,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -494,13 +557,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Performance by an Actor in a Leading Role in a Play | William Jackson Harper | nominated |
+| 2024 | Outstanding Revival of a Play | Uncle Vanya | nominated |
+| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
+| 2024 | Distinguished Performance | Steve Carell | nominated |
+| 2024 | Distinguished Performance | William Jackson Harper | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -527,3 +594,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

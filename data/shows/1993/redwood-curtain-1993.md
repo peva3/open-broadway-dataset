@@ -291,6 +291,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-324005-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
+  - id: "playbill-324005-1993-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1993
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Redwood Curtain"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
+  - id: "playbill-324005-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Redwood Curtain"
+    production_ids:
+      - "bway-324005"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/redwood-curtain-brooks-atkinson-theatre-vault-0000008007"
 source_material:
   work: null
   author: null
@@ -318,6 +363,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -463,15 +511,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actress (Featured Role – Play) | Debra Monk | won |
 | 1993 | Lighting Designer | Dennis Parichy | nominated |
 | 1993 | Scenic Designer | John Lee Beatty | nominated |
+| 1993 | Outstanding Actress in a Play | Debra Monk | nominated |
+| 1993 | Outstanding New Broadway Play | Redwood Curtain | nominated |
+| 1993 | Outstanding Actress in a Play | Debra Monk | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -493,3 +544,4 @@ In her search for her biological father, an Amerasian piano prodigy comes to Cal
 - `wikipedia` — [Redwood Curtain](https://en.wikipedia.org/wiki/Redwood_Curtain) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

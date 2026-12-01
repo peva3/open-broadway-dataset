@@ -647,7 +647,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 4 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Musical) | Jefferson Mays | nominated |
 | 2014 | Actor (Musical) | Bryce Pinkham | nominated |
@@ -660,7 +660,7 @@ Tony Awards: 4 wins, 6 nominations.
 | 2014 | Original Musical Score | A Gentleman's Guide to Love & Murder | nominated |
 | 2014 | Scenic Design (Musical) | Alexander Dodge | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

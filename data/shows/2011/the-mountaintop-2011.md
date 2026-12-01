@@ -388,7 +388,22 @@ wikipedia:
   summary: "The Mountaintop is a play by American playwright Katori Hall. It is a fictional depiction of Martin Luther King Jr.'s last night on earth set entirely in Room 306 of the Lorraine Motel on the eve of his assassination in 1968."
   plot: "The Mountaintop begins with Martin Luther King Jr. returning to the Lorraine Motel after his sermon, I've Been To The Mountaintop. King sends his friend to fetch him cigarettes, ultimately leaving him alone in Room 306 as a storm rages outside. Ordering room service, King comes into contact with Camae (Carrie Mae), the mysterious and beautiful maid who strikes King's attention immediately. The beginning interactions between the two are filled with flirtation and humor but through the night it slowly progresses to something much deeper. King and Camae begin to discuss the hopes and fears that Martin Luther King Jr. has been feeling, forming a connection and understanding between the two. The conversation focuses on the fight for civil rights and reaches the climax when Camae reveals her true intentions for walking into King's motel room that night.\nCamae is an angel sent by God to collect King and bring him to heaven; Camae reveals that King will die tomorrow, April 4, by being assassinated. Forced to confront his fears, King tries to bargain and plead with Camae to give him more time, explaining that he needs to continue his work in the civil rights movement before he can go. Camae, with a great sense of sadness, reasons with King, describing how the \"baton\", a reference of the ever passing responsibility for the civil rights cause, will continue to be passed on even when he is gone. King still denying his future forces Camae to call God with the hopes that he can convince God to give him more time. However, the call ends with King understanding his fate is set in stone and that his death is arriving shortly. With this realization King makes one last wish, to see his legacy and how it will affect the future to come. In the last minutes, King has a vision filled with significant names that grab the \"baton\" to continue the fight for civil rights, events that further the cause, as well as accomplishments that have been made in the future. Martin Luther King Jr. finishes his vision with a monologue to motivate people to continue the fight for civil rights in the hope that one day we will reach the Promised Land on Earth, ending the play with him handing on the baton to whoever is willing to take it next.\n\nThe Mountaintop is full of symbols that a multitude of readers skip over thinking they are \"extra details\" included in the play.  These symbols help further develop the themes throughout the play, as well as give a hidden meaning to some of the most simplistic things.  Katori Hall explains that she has created the image of Martin Luther King Jr. with \"warts and all\". This can be seen in her description of his \"smelly feet\", socks with holes in them, a sense of being vain as he debated whether he should shave his mustache or not, and his flirtatiousness and infidelities with other women despite being married.  This representation of King is made to challenge readers to see Martin Luther King Jr. as more of an average human instead of placing him on top of a pedestal.  Immediately, Hall received backlash from readers and the Black community, but she did not back down stating, \"A warts-and-all portrayal of Dr. King is important because there's this extraordinary human being who is actually quite ordinary. I feel as though by portraying him with his flaws and foibles, we, too, can see—as human beings who have these flaws—that we, too, can be Kings; we, too, can carry on that baton that he has passed down to us.\""
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329967-2012-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2012
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "The Mountaintop"
+    production_ids:
+      - "bway-329967"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mountaintop-bernard-b-jacobs-theatre-vault-0000013741"
 source_material:
   work: null
   author: null
@@ -399,7 +414,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -416,6 +430,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Mountaintop
@@ -588,7 +605,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Outstanding Set Design | David Gallo | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -606,10 +629,10 @@ The Mountaintop is full of symbols that a multitude of readers skip over thinkin
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mountaintop](https://en.wikipedia.org/wiki/The_Mountaintop) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

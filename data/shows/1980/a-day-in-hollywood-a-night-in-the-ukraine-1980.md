@@ -515,6 +515,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-4196-1980-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1980
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "A Day in Hollywood / A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
+  - id: "playbill-4196-1980-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Peggy Hewett"
+    recipient_type: "person"
+    person_id: "88582"
+    productions:
+      - "A Day in Hollywood / A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
+  - id: "playbill-4196-1980-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1980
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "A Day in Hollywood / A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
+  - id: "playbill-4196-1980-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1980
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "A Day in Hollywood / A Night in the Ukraine"
+    production_ids:
+      - "bway-4196"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-hollywood-a-night-in-the-ukraine-john-golden-theatre-vault-0000008404"
 source_material:
   work: null
   author: null
@@ -543,6 +603,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -740,9 +803,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 7 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actor (Featured Role – Musical) | David Garrison | nominated |
 | 1980 | Actress (Featured Role – Musical) | Priscilla Lopez | won |
@@ -753,8 +816,12 @@ Tony Awards: 2 wins, 7 nominations.
 | 1980 | Musical | A Day in Hollywood/A Night in the Ukraine | nominated |
 | 1980 | Original Musical Score | A Day in Hollywood/A Night in the Ukraine | nominated |
 | 1980 | Scenic Designer | Tony Walton | nominated |
+| 1980 | Outstanding Choreography | Tommy Tune | won |
+| 1980 | Outstanding Featured Actress in a Musical | Peggy Hewett | nominated |
+| 1980 | Outstanding Director | Tommy Tune | won |
+| 1980 | Outstanding Choreography | Tommy Tune | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -780,3 +847,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Day in Hollywood / A Night in the Ukraine](https://en.wikipedia.org/wiki/A_Day_in_Hollywood_/_A_Night_in_the_Ukraine) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

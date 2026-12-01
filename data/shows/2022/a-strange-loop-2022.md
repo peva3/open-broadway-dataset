@@ -774,6 +774,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jaquel Spivey"
+    recipient_type: "person"
+    person_id: "pbp-jaquelspivey"
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2022
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "A Strange Loop"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jaquel Spivey"
+    recipient_type: "person"
+    person_id: "pbp-jaquelspivey"
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "L Morgan Lee"
+    recipient_type: "person"
+    person_id: "pbp-lmorganlee"
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Jaquel Spivey"
+    recipient_type: "person"
+    person_id: "pbp-jaquelspivey"
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
+  - id: "playbill-pb-astrangeloop-2022-04-17-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jaquel Spivey"
+    recipient_type: "person"
+    person_id: "pbp-jaquelspivey"
+    productions:
+      - "A Strange Loop"
+    production_ids:
+      - "pb-astrangeloop-2022-04-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-strange-looplyceum-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -799,6 +889,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -970,9 +1063,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 9 nominations.
+Awards: 6 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Musical | A Strange Loop | won |
 | 2022 | Best Book of a Musical | A Strange Loop | won |
@@ -985,8 +1078,14 @@ Tony Awards: 2 wins, 9 nominations.
 | 2022 | Best Sound Design of a Musical | Drew Levy | nominated |
 | 2022 | Best Direction of a Musical | Stephen Brackett | nominated |
 | 2022 | Best Orchestrations | Charlie Rosen | nominated |
+| 2022 | Outstanding Actor in a Musical | Jaquel Spivey | won |
+| 2022 | Outstanding Production of a Musical | A Strange Loop | won |
+| 2022 | Distinguished Performance | Jaquel Spivey | nominated |
+| 2022 | Distinguished Performance | L Morgan Lee | nominated |
+| 2022 | Outstanding Actor in a Musical | Jaquel Spivey | won |
+| 2022 | Theatre World Award | Jaquel Spivey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1012,3 +1111,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

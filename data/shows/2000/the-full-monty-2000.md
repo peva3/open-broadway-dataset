@@ -1349,6 +1349,306 @@ awards:
     note: "Music & Lyrics: David Yazbek"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-4683-2001-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2001
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Full Monty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Patrick Wilson"
+    recipient_type: "person"
+    person_id: "87280"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Ellison Conlee"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2001
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2001
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2001
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2001
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2001
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Full Monty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Ellison Conlee"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kathleen Freeman"
+    recipient_type: "person"
+    person_id: "62482"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Patrick Wilson"
+    recipient_type: "person"
+    person_id: "87280"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2001
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Full Monty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
+  - id: "playbill-4683-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kathleen Freeman"
+    recipient_type: "person"
+    person_id: "62482"
+    productions:
+      - "The Full Monty"
+    production_ids:
+      - "bway-4683"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-full-monty-eugene-oneill-theatre-vault-0000004693"
 source_material:
   work: null
   author: null
@@ -1376,6 +1676,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1624,9 +1927,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 10 nominations.
+Awards: 3 wins, 27 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Musical) | Patrick Wilson | nominated |
 | 2001 | Actor (Featured Role – Musical) | John Ellison Conlee | nominated |
@@ -1638,8 +1941,28 @@ Tony Awards: 0 wins, 10 nominations.
 | 2001 | Musical | The Full Monty | nominated |
 | 2001 | Orchestrations | Harold Wheeler | nominated |
 | 2001 | Original Musical Score | The Full Monty | nominated |
+| 2001 | Outstanding Musical | The Full Monty | nominated |
+| 2001 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
+| 2001 | Outstanding Featured Actor in a Musical | John Ellison Conlee | nominated |
+| 2001 | Outstanding Featured Actor in a Musical | André De Shields | nominated |
+| 2001 | Outstanding Director of a Musical | Jack O'Brien | nominated |
+| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2001 | Outstanding Book of a Musical | Terrence McNally | nominated |
+| 2001 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 2001 | Outstanding Lighting Design | Howell Binkley | nominated |
+| 2001 | Outstanding Lyrics | David Yazbek | nominated |
+| 2001 | Outstanding Music | David Yazbek | won |
+| 2001 | Distinguished Production of a Musical | The Full Monty | nominated |
+| 2001 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2001 | Outstanding Featured Actor in a Musical | André De Shields | won |
+| 2001 | Outstanding Featured Actor in a Musical | John Ellison Conlee | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Kathleen Freeman | nominated |
+| 2001 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
+| 2001 | Outstanding New Broadway Musical | The Full Monty | nominated |
+| 2001 | Outstanding Director of a Musical | Jack O'Brien | nominated |
+| 2001 | Theatre World Award | Kathleen Freeman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1661,3 +1984,4 @@ While relocated to Buffalo, New York, the musical closely follows the film.
 - `wikipedia` — [The Full Monty (musical)](https://en.wikipedia.org/wiki/The_Full_Monty_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

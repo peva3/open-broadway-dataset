@@ -1986,6 +1986,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-4938-1992-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1992
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Peter Gallagher"
+    recipient_type: "person"
+    person_id: "89164"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Chadman"
+    recipient_type: "person"
+    person_id: "18039"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1992
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Guys and Dolls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Chadman"
+    recipient_type: "person"
+    person_id: "18039"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1992
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Guys and Dolls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
+  - id: "playbill-4938-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-martin-beck-theatre-vault-0000008217"
 source_material:
   work: null
   author: null
@@ -2013,6 +2223,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2343,9 +2556,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 14 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Musical) | Nathan Lane | nominated |
 | 1992 | Actress (Musical) | Faith Prince | won |
@@ -2355,8 +2568,22 @@ Tony Awards: 4 wins, 4 nominations.
 | 1992 | Lighting Designer | Paul Gallo | nominated |
 | 1992 | Revival | Guys and Dolls | won |
 | 1992 | Scenic Designer | Tony Walton | won |
+| 1992 | Outstanding Director of a Musical | Jerry Zaks | won |
+| 1992 | Outstanding Set Design | Tony Walton | won |
+| 1992 | Outstanding Actor in a Musical | Peter Gallagher | nominated |
+| 1992 | Outstanding Costume Design | William Ivey Long | won |
+| 1992 | Outstanding Featured Actor in a Musical | Walter Bobbie | nominated |
+| 1992 | Outstanding Lighting Design | Paul Gallo | won |
+| 1992 | Outstanding Choreography | Christopher Chadman | nominated |
+| 1992 | Outstanding Revival | Guys and Dolls | won |
+| 1992 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
+| 1992 | Outstanding Choreography | Christopher Chadman | nominated |
+| 1992 | Outstanding Revival of a Musical | Guys and Dolls | won |
+| 1992 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2384,3 +2611,4 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

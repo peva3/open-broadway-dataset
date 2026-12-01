@@ -329,6 +329,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323548-1975-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1975
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Liv Ullmann"
+    recipient_type: "person"
+    person_id: "68117"
+    productions:
+      - "A Doll's House"
+    production_ids:
+      - "bway-323548"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-vivian-beaumont-theatre-vault-0000011271"
 source_material:
   work: null
   author: null
@@ -355,6 +370,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -524,13 +542,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Liv Ullmann | nominated |
+| 1975 | Outstanding Actress in a Play | Liv Ullmann | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -559,3 +578,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

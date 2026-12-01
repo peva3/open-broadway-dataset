@@ -628,6 +628,246 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Lila Neugebauer"
+    recipient_type: "person"
+    person_id: "pbp-lilaneugebauer"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2024
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Bray Poor"
+    recipient_type: "person"
+    person_id: "12692"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-sound-design-of-a-play-01"
+    award: "Outstanding Sound Design of a Play"
+    year: 2024
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Will Pickens"
+    recipient_type: "person"
+    person_id: "110030"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2024
+    category: "Outstanding Lighting Design of a Play"
+    result: "won"
+    recipient: "Jane Cox"
+    recipient_type: "person"
+    person_id: "52524"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2024
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "dots"
+    recipient_type: "person"
+    person_id: "pbp-dots"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-featured-performer-in-a-play-00"
+    award: "Outstanding Featured Performer in a Play"
+    year: 2024
+    category: "Outstanding Featured Performer in a Play"
+    result: "nominated"
+    recipient: "Michael Esper"
+    recipient_type: "person"
+    person_id: "78638"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lead-performer-in-a-play-00"
+    award: "Outstanding Lead Performer in a Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Play"
+    result: "won"
+    recipient: "Sarah Paulson"
+    recipient_type: "person"
+    person_id: "98783"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Appropriate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Appropriate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Corey Stoll"
+    recipient_type: "person"
+    person_id: "19754"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Sarah Paulson"
+    recipient_type: "person"
+    person_id: "98783"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Lila Neugebauer"
+    recipient_type: "person"
+    person_id: "pbp-lilaneugebauer"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2024
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "dots"
+    recipient_type: "person"
+    person_id: "pbp-dots"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Lila Neugebauer"
+    recipient_type: "person"
+    person_id: "pbp-lilaneugebauer"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Sarah Paulson"
+    recipient_type: "person"
+    person_id: "98783"
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-appropriate-2023-12-03-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Appropriate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Appropriate"
+    production_ids:
+      - "pb-appropriate-2023-12-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/appropriate-broadway-helen-hayes-theatre-2023"
 source_material:
   work: null
   author: null
@@ -653,6 +893,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -814,9 +1057,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 5 nominations.
+Awards: 9 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Play | Appropriate | won |
 | 2024 | Best Performance by an Actress in a Leading Role in a Play | Sarah Paulson | won |
@@ -826,8 +1069,24 @@ Tony Awards: 3 wins, 5 nominations.
 | 2024 | Best Lighting Design of a Play | Jane Cox | won |
 | 2024 | Best Sound Design of a Play | Bray Poor and Will Pickens | nominated |
 | 2024 | Best Direction of a Play | Lila Neugebauer | nominated |
+| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
+| 2024 | Outstanding Sound Design of a Play | Bray Poor | nominated |
+| 2024 | Outstanding Sound Design of a Play | Will Pickens | nominated |
+| 2024 | Outstanding Lighting Design of a Play | Jane Cox | won |
+| 2024 | Outstanding Scenic Design of a Play | dots | nominated |
+| 2024 | Outstanding Featured Performer in a Play | Michael Esper | nominated |
+| 2024 | Outstanding Lead Performer in a Play | Sarah Paulson | won |
+| 2024 | Outstanding Revival of a Play | Appropriate | won |
+| 2024 | Outstanding Revival of a Play | Appropriate | won |
+| 2024 | Distinguished Performance | Corey Stoll | nominated |
+| 2024 | Distinguished Performance | Sarah Paulson | won |
+| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
+| 2024 | Outstanding Scenic Design | dots | nominated |
+| 2024 | Outstanding Direction of a Play | Lila Neugebauer | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Play | Sarah Paulson | nominated |
+| 2024 | Outstanding Revival of a Play | Appropriate | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -853,3 +1112,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

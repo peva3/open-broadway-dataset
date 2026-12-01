@@ -602,7 +602,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Musical) | Barry Nelson | nominated |
 | 1978 | Actress (Musical) | Liza Minnelli | won |
@@ -611,7 +611,7 @@ Tony Awards: 1 win, 5 nominations.
 | 1978 | Lighting Designer | Tharon Musser | nominated |
 | 1978 | Original Musical Score | The Act | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

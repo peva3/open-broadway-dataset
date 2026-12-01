@@ -312,6 +312,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-00"
+    award: "Ensemble Award"
+    year: 2026
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-01"
+    award: "Ensemble Award"
+    year: 2026
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Christopher Lowell"
+    recipient_type: "person"
+    person_id: "pbp-christopherlowell"
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-02"
+    award: "Ensemble Award"
+    year: 2026
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-ensemble-award-03"
+    award: "Ensemble Award"
+    year: 2026
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "June Squibb"
+    recipient_type: "person"
+    person_id: "61507"
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Marjorie Prime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-marjorieprime-2025-11-23-2026-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Marjorie Prime"
+    production_ids:
+      - "pb-marjorieprime-2025-11-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/marjorie-prime-broadway-helen-hayes-theatre-2025"
 source_material:
   work: null
   author: null
@@ -338,6 +428,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -480,14 +573,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 4 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Danny Burstein | nominated |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | June Squibb | nominated |
+| 2026 | Ensemble Award | Danny Burstein | won |
+| 2026 | Ensemble Award | Christopher Lowell | won |
+| 2026 | Ensemble Award | Cynthia Nixon | won |
+| 2026 | Ensemble Award | June Squibb | won |
+| 2026 | Outstanding Revival of a Play | Marjorie Prime | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Play | Danny Burstein | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -514,3 +613,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

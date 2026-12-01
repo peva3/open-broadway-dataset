@@ -536,6 +536,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-311865-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Simon Jones"
+    recipient_type: "person"
+    person_id: "100285"
+    productions:
+      - "Waiting in the Wings"
+    production_ids:
+      - "bway-311865"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043"
+  - id: "playbill-311865-2000-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2000
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Waiting in the Wings"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waiting in the Wings"
+    production_ids:
+      - "bway-311865"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043"
+  - id: "playbill-311865-2000-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2000
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Waiting in the Wings"
+    production_ids:
+      - "bway-311865"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-in-the-wings-walter-kerr-theatre-vault-0000010043"
 source_material:
   work: null
   author: null
@@ -560,6 +605,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -739,14 +787,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actress (Play) | Rosemary Harris | nominated |
 | 2000 | Actress (Featured Role – Play) | Helen Stenborg | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Simon Jones | nominated |
+| 2000 | Outstanding New Broadway Play | Waiting in the Wings | nominated |
+| 2000 | Outstanding Actress in a Play | Rosemary Harris | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -770,3 +821,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

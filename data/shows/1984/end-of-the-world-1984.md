@@ -506,13 +506,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actress (Play) | Linda Hunt | nominated |
 | 1984 | Lighting Designer | Ken Billington | nominated |
 | 1984 | Scenic Designer | Clarke Dunham | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

@@ -283,7 +283,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330621-2013-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2013
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Bette Midler"
+    recipient_type: "person"
+    person_id: "10420"
+    productions:
+      - "I'll Eat You Last: A Chat With Sue Mengers"
+    production_ids:
+      - "bway-330621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
+  - id: "playbill-330621-2013-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2013
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "I'll Eat You Last: A Chat With Sue Mengers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I'll Eat You Last: A Chat With Sue Mengers"
+    production_ids:
+      - "bway-330621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
+  - id: "playbill-330621-2013-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2013
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Bette Midler"
+    recipient_type: "person"
+    person_id: "10420"
+    productions:
+      - "I'll Eat You Last: A Chat With Sue Mengers"
+    production_ids:
+      - "bway-330621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ill-eat-you-last-a-chat-with-sue-mengers-booth-theatre-vault-0000013995"
 source_material:
   work: null
   author: null
@@ -297,7 +342,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -309,6 +353,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # I'll Eat You Last: A Chat With Sue Mengers
@@ -445,7 +492,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Outstanding Solo Performance | Bette Midler | nominated |
+| 2013 | Distinguished Production of a Play | I'll Eat You Last: A Chat With Sue Mengers | nominated |
+| 2013 | Outstanding Solo Performance | Bette Midler | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -461,7 +516,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -469,3 +523,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

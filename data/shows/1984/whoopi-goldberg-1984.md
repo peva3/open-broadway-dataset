@@ -102,7 +102,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323844-1985-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1985
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "Whoopi Goldberg"
+    production_ids:
+      - "bway-323844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
+  - id: "playbill-323844-1985-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 1985
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Whoopi Goldberg"
+    recipient_type: "person"
+    person_id: "109812"
+    productions:
+      - "Whoopi Goldberg"
+    production_ids:
+      - "bway-323844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
+  - id: "playbill-323844-1985-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1985
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Whoopi Goldberg"
+    recipient_type: "person"
+    person_id: "109812"
+    productions:
+      - "Whoopi Goldberg"
+    production_ids:
+      - "bway-323844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
+  - id: "playbill-323844-1985-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1985
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Whoopi Goldberg"
+    recipient_type: "person"
+    person_id: "109812"
+    productions:
+      - "Whoopi Goldberg"
+    production_ids:
+      - "bway-323844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whoopi-goldberg-lyceum-theatre-vault-0000013047"
 source_material:
   work: null
   author: null
@@ -119,7 +179,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -128,6 +187,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Whoopi Goldberg
@@ -232,7 +294,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Lighting Design | Jennifer Tipton | nominated |
+| 1985 | Outstanding Solo Performance | Whoopi Goldberg | won |
+| 1985 | Outstanding Debut Performance | Whoopi Goldberg | won |
+| 1985 | Theatre World Award | Whoopi Goldberg | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -250,10 +321,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

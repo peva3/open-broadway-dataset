@@ -403,7 +403,22 @@ wikipedia:
   summary: "Steel Magnolias is a 1987 stage play by American writer Robert Harling, based on his experience with his sister's death. The play is a tragicomedy about the bond among a group of Southern women in northwest Louisiana.\nThe title suggests the \"female characters are as delicate as magnolias but as tough as steel\". The magnolia specifically references a magnolia tree they are arguing about at the beginning."
   plot: "The entire play takes place in the late 1980s, at Truvy's in-home beauty parlor in the fictional northwestern Louisiana parish of Chinquapin, where a group of women regularly gather.\nAct 1, Scene 1\nTruvy Jones hires a young new stylist, Annelle Dupuy, who won't talk much about herself. Truvy and Annelle do the hair of Shelby Eatenton, a young nurse who is to be married that day, and her mother, M'Lynn Eatenton, a mental health counselor. They are joined by Clairee Belcher, the widow of the town's former mayor, and local grouch Ouiser Boudreaux. Shelby and M'Lynn bicker over the wedding preparations. Shelby, who has Type 1 diabetes, talks of how disappointed she is that she should not have children due to her health, and that she and her husband, Jackson, plan to adopt. Ouiser rails against M'Lynn's husband, Drum, and their disputes over their property line. Annelle breaks down and admits that her common law husband has abandoned her, taking most of her possessions. Truvy offers to rent out her garage apartment, as her twin sons will soon be leaving home.\nAct 1, Scene 2\nIt's Christmastime, and Shelby returns home for a visit. She informs M'Lynn that she is pregnant. M'Lynn can't bring herself to be joyful as she knows a pregnancy could be devastating to Shelby's health. She accuses Shelby of ignoring her doctor's advice and Jackson of caring more about having a son than his wife's well-being. Shelby insists everything will be fine. Meanwhile, Clairee has purchased the local radio station; Annelle, after a brief period as a party girl, has started attending church and making gaudy arts and crafts; and Shelby attempts to set Ouiser up with Owen Jenkins, an old flame.\nAct 2, Scene 1\nShelby's son, Jackson Jr., was born three months premature, but is thriving. Clairee relates how her brother has become estranged from her nephew after he came out as gay. Ouiser is seeing Owen, but insists that they are only friends. Annelle has become a fundamentalist Christian, much to the consternation of her new boyfriend, Sammy DeSoto. Shelby and M'Lynn, to the horror of the other ladies, relate how the stress of pregnancy has caused Shelby's kidneys to shut down and she is now on dialysis. M'Lynn will be donating a kidney to her daughter the next day.\nAct 2, Scene 2\nThe organ transplant failed and Shelby fell into a coma during reparative surgery. M'Lynn relates how they were forced to disconnect Shelby's life support, and how Jackson and Drum couldn't stand to be in the room as she passed, even though 'men are supposed to be made of steel.' M'Lynn becomes furious at Annelle’s religious explanation. She breaks down screaming and crying for her daughter, wishing she had something to hit. Clairee grabs Ouiser, instructing M'Lynn to 'slap her!' This causes everyone to start laughing and breaks the tension. Annelle, who is pregnant, asks permission to name her child Shelby."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11447-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Lily Rabe"
+    recipient_type: "person"
+    person_id: "67666"
+    productions:
+      - "Steel Magnolias"
+    production_ids:
+      - "bway-11447"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-magnolias-lyceum-theatre-vault-0000007087"
 source_material:
   work: null
   author: null
@@ -414,7 +429,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -431,6 +445,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Steel Magnolias
@@ -600,7 +617,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Outstanding Featured Actress in a Play | Lily Rabe | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -623,10 +646,10 @@ The organ transplant failed and Shelby fell into a coma during reparative surger
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Steel Magnolias (play)](https://en.wikipedia.org/wiki/Steel_Magnolias_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

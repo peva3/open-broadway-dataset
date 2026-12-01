@@ -430,6 +430,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-311779-1992-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1992
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "A Small Family Business"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Small Family Business"
+    production_ids:
+      - "bway-311779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-small-family-business-music-box-theatre-vault-0000002582"
+  - id: "playbill-311779-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "A Small Family Business"
+    production_ids:
+      - "bway-311779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-small-family-business-music-box-theatre-vault-0000002582"
 source_material:
   work: null
   author: null
@@ -458,6 +488,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -639,13 +672,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Scenic Designer | John Lee Beatty | nominated |
+| 1992 | Outstanding New Play | A Small Family Business | nominated |
+| 1992 | Outstanding Actor in a Play | Brian Murray | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -668,3 +703,4 @@ No plot summary recorded.
 - `wikipedia` — [A Small Family Business](https://en.wikipedia.org/wiki/A_Small_Family_Business) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

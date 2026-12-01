@@ -1004,6 +1004,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330703-2014-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
+  - id: "playbill-330703-2014-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Gayle Rankin"
+    recipient_type: "person"
+    person_id: "37850"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
+  - id: "playbill-330703-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
+  - id: "playbill-330703-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
+  - id: "playbill-330703-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
+  - id: "playbill-330703-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Michelle Williams"
+    recipient_type: "person"
+    person_id: "79455"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-330703"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-studio-54-vault-0000014038"
 source_material:
   work: null
   author: null
@@ -1030,6 +1120,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1294,14 +1387,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Featured Role – Musical) | Danny Burstein | nominated |
 | 2014 | Actress (Featured Role – Musical) | Linda Emond | nominated |
+| 2014 | Outstanding Choreographer in a Broadway Show | Rob Marshall | nominated |
+| 2014 | Outstanding Female Dancer in a Broadway Show | Gayle Rankin | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | Danny Burstein | nominated |
+| 2014 | Outstanding Revival of a Musical | Cabaret | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | Danny Burstein | nominated |
+| 2014 | Outstanding Actress in a Musical | Michelle Williams | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1327,3 +1426,4 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

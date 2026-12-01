@@ -311,6 +311,66 @@ awards:
     note: "by Miguel Pinero. Produced by Joseph Papp, New York Shakespeare Festival"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323278-1974-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1974
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Short Eyes"
+    production_ids:
+      - "bway-323278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
+  - id: "playbill-323278-1974-outstanding-new-playwright-00"
+    award: "Outstanding New Playwright"
+    year: 1974
+    category: "Outstanding New Playwright"
+    result: "won"
+    recipient: "Miguel Pinero"
+    recipient_type: "person"
+    person_id: "79556"
+    productions:
+      - "Short Eyes"
+    production_ids:
+      - "bway-323278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
+  - id: "playbill-323278-1974-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1974
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Marvin Felix Camillo"
+    recipient_type: "person"
+    person_id: "75464"
+    productions:
+      - "Short Eyes"
+    production_ids:
+      - "bway-323278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
+  - id: "playbill-323278-1974-best-american-play-00"
+    award: "Best American Play"
+    year: 1974
+    category: "Best American Play"
+    result: "won"
+    recipient: "Miguel Pinero"
+    recipient_type: "person"
+    person_id: "79556"
+    productions:
+      - "Short Eyes"
+    production_ids:
+      - "bway-323278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/short-eyes-vivian-beaumont-theatre-vault-0000011274"
 source_material:
   work: null
   author: null
@@ -337,6 +397,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -486,13 +549,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 4 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Play | Short Eyes | nominated |
+| 1974 | Outstanding Set Design | David Mitchell | won |
+| 1974 | Outstanding New Playwright | Miguel Pinero | won |
+| 1974 | Outstanding Director | Marvin Felix Camillo | won |
+| 1974 | Best American Play | Miguel Pinero | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -518,3 +585,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Short Eyes (play)](https://en.wikipedia.org/wiki/Short_Eyes_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

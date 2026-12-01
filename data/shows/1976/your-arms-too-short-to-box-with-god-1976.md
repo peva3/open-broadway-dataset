@@ -633,14 +633,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Featured Role – Musical) | Delores Hall | won |
 | 1977 | Book (Musical) | Your Arm's Too Short To Box With God | nominated |
 | 1977 | Choreographer | Talley Beatty | nominated |
 | 1977 | Director (Musical) | Vinnette Carroll | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

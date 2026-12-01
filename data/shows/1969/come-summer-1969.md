@@ -556,7 +556,22 @@ wikipedia:
   summary: "Come Summer is a Broadway musical with a book and lyrics by Will Holt and music by David Baker, based on Rainbow on the Road by Esther Forbes and vocal arrangements by Trude Rittmann. The original Broadway production opened on March 18, 1969 at the Lunt-Fontanne Theatre starring, Ray Bolger, Leonard John Crofoot, David Cryer, Cathryn Damon, Margaret Hamilton, and Barbara Sharma. Directed by Agnes de Mille it closed after 7 performances on March 22, 1969. Despite its short run, David Cryer won the 1969 Theatre World Award.\nThe story tells of an itinerant peddlar in 19th century New England, and the people whose lives he affects.\nBehind the scenes, the musical was a disaster.  Ray Bolger demanded that the producers expand his role; several rewrites later, de Mille herself was fired and replaced by Burt Shevelove.  Only a few days after that, Shevelove exited, and \"the producers asked Agnes to come back, but only to choreograph.\"  De Mille's assistant director, James Mitchell, turned down the director's chair, but became the de facto director anyway.  As a result, \"neither she [de Mille] nor anyone else could say who directed the show.\"  Come Summer turned out to be de Mille's final …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4081-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Cryer"
+    recipient_type: "person"
+    person_id: "21649"
+    productions:
+      - "Come Summer"
+    production_ids:
+      - "bway-4081"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-summer-lunt-fontanne-theatre-vault-0000005062"
 source_material:
   work: null
   author: null
@@ -571,7 +586,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -585,6 +599,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Come Summer
@@ -763,7 +780,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Theatre World Award | David Cryer | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -781,7 +804,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -789,3 +811,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Summer](https://en.wikipedia.org/wiki/Come_Summer) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

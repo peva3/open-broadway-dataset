@@ -991,6 +991,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "playbill-6128-1958-best-musical-00"
+    award: "Best Musical"
+    year: 1958
+    category: "Best Musical"
+    result: "won"
+    recipient: "Meredith Willson"
+    recipient_type: "person"
+    person_id: "78243"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6128"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849"
+  - id: "playbill-6128-1958-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1958
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Music Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6128"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849"
+  - id: "playbill-6128-1958-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1958
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Eddie Hodges"
+    recipient_type: "person"
+    person_id: "26753"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6128"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-majestic-theatre-vault-0000007849"
 source_material:
   work: null
   author: null
@@ -1018,6 +1063,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1300,9 +1348,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 4 nominations.
+Awards: 9 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actor (Musical) | Robert Preston | won |
 | 1958 | Actor (Featured Role – Musical) | David Burns | won |
@@ -1314,8 +1362,11 @@ Tony Awards: 6 wins, 4 nominations.
 | 1958 | Musical | The Music Man | won |
 | 1958 | Producer (Musical) | Kermit Bloomgarden, Herbert Greene and Frank Productions | won |
 | 1958 | Stage Technician | Sammy Knapp | nominated |
+| 1958 | Best Musical | Meredith Willson | won |
+| 1958 | Outstanding Musical | The Music Man | won |
+| 1958 | Theatre World Award | Eddie Hodges | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1343,3 +1394,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -413,6 +413,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-324368-1989-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1989
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Fyvush Finkel"
+    recipient_type: "person"
+    person_id: "37251"
+    productions:
+      - "Cafe Crown"
+    production_ids:
+      - "bway-324368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cafe-crown-brooks-atkinson-theatre-vault-0000008014"
+  - id: "playbill-324368-1989-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1989
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Cafe Crown"
+    production_ids:
+      - "bway-324368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cafe-crown-brooks-atkinson-theatre-vault-0000008014"
 source_material:
   work: null
   author: null
@@ -442,6 +472,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -614,14 +647,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Revival | Cafe Crown | nominated |
 | 1989 | Scenic Designer | Santo Loquasto | won |
+| 1989 | Outstanding Featured Actor in a Play | Fyvush Finkel | nominated |
+| 1989 | Outstanding Set Design | Santo Loquasto | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -645,3 +680,4 @@ No plot summary recorded.
 - `wikipedia` — [Cafe Crown](https://en.wikipedia.org/wiki/Cafe_Crown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -2027,6 +2027,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330650-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2014
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Powell"
+    recipient_type: "person"
+    person_id: "52031"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Laurence Connor"
+    recipient_type: "person"
+    person_id: "65111"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Les Misérables"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2014
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
+  - id: "playbill-330650-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ramin Karimloo"
+    recipient_type: "person"
+    person_id: "91239"
+    productions:
+      - "Les Misérables"
+    production_ids:
+      - "bway-330650"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-miserables-imperial-theatre-vault-0000014020"
 source_material:
   work: null
   author: null
@@ -2053,6 +2158,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2402,15 +2510,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Musical) | Ramin Karimloo | nominated |
 | 2014 | Revival (Musical) | Les Misérables | nominated |
 | 2014 | Sound Design (Musical) | Mick Potter | nominated |
+| 2014 | Outstanding Revival of a Musical | Les Misérables | nominated |
+| 2014 | Distinguished Revival of a Musical | Les Misérables | nominated |
+| 2014 | Outstanding Director of a Musical | James Powell | nominated |
+| 2014 | Outstanding Director of a Musical | Laurence Connor | nominated |
+| 2014 | Outstanding Revival of a Musical | Les Misérables | nominated |
+| 2014 | Outstanding Lighting Design | Paule Constable | nominated |
+| 2014 | Theatre World Award | Ramin Karimloo | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2439,3 +2554,4 @@ Valjean arrives disguised as a soldier, hoping to protect Marius ("Night of Angu
 - `wikipedia` — [Les Misérables (musical)](https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

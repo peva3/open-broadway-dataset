@@ -310,7 +310,82 @@ wikipedia:
   summary: "Doonesbury, also known as Doonesbury: A Musical Comedy, is a 1983 musical with a book and lyrics by Garry Trudeau and music by Elizabeth Swados.\nBased on Trudeau's comic strip of the same name, it served to change the format of the strip from an episodic satire of college campus life that existed on a floating timeline to a more character driven, serialized political cartoon series in which characters changed, aged, and died, while still retaining a satirical political bent. Notably, the play depicts the core cast of characters—perpetually twenty-something undergraduates for the first twelve years of the strip's run—graduating college.\nTrudeau took a nearly two-year sabbatical from writing the comic strip to develop the project."
   plot: "The play takes place over the course of two days, represented by two acts. During scene transitions, a backdrop of the White House descends in front of the stage and unseen voice actors engage in brief skits parodying the Reagan administration.\n\nAct I\nReporter Roland Hedley travels to the fictional Walden College to profile a group of students in the graduating class of 1983, the members of \"Walden Commune,\" an ersatz commune started by a diverse group of students in the 1970s: everyman Mike Doonesbury, jock B.D., campus radio host Mark Slackmeyer, stoner Zonker Harris, and B.D.'s ditzy girlfriend Boopsie (\"Graduation\"). Having spent the duration of college living together, the group are preparing to go their separate ways for the first time in years, with varying degrees of optimism towards their futures: B.D. has been drafted by the Dallas Cowboys professional football team; Mike is preparing to propose to his girlfriend, aspiring artist J.J., to whom he also plans to lose his virginity (\"Just One Night\"); Mark faces unemployment, as his job at the radio station ends with graduation; and Zonker, fearful of adult responsibility, escapes into fantasy and looks for excuses not to leave Walden (\"I Came to Tan\").\nMeanwhile, Zonker's career criminal uncle, Duke, appears before a federal court after unknowingly selling cocaine to undercover FBI agents in a sting operation. Against the counsel of his henchwoman and sidekick Honey Huan, Duke represents himself, claiming he intended to use the profits for altruistic purposes (\"Guilty\").\nBack at Walden, Mike and J.J. argue over the phone after she learns that he invited her estranged mother, attorney Joanie, to his graduation. Later, Joanie—who once lived at the commune as den mother—arrives with her son, Jeffrey, from her second marriage, reuniting with the Walden Commune group. Boopsie reveals her plans to become a Dallas Cowboys cheerleader so she can follow B.D. on the road (\"I Can Have it All\"), while Mark reveals Mike's proposal plans to the rest of the group.\nBack at the courthouse, Duke is found guilty and sentenced to probation, with the additional requirement that he open and manage a drug rehabilitation center for the next five years.\nJ.J. arrives at Walden, only to discover that Mike has meticulously planned out every aspect of their weekend down to the minute. Joanie returns from grocery shopping and attempts to mediate the tensions between the two, which only leads to an argument between mother and daughter (\"Get Together\"). At the campus radio station, Hedley and Mark campaign on-air to get Mark hired by another radio station after he graduates (\"Baby Boom Boogie Boy\").\nThat night, the members of Walden, Joanie, and J.J. come together for their final meal together, which descends into a roast as they mock Mike's cooking (\"Another Memorable Meal\"). Zonker proposes that the group continue living together after graduation, only to realize everyone else is looking forward to moving on with their lives. As the evening ends, Duke blasts down the front door with a grenade launcher, announcing that he's purchased the commune to turn into a rehab center.\n\nAct II\nThe next morning, the resident of the Commune awake to Duke bulldozing the meadow surrounding the building, and they engage in a debate with him about whether it's \"just a house\" (\"Just a House\"). Joanie intervenes, telling Duke that she'll represent the residents pro bono and will seek an injunction against him for redeveloping the house without a rezoning permit. A nonplussed Duke resumes bulldozing as Mike and Joanie leave for the courthouse.\nBoopsie and B.D. attempt to discuss the future of their relationship when B.D. receives a call from his agent Sid Kibbitz, informing him that he's been traded to Tampa Bay in exchange for a tour bus. Crushed that he was valued so little by the team, B.D. leaves, prompting Honey and Boopsie to commiserate on their complicated relationships with men (\"Complicated Man\"). Outside, …"
   awards_text: "Theatre World Award (Dean, winner)\nGrammy Award for Best Cast Show Album (nominee)\nDrama Desk Award for Outstanding Book (nominee)\nDrama Desk Award for Outstanding Lyrics (nominee)\nDrama Desk Award for Outstanding Featured Actress in a Musical (Dean, nominee)\nDrama Desk Award for Outstanding Director of a Musical (nominee)"
-awards: []
+awards:
+  - id: "playbill-4295-1984-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1984
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Garry Trudeau"
+    recipient_type: "person"
+    person_id: "37659"
+    productions:
+      - "Doonesbury"
+    production_ids:
+      - "bway-4295"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
+  - id: "playbill-4295-1984-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1984
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Dean"
+    recipient_type: "person"
+    person_id: "64887"
+    productions:
+      - "Doonesbury"
+    production_ids:
+      - "bway-4295"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
+  - id: "playbill-4295-1984-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1984
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Garry Trudeau"
+    recipient_type: "person"
+    person_id: "37659"
+    productions:
+      - "Doonesbury"
+    production_ids:
+      - "bway-4295"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
+  - id: "playbill-4295-1984-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1984
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jacques Levy"
+    recipient_type: "person"
+    person_id: "51029"
+    productions:
+      - "Doonesbury"
+    production_ids:
+      - "bway-4295"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
+  - id: "playbill-4295-1984-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1984
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Laura Dean"
+    recipient_type: "person"
+    person_id: "64887"
+    productions:
+      - "Doonesbury"
+    production_ids:
+      - "bway-4295"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doonesbury-biltmore-theatre-vault-0000001530"
 source_material:
   work: null
   author: null
@@ -323,7 +398,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -337,6 +411,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Doonesbury
@@ -500,7 +577,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Outstanding Lyrics | Garry Trudeau | nominated |
+| 1984 | Outstanding Featured Actress in a Musical | Laura Dean | nominated |
+| 1984 | Outstanding Book of a Musical | Garry Trudeau | nominated |
+| 1984 | Outstanding Director of a Musical | Jacques Levy | nominated |
+| 1984 | Theatre World Award | Laura Dean | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -528,7 +615,6 @@ Boopsie and B.D. attempt to discuss the future of their relationship when B.D. r
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -536,3 +622,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doonesbury (musical)](https://en.wikipedia.org/wiki/Doonesbury_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

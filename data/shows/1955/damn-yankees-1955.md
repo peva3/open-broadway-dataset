@@ -1100,7 +1100,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 8 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actor (Musical) | Ray Walston | won |
 | 1956 | Actor (Musical) | Stephen Douglass | nominated |
@@ -1113,7 +1113,7 @@ Tony Awards: 8 wins, 2 nominations.
 | 1956 | Producer (Musical) | Frederick Brisson, Robert Griffith, and Harold S. Prince (Harold Prince) in association with Albert B. Taylor | won |
 | 1956 | Stage Technician | Harry Green, electrician and sound man | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

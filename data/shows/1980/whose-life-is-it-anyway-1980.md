@@ -294,7 +294,22 @@ wikipedia:
   summary: "Whose Life Is It Anyway may refer to:\n\nWhose Life Is It Anyway? (1972 television play), television play by English playwright Brian Clark, directed by Richard Everitt\nWhose Life Is It Anyway? (play), stage adaptation by Brian Clark, opened 1978 (London) and 1979 (New York)\nWhose Life Is It Anyway? (film), a 1981 adaptation directed by John Badham\nWhose Life is it Anyway? a novel adaptation by David Benedictus"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323623-1980-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1980
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Mary Tyler Moore"
+    recipient_type: "person"
+    person_id: "76308"
+    productions:
+      - "Whose Life Is It Anyway?"
+    production_ids:
+      - "bway-323623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whose-life-is-it-anyway-royale-theatre-vault-0000010212"
 source_material:
   work: null
   author: null
@@ -308,7 +323,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -322,6 +336,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Whose Life is it Anyway?
@@ -476,7 +493,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Outstanding Actress in a Play | Mary Tyler Moore | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -493,7 +516,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -501,3 +523,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whose Life Is It Anyway?](https://en.wikipedia.org/wiki/Whose_Life_Is_It_Anyway%3F) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

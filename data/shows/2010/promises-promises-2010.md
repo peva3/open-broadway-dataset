@@ -1104,6 +1104,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324718-2010-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2010
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Promises, Promises"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Katie Finneran"
+    recipient_type: "person"
+    person_id: "62755"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2010
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Promises, Promises"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Promises, Promises"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2010
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Katie Finneran"
+    recipient_type: "person"
+    person_id: "62755"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Dick Latessa"
+    recipient_type: "person"
+    person_id: "23494"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
+  - id: "playbill-324718-2010-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2010
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Sean Hayes"
+    recipient_type: "person"
+    person_id: "99137"
+    productions:
+      - "Promises, Promises"
+    production_ids:
+      - "bway-324718"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/promises-promises-broadway-theatre-vault-0000012247"
 source_material:
   work: null
   author: null
@@ -1130,6 +1265,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1419,16 +1557,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Musical) | Sean Hayes | nominated |
 | 2010 | Actress (Featured Role – Musical) | Katie Finneran | won |
 | 2010 | Choreographer | Rob Ashford | nominated |
 | 2010 | Orchestrations | Jonathan Tunick | nominated |
+| 2010 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
+| 2010 | Outstanding Revival of a Musical | Promises, Promises | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Katie Finneran | won |
+| 2010 | Distinguished Revival of a Musical | Promises, Promises | nominated |
+| 2010 | Outstanding Revival of a Musical | Promises, Promises | nominated |
+| 2010 | Outstanding Choreographer | Rob Ashford | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Katie Finneran | won |
+| 2010 | Outstanding Featured Actor in a Musical | Dick Latessa | nominated |
+| 2010 | Outstanding Actor in a Musical | Sean Hayes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1456,3 +1603,4 @@ Miss Olsen soon discovers that Sheldrake's actions led to Fran almost killing he
 - `wikipedia` — [Promises, Promises (musical)](https://en.wikipedia.org/wiki/Promises%2C_Promises_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

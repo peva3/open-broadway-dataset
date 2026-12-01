@@ -257,7 +257,97 @@ wikipedia:
   summary: "Death of a Salesman is a 1949 stage play written by the American playwright Arthur Miller. The play premiered on Broadway on February 10, 1949, running for 742 performances. It is a two-act tragedy—the subtitle of the play is \"Certain Private Conversations in Two Acts and a Requiem\"—set in late 1940s Brooklyn and told through a montage of memories, dreams, and arguments of the protagonist Willy Loman, a traveling salesman who is despondent with his life and appears to be slipping into senility. The play addresses a variety of themes, such as the American Dream, the anatomy of truth, and infidelity. It won the 1949 Pulitzer Prize for Drama and Tony Award for Best Play. Since its premiere, the play has been revived on Broadway five times, winning an unprecedented four Tony Awards for Best Revival. It has been adapted for the cinema ten times. In 1999, New Yorker drama critic John Lahr said that with 11 million copies sold, it was \"probably the most successful modern play ever published.\""
   plot: "The play takes place in 1949. The setting is the Loman home in Brooklyn, located amidst a typical row of urban apartment buildings."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11498-1984-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1984
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "John Malkovich"
+    recipient_type: "person"
+    person_id: "58053"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11498-1984-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1984
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11498-1984-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1984
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Huddleston"
+    recipient_type: "person"
+    person_id: "21864"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11498-1984-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1984
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Dustin Hoffman"
+    recipient_type: "person"
+    person_id: "25953"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11498-1984-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1984
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11498-1984-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1984
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "John Malkovich"
+    recipient_type: "person"
+    person_id: "58053"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11498"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
 source_material:
   work: null
   author: null
@@ -270,7 +360,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -284,6 +373,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Death of a Salesman
@@ -419,7 +511,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 5 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1984 | Outstanding Featured Actor in a Play | John Malkovich | won |
+| 1984 | Outstanding Revival | Death of a Salesman | won |
+| 1984 | Outstanding Featured Actor in a Play | David Huddleston | nominated |
+| 1984 | Outstanding Actor in a Play | Dustin Hoffman | won |
+| 1984 | Outstanding Revival | Death of a Salesman | won |
+| 1984 | Outstanding Debut Performance | John Malkovich | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -435,7 +538,6 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -443,3 +545,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

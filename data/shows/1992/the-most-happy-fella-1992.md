@@ -750,6 +750,186 @@ awards:
     note: "Produced by the Goodspeed Opera House, Center Theatre Group/Ahmanson Theatre, Lincoln Center Theatre, The Shubert Organization, and Japan Satellite Broadcasting/Stagevision"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-6088-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sophie Hayden"
+    recipient_type: "person"
+    person_id: "100609"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Liz Larsen"
+    recipient_type: "person"
+    person_id: "68132"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1992
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "The Most Happy Fella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1992
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Gerald Gutierrez"
+    recipient_type: "person"
+    person_id: "39886"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Spiro Malas"
+    recipient_type: "person"
+    person_id: "100702"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Scott Waara"
+    recipient_type: "person"
+    person_id: "99076"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Liz Larsen"
+    recipient_type: "person"
+    person_id: "68132"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sophie Hayden"
+    recipient_type: "person"
+    person_id: "100609"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Spiro Malas"
+    recipient_type: "person"
+    person_id: "100702"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1992
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Most Happy Fella"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Liza Gennaro"
+    recipient_type: "person"
+    person_id: "68152"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
+  - id: "playbill-6088-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Spiro Malas"
+    recipient_type: "person"
+    person_id: "100702"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-booth-theatre-vault-0000001680"
 source_material:
   work: null
   author: null
@@ -777,6 +957,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -994,16 +1177,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Musical) | Sophie Hayden | nominated |
 | 1992 | Actor (Featured Role – Musical) | Scott Waara | won |
 | 1992 | Actress (Featured Role – Musical) | Liz Larson | nominated |
 | 1992 | Revival | The Most Happy Fella | nominated |
+| 1992 | Outstanding Actress in a Musical | Sophie Hayden | nominated |
+| 1992 | Outstanding Featured Actress in a Musical | Liz Larsen | nominated |
+| 1992 | Outstanding Revival | The Most Happy Fella | nominated |
+| 1992 | Outstanding Director of a Musical | Gerald Gutierrez | nominated |
+| 1992 | Outstanding Actor in a Musical | Spiro Malas | nominated |
+| 1992 | Outstanding Featured Actor in a Musical | Scott Waara | won |
+| 1992 | Outstanding Actress in a Musical | Liz Larsen | nominated |
+| 1992 | Outstanding Actress in a Musical | Sophie Hayden | nominated |
+| 1992 | Outstanding Actor in a Musical | Spiro Malas | nominated |
+| 1992 | Outstanding Revival of a Musical | The Most Happy Fella | nominated |
+| 1992 | Outstanding Choreography | Liza Gennaro | nominated |
+| 1992 | Theatre World Award | Spiro Malas | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1034,3 +1229,4 @@ In Tony's barn a short time later, Cleo hints to Herman that she may be leaving 
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

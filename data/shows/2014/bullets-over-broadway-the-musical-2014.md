@@ -589,7 +589,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Featured Role – Musical) | Nick Cordero | nominated |
 | 2014 | Book (Musical) | Woody Allen | nominated |
@@ -598,7 +598,7 @@ Tony Awards: 0 wins, 6 nominations.
 | 2014 | Orchestrations | Doug Besterman | nominated |
 | 2014 | Scenic Design (Musical) | Santo Loquasto | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

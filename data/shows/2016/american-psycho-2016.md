@@ -678,6 +678,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331080-2016-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2016
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2016
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2016
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2016
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2016
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Es Devlin"
+    recipient_type: "person"
+    person_id: "31696"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2016
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Lynne Page"
+    recipient_type: "person"
+    person_id: "70512"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Benjamin Walker"
+    recipient_type: "person"
+    person_id: "9456"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "American Psycho"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2016
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2016
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2016
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "American Psycho"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Heléne Yorke"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Benjamin Walker"
+    recipient_type: "person"
+    person_id: "9456"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2016
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Katrina Lindsay"
+    recipient_type: "person"
+    person_id: "62786"
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
+  - id: "playbill-331080-2016-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2016
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "American Psycho"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Psycho"
+    production_ids:
+      - "bway-331080"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-psycho-gerald-schoenfeld-theatre-vault-0000014139"
 source_material:
   work: null
   author: null
@@ -704,6 +959,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -926,14 +1184,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 5 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Lighting Design (Musical) | Justin Townsend | nominated |
 | 2016 | Scenic Design (Musical) | Es Devlin, Finn Ross | nominated |
+| 2016 | Outstanding Sound Design of a Musical | Dan Moses Schreier | won |
+| 2016 | Outstanding Projection Design | Finn Ross | won |
+| 2016 | Outstanding Lighting Design for a Musical | Justin Townsend | won |
+| 2016 | Outstanding Costume Design of a Musical | Katrina Lindsay | nominated |
+| 2016 | Outstanding Set Design for a Musical | Es Devlin | nominated |
+| 2016 | Outstanding Choreography | Lynne Page | nominated |
+| 2016 | Outstanding Director of a Musical | Rupert Goold | nominated |
+| 2016 | Outstanding Actor in a Musical | Benjamin Walker | nominated |
+| 2016 | Distinguished Production of a Musical | American Psycho | nominated |
+| 2016 | Outstanding Projection Design | Finn Ross | won |
+| 2016 | Outstanding Lighting Design | Justin Townsend | won |
+| 2016 | Outstanding New Broadway Musical | American Psycho | nominated |
+| 2016 | Outstanding Featured Actress in a Musical | Heléne Yorke | nominated |
+| 2016 | Outstanding Actor in a Musical | Benjamin Walker | nominated |
+| 2016 | Outstanding Director of a Musical | Rupert Goold | nominated |
+| 2016 | Outstanding Costume Design | Katrina Lindsay | nominated |
+| 2016 | Outstanding New Score | American Psycho | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -961,3 +1236,4 @@ Patrick takes Owen's body to an apartment he owns anonymously and dissolves it i
 - `wikipedia` — [American Psycho (musical)](https://en.wikipedia.org/wiki/American_Psycho_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

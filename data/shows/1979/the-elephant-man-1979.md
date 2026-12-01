@@ -584,6 +584,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-323669-1979-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1979
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Julie Weiss"
+    recipient_type: "person"
+    person_id: "61252"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1979
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "I. M. Hobson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1979
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack Hofsiss"
+    recipient_type: "person"
+    person_id: "50335"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1979
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Bernard Pomerance"
+    recipient_type: "person"
+    person_id: "9668"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1979
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Philip Anglim"
+    recipient_type: "person"
+    person_id: "89652"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1979
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-best-play-00"
+    award: "Best Play"
+    year: 1979
+    category: "Best Play"
+    result: "won"
+    recipient: "Bernard Pomerance"
+    recipient_type: "person"
+    person_id: "9668"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1979
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Elephant Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1979
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack Hofsiss"
+    recipient_type: "person"
+    person_id: "50335"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-special-award-00"
+    award: "Special Award"
+    year: 1979
+    category: "Special Award"
+    result: "won"
+    recipient: "Philip Anglim"
+    recipient_type: "person"
+    person_id: "89652"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
+  - id: "playbill-323669-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Philip Anglim"
+    recipient_type: "person"
+    person_id: "89652"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-323669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-booth-theatre-vault-0000001692"
 source_material:
   work: null
   author: null
@@ -610,6 +805,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -797,9 +995,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 12 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Play) | Philip Anglim | nominated |
 | 1979 | Actress (Play) | Carole Shelley | won |
@@ -808,8 +1006,21 @@ Tony Awards: 3 wins, 4 nominations.
 | 1979 | Lighting Designer | Beverly Emmons | nominated |
 | 1979 | Play | The Elephant Man | won |
 | 1979 | Scenic Designer | David Jenkins | nominated |
+| 1979 | Outstanding Costume Design | Julie Weiss | nominated |
+| 1979 | Outstanding Featured Actor in a Play | I. M. Hobson | nominated |
+| 1979 | Outstanding Lighting Design | Beverly Emmons | nominated |
+| 1979 | Outstanding Director of a Play | Jack Hofsiss | won |
+| 1979 | Outstanding New Play | Bernard Pomerance | won |
+| 1979 | Outstanding Actor in a Play | Philip Anglim | won |
+| 1979 | Outstanding Actress in a Play | Carole Shelley | nominated |
+| 1979 | Best Play | Bernard Pomerance | won |
+| 1979 | Outstanding New Broadway Play | The Elephant Man | won |
+| 1979 | Outstanding Performance | Carole Shelley | won |
+| 1979 | Outstanding Director of a Play | Jack Hofsiss | won |
+| 1979 | Special Award | Philip Anglim | won |
+| 1979 | Theatre World Award | Philip Anglim | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -841,3 +1052,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

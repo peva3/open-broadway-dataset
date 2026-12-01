@@ -154,7 +154,22 @@ wikipedia:
   summary: "For Love or Money is a play written by F. Hugh Herbert. It is a comedy with three acts, six scenes, one setting, and nine characters. The action of the play spans eight days in December 1946. The story concerns a widowed stage star who must choose between a young stranger and an old love, and must also contend with a young rival. The title comes from advice offered in the play, that a woman might give herself to a man for love or money, but should never do so out of compassion.\nBarnard Straus produced the play, which was staged by Harry Ellerbe, with settings by Raymond Sovey and costumes by Anna Hill Johnstone. The leads were John Loder, June Lockhart, Vicki Cummings, and Mark O'Daniels. The play had tryouts in New Haven and Boston during October 1947 then made its Broadway premiere in November 1947. Critics dismissed it as poorly written, but it proved popular with audiences, running through June 1948 for 263 performances, propelled by June Lockhart's characterization.\nThe story was adapted for an episode of The Philco Television Playhouse in July 1949, and by Blake Edwards for the film This Happy Feeling in 1958."
   plot: "This synopsis is compiled from contemporary newspaper reviews. The setting is the drawing room of Preston Mitchell's home at Port Washington, New York, during December 1946.\nThe Tremaines and Nita Havermeyer are gathered with Preston Mitchell in his drawing room. The former express condolences for his recent bereavement, while the latter presses Mitchell to return to their current production, and, covertly, to legitimize their personal relationship. He assures the Tremaines there is nothing he needs or wants, except solitude. They and Nita depart, with Bill the last to leave; as he does, a heavy rain begins. Soon a frantic knocking at his door convinces Mitchell it must be Nita returning to resume her campaign. When he answers the door, an unfamiliar and bedraggled young lady demands shelter. She is Janet Blake, whose employer became overly amorous at a party in Great Neck, causing her to run out onto the country highway. There, a young man offered her a lift, but he too became fresh. She ran from his car  through the rain to the nearest shelter, Mitchell's home.\nJanet is a modern young woman, who knows all the cinema stars but has never heard of Mitchell. After hearing her story, he offers her a job as his secretary, so she won't have to return to Dr. McCafferty. Mrs. Early and Wilbur assume she is the newest paramour, but Mitchell behaves correctly, charming Janet with his continental style. Eventually Bill becomes a rival for Janet, while Nita tries to woo Mitchell with their profitable association in the theater and shared memories. Mitchell realizes he is falling for Janet, but expects it is a hopeless contest with the younger man. However, Janet surprises everyone by choosing Mitchell in the end."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321012-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "June Lockhart"
+    recipient_type: "person"
+    person_id: "61455"
+    productions:
+      - "For Love or Money"
+    production_ids:
+      - "bway-321012"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-love-or-money-henry-millers-theatre-vault-0000013534"
 source_material:
   work: null
   author: null
@@ -171,7 +186,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -185,6 +199,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # For Love or Money
@@ -291,7 +308,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Theatre World Award | June Lockhart | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -312,7 +335,6 @@ Janet is a modern young woman, who knows all the cinema stars but has never hear
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -320,3 +342,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [For Love or Money (play)](https://en.wikipedia.org/wiki/For_Love_or_Money_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -405,6 +405,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-333008-2019-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2019
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
+  - id: "playbill-333008-2019-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2019
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
+  - id: "playbill-333008-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
+  - id: "playbill-333008-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
+  - id: "playbill-333008-2019-best-american-play-00"
+    award: "Best American Play"
+    year: 2019
+    category: "Best American Play"
+    result: "won"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
+  - id: "playbill-333008-2019-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2019
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Heidi Schreck"
+    recipient_type: "person"
+    person_id: "44935"
+    productions:
+      - "What the Constitution Means to Me"
+    production_ids:
+      - "bway-333008"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/what-the-constitution-means-to-mehelen-hayes-theater-2018-2019"
 source_material:
   work: null
   author: null
@@ -433,6 +523,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -578,14 +671,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Play | What the Constitution Means to Me | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Heidi Schreck | nominated |
+| 2019 | Outstanding Play | Heidi Schreck | nominated |
+| 2019 | Outstanding Actress in a Play | Heidi Schreck | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Heidi Schreck | nominated |
+| 2019 | Distinguished Performance | Heidi Schreck | nominated |
+| 2019 | Best American Play | Heidi Schreck | won |
+| 2019 | Outstanding New Broadway Play | Heidi Schreck | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -608,3 +707,4 @@ No plot summary recorded.
 - `wikipedia` — [What the Constitution Means to Me](https://en.wikipedia.org/wiki/What_the_Constitution_Means_to_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

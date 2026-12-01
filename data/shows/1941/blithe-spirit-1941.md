@@ -158,7 +158,22 @@ wikipedia:
   summary: "Blithe Spirit is a comic play by Noël Coward, described by the author as \"an improbable farce in three acts\". The play concerns the socialite and novelist Charles Condomine, who invites the eccentric medium and clairvoyant Madame Arcati to his house to conduct a séance, hoping to gather material for his next book. The scheme backfires when he is haunted by the ghost of his wilful and temperamental first wife, Elvira, after the séance. Elvira makes continual attempts to disrupt Charles's marriage to his second wife, Ruth, who cannot see or hear the ghost.\nThe play was first seen in the West End in 1941 and ran for 1,997 performances, a new record for a non-musical play in London. It also did well on Broadway later that year, running for 657 performances. The play was adapted for the cinema in 1945; a second film version followed in 2020. Coward directed a musical adaptation, High Spirits, seen on Broadway and in the West End in 1964. Radio and television presentations of the play have been broadcast in Britain and the US from 1944 onwards. It continues to be revived in the West End, on Broadway and elsewhere."
   plot: "Charles Condomine is a successful novelist. At the start of the play, while dressing for dinner, he and his second wife, Ruth, discuss his first wife, Elvira, who died young, seven years earlier. He comments, \"I remember her physical attractiveness, which was tremendous, and her spiritual integrity, which was nil\". Among the Condomines' dinner guests is an eccentric medium, Madame Arcati, whom Charles has invited in the hope of learning about the occult for a story he is writing. He has arranged for her to conduct a séance after dinner. During the séance she plays a recording of Irving Berlin's song \"Always\" on the gramophone, inadvertently attracting the ghost of Elvira.\nThe medium leaves, unaware of what she has done. Only Charles can see or hear Elvira, and Ruth does not believe that Elvira exists, until a floating vase is handed to her out of thin air. The ghostly Elvira makes continued, and increasingly desperate, efforts to disrupt Charles's current marriage. Charles accuses her of being \"feckless and irresponsible and morally unstable\". She finally sabotages his car in the hope of killing him so that he will join her in the spirit world, but it is Ruth rather than Charles who drives off and is killed.\nRuth's ghost immediately comes back for revenge on Elvira, and though Charles cannot at first see Ruth, he can see that Elvira is being chased and tormented, and his house is in uproar. He calls Madame Arcati back to exorcise both the spirits, but instead of banishing them she unintentionally materialises Ruth. With both his dead wives now fully visible, and neither of them in the best of tempers, Charles, together with Madame Arcati, goes through séance after séance and spell after spell to try to exorcise them. It is not until Madame Arcati works out that the housemaid, Edith, is psychic and had unwittingly been the conduit through which Elvira was summoned that she succeeds in dematerialising both ghosts. Charles is left seemingly in peace, but Madame Arcati, hinting that the ghosts may still be around unseen, warns him that he should go far away as soon as possible. Coward repeats one of his signature theatrical devices at the end of the play, where the central character tiptoes out as the curtain falls – a device that he also used in Present Laughter, Private Lives and Hay Fever. Charles bids his vanished wives farewell and leaves at once; the unseen ghosts throw things and wreck the room as soon as he has gone."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-312372-1942-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1942
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Noël Coward"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Blithe Spirit"
+    production_ids:
+      - "bway-312372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blithe-spirit-morosco-theatre-vault-0000001787"
 source_material:
   work: null
   author: null
@@ -174,7 +189,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -188,6 +202,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Blithe Spirit
@@ -307,7 +324,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1942 | Best Foreign Play | Noël Coward | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -327,7 +350,6 @@ Ruth's ghost immediately comes back for revenge on Elvira, and though Charles ca
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -335,3 +357,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Blithe Spirit (play)](https://en.wikipedia.org/wiki/Blithe_Spirit_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

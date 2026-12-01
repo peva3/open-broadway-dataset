@@ -783,6 +783,126 @@ awards:
     note: "Music by Gary Geld, lyrics by Peter Udell"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Penelope Milford"
+    recipient_type: "person"
+    person_id: "88754"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Donna Theodore"
+    recipient_type: "person"
+    person_id: "24484"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1975
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "John Cullum"
+    recipient_type: "person"
+    person_id: "57195"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-special-award-00"
+    award: "Special Award"
+    year: 1975
+    category: "Special Award"
+    result: "won"
+    recipient: "Chip Ford"
+    recipient_type: "person"
+    person_id: "17632"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1975
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Chip Ford"
+    recipient_type: "person"
+    person_id: "17632"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1975
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "John Cullum"
+    recipient_type: "person"
+    person_id: "57195"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Shenandoah"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
+  - id: "playbill-7112-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Donna Theodore"
+    recipient_type: "person"
+    person_id: "24484"
+    productions:
+      - "Shenandoah"
+    production_ids:
+      - "bway-7112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shenandoah-alvin-theatre-vault-0000000880"
 source_material:
   work: null
   author: null
@@ -810,6 +930,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1037,9 +1160,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 9 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Musical) | John Cullum | won |
 | 1975 | Actress (Featured Role – Musical) | Donna Theodore | nominated |
@@ -1047,8 +1170,16 @@ Tony Awards: 2 wins, 4 nominations.
 | 1975 | Choreographer | Robert Tucker | nominated |
 | 1975 | Musical | Shenandoah | nominated |
 | 1975 | Original Musical Score | Shenandoah | nominated |
+| 1975 | Outstanding Featured Actress in a Musical | Penelope Milford | nominated |
+| 1975 | Outstanding Featured Actress in a Musical | Donna Theodore | won |
+| 1975 | Outstanding Actor in a Musical | John Cullum | won |
+| 1975 | Special Award | Chip Ford | won |
+| 1975 | Outstanding Performance | Chip Ford | won |
+| 1975 | Outstanding Performance | John Cullum | won |
+| 1975 | Theatre World Award | Shenandoah | won |
+| 1975 | Theatre World Award | Donna Theodore | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1073,3 +1204,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shenandoah (musical)](https://en.wikipedia.org/wiki/Shenandoah_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

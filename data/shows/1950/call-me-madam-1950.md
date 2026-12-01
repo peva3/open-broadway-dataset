@@ -939,6 +939,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "playbill-3785-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Russell Nype"
+    recipient_type: "person"
+    person_id: "96984"
+    productions:
+      - "Call Me Madam"
+    production_ids:
+      - "bway-3785"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/call-me-madam-imperial-theatre-vault-0000006062"
 source_material:
   work: null
   author: null
@@ -965,6 +980,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1215,15 +1233,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 4 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Actress (Musical) | Ethel Merman | won |
 | 1951 | Actor (Featured Role – Musical) | Russell Nype | won |
 | 1951 | Original Musical Score | Irving Berlin | won |
+| 1951 | Theatre World Award | Russell Nype | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1248,3 +1267,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call Me Madam](https://en.wikipedia.org/wiki/Call_Me_Madam) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

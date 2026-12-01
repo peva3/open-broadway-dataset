@@ -501,6 +501,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-5657-1973-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1973
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1973
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1973
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Patricia Elliott"
+    recipient_type: "person"
+    person_id: "86973"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Glynis Johns"
+    recipient_type: "person"
+    person_id: "41178"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-most-promising-performer-00"
+    award: "Most Promising Performer"
+    year: 1973
+    category: "Most Promising Performer"
+    result: "won"
+    recipient: "D'Jamin Bartlett"
+    recipient_type: "person"
+    person_id: "20299"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1973
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-best-musical-00"
+    award: "Best Musical"
+    year: 1973
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-best-musical-01"
+    award: "Best Musical"
+    year: 1973
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Laurence Guittard"
+    recipient_type: "person"
+    person_id: "65120"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "D'Jamin Bartlett"
+    recipient_type: "person"
+    person_id: "20299"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
+  - id: "playbill-5657-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Patricia Elliott"
+    recipient_type: "person"
+    person_id: "86973"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-5657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-shubert-theatre-vault-0000010474"
 source_material:
   work: null
   author: null
@@ -528,6 +708,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -718,9 +901,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 6 nominations.
+Awards: 18 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Musical) | Len Cariou | nominated |
 | 1973 | Actress (Musical) | Glynis Johns | won |
@@ -734,8 +917,20 @@ Tony Awards: 6 wins, 6 nominations.
 | 1973 | Musical | A Little Night Music | won |
 | 1973 | Original Musical Score | A Little Night Music | won |
 | 1973 | Scenic Designer | Boris Aronson | nominated |
+| 1973 | Outstanding Director | Harold Prince | won |
+| 1973 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1973 | Outstanding Music | Stephen Sondheim | won |
+| 1973 | Outstanding Performance | Patricia Elliott | won |
+| 1973 | Outstanding Performance | Glynis Johns | won |
+| 1973 | Most Promising Performer | D'Jamin Bartlett | won |
+| 1973 | Outstanding Book of a Musical | Hugh Wheeler | won |
+| 1973 | Best Musical | Stephen Sondheim | won |
+| 1973 | Best Musical | Hugh Wheeler | won |
+| 1973 | Theatre World Award | Laurence Guittard | won |
+| 1973 | Theatre World Award | D'Jamin Bartlett | won |
+| 1973 | Theatre World Award | Patricia Elliott | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -764,3 +959,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

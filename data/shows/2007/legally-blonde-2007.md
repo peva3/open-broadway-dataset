@@ -1577,6 +1577,216 @@ awards:
     note: "Music & Lyrics: Laurence O'Keefe and Nell Benjamin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-5556-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2007
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Legally Blonde"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Bell Bundy"
+    recipient_type: "person"
+    person_id: "64855"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Orfeh"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2007
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Heather Hach"
+    recipient_type: "person"
+    person_id: "44860"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Laurence O'Keefe"
+    recipient_type: "person"
+    person_id: "65135"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Nell Benjamin"
+    recipient_type: "person"
+    person_id: "84197"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2007
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Laurence O'Keefe"
+    recipient_type: "person"
+    person_id: "65135"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2007
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Nell Benjamin"
+    recipient_type: "person"
+    person_id: "84197"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2007
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2007
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Legally Blonde"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
+  - id: "playbill-5556-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Orfeh"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Legally Blonde"
+    production_ids:
+      - "bway-5556"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legally-blonde-palace-theatre-vault-0000009139"
 source_material:
   work: null
   author: null
@@ -1604,6 +1814,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1942,9 +2155,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 0 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Musical) | Laura Bell Bundy | nominated |
 | 2007 | Actor (Featured Role – Musical) | Christian Borle | nominated |
@@ -1953,8 +2166,22 @@ Tony Awards: 0 wins, 7 nominations.
 | 2007 | Choreographer | Jerry Mitchell | nominated |
 | 2007 | Costume Design (Musical) | Gregg Barnes | nominated |
 | 2007 | Original Musical Score | Legally Blonde The Musical | nominated |
+| 2007 | Outstanding Director of a Musical | Jerry Mitchell | nominated |
+| 2007 | Outstanding Musical | Legally Blonde | nominated |
+| 2007 | Outstanding Actress in a Musical | Laura Bell Bundy | nominated |
+| 2007 | Outstanding Featured Actor in a Musical | Christian Borle | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Orfeh | nominated |
+| 2007 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2007 | Outstanding Book of a Musical | Heather Hach | nominated |
+| 2007 | Outstanding Lyrics | Laurence O'Keefe | nominated |
+| 2007 | Outstanding Lyrics | Nell Benjamin | nominated |
+| 2007 | Outstanding Music | Laurence O'Keefe | nominated |
+| 2007 | Outstanding Music | Nell Benjamin | nominated |
+| 2007 | Outstanding Set Design for a Musical | David Rockwell | nominated |
+| 2007 | Distinguished Production of a Musical | Legally Blonde | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Orfeh | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1983,3 +2210,4 @@ Callahan, Elle, Emmett, Vivienne, Warner, and Enid watch a workout video made by
 - `wikipedia` — [Legally Blonde (musical)](https://en.wikipedia.org/wiki/Legally_Blonde_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

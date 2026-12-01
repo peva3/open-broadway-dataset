@@ -551,6 +551,96 @@ awards:
     note: "by Tina Howe. Produced by Circle in the Square, Theodore Mann, and Paul Libin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-323900-1987-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1987
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Carole Rothman"
+    recipient_type: "person"
+    person_id: "14878"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
+  - id: "playbill-323900-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tim Daly"
+    recipient_type: "person"
+    person_id: "pbp-timdaly"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
+  - id: "playbill-323900-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Annette Bening"
+    recipient_type: "person"
+    person_id: "5964"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
+  - id: "playbill-323900-1987-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1987
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
+  - id: "playbill-323900-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Annette Bening"
+    recipient_type: "person"
+    person_id: "5964"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
+  - id: "playbill-323900-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tim Daly"
+    recipient_type: "person"
+    person_id: "pbp-timdaly"
+    productions:
+      - "Coastal Disturbances"
+    production_ids:
+      - "bway-323900"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/coastal-disturbances-circle-in-the-square-theatre-vault-0000003256"
 source_material:
   work: null
   author: null
@@ -578,6 +668,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,15 +827,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actress (Featured Role – Play) | Annette Bening | nominated |
 | 1987 | Director (Play) | Carole Rothman | nominated |
 | 1987 | Play | Coastal Disturbances | nominated |
+| 1987 | Outstanding Director of a Play | Carole Rothman | nominated |
+| 1987 | Theatre World Award | Tim Daly | won |
+| 1987 | Theatre World Award | Annette Bening | won |
+| 1987 | Outstanding Lighting Design | Dennis Parichy | nominated |
+| 1987 | Theatre World Award | Annette Bening | won |
+| 1987 | Theatre World Award | Tim Daly | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -764,3 +863,4 @@ Artist M.J. Adams, a senior, paints at a private beach on the north shore of Mas
 - `wikipedia` — [Coastal Disturbances](https://en.wikipedia.org/wiki/Coastal_Disturbances) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

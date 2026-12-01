@@ -1156,6 +1156,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324615-2010-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2010
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-to-normal-booth-theatre-vault-0000001652"
+  - id: "playbill-324615-2010-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 2010
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Brian Yorkey"
+    recipient_type: "person"
+    person_id: "12971"
+    productions:
+      - "Next to Normal"
+    production_ids:
+      - "bway-324615"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/next-to-normal-booth-theatre-vault-0000001652"
 source_material:
   work: null
   author: null
@@ -1183,6 +1213,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1412,9 +1445,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 8 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Musical) | J. Robert Spencer | nominated |
 | 2009 | Actress (Musical) | Alice Ripley | won |
@@ -1427,8 +1460,10 @@ Tony Awards: 3 wins, 8 nominations.
 | 2009 | Original Musical Score | Next to Normal | won |
 | 2009 | Scenic Design (Musical) | Mark Wendland | nominated |
 | 2009 | Sound Design (Musical) | Brian Ronan | nominated |
+| 2010 | Pulitzer Prize for Drama | Tom Kitt | won |
+| 2010 | Pulitzer Prize for Drama | Brian Yorkey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1457,3 +1492,4 @@ Dr. Madden assures Dan that Diana's memory loss from ECT is normal. Dan is hesit
 - `wikipedia` — [Next to Normal](https://en.wikipedia.org/wiki/Next_to_Normal) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

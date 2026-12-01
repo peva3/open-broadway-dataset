@@ -600,6 +600,66 @@ awards:
     note: "by Richard Nelson. Produced by Lincoln Center Theater, Gregory Mosher, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-311577-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "Two Shakespearean Actors"
+    production_ids:
+      - "bway-311577"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
+  - id: "playbill-311577-1992-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1992
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Željko Ivanek"
+    recipient_type: "person"
+    person_id: "112675"
+    productions:
+      - "Two Shakespearean Actors"
+    production_ids:
+      - "bway-311577"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
+  - id: "playbill-311577-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "Two Shakespearean Actors"
+    production_ids:
+      - "bway-311577"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
+  - id: "playbill-311577-1992-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1992
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Two Shakespearean Actors"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Shakespearean Actors"
+    production_ids:
+      - "bway-311577"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-shakespearean-actors-cort-theatre-vault-0000003487"
 source_material:
   work: null
   author: null
@@ -624,6 +684,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -819,17 +882,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Brian Bedford | nominated |
 | 1992 | Actor (Featured Role – Play) | Zeljko Ivanek | nominated |
 | 1992 | Costume Designer | Jane Greenwood | nominated |
 | 1992 | Director (Play) | Jack O'Brien | nominated |
 | 1992 | Play | Two Shakespearean Actors | nominated |
+| 1992 | Outstanding Actor in a Play | Brian Bedford | won |
+| 1992 | Outstanding Featured Actor in a Play | Željko Ivanek | nominated |
+| 1992 | Outstanding Actor in a Play | Brian Bedford | nominated |
+| 1992 | Outstanding New Broadway Play | Two Shakespearean Actors | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -853,3 +920,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

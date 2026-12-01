@@ -99,7 +99,52 @@ wikipedia:
   summary: "Brief Lives is a British play about John Aubrey, a 17th-century Englishman who met and kept accounts of many of the famous men of his day, including René Descartes, Thomas Hobbes and Christopher Wren. It premiered in 1967 and became one of the most successful one person shows in history. Roy Dotrice played Aubrey in many productions.\nThe play came out of an episode about Aubrey in Famous Gossips (1965), the BBC television series Garland made with Alan Bennett.\nThe play was profiled in the William Goldman book The Season: A Candid Look at Broadway."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321767-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Roy Dotrice"
+    recipient_type: "person"
+    person_id: "96517"
+    productions:
+      - "Brief Lives"
+    production_ids:
+      - "bway-321767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-lives-booth-theatre-vault-0000001700"
+  - id: "playbill-321767-1975-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1975
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Julia Trevelyan Oman"
+    recipient_type: "person"
+    person_id: "61039"
+    productions:
+      - "Brief Lives"
+    production_ids:
+      - "bway-321767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-lives-booth-theatre-vault-0000001700"
+  - id: "playbill-321767-1975-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1975
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Julia Trevelyan Oman"
+    recipient_type: "person"
+    person_id: "61039"
+    productions:
+      - "Brief Lives"
+    production_ids:
+      - "bway-321767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-lives-booth-theatre-vault-0000001700"
 source_material:
   work: null
   author: null
@@ -115,7 +160,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -129,6 +173,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Brief Lives
@@ -233,7 +280,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Actor in a Play | Roy Dotrice | nominated |
+| 1975 | Outstanding Set Design | Julia Trevelyan Oman | nominated |
+| 1975 | Outstanding Lighting Design | Julia Trevelyan Oman | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -251,7 +306,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -259,3 +313,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brief Lives (play)](https://en.wikipedia.org/wiki/Brief_Lives_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

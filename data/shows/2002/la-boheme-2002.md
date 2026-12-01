@@ -1444,6 +1444,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-3623-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Wei Huang"
+    recipient_type: "person"
+    person_id: "109643"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Baz Luhrmann"
+    recipient_type: "person"
+    person_id: "8705"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2003
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "La Bohème"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Angus Strathie"
+    recipient_type: "person"
+    person_id: "5057"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Martin"
+    recipient_type: "person"
+    person_id: "15417"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2003
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Nigel Levings"
+    recipient_type: "person"
+    person_id: "84818"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2003
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Catherine Martin"
+    recipient_type: "person"
+    person_id: "15417"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2003
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2003
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "La Bohème"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Angus Strathie"
+    recipient_type: "person"
+    person_id: "5057"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Martin"
+    recipient_type: "person"
+    person_id: "15417"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2003
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Nigel Levings"
+    recipient_type: "person"
+    person_id: "84818"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2003
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "La Bohème"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Baz Luhrmann"
+    recipient_type: "person"
+    person_id: "8705"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
+  - id: "playbill-3623-2003-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2003
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Catherine Martin"
+    recipient_type: "person"
+    person_id: "15417"
+    productions:
+      - "La Bohème"
+    production_ids:
+      - "bway-3623"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-boheme-broadway-theatre-vault-0000012253"
 source_material:
   work: null
   author: null
@@ -1467,6 +1692,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1764,9 +1992,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 7 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Costume Designer | Catherine Martin & Angus Strathie | nominated |
 | 2003 | Director (Musical) | Baz Luhrmann | nominated |
@@ -1774,8 +2002,23 @@ Tony Awards: 2 wins, 4 nominations.
 | 2003 | Orchestrations | Nicholas Kitsopoulos | nominated |
 | 2003 | Revival (Musical) | La Bohème | nominated |
 | 2003 | Scenic Designer | Catherine Martin | won |
+| 2003 | Outstanding Actress in a Musical | Wei Huang | nominated |
+| 2003 | Outstanding Director of a Musical | Baz Luhrmann | nominated |
+| 2003 | Outstanding Revival of a Musical | La Bohème | nominated |
+| 2003 | Outstanding Costume Design | Angus Strathie | nominated |
+| 2003 | Outstanding Costume Design | Catherine Martin | nominated |
+| 2003 | Outstanding Lighting Design | Nigel Levings | won |
+| 2003 | Outstanding Set Design for a Musical | Catherine Martin | won |
+| 2003 | Outstanding Sound Design | Acme Sound Partners | won |
+| 2003 | Distinguished Production of a Revival | La Bohème | nominated |
+| 2003 | Outstanding Costume Design | Angus Strathie | nominated |
+| 2003 | Outstanding Costume Design | Catherine Martin | nominated |
+| 2003 | Outstanding Lighting Design | Nigel Levings | won |
+| 2003 | Outstanding Revival of a Musical | La Bohème | nominated |
+| 2003 | Outstanding Director of a Musical | Baz Luhrmann | nominated |
+| 2003 | Outstanding Set Design | Catherine Martin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1798,3 +2041,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

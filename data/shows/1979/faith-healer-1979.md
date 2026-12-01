@@ -168,7 +168,22 @@ wikipedia:
   summary: "Faith Healer is a  play by Brian Friel about the life of the faith healer Francis Hardy as monologued through the shifting memories of Hardy, his wife, Grace, and stage manager, Teddy. It was first produced in 1979.\nThe play was voted as one of the 100 most significant plays of the 20th century in a poll conducted by Royal National Theatre and has been named by The Independent as one of the \"40 best plays of all time\"."
   plot: "The play consists of four parts, with a monologue making up each part. The monologues are given, in order, by Hardy himself; his wife, Grace; his manager, Teddy, and finally Hardy again.\nThe monologues tell the story of Hardy, including an incident in a Welsh village in which he cures ten people. Teddy's monologue reveals that Grace dies by suicide, while Hardy ponders whether his gift is real or not. In Hardy's second monologue, it is suggested that he is beaten to death for his failure to heal a cripple. He says that he knows he will not be able to heal him and, going to face death, he feels a sense of homecoming. From Teddy's preceding monologue it is made explicit however, that Hardy is actually killed."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323392-1979-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1979
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Donal Donnelly"
+    recipient_type: "person"
+    person_id: "24155"
+    productions:
+      - "Faith Healer"
+    production_ids:
+      - "bway-323392"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/faith-healer-longacre-theatre-vault-0000006886"
 source_material:
   work: null
   author: null
@@ -181,7 +196,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -195,6 +209,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Faith Healer
@@ -322,7 +339,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Outstanding Actor in a Play | Donal Donnelly | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -339,7 +362,6 @@ The monologues tell the story of Hardy, including an incident in a Welsh village
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -347,3 +369,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Faith Healer](https://en.wikipedia.org/wiki/Faith_Healer) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -668,7 +668,37 @@ wikipedia:
   summary: "The Farnsworth Invention is a stage play by Aaron Sorkin adapted from an unproduced screenplay about Philo Farnsworth's first fully functional and completely all-electronic television system and David Sarnoff, the RCA president who stole the design."
   plot: "In 1921, 14-year-old genius Philo Farnsworth moves with his family from Indian Creek, Utah to Rigby, Idaho to live on a potato farm owned by Farnsworth's uncle. While plowing a field, he has an idea for a way to transmit images electronically over the air, which he explains to his ninth grade basic science teacher.\nAt 10 years old, David Sarnoff and his family emigrate from Russia to the Lower East Side of Manhattan. He works for the Commercial Cable Company as a wireless operator before being fired for not working on Jewish holidays. He then gets a job at American Marconi, which is later sold to General Electric and transformed into the Radio Corporation of America (RCA). Sarnoff becomes a commercial manager tasked with finding new uses for radio. The technology is mainly used at the time for point-to-point communication, but he sees the potential for one person to communicate with many listeners, all using RCA receivers.\nFarnsworth drops out of university and goes to George Everson and Leslie Gorrell at the local community chest to seek funding to build a prototype television. They arrange a meeting with William Crocker, president of a national bank, in San Francisco. Farnsworth explains his concept to Crocker and his deputies. He tells them that a patent application was filed four years ago by Vladimir K. Zworykin for an electronic television, but it wasn't granted because it didn't work. Crocker agrees to give Farnsworth $10,000 with a deadline of six months to successfully transmit a moving image.\nFarnsworth marries Elma \"Pem\" Gardner, moves to San Francisco, and opens up his laboratory with his sister Agnes, Pem's brother Cliff, and a student from Caltech. He even recruits a scientist from the lab next door. After six months of work, Farnsworth and the lab team successfully transmit an image.\nAfter the first sporting event (a boxing match) is broadcast, radio increases in popularity. Sarnoff continues to resent the ubiquity of advertisements in radio, believing that broadcasters have a responsibility to deliver tasteful culture and expert opinion to the masses. He proposes that RCA start its own broadcasting company: the National Broadcasting Company, or NBC.\nSarnoff is named president of RCA. He buys AT&T's radio stations along with the patent rights to the Audion tube and FM radio, crucial technologies for broadcasting. NBC takes off, and RCA stock balloons. Sarnoff hears word that a young man in San Francisco has produced an electronic television signal, though it is weak. Sarnoff, not willing to buy the patent and admit that someone outside his company invented television, quadruples RCA's budget for television research and gives Zworykin (now an RCA employee) more staff, aiming to get a clear picture before Farnsworth, revisit the 1923 patent application, and seek priority of invention.\nIn 1929, the stock market crashes and RCA's stock falls dramatically in a single day. Additionally, RCA's patent pool arrangement with AT&T and Westinghouse is found to be an illegal monopoly, and as part of the settlement, NBC must allow station owners to set their own rules about on-air advertising.\nCrocker, Everson, and Gorrell are losing faith (and money) in Farnsworth and his company. Farnsworth struggles with \"the light problem\"—the television signal requires an impractical amount of light to get a good picture. Farnsworth meets Zworykin at a speakeasy. The two of them turn out to be familiar with each other's work, and Farnsworth invites him to his lab to see his progress. Unbeknownst to Farnsworth, he is there spying for RCA.\nSarnoff is at the opening of Radio City Music Hall when he receives word that Zworykin has gotten a clear picture. His wife Lizette, noting the timing of the breakthrough, accuses him trying to stealing Farnsworth's invention.\nCocker and a lawyer he hired inform Farnsworth of Zworykin's breakthrough and tell him that they are filing a patent interference suit and seeking priority of invention. …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11352-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Farnsworth Invention"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Farnsworth Invention"
+    production_ids:
+      - "bway-11352"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-farnsworth-invention-music-box-theatre-vault-0000002563"
+  - id: "playbill-11352-2008-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2008
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jimmi Simpson"
+    recipient_type: "person"
+    person_id: "55601"
+    productions:
+      - "The Farnsworth Invention"
+    production_ids:
+      - "bway-11352"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-farnsworth-invention-music-box-theatre-vault-0000002563"
 source_material:
   work: null
   author: null
@@ -679,7 +709,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -696,6 +725,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Farnsworth Invention
@@ -925,7 +957,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Distinguished Production of a Play | The Farnsworth Invention | nominated |
+| 2008 | Theatre World Award | Jimmi Simpson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -949,10 +988,10 @@ Cocker and a lawyer he hired inform Farnsworth of Zworykin's breakthrough and te
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Farnsworth Invention](https://en.wikipedia.org/wiki/The_Farnsworth_Invention) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

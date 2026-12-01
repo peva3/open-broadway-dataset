@@ -442,7 +442,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actress (Play) | Siobhan McKenna | nominated |
 | 1958 | Actor (Featured Role – Play) | Theodore Bikel | nominated |
@@ -451,7 +451,7 @@ Tony Awards: 0 wins, 6 nominations.
 | 1958 | Play | The Rope Dancers | nominated |
 | 1958 | Scenic Designer | Boris Aronson | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

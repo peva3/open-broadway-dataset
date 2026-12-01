@@ -445,6 +445,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-11541-1992-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1992
+    category: "Outstanding Debut Performance"
+    result: "nominated"
+    recipient: "Amy Madigan"
+    recipient_type: "person"
+    person_id: "4400"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
+  - id: "playbill-11541-1992-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1992
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jessica Lange"
+    recipient_type: "person"
+    person_id: "55176"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
+  - id: "playbill-11541-1992-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1992
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A Streetcar Named Desire"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
+  - id: "playbill-11541-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jessica Lange"
+    recipient_type: "person"
+    person_id: "55176"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-ethel-barrymore-theatre-vault-0000004306"
 source_material:
   work: null
   author: null
@@ -472,6 +532,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,13 +697,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Alec Baldwin | nominated |
+| 1992 | Outstanding Debut Performance | Amy Madigan | nominated |
+| 1992 | Outstanding Actress in a Play | Jessica Lange | nominated |
+| 1992 | Outstanding Revival of a Play | A Streetcar Named Desire | nominated |
+| 1992 | Theatre World Award | Jessica Lange | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -669,3 +736,4 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

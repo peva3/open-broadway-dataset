@@ -2142,6 +2142,51 @@ awards:
     note: "Music & Lyrics: Benj Pasek & Justin Paul"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331542-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Dear Evan Hansen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017"
+  - id: "playbill-331542-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Ben Platt"
+    recipient_type: "person"
+    person_id: "9272"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017"
+  - id: "playbill-331542-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rachel Bay Jones"
+    recipient_type: "person"
+    person_id: "90827"
+    productions:
+      - "Dear Evan Hansen"
+    production_ids:
+      - "bway-331542"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dear-evan-hansenmusic-box-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -2169,6 +2214,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2451,9 +2499,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 3 nominations.
+Awards: 8 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Musical) | Ben Platt | won |
 | 2017 | Actor (Featured Role – Musical) | Mike Faist | nominated |
@@ -2464,8 +2512,11 @@ Tony Awards: 6 wins, 3 nominations.
 | 2017 | Musical | Dear Evan Hansen | won |
 | 2017 | Orchestrations | Alex Lacamoire | won |
 | 2017 | Original Musical Score | Dear Evan Hansen | won |
+| 2017 | Outstanding Musical | Dear Evan Hansen | won |
+| 2017 | Distinguished Performance | Ben Platt | won |
+| 2017 | Distinguished Performance | Rachel Bay Jones | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2493,3 +2544,4 @@ Evan and Alana pitch a fundraising campaign on The Connor Project's website, to 
 - `wikipedia` — [Dear Evan Hansen](https://en.wikipedia.org/wiki/Dear_Evan_Hansen) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

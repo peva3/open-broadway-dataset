@@ -354,7 +354,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-proof-2026-04-05-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Proof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "pb-proof-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
+  - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ayo Edebiri"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "pb-proof-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
+  - id: "playbill-pb-proof-2026-04-05-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "pb-proof-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
+  - id: "playbill-pb-proof-2026-04-05-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Ayo Edebiri"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "pb-proof-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-broadway-booth-theatre-2026"
 source_material:
   work: null
   author: null
@@ -369,7 +429,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -381,6 +440,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Proof
@@ -533,7 +595,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2026 | Outstanding Revival of a Play | Proof | nominated |
+| 2026 | Distinguished Performance | Ayo Edebiri | nominated |
+| 2026 | Distinguished Performance | Kara Young | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Ayo Edebiri | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -550,7 +621,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -560,3 +630,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

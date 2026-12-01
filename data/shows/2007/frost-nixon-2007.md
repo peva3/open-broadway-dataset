@@ -515,6 +515,156 @@ awards:
     note: "Author: Peter Morgan; Producers: Arielle Tepper Madover, Matthew Byam Shaw, Robert Fox, Act Productions, David Binder, Debra Black, Annette Niemtzow/Harlene Freezer, The Weinstein Company, The Donmar Warehouse"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11368-2007-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2007
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Adam Cork"
+    recipient_type: "person"
+    person_id: "766"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2007
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Peter Morgan"
+    recipient_type: "person"
+    person_id: "89345"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2007
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Frost/Nixon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2007
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Frost/Nixon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Stephen Kunken"
+    recipient_type: "person"
+    person_id: "101317"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2007
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
+  - id: "playbill-11368-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "Frost/Nixon"
+    production_ids:
+      - "bway-11368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frost-nixon-bernard-b-jacobs-theatre-vault-0000010173"
 source_material:
   work: null
   author: null
@@ -543,6 +693,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -732,15 +885,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Frank Langella | won |
 | 2007 | Director (Play) | Michael Grandage | nominated |
 | 2007 | Play | Frost/Nixon | nominated |
+| 2007 | Outstanding Music in a Play | Adam Cork | nominated |
+| 2007 | Outstanding Director of a Play | Michael Grandage | nominated |
+| 2007 | Outstanding Actor in a Play | Frank Langella | won |
+| 2007 | Outstanding Play | Peter Morgan | nominated |
+| 2007 | Distinguished Production of a Play | Frost/Nixon | nominated |
+| 2007 | Outstanding New Broadway Play | Frost/Nixon | nominated |
+| 2007 | Outstanding Featured Actor in a Play | Stephen Kunken | nominated |
+| 2007 | Outstanding Actor in a Play | Frank Langella | won |
+| 2007 | Outstanding Lighting Design | Neil Austin | nominated |
+| 2007 | Outstanding Director of a Play | Michael Grandage | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -763,3 +926,4 @@ No plot summary recorded.
 - `wikipedia` — [Frost/Nixon (play)](https://en.wikipedia.org/wiki/Frost/Nixon_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

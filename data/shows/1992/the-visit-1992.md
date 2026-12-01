@@ -413,6 +413,51 @@ awards:
     note: "Produced by Roundabout Theater Co., Todd Haimes, and Gene Feist"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-324386-1992-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1992
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-324386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
+  - id: "playbill-324386-1992-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1992
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-324386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
+  - id: "playbill-324386-1992-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1992
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-324386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-criterion-center-stage-right-vault-0000003839"
 source_material:
   work: null
   author: null
@@ -441,6 +486,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -609,14 +657,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Play) | Jane Alexander | nominated |
 | 1992 | Revival | The Visit | nominated |
+| 1992 | Outstanding Actress in a Play | Jane Alexander | nominated |
+| 1992 | Outstanding Actress in a Play | Jane Alexander | nominated |
+| 1992 | Outstanding Revival of a Play | The Visit | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -648,3 +699,4 @@ When Alfred arrives at the town meeting, it is flooded with the press, and the t
 - `wikipedia` — [The Visit (play)](https://en.wikipedia.org/wiki/The_Visit_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

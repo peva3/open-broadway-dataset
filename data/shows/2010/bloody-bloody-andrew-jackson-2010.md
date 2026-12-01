@@ -677,6 +677,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329807-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Danny Mefford"
+    recipient_type: "person"
+    person_id: "21194"
+    productions:
+      - "Bloody Bloody Andrew Jackson"
+    production_ids:
+      - "bway-329807"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bloody-bloody-andrew-jackson-bernard-b-jacobs-theatre-vault-0000013661"
 source_material:
   work: null
   author: null
@@ -704,6 +719,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -935,14 +953,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Book (Musical) | Alex Timbers | nominated |
 | 2011 | Scenic Design (Musical) | Donyale Werle | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Danny Mefford | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -970,3 +989,4 @@ Once in office, Jackson is faced with a plethora of problems, ranging from the N
 - `wikipedia` — [Bloody Bloody Andrew Jackson](https://en.wikipedia.org/wiki/Bloody_Bloody_Andrew_Jackson) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

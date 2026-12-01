@@ -343,7 +343,37 @@ wikipedia:
   summary: "Seascape is a two-act play by American playwright Edward Albee.  He completed it in 1974, having first developed it in 1967 as a short play named Life, the first half of a projected double bill with another play called Death (which later became All Over). Seascape won the 1975 Pulitzer Prize for Drama."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11438-2006-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2006
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Seascape"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seascape"
+    production_ids:
+      - "bway-11438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seascape-booth-theatre-vault-0000001660"
+  - id: "playbill-11438-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Seascape"
+    production_ids:
+      - "bway-11438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seascape-booth-theatre-vault-0000001660"
 source_material:
   work: null
   author: null
@@ -355,7 +385,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -372,6 +401,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Seascape
@@ -544,7 +576,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Outstanding Set Design for a Play | Seascape | nominated |
+| 1975 | Outstanding Featured Actor in a Play | Frank Langella | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -560,10 +599,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Seascape (play)](https://en.wikipedia.org/wiki/Seascape_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

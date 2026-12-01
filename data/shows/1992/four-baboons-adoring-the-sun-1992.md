@@ -412,6 +412,66 @@ awards:
     note: "by John Guare. Produced by Lincoln Center Theater, André Bishop, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-323986-1992-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1992
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "Four Baboons Adoring the Sun"
+    production_ids:
+      - "bway-323986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
+  - id: "playbill-323986-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard Pilbrow"
+    recipient_type: "person"
+    person_id: "93041"
+    productions:
+      - "Four Baboons Adoring the Sun"
+    production_ids:
+      - "bway-323986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
+  - id: "playbill-323986-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Four Baboons Adoring the Sun"
+    production_ids:
+      - "bway-323986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
+  - id: "playbill-323986-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Four Baboons Adoring the Sun"
+    production_ids:
+      - "bway-323986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/four-baboons-adoring-the-sun-vivian-beaumont-theatre-vault-0000011248"
 source_material:
   work: null
   author: null
@@ -435,6 +495,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -596,16 +659,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Play) | Stockard Channing | nominated |
 | 1992 | Director (Play) | Peter Hall | nominated |
 | 1992 | Lighting Designer | Richard Pilbrow | nominated |
 | 1992 | Play | Four Baboons Adoring the Sun | nominated |
+| 1992 | Outstanding Sound Design | Paul Arditti | won |
+| 1992 | Outstanding Lighting Design | Richard Pilbrow | nominated |
+| 1992 | Outstanding Costume Design | Willa Kim | nominated |
+| 1992 | Outstanding Set Design | Tony Walton | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -629,3 +696,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

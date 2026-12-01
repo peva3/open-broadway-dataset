@@ -2198,6 +2198,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2023
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "& Juliet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2023
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Jennifer Weber"
+    recipient_type: "person"
+    person_id: "54623"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2023
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "& Juliet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David West Read"
+    recipient_type: "person"
+    person_id: "22414"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "David West Read"
+    recipient_type: "person"
+    person_id: "22414"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Betsy Wolfe"
+    recipient_type: "person"
+    person_id: "10406"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lorna Courtney"
+    recipient_type: "person"
+    person_id: "68681"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2023
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jennifer Weber"
+    recipient_type: "person"
+    person_id: "54623"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Dominic Fallacaro"
+    recipient_type: "person"
+    person_id: "pbp-dominicfallacaro"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2023
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bill Sherman"
+    recipient_type: "person"
+    person_id: "11274"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2023
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Paloma Young"
+    recipient_type: "person"
+    person_id: "86588"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2023
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David West Read"
+    recipient_type: "person"
+    person_id: "22414"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Betsy Wolfe"
+    recipient_type: "person"
+    person_id: "10406"
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
+  - id: "playbill-pb-juliet-2022-10-30-2023-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2023
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "& Juliet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "& Juliet"
+    production_ids:
+      - "pb-juliet-2022-10-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juliet-broadway-stephen-sondheim-theatre-2022"
 source_material:
   work: null
   author: null
@@ -2222,6 +2432,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2499,9 +2712,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 0 wins, 9 nominations.
+Awards: 0 wins, 23 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Musical | & Juliet | nominated |
 | 2023 | Best Book of a Musical | & Juliet | nominated |
@@ -2512,8 +2725,22 @@ Tony Awards: 0 wins, 9 nominations.
 | 2023 | Best Sound Design of a Musical | Gareth Owen | nominated |
 | 2023 | Best Choreography | Jennifer Weber | nominated |
 | 2023 | Best Orchestrations | Bill Sherman & Dominic Fallacaro | nominated |
+| 2023 | Outstanding Ensemble in a Broadway Show | & Juliet | nominated |
+| 2023 | Outstanding Choreography in a Broadway Show | Jennifer Weber | nominated |
+| 2023 | Outstanding Musical | & Juliet | nominated |
+| 2023 | Outstanding Book of a Musical | David West Read | nominated |
+| 2023 | Outstanding Production of a Musical | David West Read | nominated |
+| 2023 | Distinguished Performance | Betsy Wolfe | nominated |
+| 2023 | Distinguished Performance | Lorna Courtney | nominated |
+| 2023 | Outstanding Choreography | Jennifer Weber | nominated |
+| 2023 | Outstanding Orchestrations | Dominic Fallacaro | nominated |
+| 2023 | Outstanding Orchestrations | Bill Sherman | nominated |
+| 2023 | Outstanding Costume Design | Paloma Young | nominated |
+| 2023 | Outstanding Book of a Musical | David West Read | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Musical | Betsy Wolfe | nominated |
+| 2023 | Outstanding New Broadway Musical | & Juliet | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2538,3 +2765,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

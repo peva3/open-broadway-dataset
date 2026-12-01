@@ -394,7 +394,22 @@ wikipedia:
   summary: "Man of La Mancha is a 1965 musical with a book by Dale Wasserman, music by Mitch Leigh, and lyrics by Joe Darion. It is adapted from Wasserman's non-musical 1959 teleplay I, Don Quixote, which was in turn inspired by Miguel de Cervantes and his 17th-century novel Don Quixote. It tells the story of the \"mad\" knight Don Quixote as a play within a play, performed by Cervantes and his fellow prisoners as he awaits a hearing with the Spanish Inquisition. \nThe work is not and does not pretend to be a faithful rendition of either Cervantes's life or Don Quixote. Wasserman complained repeatedly about people taking the work as a musical version of Don Quixote.\nThe original 1965 Broadway production ran for 2,328 performances and won five Tony Awards, including Best Musical. It has been revived four times on Broadway, becoming one of the most enduring works of musical theatre.\n\"The Impossible Dream\", the principal song in the show, became a standard. The musical has played in many other countries around the world, with productions in Croatian, Dutch, French (translation by Jacques Brel), German, Hebrew, Irish, Estonian, Japanese, Korean, Bengali, Gujarati, Uzbek, Bulgarian, Hungarian, …"
   plot: "In the late sixteenth century, failed author-soldier-actor and tax collector Miguel de Cervantes has been thrown into a dungeon by the Spanish Inquisition, along with his manservant. They have been charged with foreclosing on a monastery. Their fellow prisoners attack them, eager to steal the contents of the large trunk Cervantes has brought with him. However, a sympathetic criminal known as \"the Governor\" suggests setting up a mock trial instead. Only if Cervantes is found guilty will he have to hand over his possessions. A cynical prisoner, known as \"the Duke,\" charges Cervantes with being an idealist and a bad poet. Cervantes pleads guilty, but then asks if he may offer a defense, in the form of a play, acted out by him and all the prisoners. The \"Governor\" agrees.\nCervantes takes out a makeup kit and costume from his trunk, and transforms himself into Alonso Quijano, an old gentleman who has read so many books of chivalry and thought so much about injustice that he has lost his mind and set out as a knight-errant. Quijano renames himself Don Quixote de La Mancha, and goes off to find adventures with his \"squire\", Sancho Panza. (\"Man of La Mancha (I, Don Quixote)\")\nDon Quixote warns Sancho that they are always in danger of being attacked by Quixote's mortal enemy, an evil magician known as the Enchanter. Suddenly he spots a windmill, mistakes it for a four-armed giant, attacks it, and receives a beating from the encounter. Quixote decides that he lost the battle because he was never properly knighted. He then mistakes a rundown inn for a castle and orders Sancho to announce their arrival by blowing his bugle.\nCervantes talks some prisoners into assuming the roles of the inn's serving wench and part-time prostitute Aldonza, and a group of muleteers who are propositioning her. Aldonza fends them off sarcastically (\"It's All The Same\"), but eventually deigns to accept their leader, Pedro, who pays in advance.\nDon Quixote enters with Sancho, asking for the lord of the castle. The Innkeeper (played by The Governor) humors Don Quixote as best he can. Quixote sees Aldonza and declares that she is his lady, Dulcinea, to whom he has sworn eternal loyalty (\"Dulcinea\"). Aldonza, used to rough treatment, is first flabbergasted and then annoyed at Quixote's kindness, and is further aggravated when the Muleteers turn Quixote's tender ballad into a mocking serenade.\nMeanwhile, Antonia, Don Quixote's niece, has gone with Quixote's housekeeper to seek advice from the local priest, who realizes that the two women are more concerned with the embarrassment Quixote's madness may bring them than with his actual welfare (\"I'm Only Thinking of Him\").\nCervantes chooses \"the Duke\" to play Dr. Sanson Carrasco, Antonia's fiancé, a man just as cynical and self-centered as the prisoner who is playing him. Carrasco is upset at the idea of marrying into the family of a madman, but the priest convinces Carrasco that it would be a worthy challenge to use his abilities to cure his prospective uncle-in-law. Carrasco and the priest set out to bring Don Quixote back home (\"I'm Only Thinking of Him [Reprise]\").\nBack at the inn, Sancho delivers a missive from Don Quixote to Aldonza courting her favor and asking for a token of her esteem. Aldonza provides the requested token: an old dishrag. She asks Sancho why he follows Quixote, but he can come up with no explanation other than \"I Really Like Him\". Alone, Aldonza ponders Quixote's behavior and her inability to laugh at him (\"What Do You Want of Me?\"). In the courtyard, the muleteers once again taunt Aldonza with a suggestive song (\"Little Bird, Little Bird\"). Pedro makes arrangements with her for an assignation later.\nThe priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote becomes distracted by a barber who passes by the inn, wearing his shaving basin on his head to ward off the sun's heat (\"The Barber's Song\"). Quixote threatens the barber with a sword and snatches the basin, declaring …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5860-1978-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1978
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Richard Kiley"
+    recipient_type: "person"
+    person_id: "92876"
+    productions:
+      - "Man of La Mancha"
+    production_ids:
+      - "bway-5860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/man-of-la-mancha-palace-theatre-vault-0000009157"
 source_material:
   work: null
   author: null
@@ -406,7 +421,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -420,6 +434,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Man of La Mancha
@@ -586,7 +603,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Outstanding Actor in a Musical | Richard Kiley | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -609,7 +632,6 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -617,3 +639,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man of La Mancha](https://en.wikipedia.org/wiki/Man_of_La_Mancha) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

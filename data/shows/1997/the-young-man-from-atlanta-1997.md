@@ -374,6 +374,51 @@ awards:
     note: "by Horton Foote. Produced by David Richenthal, Anita Waxman, Jujamcyn Theaters, man Theatre, Robert Cole"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324071-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Shirley Knight"
+    recipient_type: "person"
+    person_id: "99925"
+    productions:
+      - "The Young Man from Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-young-man-from-atlanta-longacre-theatre-vault-0000006863"
+  - id: "playbill-324071-1997-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1997
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Young Man from Atlanta"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Young Man from Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-young-man-from-atlanta-longacre-theatre-vault-0000006863"
+  - id: "playbill-324071-1995-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1995
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Horton Foote"
+    recipient_type: "person"
+    person_id: "47331"
+    productions:
+      - "The Young Man from Atlanta"
+    production_ids:
+      - "bway-324071"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-young-man-from-atlanta-longacre-theatre-vault-0000006863"
 source_material:
   work: null
   author: null
@@ -401,6 +446,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -565,15 +613,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Play) | Shirley Knight | nominated |
 | 1997 | Actor (Featured Role – Play) | William Biff McGuire | nominated |
 | 1997 | Play | The Young Man From Atlanta | nominated |
+| 1997 | Outstanding Actress in a Play | Shirley Knight | nominated |
+| 1997 | Distinguished Production of a Play | The Young Man from Atlanta | nominated |
+| 1995 | Pulitzer Prize for Drama | Horton Foote | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -596,3 +647,4 @@ Will talks about his only son, Bill, who had moved to Atlanta. Bill drowned six 
 - `wikipedia` — [The Young Man from Atlanta](https://en.wikipedia.org/wiki/The_Young_Man_from_Atlanta) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

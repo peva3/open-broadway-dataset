@@ -592,6 +592,81 @@ awards:
     note: "Music & Lyrics: Edward Kleban"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-4035-2001-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2001
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Edward Kleban"
+    recipient_type: "person"
+    person_id: "28043"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
+  - id: "playbill-4035-2001-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2001
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Edward Kleban"
+    recipient_type: "person"
+    person_id: "28043"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
+  - id: "playbill-4035-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
+  - id: "playbill-4035-2001-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2001
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Class Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
+  - id: "playbill-4035-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "A Class Act"
+    production_ids:
+      - "bway-4035"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-class-act-ambassador-theatre-vault-0000000973"
 source_material:
   work: null
   author: null
@@ -618,6 +693,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -828,17 +906,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Randy Graff | nominated |
 | 2001 | Book (Musical) | Linda Kline and Lonny Price | nominated |
 | 2001 | Musical | A Class Act | nominated |
 | 2001 | Orchestrations | Larry Hochman | nominated |
 | 2001 | Original Musical Score | A Class Act | nominated |
+| 2001 | Outstanding Music | Edward Kleban | nominated |
+| 2001 | Outstanding Lyrics | Edward Kleban | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Randy Graff | nominated |
+| 2001 | Outstanding New Broadway Musical | A Class Act | nominated |
+| 2001 | Outstanding Actress in a Musical | Randy Graff | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -859,3 +942,4 @@ In 1988, a memorial service to Ed Kleban is being held at the Shubert Theatre.  
 - `wikipedia` — [A Class Act](https://en.wikipedia.org/wiki/A_Class_Act) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

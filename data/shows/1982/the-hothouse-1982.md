@@ -177,6 +177,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-323775-1982-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1982
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "The Hothouse"
+    production_ids:
+      - "bway-323775"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hothouse-playhouse-theatre-vault-0000013347"
+  - id: "playbill-323775-1982-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1982
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "The Hothouse"
+    production_ids:
+      - "bway-323775"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hothouse-playhouse-theatre-vault-0000013347"
 source_material:
   work: null
   author: null
@@ -205,6 +235,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -325,13 +358,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Featured Role – Play) | Richard Kavanaugh | nominated |
+| 1982 | Outstanding Lighting Design | Eugene Lee | nominated |
+| 1982 | Outstanding Set Design | Eugene Lee | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -358,3 +393,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Hothouse](https://en.wikipedia.org/wiki/The_Hothouse) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

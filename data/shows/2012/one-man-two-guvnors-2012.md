@@ -703,6 +703,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330145-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Tom Edden"
+    recipient_type: "person"
+    person_id: "105373"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2012
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "James Corden"
+    recipient_type: "person"
+    person_id: "51360"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2012
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Grant Olding"
+    recipient_type: "person"
+    person_id: "pbp-grantolding"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "One Man, Two Guvnors"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Edden"
+    recipient_type: "person"
+    person_id: "105373"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2012
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "One Man, Two Guvnors"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2012
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "James Corden"
+    recipient_type: "person"
+    person_id: "51360"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
+  - id: "playbill-330145-2012-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2012
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "One Man, Two Guvnors"
+    production_ids:
+      - "bway-330145"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-man-two-guvnors-music-box-theatre-vault-0000013859"
 source_material:
   work: null
   author: null
@@ -729,6 +849,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -923,9 +1046,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 7 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Play) | James Corden | won |
 | 2012 | Actor (Featured Role – Play) | Tom Edden | nominated |
@@ -934,8 +1057,16 @@ Tony Awards: 1 win, 6 nominations.
 | 2012 | Original Musical Score | One Man, Two Guvnors | nominated |
 | 2012 | Scenic Design (Play) | Mark Thompson | nominated |
 | 2012 | Sound Design (Play) | Paul Arditti | nominated |
+| 2012 | Outstanding Featured Actor in a Play | Tom Edden | won |
+| 2012 | Outstanding Actor in a Play | James Corden | won |
+| 2012 | Outstanding Music in a Play | Grant Olding | won |
+| 2012 | Distinguished Production of a Play | One Man, Two Guvnors | nominated |
+| 2012 | Outstanding Featured Actor in a Play | Tom Edden | nominated |
+| 2012 | Outstanding New Broadway Play | One Man, Two Guvnors | won |
+| 2012 | Outstanding Actor in a Play | James Corden | won |
+| 2012 | Outstanding Director of a Play | Nicholas Hytner | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -956,3 +1087,4 @@ In 1963 Brighton, out-of-work skiffle player Francis Henshall becomes separately
 - `wikipedia` — [One Man, Two Guvnors](https://en.wikipedia.org/wiki/One_Man%2C_Two_Guvnors) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

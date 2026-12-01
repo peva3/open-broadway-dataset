@@ -856,6 +856,471 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Alison Cimmet"
+    recipient_type: "person"
+    person_id: "3586"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Andrew Kober"
+    recipient_type: "person"
+    person_id: "4740"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Benjamin Eakeley"
+    recipient_type: "person"
+    person_id: "9387"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cameron Adams"
+    recipient_type: "person"
+    person_id: "14034"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Laura Shoop"
+    recipient_type: "person"
+    person_id: "65010"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Gina Ferrall"
+    recipient_type: "person"
+    person_id: "40584"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jenifer Foote"
+    recipient_type: "person"
+    person_id: "54407"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jim Walton"
+    recipient_type: "person"
+    person_id: "55585"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Michael Fatica"
+    recipient_type: "person"
+    person_id: "78651"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-ensemble-in-a-broadway-show-09"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Justin Bowen"
+    recipient_type: "person"
+    person_id: "61560"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Jane Krakowski"
+    recipient_type: "person"
+    person_id: "52646"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2016
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "David Brian Brown"
+    recipient_type: "person"
+    person_id: "21564"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2016
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Jeff Mahshie"
+    recipient_type: "person"
+    person_id: "54199"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2016
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2016
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jane Krakowski"
+    recipient_type: "person"
+    person_id: "52646"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Nicholas Barasch"
+    recipient_type: "person"
+    person_id: "84533"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Zachary Levi"
+    recipient_type: "person"
+    person_id: "112477"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2016
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2016
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2016
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jane Krakowski"
+    recipient_type: "person"
+    person_id: "52646"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Nicholas Barasch"
+    recipient_type: "person"
+    person_id: "84533"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2016
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Jeff Mahshie"
+    recipient_type: "person"
+    person_id: "54199"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
+  - id: "playbill-331296-2016-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2016
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Nicholas Barasch"
+    recipient_type: "person"
+    person_id: "84533"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-331296"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-studio-54-vault-0000014138"
 source_material:
   work: null
   author: null
@@ -883,6 +1348,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1118,9 +1586,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 11 wins, 28 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Musical) | Zachary Levi | nominated |
 | 2016 | Actress (Musical) | Laura Benanti | nominated |
@@ -1130,8 +1598,39 @@ Tony Awards: 1 win, 7 nominations.
 | 2016 | Orchestrations | Larry Hochman | nominated |
 | 2016 | Revival (Musical) | She Loves Me | nominated |
 | 2016 | Scenic Design (Musical) | David Rockwell | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Alison Cimmet | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Andrew Kober | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Benjamin Eakeley | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Cameron Adams | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Laura Shoop | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Gina Ferrall | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jenifer Foote | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jim Walton | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Michael Fatica | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Justin Bowen | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Jane Krakowski | won |
+| 2016 | Outstanding Wig and Hair Design | David Brian Brown | nominated |
+| 2016 | Outstanding Costume Design of a Musical | Jeff Mahshie | nominated |
+| 2016 | Outstanding Set Design for a Musical | David Rockwell | won |
+| 2016 | Outstanding Orchestrations | Larry Hochman | won |
+| 2016 | Outstanding Featured Actress in a Musical | Jane Krakowski | won |
+| 2016 | Outstanding Featured Actor in a Musical | Nicholas Barasch | nominated |
+| 2016 | Outstanding Actress in a Musical | Laura Benanti | nominated |
+| 2016 | Outstanding Actor in a Musical | Zachary Levi | nominated |
+| 2016 | Outstanding Revival of a Musical | She Loves Me | won |
+| 2016 | Distinguished Revival of a Musical | She Loves Me | nominated |
+| 2016 | Outstanding Set Design | David Rockwell | won |
+| 2016 | Outstanding Revival of a Musical | She Loves Me | won |
+| 2016 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2016 | Outstanding Featured Actress in a Musical | Jane Krakowski | won |
+| 2016 | Outstanding Featured Actor in a Musical | Nicholas Barasch | nominated |
+| 2016 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 2016 | Outstanding Costume Design | Jeff Mahshie | won |
+| 2016 | Outstanding Actress in a Musical | Laura Benanti | nominated |
+| 2016 | Dorothy Loudon Award for Excellence in the Theater | Nicholas Barasch | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1158,3 +1657,4 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

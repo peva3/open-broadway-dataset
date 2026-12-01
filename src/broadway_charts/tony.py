@@ -78,9 +78,14 @@ class Award:
     note: str | None = None
     person_id: str | None = None
     production_ids: tuple[str, ...] = ()
+    award: str = "tony"
+    source: str = "tonyawards"
+    source_url: str = ""
 
     @property
     def url(self) -> str:
+        if self.source_url:
+            return self.source_url
         return BASE_URL.format(year=self.year)
 
 

@@ -221,7 +221,22 @@ wikipedia:
   summary: "The Dark Is Light Enough is a 1954 verse play by Christopher Fry, which he wrote for Dame Edith Evans and set during the Hungarian Revolution of 1848. It is formally a comedy, but Fry subtitled the play 'A Winter Comedy' to signal its tragic qualities.\nThe play, directed by Peter Brook, premiered at the Aldwych Theatre in London in May 1954."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322899-1955-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1955
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Christopher Plummer"
+    recipient_type: "person"
+    person_id: "18134"
+    productions:
+      - "The Dark Is Light Enough"
+    production_ids:
+      - "bway-322899"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-dark-is-light-enough-anta-playhouse-vault-0000005326"
 source_material:
   work: null
   author: null
@@ -238,7 +253,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -252,6 +266,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Dark Is Light Enough
@@ -382,7 +399,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Theatre World Award | Christopher Plummer | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -401,7 +424,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -409,3 +431,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Dark Is Light Enough](https://en.wikipedia.org/wiki/The_Dark_Is_Light_Enough) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

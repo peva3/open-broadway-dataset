@@ -607,6 +607,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-4945-1975-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Bonnie Langford"
+    recipient_type: "person"
+    person_id: "12427"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
+  - id: "playbill-4945-1975-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1975
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
+  - id: "playbill-4945-1975-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1975
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Arthur Laurents"
+    recipient_type: "person"
+    person_id: "7134"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
+  - id: "playbill-4945-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Sheridan"
+    recipient_type: "person"
+    person_id: "58547"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
+  - id: "playbill-4945-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Zan Charisse"
+    recipient_type: "person"
+    person_id: "112512"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-winter-garden-theatre-vault-0000011542"
 source_material:
   work: null
   author: null
@@ -634,6 +709,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -840,15 +918,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 5 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Musical) | Angela Lansbury | won |
 | 1975 | Actress (Featured Role – Musical) | Zan Charisse | nominated |
 | 1975 | Director (Musical) | Arthur Laurents | nominated |
+| 1975 | Outstanding Featured Actress in a Musical | Bonnie Langford | nominated |
+| 1975 | Outstanding Actress in a Musical | Angela Lansbury | won |
+| 1975 | Outstanding Director of a Musical | Arthur Laurents | won |
+| 1975 | Theatre World Award | John Sheridan | won |
+| 1975 | Theatre World Award | Zan Charisse | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -879,3 +962,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

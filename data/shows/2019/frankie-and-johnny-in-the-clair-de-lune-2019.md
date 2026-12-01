@@ -355,6 +355,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333020-2020-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2020
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Frankie and Johnny in the Clair de Lune"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Frankie and Johnny in the Clair de Lune"
+    production_ids:
+      - "bway-333020"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lunebroadhurst-theatre-2018-2019"
+  - id: "playbill-333020-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Michael Shannon"
+    recipient_type: "person"
+    person_id: "79165"
+    productions:
+      - "Frankie and Johnny in the Clair de Lune"
+    production_ids:
+      - "bway-333020"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frankie-and-johnny-in-the-clair-de-lunebroadhurst-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -382,6 +412,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,14 +559,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Revival of a Play | Frankie and Johnny in the Clair de Lune | nominated |
 | 2020 | Best Performance by an Actress in a Leading Role in a Play | Audra McDonald | nominated |
+| 2020 | Outstanding Revival of a Play | Frankie and Johnny in the Clair de Lune | nominated |
+| 2020 | Distinguished Performance | Michael Shannon | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -555,3 +590,4 @@ The play opens in the dark with a couple making love in her one-room walk-up apa
 - `wikipedia` — [Frankie and Johnny in the Clair de Lune](https://en.wikipedia.org/wiki/Frankie_and_Johnny_in_the_Clair_de_Lune) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -559,6 +559,51 @@ awards:
     note: "Producer: Michael Leavitt, Fox Theatricals, Anita Waxman, Elizabeth Williams, John York Noble, Randall L. Wreghitt, Dori Berinstein, The Steppenwolf Theatre Company"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311853-2001-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2001
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "One Flew Over the Cuckoo's Nest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Flew Over the Cuckoo's Nest"
+    production_ids:
+      - "bway-311853"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
+  - id: "playbill-311853-2001-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2001
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "One Flew Over the Cuckoo's Nest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Flew Over the Cuckoo's Nest"
+    production_ids:
+      - "bway-311853"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
+  - id: "playbill-311853-2001-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2001
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "One Flew Over the Cuckoo's Nest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "One Flew Over the Cuckoo's Nest"
+    production_ids:
+      - "bway-311853"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/one-flew-over-the-cuckoos-nest-royale-theatre-vault-0000010186"
 source_material:
   work: null
   author: null
@@ -587,6 +632,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -783,14 +831,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 3 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Play) | Gary Sinise | nominated |
 | 2001 | Revival (Play) | One Flew Over the Cuckoo's Nest | won |
+| 2001 | Outstanding Revival of a Play | One Flew Over the Cuckoo's Nest | nominated |
+| 2001 | Distinguished Production of a Revival | One Flew Over the Cuckoo's Nest | won |
+| 2001 | Outstanding Revival of a Play | One Flew Over the Cuckoo's Nest | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -813,3 +864,4 @@ No plot summary recorded.
 - `wikipedia` — [One Flew Over the Cuckoo's Nest](https://en.wikipedia.org/wiki/One_Flew_Over_the_Cuckoo%27s_Nest) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

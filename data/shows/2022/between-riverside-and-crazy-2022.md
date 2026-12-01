@@ -357,6 +357,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-betweenriversideandcrazy-2022-12-04-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Stephen McKinley Henderson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Between Riverside and Crazy"
+    production_ids:
+      - "pb-betweenriversideandcrazy-2022-12-04"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/between-riverside-and-crazy-broadway-helen-hayes-theatre-2022"
 source_material:
   work: null
   author: null
@@ -382,6 +397,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -537,14 +555,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Play | Between Riverside and Crazy | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Stephen McKinley Henderson | nominated |
+| 2023 | Distinguished Performance | Stephen McKinley Henderson | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -570,3 +589,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

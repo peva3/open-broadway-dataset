@@ -5660,6 +5660,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Karen Mason"
+    recipient_type: "person"
+    person_id: "61814"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Louise Pitre"
+    recipient_type: "person"
+    person_id: "69578"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2002
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Mamma Mia!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2002
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Mamma Mia!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Louise Pitre"
+    recipient_type: "person"
+    person_id: "69578"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
+  - id: "playbill-5851-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Louise Pitre"
+    recipient_type: "person"
+    person_id: "69578"
+    productions:
+      - "Mamma Mia!"
+    production_ids:
+      - "bway-5851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mamma-mia-winter-garden-theatre-vault-0000011524"
 source_material:
   work: null
   author: null
@@ -5687,6 +5792,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6176,17 +6284,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actress (Musical) | Louise Pitre | nominated |
 | 2002 | Actress (Featured Role – Musical) | Judy Kaye | nominated |
 | 2002 | Book (Musical) | Catherine Johnson | nominated |
 | 2002 | Musical | Mamma Mia! | nominated |
 | 2002 | Orchestrations | Benny Andersson, Björn Ulvaeus & Martin Koch | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Karen Mason | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Judy Kaye | nominated |
+| 2002 | Outstanding Actress in a Musical | Louise Pitre | nominated |
+| 2002 | Distinguished Production of a Musical | Mamma Mia! | nominated |
+| 2002 | Outstanding New Broadway Musical | Mamma Mia! | nominated |
+| 2002 | Outstanding Actress in a Musical | Louise Pitre | nominated |
+| 2002 | Theatre World Award | Louise Pitre | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -6208,3 +6323,4 @@ Before the curtain rises, the orchestra starts playing the overture, which is a 
 - `wikipedia` — [Mamma Mia! (musical)](https://en.wikipedia.org/wiki/Mamma_Mia%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

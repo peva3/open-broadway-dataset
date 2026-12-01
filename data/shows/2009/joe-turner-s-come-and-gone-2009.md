@@ -561,6 +561,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324619-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Chad L. Coleman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-324619"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-belasco-theatre-vault-0000010748"
 source_material:
   work: null
   author: null
@@ -589,6 +604,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -789,9 +807,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Featured Role – Play) | Roger Robinson | won |
 | 2009 | Director (Play) | Bartlett Sher | nominated |
@@ -799,8 +817,9 @@ Tony Awards: 2 wins, 4 nominations.
 | 2009 | Revival (Play) | Joe Turner's Come and Gone | nominated |
 | 2009 | Scenic Design (Play) | Michael Yeargan | nominated |
 | 2009 | Sound Design (Play) | Scott Lehrer and Leon Rothenberg | nominated |
+| 2009 | Theatre World Award | Chad L. Coleman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -823,3 +842,4 @@ No plot summary recorded.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

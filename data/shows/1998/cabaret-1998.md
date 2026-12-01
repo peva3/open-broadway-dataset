@@ -2888,6 +2888,396 @@ awards:
     note: "Produced by Roundabout Theatre Company, Todd Haimes, Ellen Richard"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-3768-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Gibson"
+    recipient_type: "person"
+    person_id: "78695"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1998
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1998
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Alan Cumming"
+    recipient_type: "person"
+    person_id: "1794"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Michele Pawk"
+    recipient_type: "person"
+    person_id: "79390"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mike Baldassari"
+    recipient_type: "person"
+    person_id: "79566"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1998
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1998
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-special-citation-00"
+    award: "Special Citation"
+    year: 1998
+    category: "Special Citation"
+    result: "won"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Michele Pawk"
+    recipient_type: "person"
+    person_id: "79390"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mike Baldassari"
+    recipient_type: "person"
+    person_id: "79566"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1998
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Ron Rifkin"
+    recipient_type: "person"
+    person_id: "95681"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1998
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Alan Cumming"
+    recipient_type: "person"
+    person_id: "1794"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
+  - id: "playbill-3768-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Alan Cumming"
+    recipient_type: "person"
+    person_id: "1794"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-kit-kat-klub-vault-0000004928"
 source_material:
   work: null
   author: null
@@ -2915,6 +3305,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -3271,9 +3664,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 6 nominations.
+Awards: 12 wins, 24 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Musical) | Alan Cumming | won |
 | 1998 | Actress (Musical) | Natasha Richardson | won |
@@ -3285,8 +3678,34 @@ Tony Awards: 4 wins, 6 nominations.
 | 1998 | Lighting Designer | Peggy Eisenhauer and Mike Baldassari | nominated |
 | 1998 | Orchestrations | Michael Gibson | nominated |
 | 1998 | Revival (Musical) | Cabaret | won |
+| 1998 | Outstanding Orchestrations | Michael Gibson | nominated |
+| 1998 | Outstanding Revival of a Musical | Cabaret | nominated |
+| 1998 | Outstanding Actor in a Musical | Alan Cumming | won |
+| 1998 | Outstanding Actress in a Musical | Natasha Richardson | won |
+| 1998 | Outstanding Choreography | Rob Marshall | nominated |
+| 1998 | Outstanding Director of a Musical | Rob Marshall | nominated |
+| 1998 | Outstanding Director of a Musical | Sam Mendes | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
+| 1998 | Outstanding Lighting Design | Mike Baldassari | nominated |
+| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
+| 1998 | Outstanding Set Design for a Musical | Robert Brill | nominated |
+| 1998 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1998 | Distinguished Production of a Revival | Cabaret | won |
+| 1998 | Special Citation | Cabaret | won |
+| 1998 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
+| 1998 | Outstanding Lighting Design | Mike Baldassari | nominated |
+| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
+| 1998 | Outstanding Revival of a Musical | Cabaret | won |
+| 1998 | Outstanding Featured Actor in a Musical | Ron Rifkin | nominated |
+| 1998 | Outstanding Actor in a Musical | Alan Cumming | won |
+| 1998 | Outstanding Actress in a Musical | Natasha Richardson | won |
+| 1998 | Outstanding Choreography | Rob Marshall | nominated |
+| 1998 | Outstanding Director of a Musical | Rob Marshall | nominated |
+| 1998 | Outstanding Director of a Musical | Sam Mendes | nominated |
+| 1998 | Theatre World Award | Alan Cumming | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -3313,3 +3732,4 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

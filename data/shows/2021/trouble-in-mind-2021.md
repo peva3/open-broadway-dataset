@@ -383,6 +383,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Trouble in Mind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2022
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Chuck Cooper"
+    recipient_type: "person"
+    person_id: "18209"
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Trouble in Mind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2022
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Trouble in Mind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2022
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2022
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Chuck Cooper"
+    recipient_type: "person"
+    person_id: "18209"
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
+  - id: "playbill-pb-troubleinmind-2021-10-31-2022-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2022
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Emilio Sosa"
+    recipient_type: "person"
+    person_id: "30660"
+    productions:
+      - "Trouble in Mind"
+    production_ids:
+      - "pb-troubleinmind-2021-10-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/trouble-in-mindamerican-airlines-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -408,6 +528,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -562,16 +685,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Play | Trouble in Mind | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | LaChanze | nominated |
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Chuck Cooper | nominated |
 | 2022 | Best Costume Design of a Play | Emilio Sosa | nominated |
+| 2022 | Outstanding Revival of a Play | Trouble in Mind | nominated |
+| 2022 | Outstanding Featured Actor in a Play | Chuck Cooper | nominated |
+| 2022 | Distinguished Performance | LaChanze | nominated |
+| 2022 | Outstanding Revival of a Play | Trouble in Mind | nominated |
+| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | Trouble in Mind | nominated |
+| 2022 | Outstanding Actress in a Play | LaChanze | won |
+| 2022 | Outstanding Featured Actor in a Play | Chuck Cooper | nominated |
+| 2022 | Outstanding Costume Design | Emilio Sosa | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -597,3 +728,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1534,6 +1534,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-3516-1985-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1985
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Jenkins"
+    recipient_type: "person"
+    person_id: "20959"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1985
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Patricia McGourty"
+    recipient_type: "person"
+    person_id: "87050"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1985
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Roger Miller"
+    recipient_type: "person"
+    person_id: "95426"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1985
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Richard Riddell"
+    recipient_type: "person"
+    person_id: "93084"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1985
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Roger Miller"
+    recipient_type: "person"
+    person_id: "95426"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1985
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Ron Richardson"
+    recipient_type: "person"
+    person_id: "95680"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Goodman"
+    recipient_type: "person"
+    person_id: "57573"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Short"
+    recipient_type: "person"
+    person_id: "58554"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti Cohenour"
+    recipient_type: "person"
+    person_id: "87339"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1985
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Heidi Ettinger"
+    recipient_type: "person"
+    person_id: "44926"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1985
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 1985
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Steve Margoshes"
+    recipient_type: "person"
+    person_id: "101546"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
+  - id: "playbill-3516-1985-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1985
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Patti Cohenour"
+    recipient_type: "person"
+    person_id: "87339"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3516"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-eugene-oneill-theatre-vault-0000004707"
 source_material:
   work: null
   author: null
@@ -1562,6 +1787,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1833,9 +2061,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 7 wins, 3 nominations.
+Awards: 16 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Featured Role – Musical) | Ron Richardson | won |
 | 1985 | Actor (Featured Role – Musical) | René Auberjonois | nominated |
@@ -1847,8 +2075,23 @@ Tony Awards: 7 wins, 3 nominations.
 | 1985 | Musical | Big River | won |
 | 1985 | Original Musical Score | Big River | won |
 | 1985 | Scenic Designer | Heidi Landesman | won |
+| 1985 | Outstanding Actor in a Musical | Daniel Jenkins | nominated |
+| 1985 | Outstanding Costume Design | Patricia McGourty | nominated |
+| 1985 | Outstanding Featured Actor in a Musical | Bob Gunton | nominated |
+| 1985 | Outstanding Lyrics | Roger Miller | won |
+| 1985 | Outstanding Lighting Design | Richard Riddell | won |
+| 1985 | Outstanding Music | Roger Miller | won |
+| 1985 | Outstanding Actor in a Musical | Ron Richardson | won |
+| 1985 | Outstanding Featured Actor in a Musical | John Goodman | nominated |
+| 1985 | Outstanding Featured Actor in a Musical | John Short | nominated |
+| 1985 | Outstanding Featured Actress in a Musical | Patti Cohenour | nominated |
+| 1985 | Outstanding Set Design | Heidi Ettinger | won |
+| 1985 | Outstanding Featured Actor in a Musical | René Auberjonois | won |
+| 1985 | Outstanding Orchestrations | Danny Troob | won |
+| 1985 | Outstanding Orchestrations | Steve Margoshes | won |
+| 1985 | Theatre World Award | Patti Cohenour | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1877,3 +2120,4 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

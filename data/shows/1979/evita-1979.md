@@ -974,6 +974,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-4426-1980-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1980
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1980
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Timothy O'Brien"
+    recipient_type: "person"
+    person_id: "105087"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 1980
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Tazeena Firth"
+    recipient_type: "person"
+    person_id: "pbp-tazeenafirth"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1980
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Mandy Patinkin"
+    recipient_type: "person"
+    person_id: "71856"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1980
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1980
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1980
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Larry Fuller"
+    recipient_type: "person"
+    person_id: "64698"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1980
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1980
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1980
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-best-musical-00"
+    award: "Best Musical"
+    year: 1980
+    category: "Best Musical"
+    result: "won"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-best-musical-01"
+    award: "Best Musical"
+    year: 1980
+    category: "Best Musical"
+    result: "won"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
+  - id: "playbill-4426-1980-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1980
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-4426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/evita-broadway-theatre-vault-0000012263"
 source_material:
   work: null
   author: null
@@ -1001,6 +1211,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1257,9 +1470,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 4 nominations.
+Awards: 16 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actress (Musical) | Patti LuPone | won |
 | 1980 | Actor (Featured Role – Musical) | Mandy Patinkin | won |
@@ -1272,8 +1485,22 @@ Tony Awards: 7 wins, 4 nominations.
 | 1980 | Musical | Evita | won |
 | 1980 | Original Musical Score | Evita | won |
 | 1980 | Scenic Designer | Timothy O'Brien and Tazeena Firth | nominated |
+| 1980 | Outstanding Lyrics | Tim Rice | won |
+| 1980 | Outstanding Costume Design | Timothy O'Brien | nominated |
+| 1980 | Outstanding Costume Design | Tazeena Firth | nominated |
+| 1980 | Outstanding Actor in a Musical | Mandy Patinkin | nominated |
+| 1980 | Outstanding Music | Andrew Lloyd Webber | won |
+| 1980 | Outstanding Lighting Design | David Hersey | nominated |
+| 1980 | Outstanding Choreography | Larry Fuller | nominated |
+| 1980 | Outstanding Musical | Evita | won |
+| 1980 | Outstanding Actress in a Musical | Patti LuPone | won |
+| 1980 | Outstanding Featured Actor in a Musical | Bob Gunton | won |
+| 1980 | Outstanding Director of a Musical | Harold Prince | won |
+| 1980 | Best Musical | Andrew Lloyd Webber | won |
+| 1980 | Best Musical | Tim Rice | won |
+| 1980 | Outstanding Lyrics | Tim Rice | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1307,3 +1534,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

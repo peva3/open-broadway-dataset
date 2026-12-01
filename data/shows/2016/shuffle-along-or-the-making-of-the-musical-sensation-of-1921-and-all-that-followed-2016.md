@@ -952,6 +952,516 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Curtis Holland"
+    recipient_type: "person"
+    person_id: "20134"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Afra Hines"
+    recipient_type: "person"
+    person_id: "1255"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Richard Riaz Yoder"
+    recipient_type: "person"
+    person_id: "93083"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Darius de Haas"
+    recipient_type: "person"
+    person_id: "21281"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "JC Montgomery"
+    recipient_type: "person"
+    person_id: "49877"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Phillip Attmore"
+    recipient_type: "person"
+    person_id: "89895"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Arbender J. Robinson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Christian Dante White"
+    recipient_type: "person"
+    person_id: "17813"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Kendrick Jones"
+    recipient_type: "person"
+    person_id: "63265"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Erin N. Moore"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-09"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Karissa Royster"
+    recipient_type: "person"
+    person_id: "61875"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-10"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Brittany Parks"
+    recipient_type: "person"
+    person_id: "13030"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-11"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Janelle Neal"
+    recipient_type: "person"
+    person_id: "52817"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-12"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Lisa La Touche"
+    recipient_type: "person"
+    person_id: "68011"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-13"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Adrienne Howard"
+    recipient_type: "person"
+    person_id: "1224"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-14"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Curtis Holland"
+    recipient_type: "person"
+    person_id: "20134"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-15"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Pamela Yasutake"
+    recipient_type: "person"
+    person_id: "86699"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-ensemble-in-a-broadway-show-16"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Joseph Wiggan"
+    recipient_type: "person"
+    person_id: "60103"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Kendrick Jones"
+    recipient_type: "person"
+    person_id: "63265"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Phillip Attmore"
+    recipient_type: "person"
+    person_id: "89895"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2016
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "Mia Neal"
+    recipient_type: "person"
+    person_id: "pbp-mianeal"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2016
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2016
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-lighting-design-for-a-musical-01"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2016
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2016
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2016
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2016
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-best-musical-00"
+    award: "Best Musical"
+    year: 2016
+    category: "Best Musical"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-best-musical-01"
+    award: "Best Musical"
+    year: 2016
+    category: "Best Musical"
+    result: "won"
+    recipient: "Eubie Blake"
+    recipient_type: "person"
+    person_id: "32298"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2016-best-musical-02"
+    award: "Best Musical"
+    year: 2016
+    category: "Best Musical"
+    result: "won"
+    recipient: "Noble Sissle"
+    recipient_type: "person"
+    person_id: "85070"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2017-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2017
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
+  - id: "playbill-331367-2017-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2017
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed"
+    production_ids:
+      - "bway-331367"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shuffle-along-or-the-making-of-the-musical-sensation-of-1921-and-all-that-followed-music-box-theatre-vault-0000014107"
 source_material:
   work: null
   author: null
@@ -976,6 +1486,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1231,9 +1744,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 10 nominations.
+Awards: 26 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Featured Role – Musical) | Brandon Victor Dixon | nominated |
 | 2016 | Actress (Featured Role – Musical) | Adrienne Warren | nominated |
@@ -1245,8 +1758,42 @@ Tony Awards: 0 wins, 10 nominations.
 | 2016 | Musical | Shuffle Along, Or the Making of the Musical Sensation of 1921 and All That Followed | nominated |
 | 2016 | Orchestrations | Daryl Waters | nominated |
 | 2016 | Scenic Design (Musical) | Santo Loquasto | nominated |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Curtis Holland | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Afra Hines | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Richard Riaz Yoder | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Darius de Haas | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | JC Montgomery | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Phillip Attmore | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Arbender J. Robinson | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Christian Dante White | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Kendrick Jones | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Erin N. Moore | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Karissa Royster | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Brittany Parks | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Janelle Neal | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Lisa La Touche | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Adrienne Howard | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Curtis Holland | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Pamela Yasutake | won |
+| 2016 | Outstanding Ensemble in a Broadway Show | Joseph Wiggan | won |
+| 2016 | Outstanding Choreographer in a Broadway Show | Savion Glover | won |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Kendrick Jones | nominated |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Phillip Attmore | won |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Adrienne Warren | nominated |
+| 2016 | Outstanding Wig and Hair Design | Mia Neal | won |
+| 2016 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
+| 2016 | Outstanding Lighting Design for a Musical | Jules Fisher | nominated |
+| 2016 | Outstanding Lighting Design for a Musical | Peggy Eisenhauer | nominated |
+| 2016 | Outstanding Costume Design of a Musical | Ann Roth | won |
+| 2016 | Outstanding Choreography | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
+| 2016 | Outstanding Musical | Shuffle Along, or the Making of the Musical Sensation of 1921 and All That Followed | won |
+| 2016 | Best Musical | George C. Wolfe | won |
+| 2016 | Best Musical | Eubie Blake | won |
+| 2016 | Best Musical | Noble Sissle | won |
+| 2017 | Outstanding Costume Design | Ann Roth | nominated |
+| 2017 | Outstanding Choreographer | Savion Glover | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1270,3 +1817,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

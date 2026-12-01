@@ -1293,6 +1293,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-332888-2022-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2020
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "Campbell Young Associates"
+    recipient_type: "person"
+    person_id: "14111"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2020
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Bruno Poet"
+    recipient_type: "person"
+    person_id: "13281"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2020
+    category: "Outstanding Costume Design for a Musical"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2020
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Adrienne Warren"
+    recipient_type: "person"
+    person_id: "1242"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Katori Hall"
+    recipient_type: "person"
+    person_id: "62783"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Frank Ketelaar"
+    recipient_type: "person"
+    person_id: "pbp-frankketelaar"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
+  - id: "playbill-332888-2020-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Kees Prins"
+    recipient_type: "person"
+    person_id: "pbp-keesprins"
+    productions:
+      - "Tina: The Tina Turner Musical"
+    production_ids:
+      - "bway-332888"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tina-the-tina-turner-musicallunt-fontanne-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -1320,6 +1455,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1597,9 +1735,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 11 nominations.
+Awards: 3 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Musical | Tina - The Tina Turner Musical | nominated |
 | 2020 | Best Book of a Musical | Tina - The Tina Turner Musical | nominated |
@@ -1613,8 +1751,17 @@ Tony Awards: 1 win, 11 nominations.
 | 2020 | Best Direction of a Musical | Phyllida Lloyd | nominated |
 | 2020 | Best Choreography | Anthony Van Laast | nominated |
 | 2020 | Best Orchestrations | Ethan Popp | nominated |
+| 2022 | Outstanding Female Dancer in a Broadway Show | Adrienne Warren | nominated |
+| 2020 | Outstanding Wig and Hair Design | Campbell Young Associates | won |
+| 2020 | Outstanding Lighting Design for a Musical | Bruno Poet | nominated |
+| 2020 | Outstanding Costume Design for a Musical | Mark Thompson | nominated |
+| 2020 | Outstanding Actress in a Musical | Adrienne Warren | won |
+| 2020 | Distinguished Performance | Adrienne Warren | nominated |
+| 2020 | Outstanding Production of a Musical | Katori Hall | nominated |
+| 2020 | Outstanding Production of a Musical | Frank Ketelaar | nominated |
+| 2020 | Outstanding Production of a Musical | Kees Prins | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1643,3 +1790,4 @@ Tina and Ike get into another violent fight, causing Tina to run away. …
 - `wikipedia` — [Tina (musical)](https://en.wikipedia.org/wiki/Tina_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

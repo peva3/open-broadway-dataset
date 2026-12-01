@@ -1943,6 +1943,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-7575-1997-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1997
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1997
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Titanic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1997
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Titanic"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Richard Jones"
+    recipient_type: "person"
+    person_id: "92858"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Stewart Laing"
+    recipient_type: "person"
+    person_id: "101755"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
+  - id: "playbill-7575-1997-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1997
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Stewart Laing"
+    recipient_type: "person"
+    person_id: "101755"
+    productions:
+      - "Titanic"
+    production_ids:
+      - "bway-7575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/titanic-lunt-fontanne-theatre-vault-0000005013"
 source_material:
   work: null
   author: null
@@ -1970,6 +2075,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2336,17 +2444,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 8 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Book (Musical) | Peter Stone | won |
 | 1997 | Musical | Titanic | won |
 | 1997 | Orchestrations | Jonathan Tunick | won |
 | 1997 | Original Musical Score | Titanic | won |
 | 1997 | Scenic Designer | Stewart Laing | won |
+| 1997 | Outstanding Orchestrations | Jonathan Tunick | won |
+| 1997 | Distinguished Production of a Musical | Titanic | nominated |
+| 1997 | Outstanding New Broadway Musical | Titanic | nominated |
+| 1997 | Outstanding Lighting Design | Paul Gallo | won |
+| 1997 | Outstanding Director of a Musical | Richard Jones | nominated |
+| 1997 | Outstanding Costume Design | Stewart Laing | nominated |
+| 1997 | Outstanding Set Design | Stewart Laing | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2380,3 +2495,4 @@ The stewards begin waking the confused passengers, while they themselves do not 
 - `wikipedia` — [Titanic (musical)](https://en.wikipedia.org/wiki/Titanic_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

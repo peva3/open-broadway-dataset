@@ -298,6 +298,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-2787-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Dick Anthony Williams"
+    recipient_type: "person"
+    person_id: "23437"
+    productions:
+      - "Black Picture Show"
+    production_ids:
+      - "bway-2787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-picture-show-vivian-beaumont-theater-vault-0000011272"
+  - id: "playbill-2787-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Linda Mae Gleason"
+    recipient_type: "person"
+    person_id: "pbp-lindamaegleason"
+    productions:
+      - "Black Picture Show"
+    production_ids:
+      - "bway-2787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-picture-show-vivian-beaumont-theater-vault-0000011272"
 source_material:
   work: null
   author: null
@@ -323,6 +353,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -460,14 +493,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Play) | Dick Anthony Williams | nominated |
 | 1975 | Actress (Featured Role – Play) | Linda Miller | nominated |
+| 1975 | Outstanding Featured Actor in a Play | Dick Anthony Williams | nominated |
+| 1975 | Theatre World Award | Linda Mae Gleason | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -491,3 +526,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Black Picture Show](https://en.wikipedia.org/wiki/Black_Picture_Show) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -756,6 +756,111 @@ awards:
     note: "by Terrence McNally. Produced by Robert Whitehead, Lewis Allen, Spring Sirkin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-311569-1996-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1996
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1996
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1996
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Master Class"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1996
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Karen Kay Cody"
+    recipient_type: "person"
+    person_id: "61796"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1996
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Master Class"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1996
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Zoe Caldwell"
+    recipient_type: "person"
+    person_id: "112614"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
+  - id: "playbill-311569-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Karen Kay Cody"
+    recipient_type: "person"
+    person_id: "61796"
+    productions:
+      - "Master Class"
+    production_ids:
+      - "bway-311569"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-class-john-golden-theatre-vault-0000008387"
 source_material:
   work: null
   author: null
@@ -783,6 +888,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -951,15 +1059,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 9 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actress (Play) | Zoe Caldwell | won |
 | 1996 | Actress (Featured Role – Play) | Audra McDonald | won |
 | 1996 | Play | Master Class | won |
+| 1996 | Outstanding Play | Terrence McNally | won |
+| 1996 | Outstanding Actress in a Play | Zoe Caldwell | won |
+| 1996 | Distinguished Production of a Play | Master Class | nominated |
+| 1996 | Outstanding Debut Performance | Karen Kay Cody | won |
+| 1996 | Outstanding New Broadway Play | Master Class | won |
+| 1996 | Outstanding Actress in a Play | Zoe Caldwell | won |
+| 1996 | Theatre World Award | Karen Kay Cody | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -981,3 +1096,4 @@ The opera diva Maria Callas, a glamorous, commanding, caustic and witty teacher,
 - `wikipedia` — [Master Class](https://en.wikipedia.org/wiki/Master_Class) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

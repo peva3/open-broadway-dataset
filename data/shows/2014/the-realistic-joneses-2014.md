@@ -371,7 +371,97 @@ wikipedia:
   summary: "The Realistic Joneses is a play by Will Eno. It opened on Broadway in 2014 after premiering in 2012 at the Yale Repertory Theater."
   plot: null
   awards_text: "The Realistic Joneses was nominated for three 2014 Drama League Awards, for Outstanding Production Of A Broadway Or Off-Broadway Play, and Distinguished Performance Award (Michael C. Hall and Tracy Letts). In addition, the production was recognized twice for the 2014 Drama Desk Special Awards. The special awards are voted by the Drama Desk \"to recognize excellence and significant contributions to the theatre.\" Will Eno along with the cast of The Realistic Joneses were recognized."
-awards: []
+awards:
+  - id: "playbill-330860-2014-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2014
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
+  - id: "playbill-330860-2014-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2014
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Marisa Tomei"
+    recipient_type: "person"
+    person_id: "74266"
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
+  - id: "playbill-330860-2014-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2014
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Toni Collette"
+    recipient_type: "person"
+    person_id: "105789"
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
+  - id: "playbill-330860-2014-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2014
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Michael C. Hall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
+  - id: "playbill-330860-2014-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2014
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Realistic Joneses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
+  - id: "playbill-330860-2014-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2014
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Realistic Joneses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Realistic Joneses"
+    production_ids:
+      - "bway-330860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-realistic-joneses-lyceum-theatre-vault-0000014053"
 source_material:
   work: null
   author: null
@@ -383,7 +473,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -400,6 +489,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Realistic Joneses
@@ -549,7 +641,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 4 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2014 | Outstanding Ensemble Performance | Tracy Letts | won |
+| 2014 | Outstanding Ensemble Performance | Marisa Tomei | won |
+| 2014 | Outstanding Ensemble Performance | Toni Collette | won |
+| 2014 | Outstanding Ensemble Performance | Michael C. Hall | won |
+| 2014 | Distinguished Production of a Play | The Realistic Joneses | nominated |
+| 2014 | Outstanding New Broadway Play | The Realistic Joneses | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -565,10 +668,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Realistic Joneses](https://en.wikipedia.org/wiki/The_Realistic_Joneses) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

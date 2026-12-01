@@ -386,6 +386,66 @@ awards:
     note: "by Frank McGuinness. Produced by Noel Pearson, The Shubert Organization, and Joseph Harris"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-324007-1993-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1993
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Frank McGuinness"
+    recipient_type: "person"
+    person_id: "35757"
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
+  - id: "playbill-324007-1993-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1993
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Stephen Rea"
+    recipient_type: "person"
+    person_id: "101382"
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
+  - id: "playbill-324007-1993-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1993
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Someone Who'll Watch Over Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
+  - id: "playbill-324007-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephen Rea"
+    recipient_type: "person"
+    person_id: "101382"
+    productions:
+      - "Someone Who'll Watch Over Me"
+    production_ids:
+      - "bway-324007"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/someone-wholl-watch-over-me-booth-theatre-vault-0000001679"
 source_material:
   work: null
   author: null
@@ -414,6 +474,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -562,14 +625,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Play) | Stephen Rea | nominated |
 | 1993 | Play | Someone Who'll Watch Over Me | nominated |
+| 1993 | Best Foreign Play | Frank McGuinness | won |
+| 1993 | Outstanding Debut Performance | Stephen Rea | won |
+| 1993 | Outstanding New Broadway Play | Someone Who'll Watch Over Me | nominated |
+| 1993 | Theatre World Award | Stephen Rea | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -592,3 +659,4 @@ No plot summary recorded.
 - `wikipedia` — [Someone Who'll Watch Over Me](https://en.wikipedia.org/wiki/Someone_Who%27ll_Watch_Over_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

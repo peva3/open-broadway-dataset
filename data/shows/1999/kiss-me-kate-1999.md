@@ -1718,6 +1718,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-5472-2000-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2000
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Kiss Me, Kate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Mulheren"
+    recipient_type: "person"
+    person_id: "79006"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Lee Wilkof"
+    recipient_type: "person"
+    person_id: "65767"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2000
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2000
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Don Sebesky"
+    recipient_type: "person"
+    person_id: "24103"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2000
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2000
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "Kiss Me, Kate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Berresse"
+    recipient_type: "person"
+    person_id: "78466"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2000
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Kiss Me, Kate"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2000
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
+  - id: "playbill-5472-2000-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2000
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-5472"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-kate-martin-beck-theatre-vault-0000008209"
 source_material:
   work: null
   author: null
@@ -1745,6 +2030,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2068,9 +2356,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 7 nominations.
+Awards: 16 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Musical) | Brian Stokes Mitchell | won |
 | 2000 | Actress (Musical) | Marin Mazzie | nominated |
@@ -2084,8 +2372,27 @@ Tony Awards: 5 wins, 7 nominations.
 | 2000 | Orchestrations | Don Sebesky | won |
 | 2000 | Revival (Musical) | Kiss Me, Kate | won |
 | 2000 | Scenic Designer | Robin Wagner | nominated |
+| 2000 | Outstanding Revival of a Musical | Kiss Me, Kate | won |
+| 2000 | Outstanding Featured Actor in a Musical | Michael Mulheren | nominated |
+| 2000 | Outstanding Featured Actor in a Musical | Lee Wilkof | nominated |
+| 2000 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
+| 2000 | Outstanding Actor in a Musical | Brian Stokes Mitchell | won |
+| 2000 | Outstanding Choreography | Kathleen Marshall | nominated |
+| 2000 | Outstanding Director of a Musical | Michael Blakemore | won |
+| 2000 | Outstanding Orchestrations | Don Sebesky | won |
+| 2000 | Outstanding Costume Design | Martin Pakledinaz | won |
+| 2000 | Outstanding Set Design for a Musical | Robin Wagner | won |
+| 2000 | Distinguished Production of a Revival | Kiss Me, Kate | won |
+| 2000 | Outstanding Featured Actor in a Musical | Michael Berresse | nominated |
+| 2000 | Outstanding Revival of a Musical | Kiss Me, Kate | won |
+| 2000 | Outstanding Actor in a Musical | Brian Stokes Mitchell | won |
+| 2000 | Outstanding Actress in a Musical | Marin Mazzie | won |
+| 2000 | Outstanding Choreography | Kathleen Marshall | nominated |
+| 2000 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2000 | Outstanding Director of a Musical | Michael Blakemore | nominated |
+| 2000 | Outstanding Set Design | Robin Wagner | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2113,3 +2420,4 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

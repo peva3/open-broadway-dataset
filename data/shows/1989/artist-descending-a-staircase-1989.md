@@ -274,7 +274,37 @@ wikipedia:
   summary: "Artist Descending a Staircase is a radio play by Tom Stoppard, first broadcast by the BBC in 1972, and later adapted for live theatre. The play centres on a murder mystery involving an artist who dies from falling down a set of stairs. The play is a humorous exploration of the meaning and purpose of art. The title alludes to Marcel Duchamp's 1912 painting Nude Descending a Staircase, No. 2."
   plot: "The play opens with the sound of the artist, Donner, falling down the stairs. The other two roommates, Martello and Beauchamp, enter and find him at the bottom of the staircase. Beauchamp, an artist whose focus is on the sounds of daily life, examines a recording of the sounds of Donner's fall. The pair decides that a murderer must have awakened Donner from his sleep and then pushed him down the stairs to his death. Martello and Beauchamp accuse each other of the crime. The following scenes flash back to  several different years at least 50 years in the past. This part of the play follows the three artists and their interactions with a blind woman named Sophie. The end of the play returns to the present. Martello and Beauchamp are unable to solve the mystery."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311775-1990-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1990
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "Artist Descending a Staircase"
+    production_ids:
+      - "bway-311775"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/artist-descending-a-staircase-helen-hayes-theatre-vault-0000006723"
+  - id: "playbill-311775-1990-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1990
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Stephanie Roth Haberle"
+    recipient_type: "person"
+    person_id: "101167"
+    productions:
+      - "Artist Descending a Staircase"
+    production_ids:
+      - "bway-311775"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/artist-descending-a-staircase-helen-hayes-theatre-vault-0000006723"
 source_material:
   work: null
   author: null
@@ -285,7 +315,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -302,6 +331,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Artist Descending a Staircase
@@ -459,7 +491,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1990 | Outstanding Lighting Design | Tharon Musser | nominated |
+| 1990 | Outstanding Featured Actress in a Play | Stephanie Roth Haberle | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -474,10 +513,10 @@ The play opens with the sound of the artist, Donner, falling down the stairs. Th
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Artist Descending a Staircase](https://en.wikipedia.org/wiki/Artist_Descending_a_Staircase) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

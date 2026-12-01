@@ -721,7 +721,8 @@
           "minLength": 1
         },
         "award": {
-          "const": "tony"
+          "type": "string",
+          "minLength": 1
         },
         "year": {
           "type": "integer"
@@ -772,7 +773,8 @@
           ]
         },
         "source": {
-          "const": "tonyawards"
+          "type": "string",
+          "minLength": 1
         },
         "url": {
           "type": "string"

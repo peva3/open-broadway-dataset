@@ -758,6 +758,66 @@ awards:
     note: "by Warren Leight. Produced by Weissberger Theater Group, Jay Harris, Peter Manning, Roundabout Theatre Company, Todd Haimes, Ellen Richard, Ron Kastner, James Cushing, Joan Stein"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311884-1998-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1998
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Edie Falco"
+    recipient_type: "person"
+    person_id: "26977"
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
+  - id: "playbill-311884-1998-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1998
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Warren Leight"
+    recipient_type: "person"
+    person_id: "109523"
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
+  - id: "playbill-311884-1999-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1999
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Side Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
+  - id: "playbill-311884-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Edie Falco"
+    recipient_type: "person"
+    person_id: "26977"
+    productions:
+      - "Side Man"
+    production_ids:
+      - "bway-311884"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-man-criterion-center-stage-right-vault-0000003802"
 source_material:
   work: null
   author: null
@@ -785,6 +845,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -976,14 +1039,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Featured Role – Play) | Frank Wood | won |
 | 1999 | Play | Side Man | won |
+| 1998 | Outstanding Actress in a Play | Edie Falco | nominated |
+| 1998 | Outstanding Play | Warren Leight | nominated |
+| 1999 | Distinguished Production of a Play | Side Man | nominated |
+| 1998 | Theatre World Award | Edie Falco | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1005,3 +1072,4 @@ The play starts in the 1950s and follows the family through the next 35 years. T
 - `wikipedia` — [Side Man](https://en.wikipedia.org/wiki/Side_Man) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

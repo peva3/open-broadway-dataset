@@ -513,7 +513,112 @@ wikipedia:
   summary: "The Goat, or Who Is Sylvia? is a full-length play written in 2000 by Edward Albee which opened on Broadway in 2002. It won the 2002 Tony Award for Best Play, the 2002 Drama Desk Award for Outstanding Play, and was a finalist for the 2003 Pulitzer Prize for Drama. The play transferred to London in 2004 and received nominations for Best Play at the 2005 Oliver Awards and the 2005 Critic's Choice Awards."
   plot: "It's Martin's 50th birthday. In his suburban living room, he and his wife Stevie prepare to be interviewed on television by their friend Ross. Martin seems distracted and cannot remember anything. Stevie casually asks Martin about a woman's business card in his pocket and his odd scent. Martin denies having an affair with a woman, but confesses to falling in love with a goat named Sylvia. Stevie laughs it off, thinking it is a joke. Stevie leaves when Ross arrives. Ross begins interviewing Martin, congratulating him for being the youngest man ever to win the Pritzker Prize and recently being chosen to design a multi-billion-dollar city. However, Ross soon becomes frustrated with Martin’s inability to concentrate on the interview. Martin confides that the reason for his absent-mindedness is his affair with Sylvia, which began during his search for a country home. Amazed that Martin could fall in love with anyone but Stevie, Ross asks repeatedly, \"Who is Sylvia?\" Martin reveals a photo of Sylvia and Ross screams that Sylvia is a goat.\n\nRoss has written Stevie a letter regarding Martin's affair and Sylvia's identity. Stevie confronts Martin about this, with their son Billy also in the room. Billy is shocked and flees (throughout this scene, he enters and exits sporadically). Stevie recounts the normalcy of her life before she opened Ross's letter. She realizes that Martin was telling the truth in Scene 1 and that she was right to worry about the business card and the odd scent. The card belongs to a member of a support group for bestiality. Martin claims that people like him seek animal company as a coping mechanism. For him, Sylvia is not just an animal; she has a soul and reciprocates his love. As Martin tries to justify himself, Stevie breaks various objects and overturns furniture. Finally, she exits, vowing revenge.\n\nBilly enters the ruined living room where Martin remains. Billy claims that Martin and Stevie are good people and are better than most of his classmates' parents. However, he begins crying once he realizes that Martin's bestiality has torn their once happy family apart beyond repair.\nOverwhelmed with a sense of loss and love for his father, Billy embraces Martin and kisses him sexually on the mouth. Martin pushes Billy away just as Ross enters to witness the scene. Martin angrily defends both his son and himself. Ross says he received a call from Stevie saying Martin needed him. Ross and Martin spar over Ross's letter and how Martin's public image can be saved from disgrace.\nStevie then enters, dragging a dead goat. With directions from Ross to the farm where Sylvia was kept, she found and killed the goat, because she could not stand the idea that she and Sylvia loved Martin equally, and were loved as equally by him. The scene and play ends with a tableau as Ross freezes, Stevie remains emotionless, Martin breaks down in tears, and Billy quietly tries to address his parents."
   awards_text: "The play was a finalist for the 2003 Pulitzer Prize for Drama (won that year by Anna in the Tropics)."
-awards: []
+awards:
+  - id: "playbill-311842-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Pullman"
+    recipient_type: "person"
+    person_id: "11245"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2002
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2002
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-best-play-00"
+    award: "Best Play"
+    year: 2002
+    category: "Best Play"
+    result: "won"
+    recipient: "Edward Albee"
+    recipient_type: "person"
+    person_id: "27657"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Pullman"
+    recipient_type: "person"
+    person_id: "11245"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2002
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Goat, or Who Is Sylvia?"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
+  - id: "playbill-311842-2002-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2002
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "The Goat, or Who Is Sylvia?"
+    production_ids:
+      - "bway-311842"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goat-or-who-is-sylvia-john-golden-theatre-vault-0000008382"
 source_material:
   work: null
   author: null
@@ -524,7 +629,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -541,6 +645,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Goat, or Who Is Sylvia?
@@ -706,7 +813,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 4 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Outstanding Actor in a Play | Bill Pullman | nominated |
+| 2002 | Outstanding Play | Edward Albee | won |
+| 2002 | Outstanding Actress in a Play | Mercedes Ruehl | nominated |
+| 2002 | Best Play | Edward Albee | won |
+| 2002 | Outstanding Actor in a Play | Bill Pullman | nominated |
+| 2002 | Outstanding New Broadway Play | The Goat, or Who Is Sylvia? | won |
+| 2002 | Outstanding Actress in a Play | Mercedes Ruehl | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -727,10 +846,10 @@ Stevie then enters, dragging a dead goat. With directions from Ross to the farm 
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Goat, or Who Is Sylvia?](https://en.wikipedia.org/wiki/The_Goat%2C_or_Who_Is_Sylvia%3F) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -568,6 +568,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311892-2009-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2009
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2009
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "André Pluess"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Fonda"
+    recipient_type: "person"
+    person_id: "52571"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2009
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "33 Variations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2009
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: "21954"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2009
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2009
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "33 Variations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2009
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Zach Grenier"
+    recipient_type: "person"
+    person_id: "112460"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2009
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Moisés Kaufman"
+    recipient_type: "person"
+    person_id: "81481"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
+  - id: "playbill-311892-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Colin Hanks"
+    recipient_type: "person"
+    person_id: "19318"
+    productions:
+      - "33 Variations"
+    production_ids:
+      - "bway-311892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/33-variations-eugene-oneill-theatre-vault-0000004686"
 source_material:
   work: null
   author: null
@@ -595,6 +745,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -795,17 +948,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actress (Play) | Jane Fonda | nominated |
 | 2009 | Actor (Featured Role – Play) | Zach Grenier | nominated |
 | 2009 | Lighting Design (Play) | David Lander | nominated |
 | 2009 | Play | 33 Variations | nominated |
 | 2009 | Scenic Design (Play) | Derek McLane | won |
+| 2009 | Outstanding Set Design for a Play | Derek McLane | nominated |
+| 2009 | Outstanding Sound Design | André Pluess | nominated |
+| 2009 | Outstanding Actress in a Play | Jane Fonda | nominated |
+| 2009 | Distinguished Production of a Play | 33 Variations | nominated |
+| 2009 | Outstanding Lighting Design | David Lander | nominated |
+| 2009 | Outstanding Set Design | Derek McLane | nominated |
+| 2009 | Outstanding New Broadway Play | 33 Variations | nominated |
+| 2009 | Outstanding Featured Actor in a Play | Zach Grenier | nominated |
+| 2009 | Outstanding Director of a Play | Moisés Kaufman | nominated |
+| 2009 | Theatre World Award | Colin Hanks | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -828,3 +991,4 @@ The action takes place both in Beethoven's time and the present, switching back 
 - `wikipedia` — [33 Variations](https://en.wikipedia.org/wiki/33_Variations) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

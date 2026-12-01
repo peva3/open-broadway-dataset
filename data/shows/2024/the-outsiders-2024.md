@@ -1812,6 +1812,426 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2024
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Tilly Evans-Krueger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Rick Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-rickkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Jeff Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-jeffkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2024
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Cody Spencer"
+    recipient_type: "person"
+    person_id: "19254"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2024
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-of-a-musical-01"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2024
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Hana S. Kim"
+    recipient_type: "person"
+    person_id: "pbp-hanaskim"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2024
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "AMP Scenography"
+    recipient_type: "person"
+    person_id: "pbp-ampscenography"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-scenic-design-of-a-musical-01"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2024
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Tatiana Kahvegian"
+    recipient_type: "person"
+    person_id: "pbp-tatianakahvegian"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2024
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jamestown Revival (Jonathan Clay and Zach Chance)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2024
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Justin Levine"
+    recipient_type: "person"
+    person_id: "61580"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2024
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jamestown Revival (Jonathan Clay and Zach Chance)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2024
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Justin Levine"
+    recipient_type: "person"
+    person_id: "61580"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rick Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-rickkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jeff Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-jeffkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Danya Taymor"
+    recipient_type: "person"
+    person_id: "pbp-danyataymor"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lead-performer-in-a-musical-00"
+    award: "Outstanding Lead Performer in a Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Musical"
+    result: "nominated"
+    recipient: "Brody Grant"
+    recipient_type: "person"
+    person_id: "pbp-brodygrant"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2024
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Adam Rapp"
+    recipient_type: "person"
+    person_id: "817"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Justin Levine"
+    recipient_type: "person"
+    person_id: "61580"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Jamestown Revival (Jonathan Clay and Zach Chance)"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brody Grant"
+    recipient_type: "person"
+    person_id: "pbp-brodygrant"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Joshua Boone"
+    recipient_type: "person"
+    person_id: "60340"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2024
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rick Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-rickkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jeff Kuperman"
+    recipient_type: "person"
+    person_id: "pbp-jeffkuperman"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2024
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Outsiders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
+  - id: "playbill-pb-theoutsiders-2024-03-17-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Brody Grant"
+    recipient_type: "person"
+    person_id: "pbp-brodygrant"
+    productions:
+      - "The Outsiders"
+    production_ids:
+      - "pb-theoutsiders-2024-03-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-outsiders-broadway-bernard-b-jacobs-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1837,6 +2257,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2104,9 +2527,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 4 wins, 8 nominations.
+Awards: 10 wins, 30 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Musical | The Outsiders | won |
 | 2024 | Best Book of a Musical | The Outsiders | nominated |
@@ -2120,8 +2543,36 @@ Tony Awards: 4 wins, 8 nominations.
 | 2024 | Best Direction of a Musical | Danya Taymor | won |
 | 2024 | Best Choreography | Rick Kuperman and Jeff Kuperman | nominated |
 | 2024 | Best Orchestrations | Justin Levine, Matt Hinkley and Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Outstanding Ensemble in a Broadway Show | The Outsiders | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Tilly Evans-Krueger | won |
+| 2024 | Outstanding Choreography in a Broadway Show | Rick Kuperman | nominated |
+| 2024 | Outstanding Choreography in a Broadway Show | Jeff Kuperman | nominated |
+| 2024 | Outstanding Sound Design of a Musical | Cody Spencer | won |
+| 2024 | Outstanding Lighting Design of a Musical | Brian MacDevitt | won |
+| 2024 | Outstanding Lighting Design of a Musical | Hana S. Kim | won |
+| 2024 | Outstanding Scenic Design of a Musical | AMP Scenography | nominated |
+| 2024 | Outstanding Scenic Design of a Musical | Tatiana Kahvegian | nominated |
+| 2024 | Outstanding Lyrics | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Outstanding Lyrics | Justin Levine | nominated |
+| 2024 | Outstanding Music | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Outstanding Music | Justin Levine | nominated |
+| 2024 | Outstanding Choreography | Rick Kuperman | nominated |
+| 2024 | Outstanding Choreography | Jeff Kuperman | nominated |
+| 2024 | Outstanding Direction of a Musical | Danya Taymor | nominated |
+| 2024 | Outstanding Lead Performer in a Musical | Brody Grant | nominated |
+| 2024 | Outstanding Musical | The Outsiders | nominated |
+| 2024 | Outstanding Production of a Musical | Adam Rapp | nominated |
+| 2024 | Outstanding Production of a Musical | Justin Levine | nominated |
+| 2024 | Outstanding Production of a Musical | Jamestown Revival (Jonathan Clay and Zach Chance) | nominated |
+| 2024 | Distinguished Performance | Brody Grant | nominated |
+| 2024 | Distinguished Performance | Joshua Boone | nominated |
+| 2024 | Outstanding Lighting Design | Brian MacDevitt | won |
+| 2024 | Outstanding Choreography | Rick Kuperman | nominated |
+| 2024 | Outstanding Choreography | Jeff Kuperman | nominated |
+| 2024 | Outstanding New Broadway Musical | The Outsiders | nominated |
+| 2024 | Theatre World Award | Brody Grant | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2147,3 +2598,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

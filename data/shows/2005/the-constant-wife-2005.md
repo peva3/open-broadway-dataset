@@ -465,6 +465,51 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11399-2006-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2006
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Lynn Redgrave"
+    recipient_type: "person"
+    person_id: "70465"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-constant-wife-american-airlines-theatre-vault-0000010379"
+  - id: "playbill-11399-2006-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2006
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Constant Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-constant-wife-american-airlines-theatre-vault-0000010379"
+  - id: "playbill-11399-2006-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2006
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Lynn Redgrave"
+    recipient_type: "person"
+    person_id: "70465"
+    productions:
+      - "The Constant Wife"
+    production_ids:
+      - "bway-11399"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-constant-wife-american-airlines-theatre-vault-0000010379"
 source_material:
   work: null
   author: null
@@ -492,6 +537,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -679,16 +727,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actress (Play) | Kate Burton | nominated |
 | 2006 | Actress (Play) | Lynn Redgrave | nominated |
 | 2006 | Costume Design (Play) | Michael Krass | nominated |
 | 2006 | Revival (Play) | The Constant Wife | nominated |
+| 2006 | Outstanding Featured Actress in a Play | Lynn Redgrave | nominated |
+| 2006 | Outstanding Revival of a Play | The Constant Wife | nominated |
+| 2006 | Outstanding Featured Actress in a Play | Lynn Redgrave | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -710,3 +761,4 @@ Called one of Maugham's "most clever and captivating creations", Constance is th
 - `wikipedia` — [The Constant Wife](https://en.wikipedia.org/wiki/The_Constant_Wife) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

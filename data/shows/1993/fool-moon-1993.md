@@ -162,7 +162,52 @@ wikipedia:
   summary: "Fool Moon may refer to:\n\nFool Moon (The Dresden Files), a 2001 novel by Jim Butcher\nFool Moon (film), a 2016 French film\nFool Moon (play), a 1993 play by Bill Irwin and David Shiner\nFool Moon (band), a Hungarian a cappella group\nFool Moon, a 1989 album by Amon Düül UK\nFool Moon, a 2008 album by Anslom Nakikus\n\"Fool Moon\", a song by Anteros from the 2020 film Eurovision Song Contest: The Story of Fire Saga"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2980-1993-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1993
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "Fool Moon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fool Moon"
+    production_ids:
+      - "bway-2980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
+  - id: "playbill-2980-1993-special-award-00"
+    award: "Special Award"
+    year: 1993
+    category: "Special Award"
+    result: "won"
+    recipient: "Bill Irwin"
+    recipient_type: "person"
+    person_id: "11166"
+    productions:
+      - "Fool Moon"
+    production_ids:
+      - "bway-2980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
+  - id: "playbill-2980-1993-special-award-01"
+    award: "Special Award"
+    year: 1993
+    category: "Special Award"
+    result: "won"
+    recipient: "David Shiner"
+    recipient_type: "person"
+    person_id: "22281"
+    productions:
+      - "Fool Moon"
+    production_ids:
+      - "bway-2980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fool-moon-richard-rodgers-theatre-vault-0000003080"
 source_material:
   work: null
   author: null
@@ -176,7 +221,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -193,6 +237,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Fool Moon
@@ -329,7 +376,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Unique Theatrical Experience | Fool Moon | won |
+| 1993 | Special Award | Bill Irwin | won |
+| 1993 | Special Award | David Shiner | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -346,7 +401,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -355,3 +409,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fool Moon](https://en.wikipedia.org/wiki/Fool_Moon) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

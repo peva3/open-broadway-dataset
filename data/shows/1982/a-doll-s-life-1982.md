@@ -595,6 +595,36 @@ awards:
     note: "Music by Larry Grossman, lyrics by Betty Comden and Adolph Green"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-4285-1983-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1983
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Larry Grossman"
+    recipient_type: "person"
+    person_id: "64709"
+    productions:
+      - "A Doll's Life"
+    production_ids:
+      - "bway-4285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781"
+  - id: "playbill-4285-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Gallagher"
+    recipient_type: "person"
+    person_id: "89164"
+    productions:
+      - "A Doll's Life"
+    production_ids:
+      - "bway-4285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-life-mark-hellinger-theatre-vault-0000005781"
 source_material:
   work: null
   author: null
@@ -622,6 +652,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -815,15 +848,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Musical) | George Hearn | nominated |
 | 1983 | Book (Musical) | A Doll's Life | nominated |
 | 1983 | Original Musical Score | A Doll's Life | nominated |
+| 1983 | Outstanding Music | Larry Grossman | nominated |
+| 1983 | Theatre World Award | Peter Gallagher | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -848,3 +883,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Doll's Life](https://en.wikipedia.org/wiki/A_Doll%27s_Life) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -3606,6 +3606,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-10390-2007-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2007
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2007
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Mary Poppins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Matthew Bourne"
+    recipient_type: "person"
+    person_id: "76666"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Stephen Mear"
+    recipient_type: "person"
+    person_id: "101344"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Ashley Brown"
+    recipient_type: "person"
+    person_id: "7471"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2007
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Julian Fellowes"
+    recipient_type: "person"
+    person_id: "61071"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2007
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Mary Poppins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Luker"
+    recipient_type: "person"
+    person_id: "91881"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Matthew Bourne"
+    recipient_type: "person"
+    person_id: "76666"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 2007
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Richard Eyre"
+    recipient_type: "person"
+    person_id: "92701"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Matthew Bourne"
+    recipient_type: "person"
+    person_id: "76666"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Stephen Mear"
+    recipient_type: "person"
+    person_id: "101344"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2007
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2007
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2007
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Howard Harrison"
+    recipient_type: "person"
+    person_id: "47427"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2007
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Ashley Brown"
+    recipient_type: "person"
+    person_id: "7471"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Jenkins"
+    recipient_type: "person"
+    person_id: "20959"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2007
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Mary Poppins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2007
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Mary Poppins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
+  - id: "playbill-10390-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gavin Lee"
+    recipient_type: "person"
+    person_id: "37811"
+    productions:
+      - "Mary Poppins"
+    production_ids:
+      - "bway-10390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-poppins-new-amsterdam-theatre-vault-0000008728"
 source_material:
   work: null
   author: null
@@ -3633,6 +3963,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4111,9 +4444,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 4 wins, 25 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Musical) | Gavin Lee | nominated |
 | 2007 | Actress (Featured Role – Musical) | Rebecca Luker | nominated |
@@ -4122,8 +4455,30 @@ Tony Awards: 1 win, 6 nominations.
 | 2007 | Lighting Design (Musical) | Howard Harrison | nominated |
 | 2007 | Musical | Mary Poppins | nominated |
 | 2007 | Scenic Design (Musical) | Bob Crowley | won |
+| 2007 | Outstanding Set Design for a Musical | Bob Crowley | won |
+| 2007 | Outstanding Musical | Mary Poppins | nominated |
+| 2007 | Outstanding Choreography | Matthew Bourne | nominated |
+| 2007 | Outstanding Choreography | Stephen Mear | nominated |
+| 2007 | Outstanding Actress in a Musical | Ashley Brown | nominated |
+| 2007 | Outstanding Book of a Musical | Julian Fellowes | nominated |
+| 2007 | Outstanding Featured Actor in a Musical | Gavin Lee | won |
+| 2007 | Distinguished Production of a Musical | Mary Poppins | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Rebecca Luker | nominated |
+| 2007 | Outstanding Director of a Musical | Matthew Bourne | nominated |
+| 2007 | Outstanding Director of a Musical | Richard Eyre | nominated |
+| 2007 | Outstanding Choreography | Matthew Bourne | nominated |
+| 2007 | Outstanding Choreography | Stephen Mear | nominated |
+| 2007 | Outstanding Set Design | Bob Crowley | nominated |
+| 2007 | Outstanding Costume Design | Bob Crowley | nominated |
+| 2007 | Outstanding Lighting Design | Howard Harrison | nominated |
+| 2007 | Outstanding Actor in a Musical | Gavin Lee | nominated |
+| 2007 | Outstanding Actress in a Musical | Ashley Brown | nominated |
+| 2007 | Outstanding Featured Actor in a Musical | Daniel Jenkins | nominated |
+| 2007 | Outstanding New Broadway Musical | Mary Poppins | nominated |
+| 2007 | Outstanding New Score | Mary Poppins | nominated |
+| 2007 | Theatre World Award | Gavin Lee | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -4150,3 +4505,4 @@ The children return home in high spirits, unaware that things have gone wrong fo
 - `wikipedia` — [Mary Poppins (musical)](https://en.wikipedia.org/wiki/Mary_Poppins_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

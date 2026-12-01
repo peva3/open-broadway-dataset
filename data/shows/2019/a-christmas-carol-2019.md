@@ -638,6 +638,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333302-2020-outstanding-adaptation-00"
+    award: "Outstanding Adaptation"
+    year: 2020
+    category: "Outstanding Adaptation"
+    result: "won"
+    recipient: "Jack Thorne"
+    recipient_type: "person"
+    person_id: "50705"
+    productions:
+      - "A Christmas Carol"
+    production_ids:
+      - "bway-333302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-carollyceum-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -661,6 +676,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -851,17 +869,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | A Christmas Carol (2019) | won |
 | 2020 | Best Scenic Design of a Play | Rob Howell | won |
 | 2020 | Best Costume Design of a Play | Rob Howell | won |
 | 2020 | Best Lighting Design of a Play | Hugh Vanstone | won |
 | 2020 | Best Sound Design of a Play | Simon Baker | won |
+| 2020 | Outstanding Adaptation | Jack Thorne | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -884,3 +903,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -10759,6 +10759,276 @@ awards:
     note: "Produced by Barry and Fran Weissler, Kardana Productions, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-3959-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Naughton"
+    recipient_type: "person"
+    person_id: "51959"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: "8957"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1997
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Marcia Lewis"
+    recipient_type: "person"
+    person_id: "72167"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1997
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-special-citation-00"
+    award: "Special Citation"
+    year: 1997
+    category: "Special Citation"
+    result: "won"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Marcia Lewis"
+    recipient_type: "person"
+    person_id: "72167"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Chicago"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Naughton"
+    recipient_type: "person"
+    person_id: "51959"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: "8957"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
+  - id: "playbill-3959-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ute Lemper"
+    recipient_type: "person"
+    person_id: "pbp-utelemper"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3959"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-richard-rodgers-theatre-vault-0000003074"
 source_material:
   work: null
   author: null
@@ -10787,6 +11057,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -11466,9 +11739,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 6 wins, 2 nominations.
+Awards: 19 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Musical) | James Naughton | won |
 | 1997 | Actress (Musical) | Bebe Neuwirth | won |
@@ -11478,8 +11751,26 @@ Tony Awards: 6 wins, 2 nominations.
 | 1997 | Director (Musical) | Walter Bobbie | won |
 | 1997 | Lighting Designer | Ken Billington | won |
 | 1997 | Revival (Musical) | Chicago | won |
+| 1997 | Outstanding Revival of a Musical | Chicago | won |
+| 1997 | Outstanding Actor in a Musical | James Naughton | nominated |
+| 1997 | Outstanding Actress in a Musical | Bebe Neuwirth | won |
+| 1997 | Outstanding Choreography | Ann Reinking | won |
+| 1997 | Outstanding Director of a Musical | Walter Bobbie | won |
+| 1997 | Outstanding Featured Actress in a Musical | Marcia Lewis | nominated |
+| 1997 | Outstanding Lighting Design | Ken Billington | won |
+| 1997 | Outstanding Featured Actor in a Musical | Joel Grey | won |
+| 1997 | Distinguished Production of a Revival | Chicago | won |
+| 1997 | Special Citation | Chicago | won |
+| 1997 | Outstanding Lighting Design | Ken Billington | nominated |
+| 1997 | Outstanding Director of a Musical | Walter Bobbie | won |
+| 1997 | Outstanding Featured Actor in a Musical | Joel Grey | won |
+| 1997 | Outstanding Featured Actress in a Musical | Marcia Lewis | nominated |
+| 1997 | Outstanding Revival of a Musical | Chicago | won |
+| 1997 | Outstanding Actor in a Musical | James Naughton | nominated |
+| 1997 | Outstanding Actress in a Musical | Bebe Neuwirth | won |
+| 1999 | Theatre World Award | Ute Lemper | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -11507,3 +11798,4 @@ Velma returns to introduce the opening act, resentful of Roxie's manipulation of
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

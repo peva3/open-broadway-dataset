@@ -1053,6 +1053,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2024
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Water For Elephants"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Antoine Boissereau"
+    recipient_type: "person"
+    person_id: "pbp-antoineboissereau"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Jesse Robb"
+    recipient_type: "person"
+    person_id: "pbp-jesserobb"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Shana Carroll"
+    recipient_type: "person"
+    person_id: "99469"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2024
+    category: "Outstanding Fight Choreography"
+    result: "won"
+    recipient: "Cha Ramos"
+    recipient_type: "person"
+    person_id: "pbp-charamos"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-puppetry-00"
+    award: "Outstanding Puppetry"
+    year: 2024
+    category: "Outstanding Puppetry"
+    result: "won"
+    recipient: "Ray Wetmore"
+    recipient_type: "person"
+    person_id: "pbp-raywetmore"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-puppetry-01"
+    award: "Outstanding Puppetry"
+    year: 2024
+    category: "Outstanding Puppetry"
+    result: "won"
+    recipient: "JR Goodman"
+    recipient_type: "person"
+    person_id: "pbp-jrgoodman"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-puppetry-02"
+    award: "Outstanding Puppetry"
+    year: 2024
+    category: "Outstanding Puppetry"
+    result: "won"
+    recipient: "Camille Labarre"
+    recipient_type: "person"
+    person_id: "pbp-camillelabarre"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2024
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Walter Trarbach"
+    recipient_type: "person"
+    person_id: "109339"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2024
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Bradley King"
+    recipient_type: "person"
+    person_id: "12615"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2024
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "David Israel Reynoso"
+    recipient_type: "person"
+    person_id: "pbp-davidisraelreynoso"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jesse Robb"
+    recipient_type: "person"
+    person_id: "pbp-jesserobb"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Shana Carroll"
+    recipient_type: "person"
+    person_id: "99469"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Jessica Stone"
+    recipient_type: "person"
+    person_id: "55205"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Rick Elice"
+    recipient_type: "person"
+    person_id: "93317"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "PigPen Theatre Co."
+    recipient_type: "person"
+    person_id: "pbp-pigpentheatreco"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2024
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "David Bengali"
+    recipient_type: "person"
+    person_id: "pbp-davidbengali"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2024
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Bradley King"
+    recipient_type: "person"
+    person_id: "12615"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jesse Robb"
+    recipient_type: "person"
+    person_id: "pbp-jesserobb"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2024
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Shana Carroll"
+    recipient_type: "person"
+    person_id: "99469"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Jessica Stone"
+    recipient_type: "person"
+    person_id: "55205"
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
+  - id: "playbill-pb-waterforelephants-2024-02-25-2024-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2024
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Water For Elephants"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Water For Elephants"
+    production_ids:
+      - "pb-waterforelephants-2024-02-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/water-for-elephants-broadway-imperial-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1078,6 +1408,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1294,9 +1627,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 10 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Musical | Water for Elephants | nominated |
 | 2024 | Best Book of a Musical | Water for Elephants | nominated |
@@ -1305,8 +1638,30 @@ Tony Awards: 0 wins, 7 nominations.
 | 2024 | Best Lighting Design of a Musical | Bradley King and David Bengali | nominated |
 | 2024 | Best Direction of a Musical | Jessica Stone | nominated |
 | 2024 | Best Choreography | Jesse Robb and Shana Carroll | nominated |
+| 2024 | Outstanding Ensemble in a Broadway Show | Water For Elephants | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Antoine Boissereau | won |
+| 2024 | Outstanding Choreography in a Broadway Show | Jesse Robb | won |
+| 2024 | Outstanding Choreography in a Broadway Show | Shana Carroll | won |
+| 2024 | Outstanding Fight Choreography | Cha Ramos | won |
+| 2024 | Outstanding Puppetry | Ray Wetmore | won |
+| 2024 | Outstanding Puppetry | JR Goodman | won |
+| 2024 | Outstanding Puppetry | Camille Labarre | won |
+| 2024 | Outstanding Sound Design of a Musical | Walter Trarbach | won |
+| 2024 | Outstanding Lighting Design of a Musical | Bradley King | nominated |
+| 2024 | Outstanding Costume Design of a Musical | David Israel Reynoso | nominated |
+| 2024 | Outstanding Choreography | Jesse Robb | nominated |
+| 2024 | Outstanding Choreography | Shana Carroll | nominated |
+| 2024 | Outstanding Direction of a Musical | Jessica Stone | won |
+| 2024 | Outstanding Production of a Musical | Rick Elice | nominated |
+| 2024 | Outstanding Production of a Musical | PigPen Theatre Co. | nominated |
+| 2024 | Outstanding Video/Projections | David Bengali | nominated |
+| 2024 | Outstanding Lighting Design | Bradley King | nominated |
+| 2024 | Outstanding Choreography | Jesse Robb | nominated |
+| 2024 | Outstanding Choreography | Shana Carroll | nominated |
+| 2024 | Outstanding Direction of a Musical | Jessica Stone | won |
+| 2024 | Outstanding New Broadway Musical | Water For Elephants | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1332,3 +1687,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -355,6 +355,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-323992-1992-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1992
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Death and the Maiden"
+    production_ids:
+      - "bway-323992"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-and-the-maiden-brooks-atkinson-theatre-vault-0000008008"
+  - id: "playbill-323992-1992-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1992
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Death and the Maiden"
+    production_ids:
+      - "bway-323992"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-and-the-maiden-brooks-atkinson-theatre-vault-0000008008"
 source_material:
   work: null
   author: null
@@ -382,6 +412,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -529,13 +562,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actress (Play) | Glenn Close | won |
+| 1992 | Outstanding Actress in a Play | Glenn Close | nominated |
+| 1992 | Outstanding Actress in a Play | Glenn Close | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -560,3 +595,4 @@ The play then skips forward in time, and the audience sees Paulina and Gerardo a
 - `wikipedia` — [Death and the Maiden (play)](https://en.wikipedia.org/wiki/Death_and_the_Maiden_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

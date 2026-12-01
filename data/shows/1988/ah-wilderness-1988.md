@@ -322,6 +322,21 @@ awards:
     note: "Produced by Ken Marsolis, Alexander H. Cohen, The Kennedy Center for the Performing Arts, The Yale Repertory Theater, Richard Norton, Irma Oestreicher, and Elizabeth D. White"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-311586-1989-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1989
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kyra Sedgwick"
+    recipient_type: "person"
+    person_id: "64292"
+    productions:
+      - "Ah, Wilderness!"
+    production_ids:
+      - "bway-311586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ah-wilderness-neil-simon-theatre-vault-0000000864"
 source_material:
   work: null
   author: null
@@ -349,6 +364,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -502,13 +520,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Revival | Ah, Wilderness! | nominated |
+| 1989 | Theatre World Award | Kyra Sedgwick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -533,3 +552,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ah, Wilderness!](https://en.wikipedia.org/wiki/Ah%2C_Wilderness%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -902,6 +902,171 @@ awards:
     note: "Produced by Joseph Papp and The New York Shakespeare Festival"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-6679-1981-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1981
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Wilford Leach"
+    recipient_type: "person"
+    person_id: "109861"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 1981
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Shaw"
+    recipient_type: "person"
+    person_id: "12147"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1981
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Patricia McGourty"
+    recipient_type: "person"
+    person_id: "87050"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1981
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "George Rose"
+    recipient_type: "person"
+    person_id: "39328"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1981
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Tony Azito"
+    recipient_type: "person"
+    person_id: "105837"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1981
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Wilford Leach"
+    recipient_type: "person"
+    person_id: "109861"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1981
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1981
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Pirates of Penzance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1981
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1981
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "The Pirates of Penzance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
+  - id: "playbill-6679-1981-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1981
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rex Smith"
+    recipient_type: "person"
+    person_id: "92333"
+    productions:
+      - "The Pirates of Penzance"
+    production_ids:
+      - "bway-6679"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pirates-of-penzance-uris-theatre-vault-0000011054"
 source_material:
   work: null
   author: null
@@ -928,6 +1093,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1190,9 +1358,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 10 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actor (Musical) | Kevin Kline | won |
 | 1981 | Actor (Musical) | George Rose | nominated |
@@ -1201,8 +1369,19 @@ Tony Awards: 3 wins, 4 nominations.
 | 1981 | Choreographer | Graciela Daniele | nominated |
 | 1981 | Director (Musical) | Wilford Leach | won |
 | 1981 | Revival | The Pirates of Penzance | won |
+| 1981 | Outstanding Set Design | Wilford Leach | nominated |
+| 1981 | Outstanding Set Design | Bob Shaw | nominated |
+| 1981 | Outstanding Costume Design | Patricia McGourty | won |
+| 1981 | Outstanding Actor in a Musical | George Rose | nominated |
+| 1981 | Outstanding Featured Actor in a Musical | Tony Azito | won |
+| 1981 | Outstanding Director of a Musical | Wilford Leach | won |
+| 1981 | Outstanding Choreography | Graciela Daniele | nominated |
+| 1981 | Outstanding Musical | The Pirates of Penzance | won |
+| 1981 | Outstanding Actor in a Musical | Kevin Kline | won |
+| 1981 | Outstanding Revival | The Pirates of Penzance | won |
+| 1981 | Theatre World Award | Rex Smith | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1234,3 +1413,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pirates of Penzance](https://en.wikipedia.org/wiki/The_Pirates_of_Penzance) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

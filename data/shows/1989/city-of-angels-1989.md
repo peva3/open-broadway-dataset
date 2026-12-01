@@ -1575,6 +1575,381 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-4032-1990-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1990
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1990
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1990
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1990
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1990
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "David Zippel"
+    recipient_type: "person"
+    person_id: "22452"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1990
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Larry Gelbart"
+    recipient_type: "person"
+    person_id: "64702"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1990
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "James Naughton"
+    recipient_type: "person"
+    person_id: "51959"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1990
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1990
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Bill Byers"
+    recipient_type: "person"
+    person_id: "11063"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-best-musical-00"
+    award: "Best Musical"
+    year: 1990
+    category: "Best Musical"
+    result: "won"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-best-musical-01"
+    award: "Best Musical"
+    year: 1990
+    category: "Best Musical"
+    result: "won"
+    recipient: "David Zippel"
+    recipient_type: "person"
+    person_id: "22452"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-best-musical-02"
+    award: "Best Musical"
+    year: 1990
+    category: "Best Musical"
+    result: "won"
+    recipient: "Larry Gelbart"
+    recipient_type: "person"
+    person_id: "64702"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1990
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1990
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1990
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1990
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "City of Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1990
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Dee Hoty"
+    recipient_type: "person"
+    person_id: "22768"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1990
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Randy Graff"
+    recipient_type: "person"
+    person_id: "91366"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Naughton"
+    recipient_type: "person"
+    person_id: "51959"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1990
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
+  - id: "playbill-4032-1990-special-award-00"
+    award: "Special Award"
+    year: 1990
+    category: "Special Award"
+    result: "won"
+    recipient: "Larry Gelbart"
+    recipient_type: "person"
+    person_id: "64702"
+    productions:
+      - "City of Angels"
+    production_ids:
+      - "bway-4032"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/city-of-angels-virginia-theatre-vault-0000005239"
 source_material:
   work: null
   author: null
@@ -1602,6 +1977,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1873,9 +2251,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 5 nominations.
+Awards: 23 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Musical) | James Naughton | won |
 | 1990 | Actor (Musical) | Gregg Edelman | nominated |
@@ -1888,8 +2266,33 @@ Tony Awards: 6 wins, 5 nominations.
 | 1990 | Musical | City of Angels | won |
 | 1990 | Original Musical Score | City of Angels | won |
 | 1990 | Scenic Designer | Robin Wagner | won |
+| 1990 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 1990 | Outstanding Costume Design | Florence Klotz | nominated |
+| 1990 | Outstanding Set Design | Robin Wagner | won |
+| 1990 | Outstanding Music | Cy Coleman | won |
+| 1990 | Outstanding Lyrics | David Zippel | won |
+| 1990 | Outstanding Book of a Musical | Larry Gelbart | won |
+| 1990 | Outstanding Director of a Musical | Michael Blakemore | nominated |
+| 1990 | Outstanding Featured Actress in a Musical | Randy Graff | won |
+| 1990 | Outstanding Featured Actor in a Musical | René Auberjonois | nominated |
+| 1990 | Outstanding Actor in a Musical | James Naughton | won |
+| 1990 | Outstanding Musical | City of Angels | won |
+| 1990 | Outstanding Orchestrations | Bill Byers | won |
+| 1990 | Best Musical | Cy Coleman | won |
+| 1990 | Best Musical | David Zippel | won |
+| 1990 | Best Musical | Larry Gelbart | won |
+| 1990 | Outstanding Costume Design | City of Angels | won |
+| 1990 | Outstanding Lighting Design | City of Angels | won |
+| 1990 | Outstanding Set Design | City of Angels | won |
+| 1990 | Outstanding New Broadway Musical | City of Angels | won |
+| 1990 | Outstanding Actress in a Musical | Dee Hoty | nominated |
+| 1990 | Outstanding Actress in a Musical | Randy Graff | nominated |
+| 1990 | Outstanding Actor in a Musical | James Naughton | nominated |
+| 1990 | Outstanding Actor in a Musical | René Auberjonois | nominated |
+| 1990 | Outstanding Director | Michael Blakemore | won |
+| 1990 | Special Award | Larry Gelbart | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1911,3 +2314,4 @@ The setting is Hollywood, California in the late 1940s, with two stories occurri
 - `wikipedia` — [City of Angels (musical)](https://en.wikipedia.org/wiki/City_of_Angels_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

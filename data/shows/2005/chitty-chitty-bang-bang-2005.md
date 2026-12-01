@@ -1306,6 +1306,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-3980-2005-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2005
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2005
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Chitty Chitty Bang Bang"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Erin Dilly"
+    recipient_type: "person"
+    person_id: "31373"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Adrian Noble"
+    recipient_type: "person"
+    person_id: "1170"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Gillian Lynne"
+    recipient_type: "person"
+    person_id: "40560"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
+  - id: "playbill-3980-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Chitty Chitty Bang Bang"
+    production_ids:
+      - "bway-3980"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chitty-chitty-bang-bang-hilton-theatre-vault-0000004680"
 source_material:
   work: null
   author: null
@@ -1333,6 +1543,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1654,17 +1867,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 2 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Musical) | Erin Dilly | nominated |
 | 2005 | Actor (Featured Role – Musical) | Marc Kudisch | nominated |
 | 2005 | Actress (Featured Role – Musical) | Jan Maxwell | nominated |
 | 2005 | Lighting Design (Musical) | Mark Henderson | nominated |
 | 2005 | Scenic Design (Musical) | Anthony Ward | nominated |
+| 2005 | Outstanding Set Design for a Musical | Anthony Ward | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Jan Maxwell | won |
+| 2005 | Outstanding Lighting Design | Mark Henderson | nominated |
+| 2005 | Outstanding Costume Design | Anthony Ward | nominated |
+| 2005 | Outstanding Set Design | Anthony Ward | won |
+| 2005 | Outstanding New Broadway Musical | Chitty Chitty Bang Bang | nominated |
+| 2005 | Outstanding Actor in a Musical | Raúl Esparza | nominated |
+| 2005 | Outstanding Actress in a Musical | Erin Dilly | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Jan Maxwell | nominated |
+| 2005 | Outstanding Director of a Musical | Adrian Noble | nominated |
+| 2005 | Outstanding Choreography | Gillian Lynne | nominated |
+| 2005 | Outstanding Costume Design | Anthony Ward | nominated |
+| 2005 | Outstanding Lighting Design | Mark Henderson | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1689,3 +1916,4 @@ During the picnic, the children confess their love to Truly ("Truly Scrumptious"
 - `wikipedia` — [Chitty Chitty Bang Bang (musical)](https://en.wikipedia.org/wiki/Chitty_Chitty_Bang_Bang_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

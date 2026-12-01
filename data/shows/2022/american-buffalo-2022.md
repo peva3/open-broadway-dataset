@@ -404,6 +404,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-333388-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "American Buffalo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "American Buffalo"
+    production_ids:
+      - "bway-333388"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
+  - id: "playbill-333388-2022-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2022
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Sam Rockwell"
+    recipient_type: "person"
+    person_id: "98180"
+    productions:
+      - "American Buffalo"
+    production_ids:
+      - "bway-333388"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
+  - id: "playbill-333388-2022-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2022
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "American Buffalo"
+    production_ids:
+      - "bway-333388"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/american-buffalocircle-in-the-square-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -433,6 +478,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -576,16 +624,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Play | American Buffalo | nominated |
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | Sam Rockwell | nominated |
 | 2022 | Best Scenic Design of a Play | Scott Pask | nominated |
 | 2022 | Best Direction of a Play | Neil Pepe | nominated |
+| 2022 | Outstanding Revival of a Play | American Buffalo | nominated |
+| 2022 | Outstanding Actor in a Play | Sam Rockwell | nominated |
+| 2022 | Outstanding Scenic Design | Scott Pask | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -611,3 +662,4 @@ Flags: `return-engagement`
 - `wikipedia` — [American Buffalo (play)](https://en.wikipedia.org/wiki/American_Buffalo_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

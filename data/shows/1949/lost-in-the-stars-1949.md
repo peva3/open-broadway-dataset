@@ -746,7 +746,22 @@ wikipedia:
   summary: "Lost in the Stars is a 1949-premiered musical with book and lyrics by Maxwell Anderson and music by Kurt Weill, based on the novel Cry, the Beloved Country (1948) by Alan Paton. The musical premiered on Broadway in 1949; it was the composer's last work for the stage before he died the following year."
   plot: "In August 1949, in the South African village of Ndotsheni (The song \"The Hills of Ixopo\" is sung at this point.), the black Anglican priest of St. Mark's Church, the Rev. Stephen Kumalo, learns from a letter from his brother (John Kumalo, who lives in Johannesburg) that their sister is in trouble. Stephen decides to travel to Johannesburg to help his sister; he will also seek his son, Absalom, who works in the mines (\"Thousands of Miles\"). In Johannesburg, Stephen learns that his sister will not leave but she asks him to take care of her young son, Alex.\nHe finally locates his son Absalom, who had been in jail. Absalom now plans with his friends to steal, so they can get enough money to avoid a life in the gold mines. Absalom's pregnant girlfriend Irina tries to convince him not to take part, but he goes ahead with his plan (\"Trouble Man\"). During the robbery, Absalom kills Arthur Jarvis, a white friend of his father, Stephen. As Absalom is jailed, Stephen wonders how to tell his wife, Grace, and he realizes he is facing a crisis of faith (\"Lost in the Stars\").\nStephen knows that his son could either tell a lie and live or tell the truth and die. He prays for guidance (\"O Tixo, Tixo, Help Me\"). At the trial, Absalom's two friends lie to the court and are freed, but Absalom, truly repentant, tells the truth and is sentenced to hang (\"Cry, the Beloved Country\"). Stephen performs a wedding between Absalom and Irina in prison and then returns home to Ndotsheni with Irina and Alex. Alex and the child of Arthur Jarvis meet and start to become friends (\"Big Mole\"). Stephen tells his flock he can no longer be their minister, and their faith is now also shaken (\"A Bird of Passage\").\nOn the still-dark morning of the execution, Stephen waits alone for the clock to strike (\"Four O'Clock\"). Unexpectedly, the father of the murdered man pays him a visit. He tells Stephen that he has realized that they have both lost sons. Out of recognition of their mutual sorrow, and despite their different races, he offers his friendship, and Stephen accepts."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5717-1950-special-award-00"
+    award: "Special Award"
+    year: 1950
+    category: "Special Award"
+    result: "won"
+    recipient: "Sheila Guyse"
+    recipient_type: "person"
+    person_id: "99632"
+    productions:
+      - "Lost in the Stars"
+    production_ids:
+      - "bway-5717"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-the-stars-music-box-theatre-vault-0000002650"
 source_material:
   work: null
   author: null
@@ -759,7 +774,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -773,6 +787,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Lost in the Stars
@@ -1001,7 +1018,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1950 | Special Award | Sheila Guyse | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1020,7 +1043,6 @@ On the still-dark morning of the execution, Stephen waits alone for the clock to
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -1028,3 +1050,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lost in the Stars (1949 musical)](https://en.wikipedia.org/wiki/Lost_in_the_Stars_%281949_musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

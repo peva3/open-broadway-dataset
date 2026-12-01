@@ -651,6 +651,111 @@ awards:
     note: "Produced by J. Lloyd Grant, Richard Bell, Robert M. Cooper, and Ashton Springer in association with Moe Septee, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-3729-1976-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1976
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Billy Wilson"
+    recipient_type: "person"
+    person_id: "11637"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Vivian Reed"
+    recipient_type: "person"
+    person_id: "108203"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Barry Preston"
+    recipient_type: "person"
+    person_id: "8584"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1976
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bernard Johnson"
+    recipient_type: "person"
+    person_id: "9623"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1976
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Vivian Reed"
+    recipient_type: "person"
+    person_id: "108203"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Chip Garnett"
+    recipient_type: "person"
+    person_id: "17633"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
+  - id: "playbill-3729-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Vivian Reed"
+    recipient_type: "person"
+    person_id: "108203"
+    productions:
+      - "Bubbling Brown Sugar"
+    production_ids:
+      - "bway-3729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bubbling-brown-sugar-anta-playhouse-vault-0000005259"
 source_material:
   work: null
   author: null
@@ -676,6 +781,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -892,15 +1000,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 4 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actress (Musical) | Vivian Reed | nominated |
 | 1976 | Choreographer | Billy Wilson | nominated |
 | 1976 | Musical | Bubbling Brown Sugar | nominated |
+| 1976 | Outstanding Choreography | Billy Wilson | nominated |
+| 1976 | Outstanding Featured Actress in a Musical | Vivian Reed | won |
+| 1976 | Outstanding Featured Actor in a Musical | Barry Preston | nominated |
+| 1976 | Outstanding Costume Design | Bernard Johnson | nominated |
+| 1976 | Outstanding Performance | Vivian Reed | won |
+| 1976 | Theatre World Award | Chip Garnett | won |
+| 1976 | Theatre World Award | Vivian Reed | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -933,3 +1048,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bubbling Brown Sugar](https://en.wikipedia.org/wiki/Bubbling_Brown_Sugar) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

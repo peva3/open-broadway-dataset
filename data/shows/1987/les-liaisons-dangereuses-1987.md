@@ -510,6 +510,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-311727-1987-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1987
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Suzanne Burden"
+    recipient_type: "person"
+    person_id: "102310"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1987
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1987
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1987
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Chris Parry"
+    recipient_type: "person"
+    person_id: "17754"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1987
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Alan Rickman"
+    recipient_type: "person"
+    person_id: "1917"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1987
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Lindsay Duncan"
+    recipient_type: "person"
+    person_id: "67851"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lindsay Duncan"
+    recipient_type: "person"
+    person_id: "67851"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1987
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Howard Davies"
+    recipient_type: "person"
+    person_id: "47389"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1987
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Les Liaisons Dangereuses"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1987
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Christopher Hampton"
+    recipient_type: "person"
+    person_id: "18087"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
+  - id: "playbill-311727-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lindsay Duncan"
+    recipient_type: "person"
+    person_id: "67851"
+    productions:
+      - "Les Liaisons Dangereuses"
+    production_ids:
+      - "bway-311727"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/les-liaisons-dangereuses-music-box-theatre-vault-0000002589"
 source_material:
   work: null
   author: null
@@ -537,6 +702,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,9 +879,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 5 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Play) | Alan Rickman | nominated |
 | 1987 | Actress (Play) | Lindsay Duncan | nominated |
@@ -722,8 +890,19 @@ Tony Awards: 0 wins, 7 nominations.
 | 1987 | Lighting Designer | Beverly Emmons and Chris Parry | nominated |
 | 1987 | Play | Les Liaisons Dangereuses | nominated |
 | 1987 | Scenic Designer | Bob Crowley | nominated |
+| 1987 | Outstanding Featured Actress in a Play | Suzanne Burden | nominated |
+| 1987 | Outstanding Set Design | Bob Crowley | nominated |
+| 1987 | Outstanding Costume Design | Bob Crowley | nominated |
+| 1987 | Outstanding Lighting Design | Chris Parry | won |
+| 1987 | Outstanding Actor in a Play | Alan Rickman | nominated |
+| 1987 | Outstanding Actress in a Play | Lindsay Duncan | nominated |
+| 1987 | Theatre World Award | Lindsay Duncan | won |
+| 1987 | Outstanding Director of a Play | Howard Davies | won |
+| 1987 | Outstanding New Play | Les Liaisons Dangereuses | nominated |
+| 1987 | Best Foreign Play | Christopher Hampton | won |
+| 1987 | Theatre World Award | Lindsay Duncan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -745,3 +924,4 @@ The plot focuses on the Marquise de Merteuil and the Vicomte de Valmont, rivals 
 - `wikipedia` — [Les Liaisons Dangereuses (play)](https://en.wikipedia.org/wiki/Les_Liaisons_Dangereuses_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

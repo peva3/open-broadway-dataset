@@ -404,6 +404,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2025
+    category: "Outstanding Projection and Video Design"
+    result: "won"
+    recipient: "David Bergman"
+    recipient_type: "person"
+    person_id: "pbp-davidbergman"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 2025
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "The Picture of Dorian Gray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2025
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Clemence Williams"
+    recipient_type: "person"
+    person_id: "pbp-clemencewilliams"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Kip Williams"
+    recipient_type: "person"
+    person_id: "pbp-kipwilliams"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2025
+    category: "Outstanding Lead Performance in a Play"
+    result: "won"
+    recipient: "Sarah Snook"
+    recipient_type: "person"
+    person_id: "pbp-sarahsnook"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Kip Williams"
+    recipient_type: "person"
+    person_id: "pbp-kipwilliams"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sarah Snook"
+    recipient_type: "person"
+    person_id: "pbp-sarahsnook"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Kip Williams"
+    recipient_type: "person"
+    person_id: "pbp-kipwilliams"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2025
+    category: "Outstanding Video/Projections"
+    result: "won"
+    recipient: "David Bergman"
+    recipient_type: "person"
+    person_id: "pbp-davidbergman"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2025
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Sarah Snook"
+    recipient_type: "person"
+    person_id: "pbp-sarahsnook"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
+  - id: "playbill-pb-thepictureofdoriangray-2025-03-16-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Sarah Snook"
+    recipient_type: "person"
+    person_id: "pbp-sarahsnook"
+    productions:
+      - "The Picture of Dorian Gray"
+    production_ids:
+      - "pb-thepictureofdoriangray-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-picture-of-dorian-gray-broadway-music-box-theatre-2025"
 source_material:
   work: null
   author: null
@@ -430,6 +595,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -575,9 +743,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 8 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | Sarah Snook | won |
 | 2025 | Best Scenic Design of a Play | Marg Horwell and David Bergman | nominated |
@@ -585,8 +753,19 @@ Tony Awards: 2 wins, 4 nominations.
 | 2025 | Best Lighting Design of a Play | Nick Schlieper | nominated |
 | 2025 | Best Sound Design of a Play | Clemence Williams | nominated |
 | 2025 | Best Direction of a Play | Kip Williams | nominated |
+| 2025 | Outstanding Projection and Video Design | David Bergman | won |
+| 2025 | Unique Theatrical Experience | The Picture of Dorian Gray | won |
+| 2025 | Outstanding Sound Design of a Play | Clemence Williams | nominated |
+| 2025 | Outstanding Direction of a Play | Kip Williams | nominated |
+| 2025 | Outstanding Lead Performance in a Play | Sarah Snook | won |
+| 2025 | Outstanding Production of a Play | Kip Williams | nominated |
+| 2025 | Distinguished Performance | Sarah Snook | nominated |
+| 2025 | Outstanding Direction of a Play | Kip Williams | nominated |
+| 2025 | Outstanding Video/Projections | David Bergman | won |
+| 2025 | Outstanding Solo Performance | Sarah Snook | won |
+| 2025 | Outstanding Debut Performance | Sarah Snook | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -613,3 +792,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

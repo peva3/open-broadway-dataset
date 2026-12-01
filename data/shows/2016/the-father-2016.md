@@ -336,6 +336,66 @@ awards:
     note: "Author: Florian Zeller Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331360-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "The Father"
+    production_ids:
+      - "bway-331360"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
+  - id: "playbill-331360-2016-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2016
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Father"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Father"
+    production_ids:
+      - "bway-331360"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
+  - id: "playbill-331360-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "The Father"
+    production_ids:
+      - "bway-331360"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
+  - id: "playbill-331360-2016-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2016
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Father"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Father"
+    production_ids:
+      - "bway-331360"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-father-samuel-j-friedman-theatre-vault-0000014140"
 source_material:
   work: null
   author: null
@@ -360,6 +420,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -514,14 +577,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Frank Langella | won |
 | 2016 | Play | The Father | nominated |
+| 2016 | Outstanding Actor in a Play | Frank Langella | won |
+| 2016 | Distinguished Production of a Play | The Father | nominated |
+| 2016 | Outstanding Actor in a Play | Frank Langella | won |
+| 2016 | Outstanding New Broadway Play | The Father | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -545,3 +612,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

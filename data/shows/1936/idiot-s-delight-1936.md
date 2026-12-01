@@ -334,7 +334,37 @@ wikipedia:
   summary: "Idiot's Delight is a 1936 Pulitzer-Prize-winning play written by American playwright Robert E. Sherwood and presented by the Theatre Guild.  The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France, the United States and Britain. Directed by Bretaigne Windust, the cast starred Alfred Lunt (Harry Van) and Lynn Fontanne (Irene), with Sydney Greenstreet as Dr. Waldersee and Francis Compton as Achille Weber. The play was the runner-up for the 1936 New York Drama Critics' Circle Award for Best American Play."
   plot: "The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 hours at the beginning of a world war. The guests trapped in the hotel by the sudden onset of hostilities are from Germany, France and the United States, including a  British couple on their honeymoon."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-314075-1936-best-american-play-00"
+    award: "Best American Play"
+    year: 1936
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Robert E. Sherwood"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Idiot's Delight"
+    production_ids:
+      - "bway-314075"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/idiots-delight-shubert-theatre-vault-0000010550"
+  - id: "playbill-314075-1936-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1936
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Robert E. Sherwood"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Idiot's Delight"
+    production_ids:
+      - "bway-314075"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/idiots-delight-shubert-theatre-vault-0000010550"
 source_material:
   work: null
   author: null
@@ -350,7 +380,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -364,6 +393,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Idiot's Delight
@@ -506,7 +538,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1936 | Best American Play | Robert E. Sherwood | nominated |
+| 1936 | Pulitzer Prize for Drama | Robert E. Sherwood | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -524,7 +563,6 @@ The play takes place in the Hotel Monte Gabriel in the Italian Alps during 24 ho
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -532,3 +570,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Idiot's Delight (play)](https://en.wikipedia.org/wiki/Idiot%27s_Delight_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

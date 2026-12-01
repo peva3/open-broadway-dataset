@@ -873,6 +873,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-6207-2004-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2004
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
+  - id: "playbill-6207-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
+  - id: "playbill-6207-2004-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2004
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Never Gonna Dance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
+  - id: "playbill-6207-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
+  - id: "playbill-6207-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Never Gonna Dance"
+    production_ids:
+      - "bway-6207"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/never-gonna-dance-broadhurst-theatre-vault-0000001995"
 source_material:
   work: null
   author: null
@@ -900,6 +975,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1172,14 +1250,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Musical) | Karen Ziemba | nominated |
 | 2004 | Choreographer | Jerry Mitchell | nominated |
+| 2004 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 2004 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2004 | Distinguished Production of a Musical | Never Gonna Dance | nominated |
+| 2004 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2004 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1201,3 +1284,4 @@ John "Lucky" Garnett is a dancer in vaudeville. His fiancée's father does not t
 - `wikipedia` — [Never Gonna Dance](https://en.wikipedia.org/wiki/Never_Gonna_Dance) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

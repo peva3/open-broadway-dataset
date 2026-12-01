@@ -195,7 +195,22 @@ wikipedia:
   summary: "Deep Are the Roots is a 1945 play by Arnaud d'Usseau and James Gow about a decorated African-American soldier who has returned from World War II."
   plot: "Lieutenant Brett Charles returns to the Deep South, where he grew up as the son of the housekeeper in the mansion of a former senator. While serving in Europe, he was treated as a social equal by the English, French, and Italians, and he believes that through the education of the Black community, he can create progress and overcome segregation in the United States.\nSenator Langdon becomes increasingly irate as he sees Brett shake hands with white people, enter the public library through the front door, and give a speech about equality at a church picnic. Langdon's older daughter Alice is a generous liberal, helping to secure educational opportunities and employment for Brett, but she turns against him when she learns of the budding romance between him and her younger sister, Genevra. With Alice's help, Langdon frames Brett for a theft he did not commit, and he is taken to jail.\nLocal outrage over seeing a war hero arrested on trumped up charges leads to his release. Although Brett loves Genevra, he rejects her offer of marriage, believing they could find no place in society. After expressing his anger and disappointment in Alice, they have a tentative rapprochement, and he vows to remain in the South and work for progress."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322688-1946-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1946
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Barbara Bel Geddes"
+    recipient_type: "person"
+    person_id: "8133"
+    productions:
+      - "Deep Are the Roots"
+    production_ids:
+      - "bway-322688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/deep-are-the-roots-fulton-theatre-vault-0000004535"
 source_material:
   work: null
   author: null
@@ -211,7 +226,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -225,6 +239,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Deep Are the Roots
@@ -348,7 +365,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Theatre World Award | Barbara Bel Geddes | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -368,7 +391,6 @@ Local outrage over seeing a war hero arrested on trumped up charges leads to his
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -376,3 +398,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Deep Are the Roots](https://en.wikipedia.org/wiki/Deep_Are_the_Roots) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -390,6 +390,21 @@ awards:
     note: "Producers: Scott Rudin, Eli Bush, Roger Berlind, William Berlind, Jon B. Platt, Roy Furman, The Shubert Organization, Ruth Hendel, Scott M. Delman, Stephanie P. McClelland, Sonia Friedman, Tulchin Bartner, The Araca Group, Heni Koenigsberg, Daryl Roth, Joan Raffe & Jhett Tolentino, Catherine & Fred Adler, Joey Parnes, Sue Wagner, John Johnson, Steppenwolf Theatre Company"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-330946-2015-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2015
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "This Is Our Youth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "This Is Our Youth"
+    production_ids:
+      - "bway-330946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/this-is-our-youth-cort-theatre-vault-0000014059"
 source_material:
   work: null
   author: null
@@ -416,6 +431,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -564,13 +582,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Revival (Play) | This Is Our Youth | nominated |
+| 2015 | Distinguished Revival of a Play | This Is Our Youth | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -593,3 +612,4 @@ The play explores timeless issues of adolescence and maturity, as well as the Re
 - `wikipedia` — [This Is Our Youth](https://en.wikipedia.org/wiki/This_Is_Our_Youth) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

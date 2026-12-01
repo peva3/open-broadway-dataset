@@ -687,7 +687,22 @@ wikipedia:
   summary: "Wonderland, formerly called Wonderland: Alice's New Musical Adventure or Wonderland: A New Alice, is a musical play with a book by Jack Murphy and Gregory Boyd, lyrics by Murphy, and music by Frank Wildhorn. The story, a contemporary version of the novels Alice's Adventures in Wonderland (1865) and Through the Looking-Glass (1871) by Lewis Carroll, is set in New York City and focuses on writer Alice Cornwinkle and her 10-year-old daughter Chloe.\nAfter various workshops and productions of the musical in Tampa, Florida and Houston, Texas, the show premiered on Broadway on April 17, 2011, closing a month later, on May 15, 2011."
   plot: "The story, in the Broadway production, was as follows:\n\nAct 1\nAuthor Alice Stetson and her daughter have just moved to Queens, New York so that Alice can have some space from her husband, Jack (\"Home\") . Her young daughter, Chloe, laments about the move and her family's demise, as Alice notes that her life isn't going in the direction she had hoped. Edwina, Jack's mother, is cooking dinner for Chloe. Alice, who has just hit her head on the light of the building's service elevator, receives her children's book manuscript back from the publishers, who have coldly rejected it, saying it is too dark for children. She sadly makes a comment that Alice in Wonderland, the book Edwina had been reading to Chloe, was dark. As she lies down, she is awoken by a white rabbit who she follows down to Wonderland (\"Down the Rabbit Hole\").\nIn Wonderland, she encounters strange people and creatures who are dressed in the same dresses that the original Alice in Wonderland is known to wear (\"Welcome to Wonderland\"). She tries to discover why she has been brought there, and finds a mysterious drink (\"Drink Me\"). She then encounters the Caterpillar, whose advice is to follow in the footsteps of  El Gato (the Cheshire Cat) to find out who she is (\"Advice from a Caterpillar\" and \"Go With the Flow\"). El Gato believes himself to be invisible, but he has lost the power; Alice learns from the Caterpillar that the characters in Wonderland \"don't have the heart to tell him\". El Gato leads her to the White Rabbit, when White Knight makes a grand entrance. He and his cohorts promises to save her at all means (\"One Knight\") and invites her to the Tea Party (\"The Mad Tea Party\").\nAt the party, the Mad Hatter announces with flair that she intends to rule things in Wonderland (\"The Mad Hatter\"). She reads Alice's tea leaves, commenting on Alice's bad qualities as the Queen arrives. The Queen announces that she is the ruler and all must obey her, or it will be off with your head (\"All Hail the Queen\"). Alice promises to take the Queen a brand new kingdom – the kingdom of Queens (a reference to her home in New York). The Hatter, angry, goes with Morris the March Hare to find her revenge on Alice who is a threat to the Hatter's plans. The Rabbit, El Gato, Caterpillar and Jack the White Knight all agree to help Alice find the service elevator that brought her there. Alice just wants to go home, as she and Chloe, in their new apartment, yearn for the way things used to be (\"Home Reprise\").\nThe Mad Hatter, who uses the name \"Maddie\", and the March Hare ascend the rabbit hole to Chloe's bedroom. They convince Chloe to come with them to help with Alice and Jack's marriage treatment to bring the family closer together (\"A Nice Little Walk\").  Chloe goes with them to Wonderland. However, the Hatter takes Chloe to the Land of the Looking-Glass as a prisoner, the Hatter's side of the kingdom, given to her by the Queen of Hearts, where she captures and turns her prisoners' \"brains to tapioca\". Jack agrees to help Alice in exchange for a kiss, as the White Rabbit makes mention of this news. Together, Alice, Jack, Rabbit, El Gato and the Caterpillar agree to break through the Looking-Glass to save Chloe (\"Through the Looking Glass\").\n\nAct 2\nInside the Hatter's war room, she locks Chloe in the tallest dungeon. She also captures the Caterpillar, El Gato and the White Knight as they fight to free Alice (and the Rabbit).  The Hatter declares she will win her battle (\"I Will Prevail\"). Alice finds herself in front of a door with the comedy and tragedy masks. She notices above the door the word \"THEATRICAL\" (which changes spell HATTER and ALICE, with the letter \"E\" rotating between the two names) though she misses the clue the first time, this is when the Rabbit tells Alice that he can turn back time by just \"winding back his watch\". Alice tells the Rabbit to get captured and use the watch to save everyone. After the Rabbit leaves, Alice enters and encounters Lewis Carroll (the …"
   awards_text: "2011 Astaire Award for Broadway Choreographer (Marguerite Derricks) (Nominated)"
-awards: []
+awards:
+  - id: "playbill-329831-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Marguerite Derricks"
+    recipient_type: "person"
+    person_id: "72941"
+    productions:
+      - "Wonderland"
+    production_ids:
+      - "bway-329831"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderland-marquis-theatre-vault-0000013731"
 source_material:
   work: null
   author: null
@@ -698,7 +713,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -715,6 +729,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Wonderland
@@ -947,7 +964,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Outstanding Choreographer in a Broadway Show | Marguerite Derricks | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -971,10 +994,10 @@ Inside the Hatter's war room, she locks Chloe in the tallest dungeon. She also c
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wonderland (musical)](https://en.wikipedia.org/wiki/Wonderland_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

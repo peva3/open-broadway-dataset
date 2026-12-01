@@ -742,6 +742,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-6476-1976-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1976
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Haruki Fujimoto"
+    recipient_type: "person"
+    person_id: "44545"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1976
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-music-and-lyrics-00"
+    award: "Outstanding Music and Lyrics"
+    year: 1976
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1976
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Pacific Overtures"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1976
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1976
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-best-musical-00"
+    award: "Best Musical"
+    year: 1976
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-best-musical-01"
+    award: "Best Musical"
+    year: 1976
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
+  - id: "playbill-6476-1976-best-musical-02"
+    award: "Best Musical"
+    year: 1976
+    category: "Best Musical"
+    result: "won"
+    recipient: "John Weidman"
+    recipient_type: "person"
+    person_id: "58806"
+    productions:
+      - "Pacific Overtures"
+    production_ids:
+      - "bway-6476"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pacific-overtures-winter-garden-theatre-vault-0000011540"
 source_material:
   work: null
   author: null
@@ -768,6 +918,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -983,9 +1136,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 8 nominations.
+Awards: 7 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Musical) | Mako | nominated |
 | 1976 | Actor (Featured Role – Musical) | Isao Sato | nominated |
@@ -997,8 +1150,18 @@ Tony Awards: 2 wins, 8 nominations.
 | 1976 | Musical | Pacific Overtures | nominated |
 | 1976 | Original Musical Score | Pacific Overtures | nominated |
 | 1976 | Scenic Designer | Boris Aronson | won |
+| 1976 | Outstanding Costume Design | Florence Klotz | won |
+| 1976 | Outstanding Featured Actor in a Musical | Haruki Fujimoto | nominated |
+| 1976 | Outstanding Set Design | Boris Aronson | won |
+| 1976 | Outstanding Music and Lyrics | Stephen Sondheim | nominated |
+| 1976 | Outstanding Musical | Pacific Overtures | nominated |
+| 1976 | Outstanding Director of a Musical | Harold Prince | nominated |
+| 1976 | Outstanding Choreography | Patricia Birch | nominated |
+| 1976 | Best Musical | Stephen Sondheim | won |
+| 1976 | Best Musical | Hugh Wheeler | won |
+| 1976 | Best Musical | John Weidman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1029,3 +1192,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pacific Overtures](https://en.wikipedia.org/wiki/Pacific_Overtures) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

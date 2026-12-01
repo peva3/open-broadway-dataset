@@ -1180,6 +1180,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332202-2018-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Katrina Lenk"
+    recipient_type: "person"
+    person_id: "62785"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2018
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: "61692"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Orin Wolf"
+    recipient_type: "person"
+    person_id: "86137"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "David Cromer"
+    recipient_type: "person"
+    person_id: "21645"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Itamar Moses"
+    recipient_type: "person"
+    person_id: "pbp-itamarmoses"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Katrina Lenk"
+    recipient_type: "person"
+    person_id: "62785"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
+  - id: "playbill-332202-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "The Band's Visit"
+    production_ids:
+      - "bway-332202"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bands-visitethel-barrymore-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -1206,6 +1326,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1437,9 +1560,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 10 wins, 1 nomination.
+Awards: 15 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Musical) | Tony Shalhoub | won |
 | 2018 | Actress (Musical) | Katrina Lenk | won |
@@ -1452,8 +1575,16 @@ Tony Awards: 10 wins, 1 nomination.
 | 2018 | Original Musical Score | The Band's Visit | won |
 | 2018 | Scenic Design (Musical) | Scott Pask | nominated |
 | 2018 | Sound Design (Musical) | Kai Harada | won |
+| 2018 | Outstanding Female Dancer in a Broadway Show | Katrina Lenk | nominated |
+| 2018 | Outstanding Sound Design of a Musical | Kai Harada | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Yazbek | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Orin Wolf | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | David Cromer | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Itamar Moses | won |
+| 2018 | Distinguished Performance | Katrina Lenk | nominated |
+| 2018 | Distinguished Performance | Tony Shalhoub | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1478,3 +1609,4 @@ Meanwhile, Itzik allows Simon and Camal to stay with him and his family, consist
 - `wikipedia` — [The Band's Visit (musical)](https://en.wikipedia.org/wiki/The_Band%27s_Visit_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

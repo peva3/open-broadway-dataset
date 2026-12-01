@@ -323,6 +323,66 @@ awards:
     note: "Produced by David Richenthal"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Harris Yulin"
+    recipient_type: "person"
+    person_id: "43663"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-311866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
+  - id: "playbill-311866-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Arthur Miller"
+    recipient_type: "person"
+    person_id: "7189"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-311866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
+  - id: "playbill-311866-2000-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2000
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Lizbeth MacKay"
+    recipient_type: "person"
+    person_id: "68167"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-311866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
+  - id: "playbill-311866-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Bob Dishy"
+    recipient_type: "person"
+    person_id: "11974"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-311866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-royale-theatre-vault-0000010188"
 source_material:
   work: null
   author: null
@@ -351,6 +411,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -505,13 +568,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Revival (Play) | The Price | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Harris Yulin | nominated |
+| 2000 | Outstanding Revival of a Play | Arthur Miller | nominated |
+| 2000 | Outstanding Featured Actress in a Play | Lizbeth MacKay | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Bob Dishy | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -534,3 +601,4 @@ No plot summary recorded.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -324,6 +324,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-322998-1960-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1960
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Risa Schwartz"
+    recipient_type: "person"
+    person_id: "93435"
+    productions:
+      - "The Tenth Man"
+    production_ids:
+      - "bway-322998"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tenth-man-booth-theatre-vault-0000001729"
 source_material:
   work: null
   author: null
@@ -352,6 +367,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -501,15 +519,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Director (Play) | Tyrone Guthrie | nominated |
 | 1960 | Play | The Tenth Man | nominated |
 | 1960 | Scenic Design (Play) | David Hays | nominated |
+| 1960 | Outstanding Actress in a Play | Risa Schwartz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -535,3 +554,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tenth Man](https://en.wikipedia.org/wiki/The_Tenth_Man) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

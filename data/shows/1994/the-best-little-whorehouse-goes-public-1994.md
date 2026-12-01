@@ -839,6 +839,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-3479-1994-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1994
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Mackie"
+    recipient_type: "person"
+    person_id: "12077"
+    productions:
+      - "The Best Little Whorehouse Goes Public"
+    production_ids:
+      - "bway-3479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019"
+  - id: "playbill-3479-1994-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1994
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Peter Matz"
+    recipient_type: "person"
+    person_id: "89326"
+    productions:
+      - "The Best Little Whorehouse Goes Public"
+    production_ids:
+      - "bway-3479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019"
+  - id: "playbill-3479-1994-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1994
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Best Little Whorehouse Goes Public"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Little Whorehouse Goes Public"
+    production_ids:
+      - "bway-3479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-best-little-whorehouse-goes-public-lunt-fontanne-theatre-vault-0000005019"
 source_material:
   work: null
   author: null
@@ -865,6 +910,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1112,13 +1160,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Musical) | Dee Hoty | nominated |
+| 1994 | Outstanding Costume Design | Bob Mackie | nominated |
+| 1994 | Outstanding Orchestrations | Peter Matz | nominated |
+| 1994 | Outstanding New Broadway Musical | The Best Little Whorehouse Goes Public | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1143,3 +1194,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Best Little Whorehouse Goes Public](https://en.wikipedia.org/wiki/The_Best_Little_Whorehouse_Goes_Public) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -318,6 +318,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-323254-1972-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1972
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "Jason Miller"
+    recipient_type: "person"
+    person_id: "53164"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Charles Durning"
+    recipient_type: "person"
+    person_id: "16205"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Richard A. Dysart"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Walter McGinn"
+    recipient_type: "person"
+    person_id: "109204"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Michael McGuire"
+    recipient_type: "person"
+    person_id: "78972"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Paul Sorvino"
+    recipient_type: "person"
+    person_id: "88004"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1972
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "A. J. Antoon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1972
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-best-play-00"
+    award: "Best Play"
+    year: 1972
+    category: "Best Play"
+    result: "won"
+    recipient: "Jason Miller"
+    recipient_type: "person"
+    person_id: "53164"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1972
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "That Championship Season"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1972-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1972
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Jason Miller"
+    recipient_type: "person"
+    person_id: "53164"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
+  - id: "playbill-323254-1973-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1973
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Jason Miller"
+    recipient_type: "person"
+    person_id: "53164"
+    productions:
+      - "That Championship Season"
+    production_ids:
+      - "bway-323254"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/that-championship-season-booth-theatre-vault-0000001704"
 source_material:
   work: null
   author: null
@@ -345,6 +525,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -499,17 +682,29 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 14 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Play) | Paul Sorvino | nominated |
 | 1973 | Director (Play) | A.J. Antoon | won |
 | 1973 | Lighting Designer | Ian Calderon | nominated |
 | 1973 | Play | That Championship Season | won |
 | 1973 | Scenic Designer | Santo Loquasto | nominated |
+| 1972 | Most Promising Playwright | Jason Miller | won |
+| 1972 | Outstanding Performance | Charles Durning | won |
+| 1972 | Outstanding Performance | Richard A. Dysart | won |
+| 1972 | Outstanding Performance | Walter McGinn | won |
+| 1972 | Outstanding Performance | Michael McGuire | won |
+| 1972 | Outstanding Performance | Paul Sorvino | won |
+| 1972 | Outstanding Director | A. J. Antoon | won |
+| 1972 | Outstanding Set Design | Santo Loquasto | won |
+| 1972 | Best Play | Jason Miller | won |
+| 1972 | Outstanding Play | That Championship Season | won |
+| 1972 | John Gassner Award | Jason Miller | won |
+| 1973 | Pulitzer Prize for Drama | Jason Miller | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -534,3 +729,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [That Championship Season](https://en.wikipedia.org/wiki/That_Championship_Season) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

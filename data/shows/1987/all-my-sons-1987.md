@@ -319,6 +319,21 @@ awards:
     note: "Produced by Jay H. Fuchs, Steven Warnick, and Charles Patsos"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-311724-1987-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1987
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "All My Sons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-311724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sons-john-golden-theatre-vault-0000008395"
 source_material:
   work: null
   author: null
@@ -346,6 +361,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -503,15 +521,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Play) | Richard Kiley | nominated |
 | 1987 | Actor (Featured Role – Play) | Jamey Sheridan | nominated |
 | 1987 | Revival | All My Sons | won |
+| 1987 | Outstanding Revival | All My Sons | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -541,3 +560,4 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

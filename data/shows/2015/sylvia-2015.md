@@ -324,7 +324,22 @@ wikipedia:
   summary: "Sylvia is a play by A. R. Gurney. It premiered in 1995 off-Broadway. The subject is \"Sylvia\", a dog, the couple who adopts her, and the resultant comedy."
   plot: "The place is New York City, the time is the 1990s.\nMiddle-aged, upper-middle-class Greg finds Sylvia, a dog (played by a human), in the park and takes a liking to her.  He brings her back to the empty nest he shares with Kate.  When Kate gets home, she reacts very negatively to Sylvia and wants her gone.  They eventually decide that Sylvia will stay for a few days before they decide whether she can stay longer, but Greg and Sylvia have already bonded. Over the next few days, Greg spends more and more time with Sylvia and less time at his job.  Greg and Sylvia go on long walks; they discuss life and astronomy. Already dissatisfied with his job, Greg now has another reason to avoid work.\nTension increases between Greg and Kate, who still does not like Sylvia, nicknaming her Saliva. Eventually, Greg becomes completely obsessed with Sylvia, and Kate fears their marriage is falling apart. Kate and Sylvia are at odds with each other, each committed to seeing the other defeated.  Greg meets a strange character at the dog run, who gives Greg tips on how to manage Sylvia and his predicament involving Kate. Greg has Sylvia spayed. Sylvia is angry and in pain, but she still loves him completely.\nKate's friend pays a visit and is repulsed by Greg and Sylvia. Greg, Kate, and Sylvia sing \"Every Time We Say Goodbye\".\nGreg and Kate visit a therapist, Leslie, who is ambiguously male and female depending on her patients' state of mind. After a session with Greg, Leslie tells Kate to get a gun and shoot Sylvia: \"I hope you get her right between the eyes.\"\nKate is asked to teach abroad, in London, and tells Greg that the English have a six-month quarantine for any dogs coming into the country. Greg is unwilling, but eventually, he succumbs and gives the news to Sylvia, that he must give her away, to a family who have a farm in Westchester County. Greg and Sylvia have a heated and tender moment. Kate and Sylvia say goodbye; but, before Greg and Sylvia leave for Westchester, Sylvia returns the annotated and slightly chewed version of \"Alls Well That Ends Well\" that Kate has been looking for, and Kate has a change of heart.\nThe last scene is directed toward the audience. Sylvia has died, and Greg and Kate still hold her memory in all fondness."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331280-2016-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2016
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Robert Sella"
+    recipient_type: "person"
+    person_id: "94792"
+    productions:
+      - "Sylvia"
+    production_ids:
+      - "bway-331280"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sylvia-cort-theatre-vault-0000014131"
 source_material:
   work: null
   author: null
@@ -335,7 +350,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -352,6 +366,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Sylvia
@@ -501,7 +518,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Outstanding Featured Actor in a Play | Robert Sella | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -522,10 +545,10 @@ The last scene is directed toward the audience. Sylvia has died, and Greg and Ka
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sylvia (play)](https://en.wikipedia.org/wiki/Sylvia_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

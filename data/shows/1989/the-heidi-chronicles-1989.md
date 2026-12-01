@@ -482,6 +482,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-323953-1989-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1989
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1989
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Joanne Camp"
+    recipient_type: "person"
+    person_id: "56116"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1989
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Joan Allen"
+    recipient_type: "person"
+    person_id: "55811"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1989
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "The Heidi Chronicles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1989
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Thomas Lynch"
+    recipient_type: "person"
+    person_id: "104615"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1989
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Peter Friedman"
+    recipient_type: "person"
+    person_id: "89159"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-best-play-00"
+    award: "Best Play"
+    year: 1989
+    category: "Best Play"
+    result: "won"
+    recipient: "Wendy Wasserstein"
+    recipient_type: "person"
+    person_id: "109717"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1989
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Heidi Chronicles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
+  - id: "playbill-323953-1989-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1989
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Wendy Wasserstein"
+    recipient_type: "person"
+    person_id: "109717"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-323953"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-plymouth-theatre-vault-0000013735"
 source_material:
   work: null
   author: null
@@ -508,6 +643,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -682,9 +820,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 6 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Play) | Joan Allen | nominated |
 | 1989 | Actor (Featured Role – Play) | Boyd Gaines | won |
@@ -692,8 +830,17 @@ Tony Awards: 2 wins, 4 nominations.
 | 1989 | Director (Play) | Daniel Sullivan | nominated |
 | 1989 | Play | The Heidi Chronicles | won |
 | 1989 | Scenic Designer | Thomas Lynch | nominated |
+| 1989 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 1989 | Outstanding Featured Actress in a Play | Joanne Camp | nominated |
+| 1989 | Outstanding Actress in a Play | Joan Allen | nominated |
+| 1989 | Outstanding New Play | The Heidi Chronicles | won |
+| 1989 | Outstanding Set Design | Thomas Lynch | nominated |
+| 1989 | Outstanding Actor in a Play | Peter Friedman | nominated |
+| 1989 | Best Play | Wendy Wasserstein | won |
+| 1989 | Outstanding New Broadway Play | The Heidi Chronicles | won |
+| 1989 | Pulitzer Prize for Drama | Wendy Wasserstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -720,3 +867,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

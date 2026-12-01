@@ -1018,6 +1018,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-7098-1994-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1994
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-supporting-actress-in-a-musical-00"
+    award: "Outstanding Supporting Actress in a Musical"
+    year: 1994
+    category: "Outstanding Supporting Actress in a Musical"
+    result: "nominated"
+    recipient: "Sally Mayes"
+    recipient_type: "person"
+    person_id: "97957"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1994
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1994
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1994
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1994
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1994
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Rob Marshall"
+    recipient_type: "person"
+    person_id: "93609"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1994
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
+  - id: "playbill-7098-1994-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1994
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "She Loves Me"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "She Loves Me"
+    production_ids:
+      - "bway-7098"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/she-loves-me-criterion-center-stage-right-vault-0000003830"
 source_material:
   work: null
   author: null
@@ -1044,6 +1179,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1299,9 +1437,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 7 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actor (Musical) | Boyd Gaines | won |
 | 1994 | Actress (Musical) | Judy Kuhn | nominated |
@@ -1312,8 +1450,17 @@ Tony Awards: 1 win, 8 nominations.
 | 1994 | Director (Musical) | Scott Ellis | nominated |
 | 1994 | Revival (Musical) | She Loves Me | nominated |
 | 1994 | Scenic Designer | Tony Walton | nominated |
+| 1994 | Outstanding Revival of a Musical | She Loves Me | won |
+| 1994 | Outstanding Supporting Actress in a Musical | Sally Mayes | nominated |
+| 1994 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 1994 | Outstanding Actor in a Musical | Boyd Gaines | won |
+| 1994 | Outstanding Choreography | Rob Marshall | nominated |
+| 1994 | Outstanding Actor in a Musical | Boyd Gaines | won |
+| 1994 | Outstanding Choreography | Rob Marshall | won |
+| 1994 | Outstanding Director of a Musical | Scott Ellis | won |
+| 1994 | Outstanding Revival of a Musical | She Loves Me | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1339,3 +1486,4 @@ Mr. Maraczek's private investigator enters the shop and tells him that Kodaly is
 - `wikipedia` — [She Loves Me](https://en.wikipedia.org/wiki/She_Loves_Me) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

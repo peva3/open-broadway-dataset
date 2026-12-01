@@ -1978,6 +1978,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-5438-1996-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1996
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Lou Diamond Phillips"
+    recipient_type: "person"
+    person_id: "68878"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1996
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1996
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Roger Kirk"
+    recipient_type: "person"
+    person_id: "95406"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Nigel Levings"
+    recipient_type: "person"
+    person_id: "84818"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1996
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Brian Thomson"
+    recipient_type: "person"
+    person_id: "12963"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1996
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Christopher Renshaw"
+    recipient_type: "person"
+    person_id: "18141"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1996
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1996
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1996
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1996
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1996
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1996
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Lou Diamond Phillips"
+    recipient_type: "person"
+    person_id: "68878"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joohee Choi"
+    recipient_type: "person"
+    person_id: "59238"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
+  - id: "playbill-5438-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lou Diamond Phillips"
+    recipient_type: "person"
+    person_id: "68878"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5438"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-neil-simon-theatre-vault-0000000852"
 source_material:
   work: null
   author: null
@@ -2004,6 +2214,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2390,9 +2603,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 14 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Musical) | Lou Diamond Phillips | nominated |
 | 1996 | Actress (Musical) | Donna Murphy | won |
@@ -2402,8 +2615,22 @@ Tony Awards: 4 wins, 4 nominations.
 | 1996 | Lighting Designer | Nigel Levings | nominated |
 | 1996 | Revival (Musical) | The King and I | won |
 | 1996 | Scenic Designer | Brian Thomson | won |
+| 1996 | Outstanding Actor in a Musical | Lou Diamond Phillips | nominated |
+| 1996 | Outstanding Actress in a Musical | Donna Murphy | nominated |
+| 1996 | Outstanding Costume Design | Roger Kirk | won |
+| 1996 | Outstanding Lighting Design | Nigel Levings | nominated |
+| 1996 | Outstanding Set Design for a Musical | Brian Thomson | won |
+| 1996 | Outstanding Director of a Musical | Christopher Renshaw | won |
+| 1996 | Outstanding Revival of a Musical | The King and I | won |
+| 1996 | Distinguished Production of a Revival | The King and I | nominated |
+| 1996 | Outstanding Revival of a Musical | The King and I | won |
+| 1996 | Outstanding Set Design | The King and I | won |
+| 1996 | Outstanding Costume Design | The King and I | won |
+| 1996 | Outstanding Debut Performance | Lou Diamond Phillips | won |
+| 1996 | Theatre World Award | Joohee Choi | won |
+| 1996 | Theatre World Award | Lou Diamond Phillips | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2429,3 +2656,4 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

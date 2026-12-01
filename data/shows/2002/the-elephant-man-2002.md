@@ -434,6 +434,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311837-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-311837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184"
+  - id: "playbill-311837-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Elephant Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-311837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184"
+  - id: "playbill-311837-2002-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2002
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "James F. Ingalls"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Elephant Man"
+    production_ids:
+      - "bway-311837"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-elephant-man-royale-theatre-vault-0000010184"
 source_material:
   work: null
   author: null
@@ -461,6 +506,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -649,14 +697,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Play) | Billy Crudup | nominated |
 | 2002 | Actress (Featured Role – Play) | Kate Burton | nominated |
+| 2002 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 2002 | Outstanding Revival of a Play | The Elephant Man | nominated |
+| 2002 | Outstanding Lighting Design | James F. Ingalls | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -686,3 +737,4 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would �
 - `wikipedia` — [The Elephant Man (play)](https://en.wikipedia.org/wiki/The_Elephant_Man_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

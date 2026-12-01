@@ -686,6 +686,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2006
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Samuel Barnett"
+    recipient_type: "person"
+    person_id: "98301"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2006
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2006
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Alan Bennett"
+    recipient_type: "person"
+    person_id: "1761"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2006
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Frances de la Tour"
+    recipient_type: "person"
+    person_id: "pbp-francesdelatour"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2006
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Richard Griffiths"
+    recipient_type: "person"
+    person_id: "92780"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2006
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Dominic Cooper"
+    recipient_type: "person"
+    person_id: "23870"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2006
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Stephen Campbell Moore"
+    recipient_type: "person"
+    person_id: "101218"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2006
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The History Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2006
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "The History Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-best-play-00"
+    award: "Best Play"
+    year: 2006
+    category: "Best Play"
+    result: "won"
+    recipient: "Alan Bennett"
+    recipient_type: "person"
+    person_id: "1761"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2006
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The History Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2006
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Richard Griffiths"
+    recipient_type: "person"
+    person_id: "92780"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2006
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Frances de la Tour"
+    recipient_type: "person"
+    person_id: "pbp-francesdelatour"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2006
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Nicholas Hytner"
+    recipient_type: "person"
+    person_id: "84579"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
+  - id: "playbill-11428-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Richard Griffiths"
+    recipient_type: "person"
+    person_id: "92780"
+    productions:
+      - "The History Boys"
+    production_ids:
+      - "bway-11428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-history-boys-broadhurst-theatre-vault-0000001992"
 source_material:
   work: null
   author: null
@@ -713,6 +938,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -911,9 +1139,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 1 nomination.
+Awards: 19 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Play) | Richard Griffiths | won |
 | 2006 | Actor (Featured Role – Play) | Samuel Barnett | nominated |
@@ -922,8 +1150,23 @@ Tony Awards: 6 wins, 1 nomination.
 | 2006 | Lighting Design (Play) | Mark Henderson | won |
 | 2006 | Play | The History Boys | won |
 | 2006 | Scenic Design (Play) | Bob Crowley | won |
+| 2006 | Outstanding Featured Actor in a Play | Samuel Barnett | won |
+| 2006 | Outstanding Director of a Play | Nicholas Hytner | won |
+| 2006 | Outstanding Play | Alan Bennett | won |
+| 2006 | Outstanding Featured Actress in a Play | Frances de la Tour | won |
+| 2006 | Outstanding Actor in a Play | Richard Griffiths | won |
+| 2006 | Outstanding Featured Actor in a Play | Dominic Cooper | nominated |
+| 2006 | Outstanding Featured Actor in a Play | Stephen Campbell Moore | nominated |
+| 2006 | Outstanding New Broadway Play | The History Boys | won |
+| 2006 | Distinguished Production of a Play | The History Boys | won |
+| 2006 | Best Play | Alan Bennett | won |
+| 2006 | Outstanding New Broadway Play | The History Boys | won |
+| 2006 | Outstanding Featured Actor in a Play | Richard Griffiths | won |
+| 2006 | Outstanding Featured Actress in a Play | Frances de la Tour | won |
+| 2006 | Outstanding Director of a Play | Nicholas Hytner | won |
+| 2006 | Theatre World Award | Richard Griffiths | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -946,3 +1189,4 @@ Hector, an eccentric teacher, delights in knowledge for its own sake but his amb
 - `wikipedia` — [The History Boys](https://en.wikipedia.org/wiki/The_History_Boys) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

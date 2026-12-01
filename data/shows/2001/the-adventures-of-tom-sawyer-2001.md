@@ -811,6 +811,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-3062-2001-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2001
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Heidi Ettinger"
+    recipient_type: "person"
+    person_id: "44926"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2001
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Anthony Powell"
+    recipient_type: "person"
+    person_id: "6241"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2001
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Adventures of Tom Sawyer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2001
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Heidi Ettinger"
+    recipient_type: "person"
+    person_id: "44926"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2001
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
+  - id: "playbill-3062-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joshua Park"
+    recipient_type: "person"
+    person_id: "60367"
+    productions:
+      - "The Adventures of Tom Sawyer"
+    production_ids:
+      - "bway-3062"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-adventures-of-tom-sawyer-minskoff-theatre-vault-0000002331"
 source_material:
   work: null
   author: null
@@ -838,6 +958,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1119,14 +1242,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Lighting Designer | Kenneth Posner | nominated |
 | 2001 | Scenic Designer | Heidi Ettinger | nominated |
+| 2001 | Outstanding Set Design for a Musical | Heidi Ettinger | nominated |
+| 2001 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2001 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2001 | Outstanding Costume Design | Anthony Powell | nominated |
+| 2001 | Distinguished Production of a Musical | The Adventures of Tom Sawyer | nominated |
+| 2001 | Outstanding Set Design | Heidi Ettinger | nominated |
+| 2001 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2001 | Theatre World Award | Joshua Park | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1159,3 +1290,4 @@ At the annual town picnic the festivities start with the exploration of McDougal
 - `wikipedia` — [The Adventures of Tom Sawyer (musical)](https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

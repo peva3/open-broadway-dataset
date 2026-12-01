@@ -868,6 +868,66 @@ awards:
     note: "Music: Paul Gordon Lyrics: Paul Gordon and John Caird"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-5297-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Marla Schaffel"
+    recipient_type: "person"
+    person_id: "74869"
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
+  - id: "playbill-5297-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Andreane Neofitou"
+    recipient_type: "person"
+    person_id: "4607"
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
+  - id: "playbill-5297-2001-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2001
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Jane Eyre"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
+  - id: "playbill-5297-2001-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2001
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Marla Schaffel"
+    recipient_type: "person"
+    person_id: "74869"
+    productions:
+      - "Jane Eyre"
+    production_ids:
+      - "bway-5297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jane-eyre-brooks-atkinson-theatre-vault-0000007994"
 source_material:
   work: null
   author: null
@@ -894,6 +954,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1137,17 +1200,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Marla Schaffel | nominated |
 | 2001 | Book (Musical) | John Caird | nominated |
 | 2001 | Lighting Designer | Jules Fisher and Peggy Eisenhauer | nominated |
 | 2001 | Musical | Jane Eyre | nominated |
 | 2001 | Original Musical Score | Jane Eyre | nominated |
+| 2001 | Outstanding Actress in a Musical | Marla Schaffel | won |
+| 2001 | Outstanding Costume Design | Andreane Neofitou | nominated |
+| 2001 | Outstanding New Broadway Musical | Jane Eyre | nominated |
+| 2001 | Outstanding Actress in a Musical | Marla Schaffel | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1175,3 +1242,4 @@ Jane, hungry and exhausted after wandering the moors, has returned to Gateshead 
 - `wikipedia` — [Jane Eyre (musical)](https://en.wikipedia.org/wiki/Jane_Eyre_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

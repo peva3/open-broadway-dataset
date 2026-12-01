@@ -417,6 +417,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "playbill-323456-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Douglass Watson"
+    recipient_type: "person"
+    person_id: "25774"
+    productions:
+      - "Antony and Cleopatra"
+    production_ids:
+      - "bway-323456"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/antony-and-cleopatra-martin-beck-theatre-vault-0000008291"
 source_material:
   work: null
   author: null
@@ -446,6 +461,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -605,13 +623,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1948 | Actress (Play) | Katharine Cornell | won |
+| 1948 | Theatre World Award | Douglass Watson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -647,3 +666,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Antony and Cleopatra](https://en.wikipedia.org/wiki/Antony_and_Cleopatra) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

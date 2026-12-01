@@ -243,6 +243,126 @@ awards:
     note: "by Athol Fugard. Produced by The Shubert Organization, Freydberg/Bloch Productions, Dasha Epstein, Emanuel Azenberg and David Geffen"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-323795-1982-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1982
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Athol Fugard"
+    recipient_type: "person"
+    person_id: "7539"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1982
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "\"Master Harold\"...and the Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1982
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Zakes Mokae"
+    recipient_type: "person"
+    person_id: "112504"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-best-play-00"
+    award: "Best Play"
+    year: 1982
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Athol Fugard"
+    recipient_type: "person"
+    person_id: "7539"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1982
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "\"Master Harold\"...and the Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1982
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Athol Fugard"
+    recipient_type: "person"
+    person_id: "7539"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1982
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Zakes Mokae"
+    recipient_type: "person"
+    person_id: "112504"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
+  - id: "playbill-323795-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Danny Glover"
+    recipient_type: "person"
+    person_id: "21171"
+    productions:
+      - "\"Master Harold\"...and the Boys"
+    production_ids:
+      - "bway-323795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/master-harold-and-the-boys-lyceum-theatre-vault-0000007119"
 source_material:
   work: null
   author: null
@@ -266,6 +386,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -393,15 +516,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 6 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Featured Role – Play) | Zakes Mokae | won |
 | 1982 | Director (Play) | Athol Fugard | nominated |
 | 1982 | Play | 'Master Harold'...and the Boys | nominated |
+| 1982 | Outstanding Director of a Play | Athol Fugard | nominated |
+| 1982 | Outstanding New Play | "Master Harold"...and the Boys | won |
+| 1982 | Outstanding Actor in a Play | Zakes Mokae | nominated |
+| 1982 | Best Play | Athol Fugard | nominated |
+| 1982 | Outstanding New Broadway Play | "Master Harold"...and the Boys | won |
+| 1982 | Outstanding Director | Athol Fugard | won |
+| 1982 | Outstanding Actor in a Play | Zakes Mokae | won |
+| 1982 | Theatre World Award | Danny Glover | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -425,3 +556,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -647,6 +647,81 @@ awards:
     note: "Music: Tom Kitt; Lyrics: Cameron Crowe & Tom Kitt"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-332885-2023-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2023
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Campbell Young Associates"
+    recipient_type: "person"
+    person_id: "14111"
+    productions:
+      - "Almost Famous"
+    production_ids:
+      - "bway-332885"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/almost-famous-broadway-2022"
+  - id: "playbill-332885-2023-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2023
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Almost Famous"
+    production_ids:
+      - "bway-332885"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/almost-famous-broadway-2022"
+  - id: "playbill-332885-2023-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2023
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "Almost Famous"
+    production_ids:
+      - "bway-332885"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/almost-famous-broadway-2022"
+  - id: "playbill-332885-2023-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2023
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "AnnMarie Milazzo"
+    recipient_type: "person"
+    person_id: "5475"
+    productions:
+      - "Almost Famous"
+    production_ids:
+      - "bway-332885"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/almost-famous-broadway-2022"
+  - id: "playbill-332885-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Casey Likes"
+    recipient_type: "person"
+    person_id: "pbp-caseylikes"
+    productions:
+      - "Almost Famous"
+    production_ids:
+      - "bway-332885"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/almost-famous-broadway-2022"
 source_material:
   work: null
   author: null
@@ -675,6 +750,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -882,13 +960,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Almost Famous | nominated |
+| 2023 | Outstanding Wig and Hair | Campbell Young Associates | nominated |
+| 2023 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
+| 2023 | Outstanding Music | Tom Kitt | nominated |
+| 2023 | Outstanding Music | AnnMarie Milazzo | nominated |
+| 2023 | Outstanding Debut Performance | Casey Likes | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -911,3 +994,4 @@ No plot summary recorded.
 - `wikipedia` — [Almost Famous (musical)](https://en.wikipedia.org/wiki/Almost_Famous_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

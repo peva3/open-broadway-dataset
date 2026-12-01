@@ -599,6 +599,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-2960-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Paul Hipp"
+    recipient_type: "person"
+    person_id: "87695"
+    productions:
+      - "Buddy"
+    production_ids:
+      - "bway-2960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
+  - id: "playbill-2960-1991-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1991
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Buddy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Buddy"
+    production_ids:
+      - "bway-2960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
+  - id: "playbill-2960-1991-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1991
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Paul Hipp"
+    recipient_type: "person"
+    person_id: "87695"
+    productions:
+      - "Buddy"
+    production_ids:
+      - "bway-2960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
+  - id: "playbill-2960-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Paul Hipp"
+    recipient_type: "person"
+    person_id: "87695"
+    productions:
+      - "Buddy"
+    production_ids:
+      - "bway-2960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buddy-shubert-theatre-vault-0000010468"
 source_material:
   work: null
   author: null
@@ -625,6 +685,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -827,13 +890,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Musical) | Paul Hipp | nominated |
+| 1991 | Outstanding Actor in a Musical | Paul Hipp | nominated |
+| 1991 | Outstanding New Broadway Musical | Buddy | nominated |
+| 1991 | Outstanding Actor in a Musical | Paul Hipp | nominated |
+| 1991 | Theatre World Award | Paul Hipp | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -862,3 +929,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Buddy: The Buddy Holly Story](https://en.wikipedia.org/wiki/Buddy%3A_The_Buddy_Holly_Story) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

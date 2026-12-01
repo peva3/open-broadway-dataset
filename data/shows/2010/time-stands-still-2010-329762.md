@@ -445,6 +445,66 @@ awards:
     note: "Author: Donald Margulies; Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, Nelle Nugent/Wendy Federman"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329762-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-329762-2010-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2010
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Time Stands Still"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-329762-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Alicia Silverstone"
+    recipient_type: "person"
+    person_id: "3541"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-329762-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-329762"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
 source_material:
   work: null
   author: null
@@ -472,6 +532,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -655,14 +718,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Play) | Laura Linney | nominated |
 | 2010 | Play | Time Stands Still | nominated |
+| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2010 | Outstanding New Broadway Play | Time Stands Still | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Alicia Silverstone | nominated |
+| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -684,3 +751,4 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

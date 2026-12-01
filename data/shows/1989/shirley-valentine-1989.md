@@ -377,6 +377,81 @@ awards:
     note: "by Willy Russell. Produced by The Really Useful Theater Co., Inc., and Bob Swash"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-323940-1989-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1989
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Pauline Collins"
+    recipient_type: "person"
+    person_id: "88233"
+    productions:
+      - "Shirley Valentine"
+    production_ids:
+      - "bway-323940"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
+  - id: "playbill-323940-1989-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1989
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Shirley Valentine"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Shirley Valentine"
+    production_ids:
+      - "bway-323940"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
+  - id: "playbill-323940-1989-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1989
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Simon Callow"
+    recipient_type: "person"
+    person_id: "100275"
+    productions:
+      - "Shirley Valentine"
+    production_ids:
+      - "bway-323940"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
+  - id: "playbill-323940-1989-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1989
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Pauline Collins"
+    recipient_type: "person"
+    person_id: "88233"
+    productions:
+      - "Shirley Valentine"
+    production_ids:
+      - "bway-323940"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
+  - id: "playbill-323940-1989-theatre-world-special-award-00"
+    award: "Theatre World Special Award"
+    year: 1989
+    category: "Theatre World Special Award"
+    result: "won"
+    recipient: "Pauline Collins"
+    recipient_type: "person"
+    person_id: "88233"
+    productions:
+      - "Shirley Valentine"
+    production_ids:
+      - "bway-323940"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shirley-valentine-booth-theatre-vault-0000001683"
 source_material:
   work: null
   author: null
@@ -404,6 +479,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -535,14 +613,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 4 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Play) | Pauline Collins | won |
 | 1989 | Play | Shirley Valentine | nominated |
+| 1989 | Outstanding Actress in a Play | Pauline Collins | won |
+| 1989 | Outstanding New Play | Shirley Valentine | nominated |
+| 1989 | Outstanding Director of a Play | Simon Callow | nominated |
+| 1989 | Outstanding Actress in a Play | Pauline Collins | won |
+| 1989 | Theatre World Special Award | Pauline Collins | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -564,3 +647,4 @@ Wondering what has happened to her youth and feeling stagnant and in a rut, Shir
 - `wikipedia` — [Shirley Valentine](https://en.wikipedia.org/wiki/Shirley_Valentine) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

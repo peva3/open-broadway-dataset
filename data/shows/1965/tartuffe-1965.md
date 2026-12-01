@@ -357,6 +357,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-323129-1965-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1965
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Tartuffe"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tartuffe"
+    production_ids:
+      - "bway-323129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tartuffe-anta-washington-square-theatre-vault-0000013264"
+  - id: "playbill-323129-1965-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1965
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael O'Sullivan"
+    recipient_type: "person"
+    person_id: "79029"
+    productions:
+      - "Tartuffe"
+    production_ids:
+      - "bway-323129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tartuffe-anta-washington-square-theatre-vault-0000013264"
 source_material:
   work: null
   author: null
@@ -386,6 +416,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -527,15 +560,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Costume Designer | Jane Greenwood | nominated |
 | 1965 | Director (Play) | William Ball | nominated |
 | 1965 | Producer (Play) | Robert Whitehead | nominated |
+| 1965 | Outstanding Play | Tartuffe | won |
+| 1965 | Theatre World Award | Michael O'Sullivan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -567,3 +602,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

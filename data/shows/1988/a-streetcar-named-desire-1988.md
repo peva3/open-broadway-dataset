@@ -449,6 +449,36 @@ awards:
     note: "Produced by Circle in the Square, Theodore Mann, and Paul Libin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-11542-1988-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1988
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Frances McDormand"
+    recipient_type: "person"
+    person_id: "34748"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11542"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-circle-in-the-square-theatre-vault-0000003255"
+  - id: "playbill-11542-1988-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1988
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Aidan Quinn"
+    recipient_type: "person"
+    person_id: "1434"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11542"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-circle-in-the-square-theatre-vault-0000003255"
 source_material:
   work: null
   author: null
@@ -476,6 +506,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -645,15 +678,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actress (Play) | Blythe Danner | nominated |
 | 1988 | Actress (Play) | Frances McDormand | nominated |
 | 1988 | Revival | A Streetcar Named Desire | nominated |
+| 1988 | Outstanding Featured Actress in a Play | Frances McDormand | nominated |
+| 1988 | Theatre World Award | Aidan Quinn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -682,3 +717,4 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

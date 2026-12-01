@@ -378,6 +378,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311854-2001-special-award-00"
+    award: "Special Award"
+    year: 2001
+    category: "Special Award"
+    result: "won"
+    recipient: "Seán Campion"
+    recipient_type: "person"
+    person_id: "99397"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
+  - id: "playbill-311854-2001-special-award-01"
+    award: "Special Award"
+    year: 2001
+    category: "Special Award"
+    result: "won"
+    recipient: "Conleth Hill"
+    recipient_type: "person"
+    person_id: "19427"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
+  - id: "playbill-311854-2001-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2001
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Stones in His Pockets"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
+  - id: "playbill-311854-2001-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2001
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Stones in His Pockets"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
+  - id: "playbill-311854-2001-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2001
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Ian McElhinney"
+    recipient_type: "person"
+    person_id: "47942"
+    productions:
+      - "Stones in His Pockets"
+    production_ids:
+      - "bway-311854"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stones-in-his-pockets-john-golden-theatre-vault-0000008383"
 source_material:
   work: null
   author: null
@@ -405,6 +480,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -560,15 +638,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Play) | Seán Campion | nominated |
 | 2001 | Actor (Play) | Conleth Hill | nominated |
 | 2001 | Director (Play) | Ian McElhinney | nominated |
+| 2001 | Special Award | Seán Campion | won |
+| 2001 | Special Award | Conleth Hill | won |
+| 2001 | Distinguished Production of a Play | Stones in His Pockets | nominated |
+| 2001 | Outstanding New Broadway Play | Stones in His Pockets | nominated |
+| 2001 | Outstanding Director of a Play | Ian McElhinney | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -590,3 +673,4 @@ The drama is set in a rural town in County Kerry, Ireland, that is overrun by a 
 - `wikipedia` — [Stones in His Pockets](https://en.wikipedia.org/wiki/Stones_in_His_Pockets) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

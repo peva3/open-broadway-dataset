@@ -386,6 +386,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-3090-1972-most-promising-director-00"
+    award: "Most Promising Director"
+    year: 1972
+    category: "Most Promising Director"
+    result: "won"
+    recipient: "Gilbert Moses"
+    recipient_type: "person"
+    person_id: "40493"
+    productions:
+      - "Ain't Supposed to Die a Natural Death"
+    production_ids:
+      - "bway-3090"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
+  - id: "playbill-3090-1972-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1972
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Kert F. Lundell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ain't Supposed to Die a Natural Death"
+    production_ids:
+      - "bway-3090"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
+  - id: "playbill-3090-1972-most-promising-book-00"
+    award: "Most Promising Book"
+    year: 1972
+    category: "Most Promising Book"
+    result: "won"
+    recipient: "Melvin Van Peebles"
+    recipient_type: "person"
+    person_id: "78184"
+    productions:
+      - "Ain't Supposed to Die a Natural Death"
+    production_ids:
+      - "bway-3090"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
+  - id: "playbill-3090-1972-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1972
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Beatrice Winde"
+    recipient_type: "person"
+    person_id: "8919"
+    productions:
+      - "Ain't Supposed to Die a Natural Death"
+    production_ids:
+      - "bway-3090"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-supposed-to-die-a-natural-death-ethel-barrymore-theatre-vault-0000004340"
 source_material:
   work: null
   author: null
@@ -414,6 +474,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -555,9 +618,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 4 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Featured Role – Musical) | Beatrice Winde | nominated |
 | 1972 | Book (Musical) | Ain't Supposed to Die a Natural Death | nominated |
@@ -566,8 +629,12 @@ Tony Awards: 0 wins, 7 nominations.
 | 1972 | Musical | Ain't Supposed to Die a Natural Death | nominated |
 | 1972 | Original Musical Score | Ain't Supposed to Die a Natural Death | nominated |
 | 1972 | Scenic Designer | Kert Lundell | nominated |
+| 1972 | Most Promising Director | Gilbert Moses | won |
+| 1972 | Outstanding Set Design | Kert F. Lundell | won |
+| 1972 | Most Promising Book | Melvin Van Peebles | won |
+| 1972 | Theatre World Award | Beatrice Winde | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -592,3 +659,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Supposed to Die a Natural Death](https://en.wikipedia.org/wiki/Ain%27t_Supposed_to_Die_a_Natural_Death) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

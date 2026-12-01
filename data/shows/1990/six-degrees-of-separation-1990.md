@@ -873,6 +873,111 @@ awards:
     note: "by John Guare. Produced by Lincoln Center Theatre, Gregory Mosher, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-311564-1991-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1991
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Six Degrees of Separation"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1991
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1991
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-best-play-00"
+    award: "Best Play"
+    year: 1991
+    category: "Best Play"
+    result: "won"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1991
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1991
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Six Degrees of Separation"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
+  - id: "playbill-311564-1991-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1991
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Stockard Channing"
+    recipient_type: "person"
+    person_id: "101777"
+    productions:
+      - "Six Degrees of Separation"
+    production_ids:
+      - "bway-311564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/six-degrees-of-separation-vivian-beaumont-theatre-vault-0000011250"
 source_material:
   work: null
   author: null
@@ -901,6 +1006,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1102,16 +1210,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Play) | Courtney B. Vance | nominated |
 | 1991 | Actress (Play) | Stockard Channing | nominated |
 | 1991 | Director (Play) | Jerry Zaks | won |
 | 1991 | Play | Six Degrees of Separation | nominated |
+| 1991 | Outstanding New Play | Six Degrees of Separation | nominated |
+| 1991 | Outstanding Director of a Play | Jerry Zaks | won |
+| 1991 | Outstanding Actress in a Play | Stockard Channing | nominated |
+| 1991 | Best Play | John Guare | won |
+| 1991 | Outstanding Director | Jerry Zaks | nominated |
+| 1991 | Outstanding New Broadway Play | Six Degrees of Separation | nominated |
+| 1991 | Outstanding Actress in a Play | Stockard Channing | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1134,3 +1249,4 @@ No plot summary recorded.
 - `wikipedia` — [Six degrees of separation](https://en.wikipedia.org/wiki/Six_degrees_of_separation) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

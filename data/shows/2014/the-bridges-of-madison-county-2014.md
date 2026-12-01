@@ -729,6 +729,186 @@ awards:
     note: "Music & Lyrics: Jason Robert Brown"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330723-2014-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2014
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "The Bridges of Madison County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2014
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2014
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2014
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Jon Weston"
+    recipient_type: "person"
+    person_id: "59075"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2014
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2014
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2014
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Bridges of Madison County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2014
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Bridges of Madison County"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
+  - id: "playbill-330723-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Bridges of Madison County"
+    production_ids:
+      - "bway-330723"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-bridges-of-madison-county-gerald-schoenfeld-theatre-vault-0000014035"
 source_material:
   work: null
   author: null
@@ -756,6 +936,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -973,16 +1156,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 5 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Kelli O'Hara | nominated |
 | 2014 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2014 | Orchestrations | Jason Robert Brown | won |
 | 2014 | Original Musical Score | The Bridges of Madison County | won |
+| 2014 | Outstanding Actor in a Musical | The Bridges of Madison County | nominated |
+| 2014 | Outstanding Orchestrations | Jason Robert Brown | won |
+| 2014 | Outstanding Book of a Musical | Marsha Norman | nominated |
+| 2014 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
+| 2014 | Outstanding Lyrics | Jason Robert Brown | nominated |
+| 2014 | Outstanding Music | Jason Robert Brown | won |
+| 2014 | Outstanding Musical | The Bridges of Madison County | nominated |
+| 2014 | Outstanding Director of a Musical | Bartlett Sher | nominated |
+| 2014 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
+| 2014 | Distinguished Production of a Musical | The Bridges of Madison County | nominated |
+| 2014 | Outstanding New Score | Jason Robert Brown | won |
+| 2014 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1007,3 +1202,4 @@ While Robert is cleaning up, Francesca receives another call from Bud: Carolyn's
 - `wikipedia` — [The Bridges of Madison County (musical)](https://en.wikipedia.org/wiki/The_Bridges_of_Madison_County_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

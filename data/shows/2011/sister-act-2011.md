@@ -1400,6 +1400,276 @@ awards:
     note: "Music: Alan Menken Lyrics: Glenn Slater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329806-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Anthony Van Laast"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: "86897"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2011
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: "86897"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2011
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2011
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Glenn Slater"
+    recipient_type: "person"
+    person_id: "40998"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2011
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Chester Gregory"
+    recipient_type: "person"
+    person_id: "17543"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: "86897"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Marla Mindelle"
+    recipient_type: "person"
+    person_id: "74866"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2011
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Lez Brotherston"
+    recipient_type: "person"
+    person_id: "67095"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2011
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2011
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Sister Act"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
+  - id: "playbill-329806-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: "86897"
+    productions:
+      - "Sister Act"
+    production_ids:
+      - "bway-329806"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sister-act-broadway-theatre-vault-0000013729"
 source_material:
   work: null
   author: null
@@ -1427,6 +1697,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1724,17 +1997,35 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 22 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Musical) | Patina Miller | nominated |
 | 2011 | Actress (Featured Role – Musical) | Victoria Clark | nominated |
 | 2011 | Book (Musical) | Cheri Steinkellner, Bill Steinkellner and Douglas Carter Beane | nominated |
 | 2011 | Musical | Sister Act | nominated |
 | 2011 | Original Musical Score | Sister Act | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Anthony Van Laast | nominated |
+| 2011 | Outstanding Female Dancer in a Broadway Show | Patina Miller | nominated |
+| 2011 | Outstanding Musical | Sister Act | nominated |
+| 2011 | Outstanding Actress in a Musical | Patina Miller | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Victoria Clark | nominated |
+| 2011 | Outstanding Music | Alan Menken | nominated |
+| 2011 | Outstanding Lyrics | Glenn Slater | nominated |
+| 2011 | Distinguished Production of a Musical | Sister Act | nominated |
+| 2011 | Outstanding Featured Actor in a Musical | Chester Gregory | nominated |
+| 2011 | Outstanding Actress in a Musical | Patina Miller | nominated |
+| 2011 | Outstanding Featured Actress in a Musical | Marla Mindelle | nominated |
+| 2011 | Outstanding New Score | Sister Act | nominated |
+| 2011 | Outstanding Director of a Musical | Jerry Zaks | nominated |
+| 2011 | Outstanding Costume Design | Lez Brotherston | nominated |
+| 2011 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2011 | Outstanding New Broadway Musical | Sister Act | nominated |
+| 2011 | Outstanding Actress in a Musical | Victoria Clark | nominated |
+| 2011 | Theatre World Award | Patina Miller | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1760,3 +2051,4 @@ The following morning Deloris attends the choir practice and loudly admits that 
 - `wikipedia` — [Sister Act (musical)](https://en.wikipedia.org/wiki/Sister_Act_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

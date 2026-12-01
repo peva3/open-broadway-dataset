@@ -1354,6 +1354,351 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329976-2012-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Robert Hartwell"
+    recipient_type: "person"
+    person_id: "94223"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2012
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2012
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bill Elliott"
+    recipient_type: "person"
+    person_id: "11116"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2012
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Joe DiPietro"
+    recipient_type: "person"
+    person_id: "56292"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2012
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2012
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2012
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Nice Work If You Can Get It"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2012
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2012
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Nice Work If You Can Get It"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2012
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2012
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2012
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2012
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Joe DiPietro"
+    recipient_type: "person"
+    person_id: "56292"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Judy Kaye"
+    recipient_type: "person"
+    person_id: "60795"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2012
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Chris Sullivan"
+    recipient_type: "person"
+    person_id: "17776"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
+  - id: "playbill-329976-2012-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2012
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Nice Work If You Can Get It"
+    production_ids:
+      - "bway-329976"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nice-work-if-you-can-get-it-imperial-theatre-vault-0000013857"
 source_material:
   work: null
   author: null
@@ -1381,6 +1726,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1640,9 +1988,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 8 nominations.
+Awards: 7 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Musical) | Kelli O'Hara | nominated |
 | 2012 | Actor (Featured Role – Musical) | Michael McGrath | won |
@@ -1654,8 +2002,31 @@ Tony Awards: 2 wins, 8 nominations.
 | 2012 | Musical | Nice Work If You Can Get It | nominated |
 | 2012 | Orchestrations | Bill Elliott | nominated |
 | 2012 | Sound Design (Musical) | Brian Ronan | nominated |
+| 2012 | Outstanding Choreographer in a Broadway Show | Kathleen Marshall | nominated |
+| 2012 | Outstanding Male Dancer in a Broadway Show | Matthew Broderick | nominated |
+| 2012 | Outstanding Male Dancer in a Broadway Show | Robert Hartwell | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Kelli O'Hara | nominated |
+| 2012 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2012 | Outstanding Orchestrations | Bill Elliott | nominated |
+| 2012 | Outstanding Book of a Musical | Joe DiPietro | won |
+| 2012 | Outstanding Choreography | Kathleen Marshall | nominated |
+| 2012 | Outstanding Featured Actor in a Musical | Michael McGrath | won |
+| 2012 | Outstanding Featured Actress in a Musical | Judy Kaye | won |
+| 2012 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2012 | Outstanding Musical | Nice Work If You Can Get It | nominated |
+| 2012 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
+| 2012 | Distinguished Production of a Musical | Nice Work If You Can Get It | nominated |
+| 2012 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
+| 2012 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2012 | Outstanding Choreographer | Kathleen Marshall | nominated |
+| 2012 | Outstanding Book of a Musical | Joe DiPietro | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Judy Kaye | won |
+| 2012 | Outstanding Featured Actor in a Musical | Michael McGrath | won |
+| 2012 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2012 | Outstanding Featured Actor in a Musical | Chris Sullivan | nominated |
+| 2012 | Outstanding Set Design | Derek McLane | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1682,3 +2053,4 @@ In the ritzy living room, Jimmy and Billie realize that they are hopelessly in l
 - `wikipedia` — [Nice Work If You Can Get It (musical)](https://en.wikipedia.org/wiki/Nice_Work_If_You_Can_Get_It_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -984,7 +984,67 @@ wikipedia:
   summary: "Charlie and the Chocolate Factory is a musical based on the 1964 children's novel by Roald Dahl, with book by David Greig, music by Marc Shaiman and lyrics by Shaiman and Scott Wittman, with original songs from the 1971 film Willy Wonka & the Chocolate Factory by Leslie Bricusse and Anthony Newley.\nDirected by Sam Mendes, the musical premiered in the West End at the Theatre Royal Drury Lane in June 2013 and ran for 3 years and 7 months before closing on 7 January 2017. In 2013 the production broke the record for weekly ticket sales in London. While receiving mixed reviews from critics, the show won two Laurence Olivier Awards in 2014 for Best Costume Design and Best Lighting Design. The show was reworked for a Broadway production opening in April 2017 at the Lunt-Fontanne Theatre and ran almost nine months before closing in January 2018. A U.S. tour opened 21 September 2018 at Shea's Performing Arts Center in Buffalo, New York and an Australian tour at Capitol Theatre on 11 January 2019. A second U.S. tour launched on 1 January 2020 in Miami, Florida. The Broadway version of the musical has been acquired for licensing rights in North America, Europe and Australia by Music Theatre …"
   plot: "The play opens with Charlie Bucket searching for valuables in a dump near his home. As he picks up candy wrappers, he speaks with a mysterious tramp, and heads home to his family (\"Almost Nearly Perfect\"). His home is a one-room shack under a railway arch. As he and his grandparents wait for their cabbage soup to boil, they tell Charlie about Willy Wonka (\"The Amazing Tale of Mr. Willy Wonka\"). After Charlie's father returns home dispirited from lack of work Charlie's mother tries to lift his spirits by saying he will find work when the parents begin singing about Charlie and what they have (\"If Your Mother Were Here\") later Charlie pens a letter about what he'd invented for his family to Wonka, folds it into a paper airplane and sends it flying out into the night (\"A Letter from Charlie Bucket\").\nThe next morning,  Mrs. Bucket returns home from her night job and explains to the rest of the family that Willy Wonka is holding a competition where five lucky contestants must buy Wonka Bars to find a Golden Ticket to his factory and a lifetime's supply of candy.  Charlie is desperate to win one, but he has no money. On their homemade TV, they hear of the first Golden Ticket winner, an obese Bavarian boy named Augustus Gloop (\"More of Him to Love\").\nThey soon learn that another ticket has been found by a spoiled British girl named Veruca Salt. Mr. Salt, Veruca's father, recounts how he won the ticket for his daughter (\"When Veruca Says\"). Charlie's birthday arrives, and his grandparents give him a Wonka Bar, but are disappointed when there is no Golden Ticket.  As he eats, they hear of the discovery of the third Golden Ticket, in Hollywood by wannabe gum-chewing celebrity, Violet Beauregarde. She and her father brag about how they will now be even more famous because of the Golden Ticket and how Violet is going to be the \"biggest\" diva ever (\"The Double Bubble Duchess\"). Shortly after, the TV announces another Golden Ticket discovery, Mike Teavee and the Teavee family. Mike is a violent and obnoxious bully who is addicted to television and video games, and whose frantic mother spoils him rotten and explains his hazardous activities and how he used Wonka's password to get his Golden Ticket. (\"It's Teavee Time\").\nWith all but one ticket gone and no money to buy a bar, Charlie is desolate. His parents sing about how they wish they could raise their son together and about how they hope for a better life (\"If Your Mother Were Here\"). Winter comes, and one day Charlie finds some money dropped by a rich couple. Encouraged by the mysterious tramp, he buys a Wonka Bar, and finds a Golden Ticket inside that prompts Grandpa Joe to get out of bed and walk for the first time in forty years (\"Don't Ya Pinch Me, Charlie\"). On the day they are to enter the factory, Charlie and Grandpa Joe feel out of place amidst all the hoopla on the red carpet. Finally, the moment of truth arrives. With a choral fanfare, the factory door swings open and all eyes turn to see the mysterious Willy Wonka, who invites the Golden Ticket winners into his factory to see all the wonders (\"It Must Be Believed to Be Seen\").\n\nWonka gathers the ticket winners and explains the rules and regulations of the factory (\"Strike That! Reverse It!\"). With the contracts signed, Wonka then welcomes them into the Chocolate Room. As the children explore, the parents ask Wonka what its purpose is and Wonka bemusedly explains that is his artwork (\"Simply Second Nature\"). Veruca breaks the reverie with a scream as Augustus is drinking from the Chocolate River when he falls into it and gets sucked up the chocolate extraction pipe. The families then look up to see dozens of tiny workers in red boiler suits called Oompa-Loompas, who make no effort to try and save Augustus (\"Auf Wiedersehen Augustus Gloop\").\nWith Augustus gone, Wonka is more concerned about the possible contamination of bones in his toffee. The party is shocked and mortified, but Wonka assures them that he'll be fine. The next …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331541-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Joshua Bergasse"
+    recipient_type: "person"
+    person_id: "60338"
+    productions:
+      - "Charlie and the Chocolate Factory"
+    production_ids:
+      - "bway-331541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
+  - id: "playbill-331541-2017-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Emma Sofia"
+    recipient_type: "person"
+    person_id: "pbp-emmasofia"
+    productions:
+      - "Charlie and the Chocolate Factory"
+    production_ids:
+      - "bway-331541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
+  - id: "playbill-331541-2017-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 2017
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "Basil Twist"
+    recipient_type: "person"
+    person_id: "8684"
+    productions:
+      - "Charlie and the Chocolate Factory"
+    production_ids:
+      - "bway-331541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
+  - id: "playbill-331541-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Charlie and the Chocolate Factory"
+    production_ids:
+      - "bway-331541"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/charlie-and-the-chocolate-factory-lunt-fontanne-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -995,7 +1055,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1012,6 +1071,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Charlie and the Chocolate Factory
@@ -1270,7 +1332,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Choreography in a Broadway Show | Joshua Bergasse | nominated |
+| 2017 | Outstanding Female Dancer in a Broadway Show | Emma Sofia | nominated |
+| 2017 | Outstanding Puppet Design | Basil Twist | won |
+| 2017 | Distinguished Performance | Christian Borle | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1291,10 +1362,10 @@ With Augustus gone, Wonka is more concerned about the possible contamination of 
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Charlie and the Chocolate Factory (musical)](https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

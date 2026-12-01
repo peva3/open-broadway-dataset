@@ -859,6 +859,51 @@ awards:
     note: "Produced by Kenneth Waissman and Maxine Fox"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-4901-1972-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1972
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-4901"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
+  - id: "playbill-4901-1972-most-promising-costume-design-00"
+    award: "Most Promising Costume Design"
+    year: 1972
+    category: "Most Promising Costume Design"
+    result: "won"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-4901"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
+  - id: "playbill-4901-1972-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1972
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Adrienne Barbeau"
+    recipient_type: "person"
+    person_id: "1209"
+    productions:
+      - "Grease"
+    production_ids:
+      - "bway-4901"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grease-eden-theatre-vault-0000002031"
 source_material:
   work: null
   author: null
@@ -886,6 +931,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1144,9 +1192,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actor (Musical) | Barry Bostwick | nominated |
 | 1972 | Actor (Featured Role – Musical) | Timothy Myers | nominated |
@@ -1155,8 +1203,11 @@ Tony Awards: 0 wins, 7 nominations.
 | 1972 | Choreographer | Patricia Birch | nominated |
 | 1972 | Costume Designer | Carrie F. Robbins | nominated |
 | 1972 | Musical | Grease | nominated |
+| 1972 | Outstanding Choreography | Patricia Birch | won |
+| 1972 | Most Promising Costume Design | Carrie F. Robbins | won |
+| 1972 | Theatre World Award | Adrienne Barbeau | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1181,3 +1232,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grease (musical)](https://en.wikipedia.org/wiki/Grease_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

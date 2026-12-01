@@ -1303,6 +1303,141 @@ awards:
     note: "Produced by Barry and Fran Weissler, Kathy Levin, and Barry Brown"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-4946-1990-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Crista Moore"
+    recipient_type: "person"
+    person_id: "20047"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1990
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1990
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1990
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1990
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jonathan Hadary"
+    recipient_type: "person"
+    person_id: "59144"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Lambert"
+    recipient_type: "person"
+    person_id: "94379"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
+  - id: "playbill-4946-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Crista Moore"
+    recipient_type: "person"
+    person_id: "20047"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4946"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000008196"
 source_material:
   work: null
   author: null
@@ -1329,6 +1464,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1608,17 +1746,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 8 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actress (Musical) | Tyne Daly | won |
 | 1990 | Actor (Featured Role – Musical) | Jonathan Hadary | nominated |
 | 1990 | Actress (Featured Role – Musical) | Crista Moore | nominated |
 | 1990 | Costume Designer | Theoni V. Aldredge | nominated |
 | 1990 | Revival | Gypsy | won |
+| 1990 | Outstanding Featured Actress in a Musical | Crista Moore | nominated |
+| 1990 | Outstanding Featured Actor in a Musical | Gypsy | nominated |
+| 1990 | Outstanding Actress in a Musical | Tyne Daly | won |
+| 1990 | Outstanding Revival | Gypsy | won |
+| 1990 | Outstanding Revival of a Musical | Gypsy | won |
+| 1990 | Outstanding Actress in a Musical | Tyne Daly | won |
+| 1990 | Outstanding Actor in a Musical | Jonathan Hadary | nominated |
+| 1990 | Theatre World Award | Robert Lambert | won |
+| 1990 | Theatre World Award | Crista Moore | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1645,3 +1792,4 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -466,6 +466,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2024
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Grey House"
+    production_ids:
+      - "pb-greyhouse-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
+  - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2024
+    category: "Outstanding Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Grey House"
+    production_ids:
+      - "pb-greyhouse-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
+  - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2024
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Tom Gibbons"
+    recipient_type: "person"
+    person_id: "105402"
+    productions:
+      - "Grey House"
+    production_ids:
+      - "pb-greyhouse-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
+  - id: "playbill-pb-greyhouse-2023-04-30-2024-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2024
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Tom Gibbons"
+    recipient_type: "person"
+    person_id: "105402"
+    productions:
+      - "Grey House"
+    production_ids:
+      - "pb-greyhouse-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grey-house-broadway-lyceum-theatre-2023"
 source_material:
   work: null
   author: null
@@ -491,6 +551,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -647,14 +710,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Lighting Design of a Play | Natasha Katz | nominated |
 | 2024 | Best Sound Design of a Play | Tom Gibbons | nominated |
+| 2024 | Outstanding Scenic Design of a Play | Scott Pask | nominated |
+| 2024 | Outstanding Lighting Design of a Play | Natasha Katz | nominated |
+| 2024 | Outstanding Sound Design of a Play | Tom Gibbons | nominated |
+| 2024 | Outstanding Sound Design | Tom Gibbons | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -680,3 +747,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

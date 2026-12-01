@@ -858,6 +858,171 @@ awards:
     note: "Produced by Roundabout Theatre Company, Todd Haimes, Ellen Richard, Roger Berlind, James M. Nederlander, Nathaniel Kramer, Elizabeth Ireland McCann, Roy Gabay, Old Ivy Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-311798-1998-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1998
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1998
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mark Bennett"
+    recipient_type: "person"
+    person_id: "74580"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1998
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Anthony LaPaglia"
+    recipient_type: "person"
+    person_id: "6199"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1998
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Arthur Miller"
+    recipient_type: "person"
+    person_id: "7189"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1998
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1998
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1998
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Anthony LaPaglia"
+    recipient_type: "person"
+    person_id: "6199"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1998
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
+  - id: "playbill-311798-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311798"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-criterion-center-stage-right-vault-0000003805"
 source_material:
   work: null
   author: null
@@ -885,6 +1050,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1112,16 +1280,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 10 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Play) | Anthony LaPaglia | won |
 | 1998 | Actress (Play) | Allison Janney | nominated |
 | 1998 | Director (Play) | Michael Mayer | nominated |
 | 1998 | Revival (Play) | A View From the Bridge | won |
+| 1998 | Outstanding Director of a Play | Michael Mayer | won |
+| 1998 | Outstanding Sound Design | Mark Bennett | nominated |
+| 1998 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 1998 | Outstanding Featured Actress in a Play | Allison Janney | won |
+| 1998 | Outstanding Actor in a Play | Anthony LaPaglia | won |
+| 1998 | Outstanding Revival of a Play | Arthur Miller | won |
+| 1998 | Distinguished Production of a Revival | A View from the Bridge | nominated |
+| 1998 | Outstanding Director of a Play | Michael Mayer | won |
+| 1998 | Outstanding Actor in a Play | Anthony LaPaglia | won |
+| 1998 | Outstanding Revival of a Play | A View from the Bridge | won |
+| 1998 | Outstanding Featured Actress in a Play | Allison Janney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1143,3 +1322,4 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

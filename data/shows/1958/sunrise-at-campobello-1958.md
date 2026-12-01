@@ -530,6 +530,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "playbill-322957-1958-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1958
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Henry Jones"
+    recipient_type: "person"
+    person_id: "46209"
+    productions:
+      - "Sunrise at Campobello"
+    production_ids:
+      - "bway-322957"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunrise-at-campobello-cort-theatre-vault-0000003544"
 source_material:
   work: null
   author: null
@@ -557,6 +572,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -725,9 +743,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 1 nomination.
+Awards: 6 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actor (Play) | Ralph Bellamy | won |
 | 1958 | Actor (Featured Role – Play) | Henry Jones | won |
@@ -735,8 +753,9 @@ Tony Awards: 5 wins, 1 nomination.
 | 1958 | Director [Play or Musical] | Vincent J. Donehue | won |
 | 1958 | Play | Sunrise At Campobello | won |
 | 1958 | Producer (Play) | Lawrence Langer, Theresa Helburn, Armina Marshall, and Dore Schary | won |
+| 1958 | Outstanding Actor in a Play | Henry Jones | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -764,3 +783,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunrise at Campobello (play)](https://en.wikipedia.org/wiki/Sunrise_at_Campobello_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

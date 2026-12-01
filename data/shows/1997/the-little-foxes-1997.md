@@ -439,6 +439,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1997
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
+  - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1997
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
+  - id: "playbill-324450-1997-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1997
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Kerwin"
+    recipient_type: "person"
+    person_id: "12889"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
+  - id: "playbill-324450-1997-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1997
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
+  - id: "playbill-324450-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Little Foxes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-324450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-vivian-beaumont-theatre-vault-0000011237"
 source_material:
   work: null
   author: null
@@ -466,6 +541,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -650,14 +728,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Featured Role – Play) | Brian Murray | nominated |
 | 1997 | Scenic Designer | John Lee Beatty | nominated |
+| 1997 | Outstanding Featured Actor in a Play | Brian Murray | won |
+| 1997 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
+| 1997 | Outstanding Featured Actor in a Play | Brian Kerwin | nominated |
+| 1997 | Outstanding Set Design | John Lee Beatty | nominated |
+| 1997 | Outstanding Revival of a Play | The Little Foxes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -681,3 +764,4 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

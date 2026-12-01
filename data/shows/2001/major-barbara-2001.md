@@ -467,7 +467,82 @@ wikipedia:
   summary: "Major Barbara is a three-act English play by George Bernard Shaw, written and premiered in 1905 and first published in 1907. The story concerns an idealistic young woman, Barbara Undershaft, who is engaged in helping the poor as a Major in the Salvation Army in London. For many years, Barbara and her siblings have been estranged from their father, Andrew Undershaft, who now reappears as a rich and successful munitions maker. The father gives money to the Salvation Army, which offends Barbara because she considers it \"tainted\" wealth. The father argues that poverty is a worse problem than munitions and claims that he is doing more to help society by giving his workers jobs and a steady income than she is doing by giving people free meals in a soup kitchen.\nThe play script displays typical Shavian techniques in the omission of apostrophes from contractions and other punctuation, the inclusion of a didactic introductory essay explaining the play's themes, and the phonetic spelling of dialect English, as when Bill Walker jeers, \"Wot prawce selvytion nah?\" (What price salvation now?)."
   plot: "Lady Britomart Undershaft, the daughter of a British earl, and her son Stephen discuss a source of income for her grown daughters Sarah, who is engaged to Charles Lomax (a slightly comic figure who continually stupidly says \"Oh, I say!\"), and Barbara, who is engaged to Adolphus Cusins (a scholar of Greek literature). Lady Britomart leads Stephen to accept her decision that they must ask her estranged husband, Andrew Undershaft, for financial help. Mr. Undershaft is a successful and wealthy businessman who has made millions of pounds from his munitions factory, which manufactures the world-famous Undershaft guns, cannons, torpedoes, submarines and aerial battleships.\nWhen their children were still small, the Undershafts separated; now grown, the children have not seen their father since, and Lady Britomart has raised them by herself. During their reunion, Undershaft learns that Barbara is a major in The Salvation Army who works at their shelter in West Ham, east London. Barbara and Mr. Undershaft agree that he will visit Barbara's Army shelter, if she will then visit his munitions factory.\nA subplot involves the down-and-out and fractious visitors to the shelter, including a layabout painter and con artist (Snobby Price), a poor housewife feigning to be a fallen woman (Rummy Mitchens), an older laborer fired for his age (Peter Shirley), and a pugnacious bully (Bill Walker) who threatens the inhabitants and staff over his runaway partner, striking a frightened care worker (Jenny Hill).\nWhen he visits the shelter, Mr. Undershaft is impressed with Barbara's handling of these various troublesome people who seek social services from the Salvation Army: she treats them with patience, firmness, and sincerity. Undershaft and Cusins discuss the question of Barbara's commitment to The Salvation Army, and Undershaft decides he must overcome Barbara's moral horror of his occupation. He declares that he will therefore \"buy\" (off) the Salvation Army. He makes a sizeable donation, matching another donation from a whisky distiller. Barbara wants the Salvation Army to refuse the money because it comes from the armaments and alcohol industries, but her supervising officer eagerly accepts it. Barbara sadly leaves the shelter in disillusionment, while Cusins views Undershaft's actions both with disgust and sarcastic pleasure.\nAccording to tradition, the heir to the Undershaft fortune must be an orphan who can be groomed to run the factory. Lady Britomart tries to convince Undershaft to bequeath the business to his son Stephen, but neither man consents. Undershaft says that the best way to keep the factory in the family is to find a foundling and marry him to Barbara. Later, Barbara and the rest of her family accompany her father to his munitions factory. They are all impressed by its size and organisation. Cusins declares that he is a foundling, and is thus eligible to inherit the business. Undershaft eventually overcomes Cusins' moral scruples about the nature of the business, arguing that paying his employees provides a much higher service to them than Barbara's Army service, which only prolongs their poverty; as an example, the firm has hired Peter. Cusins' gradual acceptance of Undershaft's logic makes Barbara more content to marry him, not less, because bringing a message of salvation to the factory workers, rather than to London slum-dwellers, will bring her more fulfilment."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311850-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Warner"
+    recipient_type: "person"
+    person_id: "22400"
+    productions:
+      - "Major Barbara"
+    production_ids:
+      - "bway-311850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
+  - id: "playbill-311850-2002-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2002
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Major Barbara"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Major Barbara"
+    production_ids:
+      - "bway-311850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
+  - id: "playbill-311850-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "Major Barbara"
+    production_ids:
+      - "bway-311850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
+  - id: "playbill-311850-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Warner"
+    recipient_type: "person"
+    person_id: "22400"
+    productions:
+      - "Major Barbara"
+    production_ids:
+      - "bway-311850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
+  - id: "playbill-311850-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Warner"
+    recipient_type: "person"
+    person_id: "22400"
+    productions:
+      - "Major Barbara"
+    production_ids:
+      - "bway-311850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/major-barbara-american-airlines-theatre-vault-0000010393"
 source_material:
   work: null
   author: null
@@ -478,7 +553,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -495,6 +569,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Major Barbara
@@ -679,7 +756,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Outstanding Featured Actor in a Play | David Warner | nominated |
+| 2002 | Distinguished Production of a Revival | Major Barbara | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Dana Ivey | nominated |
+| 2002 | Outstanding Featured Actor in a Play | David Warner | nominated |
+| 2002 | Theatre World Award | David Warner | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -698,10 +785,10 @@ According to tradition, the heir to the Undershaft fortune must be an orphan who
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Major Barbara](https://en.wikipedia.org/wiki/Major_Barbara) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -387,6 +387,126 @@ awards:
     note: "by Michael Cristofer. Produced by Allan Francis, Ken Marsolais, Lester Osterman, and Leonard Soloway"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1977
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Rose Gregorio"
+    recipient_type: "person"
+    person_id: "96120"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1977
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Joyce Ebert"
+    recipient_type: "person"
+    person_id: "60504"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-new-play-american-00"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "Leonard Soloway"
+    recipient_type: "person"
+    person_id: "66452"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-new-play-american-01"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "Allan Francis"
+    recipient_type: "person"
+    person_id: "3667"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-new-play-american-02"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "Ken Marsolais"
+    recipient_type: "person"
+    person_id: "63194"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-new-play-american-03"
+    award: "Outstanding New Play (American)"
+    year: 1977
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "Michael Cristofer"
+    recipient_type: "person"
+    person_id: "78558"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1977
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Gordon Davidson"
+    recipient_type: "person"
+    person_id: "41263"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
+  - id: "playbill-323349-1977-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1977
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Michael Cristofer"
+    recipient_type: "person"
+    person_id: "78558"
+    productions:
+      - "The Shadow Box"
+    production_ids:
+      - "bway-323349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-shadow-box-morosco-theatre-vault-0000002387"
 source_material:
   work: null
   author: null
@@ -415,6 +535,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -559,17 +682,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 4 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Featured Role – Play) | Laurence Luckinbill | nominated |
 | 1977 | Actress (Featured Role – Play) | Patricia Elliott | nominated |
 | 1977 | Actress (Featured Role – Play) | Rose Gregorio | nominated |
 | 1977 | Director (Play) | Gordon Davidson | won |
 | 1977 | Play | The Shadow Box | won |
+| 1977 | Outstanding Featured Actress in a Play | Rose Gregorio | nominated |
+| 1977 | Outstanding Featured Actress in a Play | Joyce Ebert | nominated |
+| 1977 | Outstanding New Play (American) | Leonard Soloway | nominated |
+| 1977 | Outstanding New Play (American) | Allan Francis | nominated |
+| 1977 | Outstanding New Play (American) | Ken Marsolais | nominated |
+| 1977 | Outstanding New Play (American) | Michael Cristofer | nominated |
+| 1977 | Outstanding Director of a Play | Gordon Davidson | won |
+| 1977 | Pulitzer Prize for Drama | Michael Cristofer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -603,3 +734,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Shadow Box](https://en.wikipedia.org/wiki/The_Shadow_Box) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

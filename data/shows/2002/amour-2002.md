@@ -528,6 +528,216 @@ awards:
     note: "Music: Michel Legrand Lyrics: Didier van Cauwelaert English Adaptation by: Jeremy Sams"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-3178-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2003
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Malcolm Gets"
+    recipient_type: "person"
+    person_id: "71761"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2003
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jeremy Sams"
+    recipient_type: "person"
+    person_id: "54751"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2003
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Didier van Cauwelaert"
+    recipient_type: "person"
+    person_id: "23562"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2003
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Amour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jeremy Sams"
+    recipient_type: "person"
+    person_id: "54751"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Didier van Cauwelaert"
+    recipient_type: "person"
+    person_id: "23562"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2003
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Michel Legrand"
+    recipient_type: "person"
+    person_id: "79352"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2003
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michel Legrand"
+    recipient_type: "person"
+    person_id: "79352"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2003
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2003
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Amour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Melissa Errico"
+    recipient_type: "person"
+    person_id: "78097"
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
+  - id: "playbill-3178-2003-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2003
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Amour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amour"
+    production_ids:
+      - "bway-3178"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amour-music-box-theatre-vault-0000002571"
 source_material:
   work: null
   author: null
@@ -555,6 +765,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -766,17 +979,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Musical) | Malcom Gets | nominated |
 | 2003 | Actress (Musical) | Melissa Errico | nominated |
 | 2003 | Book (Musical) | Didier van Cauwelaert & Jeremy Sams | nominated |
 | 2003 | Musical | Amour | nominated |
 | 2003 | Original Musical Score | Amour | nominated |
+| 2003 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | nominated |
+| 2003 | Outstanding Actor in a Musical | Malcolm Gets | nominated |
+| 2003 | Outstanding Book of a Musical | Jeremy Sams | nominated |
+| 2003 | Outstanding Book of a Musical | Didier van Cauwelaert | nominated |
+| 2003 | Outstanding Musical | Amour | nominated |
+| 2003 | Outstanding Director of a Musical | James Lapine | nominated |
+| 2003 | Outstanding Lyrics | Jeremy Sams | nominated |
+| 2003 | Outstanding Lyrics | Didier van Cauwelaert | nominated |
+| 2003 | Outstanding Music | Michel Legrand | nominated |
+| 2003 | Outstanding Orchestrations | Michel Legrand | nominated |
+| 2003 | Outstanding Set Design for a Musical | Scott Pask | nominated |
+| 2003 | Distinguished Production of a Musical | Amour | nominated |
+| 2003 | Outstanding Actress in a Musical | Melissa Errico | nominated |
+| 2003 | Outstanding New Broadway Musical | Amour | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -799,3 +1026,4 @@ Dusoleil's life, as well as Isabelle's and the other characters, takes a rich an
 - `wikipedia` — [Amour (musical)](https://en.wikipedia.org/wiki/Amour_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

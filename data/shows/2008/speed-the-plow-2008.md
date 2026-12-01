@@ -432,6 +432,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311663-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-311663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
+  - id: "playbill-311663-2009-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2009
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Speed-the-Plow"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-311663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
+  - id: "playbill-311663-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Speed-the-Plow"
+    production_ids:
+      - "bway-311663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/speed-the-plow-ethel-barrymore-theatre-vault-0000004289"
 source_material:
   work: null
   author: null
@@ -456,6 +501,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -614,13 +662,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Play) | Raul Esparza | nominated |
+| 2009 | Outstanding Actor in a Play | Raúl Esparza | nominated |
+| 2009 | Distinguished Revival of a Play | Speed-the-Plow | nominated |
+| 2009 | Outstanding Actor in a Play | Raúl Esparza | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -644,3 +695,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

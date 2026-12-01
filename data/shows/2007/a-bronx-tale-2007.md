@@ -297,7 +297,37 @@ wikipedia:
   summary: "A Bronx Tale is an autobiographical one-man show written and performed by Chazz Palminteri. It tells the coming-of-age story of Calogero Anello, a young New Yorker torn between the temptations of organized crime and the values of his hardworking father. Developed and directed by Mark W. Travis, it originally premiered in Los Angeles in 1989 before moving off-Broadway.\nA film version, involving Palminteri and Robert De Niro, was released in 1993. In 2007, Palminteri performed his one-man show on Broadway and on tour. A musical version of the show co-directed by De Niro opened in 2016 at the Longacre Theatre on Broadway and played until August 2018."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11349-2008-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2008
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "A Bronx Tale"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Bronx Tale"
+    production_ids:
+      - "bway-11349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035"
+  - id: "playbill-11349-2008-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2008
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Chazz Palminteri"
+    recipient_type: "person"
+    person_id: "17454"
+    productions:
+      - "A Bronx Tale"
+    production_ids:
+      - "bway-11349"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-walter-kerr-theatre-vault-0000010035"
 source_material:
   work: null
   author: null
@@ -311,7 +341,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -328,6 +357,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Bronx Tale
@@ -477,7 +509,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Distinguished Revival of a Play | A Bronx Tale | nominated |
+| 2008 | Outstanding Solo Performance | Chazz Palminteri | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -494,7 +533,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -503,3 +541,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (play)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

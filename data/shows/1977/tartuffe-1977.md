@@ -332,6 +332,51 @@ awards:
     note: "Produced by Circle in the Square"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-323591-1978-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1978
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Zack Brown"
+    recipient_type: "person"
+    person_id: "112489"
+    productions:
+      - "Tartuffe"
+    production_ids:
+      - "bway-323591"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265"
+  - id: "playbill-323591-1978-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1978
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Tammy Grimes"
+    recipient_type: "person"
+    person_id: "103021"
+    productions:
+      - "Tartuffe"
+    production_ids:
+      - "bway-323591"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265"
+  - id: "playbill-323591-1978-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1978
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Patricia Elliott"
+    recipient_type: "person"
+    person_id: "86973"
+    productions:
+      - "Tartuffe"
+    production_ids:
+      - "bway-323591"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tartuffe-circle-in-the-square-theatre-vault-0000013265"
 source_material:
   work: null
   author: null
@@ -358,6 +403,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -510,14 +558,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actress (Featured Role – Play) | Swoosie Kurtz | nominated |
 | 1978 | Revival | Tartuffe | nominated |
+| 1978 | Outstanding Costume Design | Zack Brown | nominated |
+| 1978 | Outstanding Actress in a Play | Tammy Grimes | nominated |
+| 1978 | Outstanding Actress in a Play | Patricia Elliott | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -547,3 +598,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

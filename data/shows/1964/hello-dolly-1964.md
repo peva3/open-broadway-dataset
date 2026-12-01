@@ -1637,6 +1637,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1964/category/any/show/any/"
+  - id: "playbill-5050-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Ethel Merman"
+    recipient_type: "person"
+    person_id: "32134"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
+  - id: "playbill-5050-1964-best-musical-00"
+    award: "Best Musical"
+    year: 1964
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerry Herman"
+    recipient_type: "person"
+    person_id: "54944"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
+  - id: "playbill-5050-1964-best-musical-01"
+    award: "Best Musical"
+    year: 1964
+    category: "Best Musical"
+    result: "won"
+    recipient: "Michael Stewart"
+    recipient_type: "person"
+    person_id: "79207"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
+  - id: "playbill-5050-1968-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1968
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Cab Calloway"
+    recipient_type: "person"
+    person_id: "13955"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
+  - id: "playbill-5050-1968-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1968
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Pearl Bailey"
+    recipient_type: "person"
+    person_id: "88349"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
+  - id: "playbill-5050-1968-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1968
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jack Crowder"
+    recipient_type: "person"
+    person_id: "pbp-jackcrowder"
+    productions:
+      - "Hello, Dolly!"
+    production_ids:
+      - "bway-5050"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hello-dolly-st-james-theatre-vault-0000004200"
 source_material:
   work: null
   author: null
@@ -1664,6 +1754,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2074,9 +2167,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 10 wins, 1 nomination.
+Awards: 16 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1964 | Actress (Musical) | Carol Channing | won |
 | 1964 | Actor (Featured Role – Musical) | Charles Nelson Reilly | nominated |
@@ -2089,8 +2182,14 @@ Tony Awards: 10 wins, 1 nomination.
 | 1964 | Original Musical Score | Jerry Herman | won |
 | 1964 | Producer (Musical) | David Merrick | won |
 | 1964 | Scenic Designer | Oliver Smith | won |
+| 1970 | Outstanding Performance | Ethel Merman | won |
+| 1964 | Best Musical | Jerry Herman | won |
+| 1964 | Best Musical | Michael Stewart | won |
+| 1968 | Outstanding Performance | Cab Calloway | won |
+| 1968 | Outstanding Performance | Pearl Bailey | won |
+| 1968 | Theatre World Award | Jack Crowder | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2115,3 +2214,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hello, Dolly! (musical)](https://en.wikipedia.org/wiki/Hello%2C_Dolly%21_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

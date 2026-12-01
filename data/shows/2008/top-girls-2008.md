@@ -403,6 +403,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11390-2008-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2008
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Marisa Tomei"
+    recipient_type: "person"
+    person_id: "74266"
+    productions:
+      - "Top Girls"
+    production_ids:
+      - "bway-11390"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/top-girls-biltmore-theatre-vault-0000001511"
 source_material:
   work: null
   author: null
@@ -431,6 +446,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -620,13 +638,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Featured Role – Play) | Martha Plimpton | nominated |
+| 2008 | Outstanding Featured Actress in a Play | Marisa Tomei | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -649,3 +668,4 @@ No plot summary recorded.
 - `wikipedia` — [Top Girls](https://en.wikipedia.org/wiki/Top_Girls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

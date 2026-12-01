@@ -392,6 +392,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331548-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sally Field"
+    recipient_type: "person"
+    person_id: "97918"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-331548"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-glass-menagerie-belasco-theatre-2016-2017"
+  - id: "playbill-331548-2017-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2017
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Sally Field"
+    recipient_type: "person"
+    person_id: "97918"
+    productions:
+      - "The Glass Menagerie"
+    production_ids:
+      - "bway-331548"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-glass-menagerie-belasco-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -419,6 +449,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,13 +605,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Play) | Sally Field | nominated |
+| 2017 | Distinguished Performance | Sally Field | nominated |
+| 2017 | Outstanding Actress in a Play | Sally Field | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -605,3 +640,4 @@ The play concludes with Tom saying that he left home soon afterward and never re
 - `wikipedia` — [The Glass Menagerie](https://en.wikipedia.org/wiki/The_Glass_Menagerie) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

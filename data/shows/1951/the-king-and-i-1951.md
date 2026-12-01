@@ -1304,6 +1304,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1952/category/any/show/any/"
+  - id: "playbill-5426-1951-best-musical-00"
+    award: "Best Musical"
+    year: 1951
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-st-james-theatre-vault-0000004210"
+  - id: "playbill-5426-1951-best-musical-01"
+    award: "Best Musical"
+    year: 1951
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Oscar Hammerstein II"
+    recipient_type: "person"
+    person_id: "86224"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-st-james-theatre-vault-0000004210"
 source_material:
   work: null
   author: null
@@ -1331,6 +1361,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1651,17 +1684,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 5 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1952 | Actress (Musical) | Gertrude Lawrence | won |
 | 1952 | Actor (Featured Role – Musical) | Yul Brynner | won |
 | 1952 | Costume Designer | Irene Sharaff | won |
 | 1952 | Musical | The King and I | won |
 | 1952 | Scenic Designer | Jo Mielziner | won |
+| 1951 | Best Musical | Richard Rodgers | nominated |
+| 1951 | Best Musical | Oscar Hammerstein II | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1691,3 +1726,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

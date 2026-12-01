@@ -292,7 +292,37 @@ wikipedia:
   summary: "The Children is a play written by Lucy Kirkwood which premiered in London in 2016 and then on Broadway in 2017."
   plot: "The play concerns two retired nuclear physicists, the married couple Hazel and Robin, who live in a remote cottage on the British coast. The world outside is dealing with a major disaster at a nuclear power station. They are visited by Rose, who is also a nuclear physicist.\nThe event that served as the inspiration for the play was the 2011 Fukushima nuclear explosion in Japan."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331964-2018-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2018
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Manhattan Theatre Club"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Children"
+    production_ids:
+      - "bway-331964"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-children-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331964-2018-outstanding-new-broadway-play-01"
+    award: "Outstanding New Broadway Play"
+    year: 2018
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Lucy Kirkwood"
+    recipient_type: "person"
+    person_id: "pbp-lucykirkwood"
+    productions:
+      - "The Children"
+    production_ids:
+      - "bway-331964"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-children-samuel-j-friedman-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -303,7 +333,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -320,6 +349,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Children
@@ -473,7 +505,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Outstanding New Broadway Play | Manhattan Theatre Club | nominated |
+| 2018 | Outstanding New Broadway Play | Lucy Kirkwood | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -489,10 +528,10 @@ The event that served as the inspiration for the play was the 2011 Fukushima nuc
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Children (play)](https://en.wikipedia.org/wiki/The_Children_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

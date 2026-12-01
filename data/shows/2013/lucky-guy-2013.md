@@ -643,6 +643,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330346-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Hanks"
+    recipient_type: "person"
+    person_id: "105429"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
+  - id: "playbill-330346-2013-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2013
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Lucky Guy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
+  - id: "playbill-330346-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Hanks"
+    recipient_type: "person"
+    person_id: "105429"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
+  - id: "playbill-330346-2013-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2013
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Lucky Guy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
+  - id: "playbill-330346-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tom Hanks"
+    recipient_type: "person"
+    person_id: "105429"
+    productions:
+      - "Lucky Guy"
+    production_ids:
+      - "bway-330346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lucky-guy-broadhurst-theatre-vault-0000013987"
 source_material:
   work: null
   author: null
@@ -669,6 +744,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -858,9 +936,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Play) | Tom Hanks | nominated |
 | 2013 | Actor (Featured Role – Play) | Courtney B. Vance | won |
@@ -868,8 +946,13 @@ Tony Awards: 2 wins, 4 nominations.
 | 2013 | Lighting Design (Play) | Jules Fisher & Peggy Eisenhauer | won |
 | 2013 | Play | Lucky Guy | nominated |
 | 2013 | Scenic Design (Play) | David Rockwell | nominated |
+| 2013 | Outstanding Actor in a Play | Tom Hanks | nominated |
+| 2013 | Distinguished Production of a Play | Lucky Guy | nominated |
+| 2013 | Outstanding Actor in a Play | Tom Hanks | nominated |
+| 2013 | Outstanding New Broadway Play | Lucky Guy | nominated |
+| 2013 | Theatre World Award | Tom Hanks | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -894,3 +977,4 @@ McAlary recovers from the accident and writes two defining stories of his career
 - `wikipedia` — [Lucky Guy (play)](https://en.wikipedia.org/wiki/Lucky_Guy_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

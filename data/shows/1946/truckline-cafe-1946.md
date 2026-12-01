@@ -334,7 +334,22 @@ wikipedia:
   summary: "Truckline Cafe was the title of a 1946 Broadway play written by Maxwell Anderson, directed by Harold Clurman, produced by Elia Kazan, and starring Marlon Brando and Karl Malden. The short-lived play ran only 13 performances  and is best remembered today for the fact that each night Brando would run up and down a flight of stairs prior to an entrance to induce an effectively frenzied demeanor for one of the scenes. The cast also included David Manners, to whom Brando has attributed much of his subsequent success, and Kevin McCarthy. The play is noted for Brando's first major appearance on Broadway, during which he garnered attention for an unusually intense performance which presaged his later work on A Streetcar Named Desire. Truckline Cafe is also notable for being the first collaboration between Brando and Kazan, who later made A Streetcar Named Desire, Viva Zapata, and On the Waterfront together. The play also remains notable for being the first time Brando and Malden worked together, prior to co-starring in A Streetcar Named Desire, On the Waterfront, and One Eyed Jacks.\nFrom the May 1, 2007 issue of Slate Magazine, Troy Patterson notes in a review of a Turner Classic Movies …"
   plot: "The play is set in a beachfront grill, shortly after World War II. It explores the emotional damage on the postwar home front. The main plot revolves around two couples."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320937-1946-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1946
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marlon Brando"
+    recipient_type: "person"
+    person_id: "74890"
+    productions:
+      - "Truckline Cafe"
+    production_ids:
+      - "bway-320937"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/truckline-cafe-belasco-theatre-vault-0000010846"
 source_material:
   work: null
   author: null
@@ -351,7 +366,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -365,6 +379,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Truckline Cafe
@@ -495,7 +512,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Theatre World Award | Marlon Brando | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -514,7 +537,6 @@ The play is set in a beachfront grill, shortly after World War II. It explores t
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -522,3 +544,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Truckline Cafe](https://en.wikipedia.org/wiki/Truckline_Cafe) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

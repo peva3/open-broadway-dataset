@@ -613,6 +613,21 @@ awards:
     note: "Produced by Cameron Mackintosh"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-4549-1992-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1992
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Five Guys Named Moe"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Five Guys Named Moe"
+    production_ids:
+      - "bway-4549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/five-guys-named-moe-eugene-oneill-theatre-vault-0000004700"
 source_material:
   work: null
   author: null
@@ -640,6 +655,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -878,14 +896,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Book (Musical) | Five Guys Named Moe | nominated |
 | 1992 | Musical | Five Guys Named Moe | nominated |
+| 1992 | Outstanding New Broadway Musical | Five Guys Named Moe | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -907,3 +926,4 @@ Nomax, whose girlfriend has left him and who is without money, finds Big Moe, Fo
 - `wikipedia` — [Five Guys Named Moe](https://en.wikipedia.org/wiki/Five_Guys_Named_Moe) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

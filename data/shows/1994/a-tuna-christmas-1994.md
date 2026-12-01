@@ -390,11 +390,11 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 0 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actor (Play) | Joe Sears | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

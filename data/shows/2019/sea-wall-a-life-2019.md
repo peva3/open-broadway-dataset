@@ -348,6 +348,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333096-2020-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2020
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Simon Stephens"
+    recipient_type: "person"
+    person_id: "100306"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
+  - id: "playbill-333096-2020-outstanding-production-of-a-play-01"
+    award: "Outstanding Production of a Play"
+    year: 2020
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Nick Payne"
+    recipient_type: "person"
+    person_id: "84696"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
+  - id: "playbill-333096-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jake Gyllenhaal"
+    recipient_type: "person"
+    person_id: "51092"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
+  - id: "playbill-333096-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tom Sturridge"
+    recipient_type: "person"
+    person_id: "105631"
+    productions:
+      - "Sea Wall/A Life"
+    production_ids:
+      - "bway-333096"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sea-wall-a-lifehudson-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -374,6 +434,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -509,16 +572,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Play | Sea Wall/A Life | nominated |
 | 2020 | Best Performance by an Actor in a Leading Role in a Play | Jake Gyllenhaal | nominated |
 | 2020 | Best Performance by an Actor in a Leading Role in a Play | Tom Sturridge | nominated |
 | 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
+| 2020 | Outstanding Production of a Play | Simon Stephens | nominated |
+| 2020 | Outstanding Production of a Play | Nick Payne | nominated |
+| 2020 | Distinguished Performance | Jake Gyllenhaal | nominated |
+| 2020 | Distinguished Performance | Tom Sturridge | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -543,3 +610,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

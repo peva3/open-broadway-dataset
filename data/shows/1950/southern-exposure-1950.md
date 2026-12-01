@@ -275,7 +275,22 @@ wikipedia:
   summary: "Southern Exposure may refer to:\n\nSouthern Exposure (album), a 1993 album by Maceo Parker\nSouthern Exposure, a 2007 album by Bill Leverty\nSouthern Exposure (art space), a San Francisco non-profit art space\nSouthern Exposure (festival), a three-day event, held annually in Greenville, South Carolina\nSouthern Exposure (film), a 1934 short film, a musical parody of Uncle Tom's Cabin\nSouthern Exposure (magazine), a political and cultural magazine published by the Institute for Southern Studies\nSouthern exposure (terminology)\nSouthern Exposure Seed Exchange, a seed company specializing in heirloom varieties\nDaffy's Southern Exposure, a 1942 short film"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321108-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Pat Crowley"
+    recipient_type: "person"
+    person_id: "86782"
+    productions:
+      - "Southern Exposure"
+    production_ids:
+      - "bway-321108"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/southern-exposure-biltmore-theatre-vault-0000001563"
 source_material:
   work: null
   author: null
@@ -292,7 +307,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -306,6 +320,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Southern Exposure
@@ -438,7 +455,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Theatre World Award | Pat Crowley | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -457,7 +480,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -465,3 +487,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Southern Exposure](https://en.wikipedia.org/wiki/Southern_Exposure) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

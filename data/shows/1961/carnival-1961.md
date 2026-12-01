@@ -734,6 +734,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "playbill-3860-1961-best-musical-00"
+    award: "Best Musical"
+    year: 1961
+    category: "Best Musical"
+    result: "won"
+    recipient: "Bob Merrill"
+    recipient_type: "person"
+    person_id: "12091"
+    productions:
+      - "Carnival!"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/carnival-imperial-theatre-vault-0000006053"
+  - id: "playbill-3860-1961-best-musical-01"
+    award: "Best Musical"
+    year: 1961
+    category: "Best Musical"
+    result: "won"
+    recipient: "Michael Stewart"
+    recipient_type: "person"
+    person_id: "79207"
+    productions:
+      - "Carnival!"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/carnival-imperial-theatre-vault-0000006053"
+  - id: "playbill-3860-1961-special-award-00"
+    award: "Special Award"
+    year: 1961
+    category: "Special Award"
+    result: "won"
+    recipient: "Gower Champion"
+    recipient_type: "person"
+    person_id: "41384"
+    productions:
+      - "Carnival!"
+    production_ids:
+      - "bway-3860"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/carnival-imperial-theatre-vault-0000006053"
 source_material:
   work: null
   author: null
@@ -761,6 +806,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -982,9 +1030,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 5 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actress (Musical) | Anna Maria Alberghetti | won |
 | 1962 | Actor (Featured Role – Musical) | Pierre Olaf | nominated |
@@ -993,8 +1041,11 @@ Tony Awards: 2 wins, 5 nominations.
 | 1962 | Musical | Carnival | nominated |
 | 1962 | Producer (Musical) | David Merrick | nominated |
 | 1962 | Scenic Designer | Will Steven Armstrong | won |
+| 1961 | Best Musical | Bob Merrill | won |
+| 1961 | Best Musical | Michael Stewart | won |
+| 1961 | Special Award | Gower Champion | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1025,3 +1076,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Carnival!](https://en.wikipedia.org/wiki/Carnival%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

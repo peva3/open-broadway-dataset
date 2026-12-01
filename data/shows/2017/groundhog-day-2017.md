@@ -921,6 +921,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331275-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Peter Darling"
+    recipient_type: "person"
+    person_id: "89096"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Ellen Kane"
+    recipient_type: "person"
+    person_id: "29951"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2017
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Groundhog Day"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2017
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Groundhog Day"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2017
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Matthew Warchus"
+    recipient_type: "person"
+    person_id: "76790"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Tim Minchin"
+    recipient_type: "person"
+    person_id: "104972"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Danny Rubin"
+    recipient_type: "person"
+    person_id: "21200"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
+  - id: "playbill-331275-2017-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2017
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Barrett Doss"
+    recipient_type: "person"
+    person_id: "8489"
+    productions:
+      - "Groundhog Day"
+    production_ids:
+      - "bway-331275"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/groundhog-day-august-wilson-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -948,6 +1113,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1188,9 +1356,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 3 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Musical) | Andy Karl | nominated |
 | 2017 | Book (Musical) | Danny Rubin | nominated |
@@ -1199,8 +1367,19 @@ Tony Awards: 0 wins, 7 nominations.
 | 2017 | Musical | Groundhog Day The Musical | nominated |
 | 2017 | Original Musical Score | Groundhog Day The Musical | nominated |
 | 2017 | Scenic Design (Musical) | Rob Howell | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Peter Darling | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Ellen Kane | nominated |
+| 2017 | Outstanding Actor in a Musical | Andy Karl | won |
+| 2017 | Distinguished Performance | Andy Karl | nominated |
+| 2017 | Outstanding Musical | Groundhog Day | nominated |
+| 2017 | Outstanding New Broadway Musical | Groundhog Day | nominated |
+| 2017 | Outstanding Actor in a Musical | Andy Karl | won |
+| 2017 | Outstanding Director of a Musical | Matthew Warchus | nominated |
+| 2017 | Outstanding New Score | Tim Minchin | nominated |
+| 2017 | Outstanding Book of a Musical | Danny Rubin | nominated |
+| 2017 | Outstanding Debut Performance | Barrett Doss | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1227,3 +1406,4 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 - `wikipedia` — [Groundhog Day (musical)](https://en.wikipedia.org/wiki/Groundhog_Day_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

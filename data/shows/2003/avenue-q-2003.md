@@ -2474,6 +2474,171 @@ awards:
     note: "Music & Lyrics: Robert Lopez and Jeff Marx"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3321-2003-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2003
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jeff Marx"
+    recipient_type: "person"
+    person_id: "54202"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2003
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jeff Marx"
+    recipient_type: "person"
+    person_id: "54202"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2003
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Avenue Q"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2003
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jeff Whitty"
+    recipient_type: "person"
+    person_id: "54242"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Stephanie D'Abruzzo"
+    recipient_type: "person"
+    person_id: "101129"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2003-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2003
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Avenue Q"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2004-special-award-00"
+    award: "Special Award"
+    year: 2004
+    category: "Special Award"
+    result: "nominated"
+    recipient: "Avenue Q"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Tartaglia"
+    recipient_type: "person"
+    person_id: "58667"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
+  - id: "playbill-3321-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephanie D'Abruzzo"
+    recipient_type: "person"
+    person_id: "101129"
+    productions:
+      - "Avenue Q"
+    production_ids:
+      - "bway-3321"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/avenue-q-john-golden-theatre-vault-0000008380"
 source_material:
   work: null
   author: null
@@ -2501,6 +2666,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2770,9 +2938,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 3 nominations.
+Awards: 5 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Musical) | John Tartaglia | nominated |
 | 2004 | Actress (Musical) | Stephanie D'Abruzzo | nominated |
@@ -2780,8 +2948,19 @@ Tony Awards: 3 wins, 3 nominations.
 | 2004 | Director (Musical) | Jason Moore | nominated |
 | 2004 | Musical | Avenue Q | won |
 | 2004 | Original Musical Score | Avenue Q | won |
+| 2003 | Outstanding Music | Jeff Marx | nominated |
+| 2003 | Outstanding Music | Robert Lopez | nominated |
+| 2003 | Outstanding Lyrics | Jeff Marx | nominated |
+| 2003 | Outstanding Lyrics | Robert Lopez | nominated |
+| 2003 | Outstanding Musical | Avenue Q | nominated |
+| 2003 | Outstanding Book of a Musical | Jeff Whitty | nominated |
+| 2003 | Outstanding Actress in a Musical | Stephanie D'Abruzzo | nominated |
+| 2003 | Distinguished Production of a Musical | Avenue Q | nominated |
+| 2004 | Special Award | Avenue Q | nominated |
+| 2004 | Theatre World Award | John Tartaglia | won |
+| 2004 | Theatre World Award | Stephanie D'Abruzzo | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2803,3 +2982,4 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 - `wikipedia` — [Avenue Q](https://en.wikipedia.org/wiki/Avenue_Q) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

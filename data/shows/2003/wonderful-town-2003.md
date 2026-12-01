@@ -1297,6 +1297,201 @@ awards:
     note: "Producers: Roger Berlind, Barry and Fran Weissler, Edwin W. Schloss, Allen Spivak, Clear Channel Entertainment, Harvey Weinstein"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-7920-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Wonderful Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2004
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Raymond Jaramillo McLeod"
+    recipient_type: "person"
+    person_id: "91734"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2004
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2004
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Wonderful Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2004
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Wonderful Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregg Edelman"
+    recipient_type: "person"
+    person_id: "41933"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
+  - id: "playbill-7920-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jennifer Westfeldt"
+    recipient_type: "person"
+    person_id: "54627"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7920"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-al-hirschfeld-theatre-vault-0000008206"
 source_material:
   work: null
   author: null
@@ -1324,6 +1519,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1607,17 +1805,30 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 7 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Musical) | Donna Murphy | nominated |
 | 2004 | Actress (Featured Role – Musical) | Jennifer Westfeldt | nominated |
 | 2004 | Choreographer | Kathleen Marshall | won |
 | 2004 | Director (Musical) | Kathleen Marshall | nominated |
 | 2004 | Revival (Musical) | Wonderful Town | nominated |
+| 2004 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2004 | Outstanding Choreography | Kathleen Marshall | won |
+| 2004 | Outstanding Revival of a Musical | Wonderful Town | nominated |
+| 2004 | Outstanding Actress in a Musical | Donna Murphy | won |
+| 2004 | Outstanding Featured Actor in a Musical | Raymond Jaramillo McLeod | nominated |
+| 2004 | Outstanding Set Design for a Musical | John Lee Beatty | nominated |
+| 2004 | Distinguished Revival of a Musical | Wonderful Town | nominated |
+| 2004 | Outstanding Actress in a Musical | Donna Murphy | won |
+| 2004 | Outstanding Director of a Musical | Kathleen Marshall | nominated |
+| 2004 | Outstanding Revival of a Musical | Wonderful Town | won |
+| 2004 | Outstanding Actor in a Musical | Gregg Edelman | nominated |
+| 2004 | Outstanding Choreography | Kathleen Marshall | won |
+| 2004 | Theatre World Award | Jennifer Westfeldt | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1671,3 +1882,4 @@ In the local jail Eileen finds herself practically running the place, with Offic
 - `wikipedia` — [Wonderful Town](https://en.wikipedia.org/wiki/Wonderful_Town) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -88,7 +88,7 @@ compiled dataset does not have.
 - [x] Render awards into front matter and the show page, with source provenance
 - [x] Add tests for every parse style, linking, and rendered output
 - [ ] Link person recipients for discovered 2021+ runs once their cast credits exist
-- [ ] Add other awards (Drama Desk, Olivier, Pulitzer, Grammy) when sources are settled
+- [x] Add other awards from Playbill production pages (Drama Desk, Pulitzer, Drama League, etc.; Tony stays sourced from the official site)
 
 ## Phase 6 — Credits depth 🔄
 

@@ -1537,6 +1537,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330400-2013-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Eric LaJuan Summers"
+    recipient_type: "person"
+    person_id: "31186"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Warren Adams"
+    recipient_type: "person"
+    person_id: "pbp-warrenadams"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-outstanding-choreographer-in-a-broadway-show-01"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Patricia Wilcox"
+    recipient_type: "person"
+    person_id: "87128"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2013
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Motown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Raymond Luke Jr."
+    recipient_type: "person"
+    person_id: "91755"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2013
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Valisia LeKae"
+    recipient_type: "person"
+    person_id: "106651"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
+  - id: "playbill-330400-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Valisia LeKae"
+    recipient_type: "person"
+    person_id: "106651"
+    productions:
+      - "Motown The Musical"
+    production_ids:
+      - "bway-330400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/motown-the-musical-lunt-fontanne-theatre-vault-0000013983"
 source_material:
   work: null
   author: null
@@ -1560,6 +1665,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1922,16 +2030,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 4 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Musical) | Valisia LeKae | nominated |
 | 2013 | Actor (Featured Role – Musical) | Charl Brown | nominated |
 | 2013 | Orchestrations | Ethan Popp & Bryan Crook | nominated |
 | 2013 | Sound Design (Musical) | Peter Hylenski | nominated |
+| 2013 | Outstanding Male Dancer in a Broadway Show | Eric LaJuan Summers | won |
+| 2013 | Outstanding Choreographer in a Broadway Show | Warren Adams | won |
+| 2013 | Outstanding Choreographer in a Broadway Show | Patricia Wilcox | won |
+| 2013 | Distinguished Production of a Musical | Motown The Musical | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | Raymond Luke Jr. | nominated |
+| 2013 | Outstanding Actress in a Musical | Valisia LeKae | nominated |
+| 2013 | Theatre World Award | Valisia LeKae | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1954,3 +2069,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

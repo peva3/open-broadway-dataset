@@ -248,7 +248,37 @@ wikipedia:
   summary: "The Caine Mutiny Court-Martial is a play dramatized for the stage by Herman Wouk, from his own 1951 novel, The Caine Mutiny. It was first staged in 1953, with Henry Fonda, John Hodiak, and Lloyd Nolan, directed by Charles Laughton and produced by Paul Gregory.\nWouk's novel covered a long stretch of time aboard United States Navy destroyer minesweeper USS Caine in the Pacific. It begins with Willis Keith's assignment to Caine, chronicles the mismanagement of the ship under Philip Francis Queeg, explains how Steve Maryk relieved Lt. Commander Philip Francis Queeg of command, gives an account of Maryk's court-martial, and describes the aftermath of the mutiny for all involved.\nThe play covers only the court-martial itself. Like jurors at a trial, the audience knows only what various witnesses tell of the events aboard Caine."
   plot: "The action takes place in The General Court-Martial Room of the Twelfth Naval District, San Francisco and in the banquet room of the Fairmont Hotel, San Francisco in February, 1945."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322866-1954-best-american-play-00"
+    award: "Best American Play"
+    year: 1954
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Herman Wouk"
+    recipient_type: "person"
+    person_id: "46857"
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-322866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-plymouth-theatre-vault-0000009623"
+  - id: "playbill-322866-1954-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1954
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "The Caine Mutiny Court-Martial"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-322866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-plymouth-theatre-vault-0000009623"
 source_material:
   work: null
   author: null
@@ -264,7 +294,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -278,6 +307,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Caine Mutiny Court-Martial
@@ -410,7 +442,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Best American Play | Herman Wouk | nominated |
+| 1954 | Outstanding Play | The Caine Mutiny Court-Martial | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -428,7 +467,6 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -436,3 +474,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

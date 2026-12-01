@@ -744,6 +744,486 @@ awards:
     note: "Producers: Ken Davenport, Cody Lassen, Hunter Arnold, David J. Kurs, Deaf West Theatre, Carl Daikeler, Sandi Moran, Chockstone Pictures, Caiola Productions, Marguerite Hoffman, H. Richard Hopper, LearyTodd Productions, Markoltop Productions, R&D Theatricals, Brian Cromwell Smith, Invisible Wall Productions, Monica Horan Rosenthal"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Krysta Rodriguez"
+    recipient_type: "person"
+    person_id: "64196"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Alex Wyse"
+    recipient_type: "person"
+    person_id: "2560"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Andy Mientus"
+    recipient_type: "person"
+    person_id: "4889"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Amelia Hensley"
+    recipient_type: "person"
+    person_id: "4259"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Sean Grandillo"
+    recipient_type: "person"
+    person_id: "99135"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Kathryn Gallagher"
+    recipient_type: "person"
+    person_id: "62619"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Sandra Mae Frank"
+    recipient_type: "person"
+    person_id: "98495"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Treshelle Edmond"
+    recipient_type: "person"
+    person_id: "106125"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Daniel N. Durant"
+    recipient_type: "person"
+    person_id: "pbp-danielndurant"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-09"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Joshua Castille"
+    recipient_type: "person"
+    person_id: "60344"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-10"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Alex Boniello"
+    recipient_type: "person"
+    person_id: "2457"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-11"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Katie Boeck"
+    recipient_type: "person"
+    person_id: "62746"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-12"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Miles Barbee"
+    recipient_type: "person"
+    person_id: "79931"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-13"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Elizabeth Greene"
+    recipient_type: "person"
+    person_id: "29586"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-14"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Russell Harvard"
+    recipient_type: "person"
+    person_id: "96958"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-15"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Ali Stroker"
+    recipient_type: "person"
+    person_id: "3111"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-16"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Austin P. McKenzie"
+    recipient_type: "person"
+    person_id: "pbp-austinpmckenzie"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-ensemble-in-a-broadway-show-17"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Lauren Luiz"
+    recipient_type: "person"
+    person_id: "65081"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Spencer Liff"
+    recipient_type: "person"
+    person_id: "100685"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Sandra Mae Frank"
+    recipient_type: "person"
+    person_id: "98495"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2016
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Ben Stanton"
+    recipient_type: "person"
+    person_id: "9304"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2016
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Spencer Liff"
+    recipient_type: "person"
+    person_id: "100685"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2016
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2016
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Lucy Mackinnon"
+    recipient_type: "person"
+    person_id: "70034"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Spring Awakening"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2016
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ben Stanton"
+    recipient_type: "person"
+    person_id: "9304"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2016
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Spencer Liff"
+    recipient_type: "person"
+    person_id: "100685"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Austin P. McKenzie"
+    recipient_type: "person"
+    person_id: "pbp-austinpmckenzie"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
+  - id: "playbill-331297-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Daniel N. Durant"
+    recipient_type: "person"
+    person_id: "pbp-danielndurant"
+    productions:
+      - "Spring Awakening"
+    production_ids:
+      - "bway-331297"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/spring-awakening-brooks-atkinson-theatre-vault-0000014137"
 source_material:
   work: null
   author: null
@@ -770,6 +1250,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -997,15 +1480,47 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 32 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Director (Musical) | Michael Arden | nominated |
 | 2016 | Lighting Design (Musical) | Ben Stanton | nominated |
 | 2016 | Revival (Musical) | Spring Awakening | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Krysta Rodriguez | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Alex Wyse | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Andy Mientus | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Amelia Hensley | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Sean Grandillo | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Kathryn Gallagher | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Sandra Mae Frank | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Treshelle Edmond | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Daniel N. Durant | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Joshua Castille | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Alex Boniello | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Katie Boeck | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Miles Barbee | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Elizabeth Greene | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Russell Harvard | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Ali Stroker | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Austin P. McKenzie | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Lauren Luiz | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Spencer Liff | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Sandra Mae Frank | nominated |
+| 2016 | Outstanding Director of a Musical | Michael Arden | nominated |
+| 2016 | Outstanding Lighting Design for a Musical | Ben Stanton | nominated |
+| 2016 | Outstanding Choreography | Spencer Liff | nominated |
+| 2016 | Outstanding Revival of a Musical | Spring Awakening | nominated |
+| 2016 | Distinguished Revival of a Musical | Spring Awakening | nominated |
+| 2016 | Outstanding Projection Design | Lucy Mackinnon | nominated |
+| 2016 | Outstanding Revival of a Musical | Spring Awakening | nominated |
+| 2016 | Outstanding Lighting Design | Ben Stanton | nominated |
+| 2016 | Outstanding Director of a Musical | Michael Arden | won |
+| 2016 | Outstanding Choreographer | Spencer Liff | nominated |
+| 2016 | Theatre World Award | Austin P. McKenzie | won |
+| 2016 | Theatre World Award | Daniel N. Durant | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1032,3 +1547,4 @@ Martha accidentally admits to her friends that her father abuses her physically 
 - `wikipedia` — [Spring Awakening (musical)](https://en.wikipedia.org/wiki/Spring_Awakening_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

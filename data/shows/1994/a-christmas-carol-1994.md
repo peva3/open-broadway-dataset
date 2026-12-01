@@ -114,7 +114,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311789-1995-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1995
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "A Christmas Carol"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Carol"
+    production_ids:
+      - "bway-311789"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
+  - id: "playbill-311789-1995-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1995
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Christmas Carol"
+    production_ids:
+      - "bway-311789"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
+  - id: "playbill-311789-1995-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1995
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Christmas Carol"
+    production_ids:
+      - "bway-311789"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
+  - id: "playbill-311789-1995-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1995
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Christmas Carol"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Christmas Carol"
+    production_ids:
+      - "bway-311789"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-christmas-carol-richard-rodgers-theatre-vault-0000003076"
 source_material:
   work: null
   author: null
@@ -130,7 +190,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -142,6 +201,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Christmas Carol
@@ -257,7 +319,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Outstanding Musical | A Christmas Carol | nominated |
+| 1995 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1995 | Outstanding Choreography | Susan Stroman | won |
+| 1995 | Outstanding New Broadway Musical | A Christmas Carol | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -275,7 +346,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -283,3 +353,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

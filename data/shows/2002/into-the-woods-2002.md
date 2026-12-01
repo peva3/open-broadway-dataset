@@ -1111,6 +1111,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-5227-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2002
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2002
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Vanessa Williams"
+    recipient_type: "person"
+    person_id: "106717"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregg Edelman"
+    recipient_type: "person"
+    person_id: "41933"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Susan Hilferty"
+    recipient_type: "person"
+    person_id: "102108"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kerry O'Malley"
+    recipient_type: "person"
+    person_id: "63566"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2002
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2002
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2002
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
+  - id: "playbill-5227-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kerry O'Malley"
+    recipient_type: "person"
+    person_id: "63566"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5227"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadhurst-theatre-vault-0000001997"
 source_material:
   work: null
   author: null
@@ -1138,6 +1348,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1423,9 +1636,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 8 nominations.
+Awards: 5 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Musical) | John McMartin | nominated |
 | 2002 | Actress (Musical) | Vanessa Williams | nominated |
@@ -1437,8 +1650,22 @@ Tony Awards: 2 wins, 8 nominations.
 | 2002 | Lighting Designer | Brian MacDevitt | won |
 | 2002 | Revival (Musical) | Into the Woods | won |
 | 2002 | Scenic Designer | Douglas W. Schmidt | nominated |
+| 2002 | Outstanding Actress in a Musical | Laura Benanti | nominated |
+| 2002 | Outstanding Sound Design | Dan Moses Schreier | won |
+| 2002 | Outstanding Revival of a Musical | Into the Woods | won |
+| 2002 | Outstanding Actress in a Musical | Vanessa Williams | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Gregg Edelman | nominated |
+| 2002 | Outstanding Director of a Musical | James Lapine | nominated |
+| 2002 | Outstanding Costume Design | Susan Hilferty | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Kerry O'Malley | nominated |
+| 2002 | Outstanding Set Design for a Musical | Douglas W. Schmidt | won |
+| 2002 | Distinguished Production of a Revival | Into the Woods | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Laura Benanti | nominated |
+| 2002 | Outstanding Revival of a Musical | Into the Woods | nominated |
+| 2002 | Outstanding Director of a Musical | James Lapine | nominated |
+| 2002 | Outstanding Actress in a Musical | Kerry O'Malley | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1464,3 +1691,4 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

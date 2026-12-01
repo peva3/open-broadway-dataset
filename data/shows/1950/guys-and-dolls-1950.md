@@ -839,6 +839,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "playbill-4929-1951-best-musical-00"
+    award: "Best Musical"
+    year: 1951
+    category: "Best Musical"
+    result: "won"
+    recipient: "Frank Loesser"
+    recipient_type: "person"
+    person_id: "35685"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4929"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
+  - id: "playbill-4929-1951-best-musical-01"
+    award: "Best Musical"
+    year: 1951
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jo Swerling"
+    recipient_type: "person"
+    person_id: "55783"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4929"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
+  - id: "playbill-4929-1951-best-musical-02"
+    award: "Best Musical"
+    year: 1951
+    category: "Best Musical"
+    result: "won"
+    recipient: "Abe Burrows"
+    recipient_type: "person"
+    person_id: "554"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4929"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
+  - id: "playbill-4929-1951-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1951
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Guys and Dolls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4929"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
+  - id: "playbill-4929-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Isabel Bigley"
+    recipient_type: "person"
+    person_id: "48874"
+    productions:
+      - "Guys and Dolls"
+    production_ids:
+      - "bway-4929"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/guys-and-dolls-46th-street-theatre-vault-0000003122"
 source_material:
   work: null
   author: null
@@ -866,6 +941,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1107,9 +1185,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 0 nominations.
+Awards: 11 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Actor (Musical) | Robert Alda | won |
 | 1951 | Actress (Featured Role – Musical) | Isabel Bigley | won |
@@ -1117,8 +1195,13 @@ Tony Awards: 6 wins, 0 nominations.
 | 1951 | Director [Play or Musical] | George S. Kaufman | won |
 | 1951 | Musical | Guys and Dolls | won |
 | 1951 | Producer (Musical) | Cy Feuer and Ernest H. Martin | won |
+| 1951 | Best Musical | Frank Loesser | won |
+| 1951 | Best Musical | Jo Swerling | won |
+| 1951 | Best Musical | Abe Burrows | won |
+| 1951 | Outstanding Musical | Guys and Dolls | won |
+| 1951 | Theatre World Award | Isabel Bigley | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1149,3 +1232,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Guys and Dolls](https://en.wikipedia.org/wiki/Guys_and_Dolls) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

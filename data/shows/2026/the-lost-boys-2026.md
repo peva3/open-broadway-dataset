@@ -1038,6 +1038,426 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2026
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Jen Schriever"
+    recipient_type: "person"
+    person_id: "54397"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-of-a-musical-01"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2026
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2026
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "David Brian Brown"
+    recipient_type: "person"
+    person_id: "21564"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2026
+    category: "Outstanding Fight Choreography"
+    result: "nominated"
+    recipient: "Sordelet, Inc."
+    recipient_type: "person"
+    person_id: "pbp-sordeletinc"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2026
+    category: "Outstanding Scenic Design of a Musical"
+    result: "won"
+    recipient: "Dane Laffrey"
+    recipient_type: "person"
+    person_id: "20838"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Lauren Yalango-Grant"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Cree Grant"
+    recipient_type: "person"
+    person_id: "pbp-christophercreegrant"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "David Hornsby"
+    recipient_type: "person"
+    person_id: "pbp-davidhornsby"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Chris Hoch"
+    recipient_type: "person"
+    person_id: "17717"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "The Rescues"
+    recipient_type: "person"
+    person_id: "pbp-therescues"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ali Louis Bourzgui"
+    recipient_type: "person"
+    person_id: "pbp-alilouisbourzgui"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Shoshana Bean"
+    recipient_type: "person"
+    person_id: "99998"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2026
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Adam Fisher"
+    recipient_type: "person"
+    person_id: "pbp-adamfisher"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2026
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jen Schriever"
+    recipient_type: "person"
+    person_id: "54397"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 2026
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2026
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ryan Park"
+    recipient_type: "person"
+    person_id: "97552"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2026
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Dane Laffrey"
+    recipient_type: "person"
+    person_id: "20838"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2026
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Ethan Popp"
+    recipient_type: "person"
+    person_id: "31920"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2026
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "The Rescues"
+    recipient_type: "person"
+    person_id: "pbp-therescues"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2026
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "The Rescues"
+    recipient_type: "person"
+    person_id: "pbp-therescues"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2026
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David Hornsby"
+    recipient_type: "person"
+    person_id: "pbp-davidhornsby"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2026
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Chris Hoch"
+    recipient_type: "person"
+    person_id: "17717"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Benjamin Pajak"
+    recipient_type: "person"
+    person_id: "pbp-benjaminpajak"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Ali Louis Bourzgui"
+    recipient_type: "person"
+    person_id: "pbp-alilouisbourzgui"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2026
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Lost Boys"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
+  - id: "playbill-pb-thelostboys-2026-03-29-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "LJ Benet"
+    recipient_type: "person"
+    person_id: "pbp-ljbenet"
+    productions:
+      - "The Lost Boys"
+    production_ids:
+      - "pb-thelostboys-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lost-boys-broadway-palace-theatre-2026"
 source_material:
   work: null
   author: null
@@ -1063,6 +1483,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1275,9 +1698,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 4 wins, 8 nominations.
+Awards: 11 wins, 29 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Musical | The Lost Boys | nominated |
 | 2026 | Best Book of a Musical | The Lost Boys | nominated |
@@ -1291,8 +1714,36 @@ Tony Awards: 4 wins, 8 nominations.
 | 2026 | Best Direction of a Musical | Michael Arden | nominated |
 | 2026 | Best Choreography | Lauren Yalango-Grant and Christopher Cree Grant | nominated |
 | 2026 | Best Orchestrations | Ethan Popp, Adrianne "AG" Gonzalez, Gabriel Mann, Kyler England | nominated |
+| 2026 | Outstanding Lighting Design of a Musical | Jen Schriever | won |
+| 2026 | Outstanding Lighting Design of a Musical | Michael Arden | won |
+| 2026 | Outstanding Wig and Hair Design | David Brian Brown | nominated |
+| 2026 | Outstanding Fight Choreography | Sordelet, Inc. | nominated |
+| 2026 | Outstanding Scenic Design of a Musical | Dane Laffrey | won |
+| 2026 | Outstanding Choreography | Lauren Yalango-Grant | nominated |
+| 2026 | Outstanding Choreography | Christopher Cree Grant | nominated |
+| 2026 | Outstanding Production of a Musical | David Hornsby | nominated |
+| 2026 | Outstanding Production of a Musical | Chris Hoch | nominated |
+| 2026 | Outstanding Production of a Musical | The Rescues | nominated |
+| 2026 | Distinguished Performance | Ali Louis Bourzgui | nominated |
+| 2026 | Distinguished Performance | Shoshana Bean | nominated |
+| 2026 | Outstanding Direction of a Musical | Michael Arden | nominated |
+| 2026 | Outstanding Sound Design | Adam Fisher | nominated |
+| 2026 | Outstanding Lighting Design | Jen Schriever | won |
+| 2026 | Outstanding Lighting Design | Michael Arden | won |
+| 2026 | Outstanding Costume Design | Ryan Park | nominated |
+| 2026 | Outstanding Scenic Design | Dane Laffrey | won |
+| 2026 | Outstanding Orchestrations | Ethan Popp | nominated |
+| 2026 | Outstanding Orchestrations | The Rescues | nominated |
+| 2026 | Outstanding Score | The Rescues | nominated |
+| 2026 | Outstanding Book of a Musical | David Hornsby | nominated |
+| 2026 | Outstanding Book of a Musical | Chris Hoch | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Musical | Benjamin Pajak | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Musical | Ali Louis Bourzgui | nominated |
+| 2026 | Outstanding Direction of a Musical | Michael Arden | nominated |
+| 2026 | Outstanding New Broadway Musical | The Lost Boys | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | LJ Benet | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1318,3 +1769,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

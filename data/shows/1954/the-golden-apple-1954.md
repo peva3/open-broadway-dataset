@@ -600,7 +600,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4840-1954-best-musical-00"
+    award: "Best Musical"
+    year: 1954
+    category: "Best Musical"
+    result: "won"
+    recipient: "John La Touche"
+    recipient_type: "person"
+    person_id: "57953"
+    productions:
+      - "The Golden Apple"
+    production_ids:
+      - "bway-4840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
+  - id: "playbill-4840-1954-best-musical-01"
+    award: "Best Musical"
+    year: 1954
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerome Moross"
+    recipient_type: "person"
+    person_id: "54829"
+    productions:
+      - "The Golden Apple"
+    production_ids:
+      - "bway-4840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
+  - id: "playbill-4840-1954-special-award-00"
+    award: "Special Award"
+    year: 1954
+    category: "Special Award"
+    result: "won"
+    recipient: "Bibi Osterwald"
+    recipient_type: "person"
+    person_id: "11000"
+    productions:
+      - "The Golden Apple"
+    production_ids:
+      - "bway-4840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
+  - id: "playbill-4840-1954-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1954
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jonathan Lucas"
+    recipient_type: "person"
+    person_id: "59162"
+    productions:
+      - "The Golden Apple"
+    production_ids:
+      - "bway-4840"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-golden-apple-alvin-theatre-vault-0000000917"
 source_material:
   work: null
   author: null
@@ -616,7 +676,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -625,6 +684,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Golden Apple
@@ -822,7 +884,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 4 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Best Musical | John La Touche | won |
+| 1954 | Best Musical | Jerome Moross | won |
+| 1954 | Special Award | Bibi Osterwald | won |
+| 1954 | Theatre World Award | Jonathan Lucas | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -840,10 +911,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

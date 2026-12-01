@@ -287,6 +287,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "playbill-321319-1958-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1958
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Rouben Ter-Arutunian"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Who Was That Lady I Saw You With?"
+    production_ids:
+      - "bway-321319"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/who-was-that-lady-i-saw-you-with-martin-beck-theatre-vault-0000008266"
 source_material:
   work: null
   author: null
@@ -313,6 +328,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -441,13 +459,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Stage Technician | Thomas Fitzgerald | nominated |
+| 1958 | Outstanding Set Design | Rouben Ter-Arutunian | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -473,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

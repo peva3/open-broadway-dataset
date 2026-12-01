@@ -584,6 +584,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-7632-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Triumph of Love"
+    production_ids:
+      - "bway-7632"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
+  - id: "playbill-7632-1998-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1998
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Susan Birkenhead"
+    recipient_type: "person"
+    person_id: "102034"
+    productions:
+      - "Triumph of Love"
+    production_ids:
+      - "bway-7632"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
+  - id: "playbill-7632-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Betty Buckley"
+    recipient_type: "person"
+    person_id: "10514"
+    productions:
+      - "Triumph of Love"
+    production_ids:
+      - "bway-7632"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
+  - id: "playbill-7632-1998-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1998
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Triumph of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Triumph of Love"
+    production_ids:
+      - "bway-7632"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/triumph-of-love-royale-theatre-vault-0000010190"
 source_material:
   work: null
   author: null
@@ -611,6 +671,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -844,13 +907,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Musical) | Betty Buckley | nominated |
+| 1998 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 1998 | Outstanding Lyrics | Susan Birkenhead | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Betty Buckley | nominated |
+| 1998 | Distinguished Production of a Musical | Triumph of Love | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -872,3 +939,4 @@ Resembling a chamber musical more than a traditional book musical, it is based o
 - `wikipedia` — [Triumph of Love (musical)](https://en.wikipedia.org/wiki/Triumph_of_Love_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

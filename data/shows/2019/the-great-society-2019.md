@@ -548,7 +548,22 @@ wikipedia:
   summary: "The Great Society may refer to: \n\nGreat Society, a program of domestic legislation initiated by U.S. President Lyndon B. Johnson\nThe Great Society (band), a 1960s rock band from San Francisco featuring Grace Slick, which took its name from Johnson's initiative\nThe Great Society (play) by Robert Schenkkan, a follow-up to All the Way (play), both about  Lyndon Johnson's presidency"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333223-2020-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2020
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Tom Watson"
+    recipient_type: "person"
+    person_id: "105667"
+    productions:
+      - "The Great Society"
+    production_ids:
+      - "bway-333223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-societyvivian-beaumont-theater-2019-2020"
 source_material:
   work: null
   author: null
@@ -560,7 +575,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -577,6 +591,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Great Society
@@ -764,7 +781,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Outstanding Wig and Hair Design | Tom Watson | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -780,10 +803,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great Society](https://en.wikipedia.org/wiki/The_Great_Society) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

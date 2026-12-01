@@ -535,6 +535,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11444-2005-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2005
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
+  - id: "playbill-11444-2005-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2005
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A Streetcar Named Desire"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
+  - id: "playbill-11444-2005-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2005
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
+  - id: "playbill-11444-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Amy Ryan"
+    recipient_type: "person"
+    person_id: "4427"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
+  - id: "playbill-11444-2005-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2005
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Chris Bauer"
+    recipient_type: "person"
+    person_id: "17675"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
+  - id: "playbill-11444-2005-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2005
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "A Streetcar Named Desire"
+    production_ids:
+      - "bway-11444"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-streetcar-named-desire-studio-54-vault-0000004925"
 source_material:
   work: null
   author: null
@@ -562,6 +652,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -755,15 +848,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Featured Role – Play) | Amy Ryan | nominated |
 | 2005 | Costume Design (Play) | William Ivey Long | nominated |
 | 2005 | Lighting Design (Play) | Donald Holder | nominated |
+| 2005 | Outstanding Set Design for a Play | Robert Brill | nominated |
+| 2005 | Outstanding Revival of a Play | A Streetcar Named Desire | nominated |
+| 2005 | Outstanding Set Design | Robert Brill | nominated |
+| 2005 | Outstanding Featured Actress in a Play | Amy Ryan | won |
+| 2005 | Outstanding Featured Actor in a Play | Chris Bauer | nominated |
+| 2005 | Outstanding Actress in a Play | Natasha Richardson | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -792,3 +891,4 @@ Later, Stanley repeats gossip to Stella from a seedy salesman with contacts in L
 - `wikipedia` — [A Streetcar Named Desire](https://en.wikipedia.org/wiki/A_Streetcar_Named_Desire) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

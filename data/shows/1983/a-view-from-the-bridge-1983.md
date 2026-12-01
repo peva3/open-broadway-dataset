@@ -334,6 +334,36 @@ awards:
     note: "Produced by Zev Bufman and Sidney Schlenker"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-311809-1983-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1983
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Alan Feinstein"
+    recipient_type: "person"
+    person_id: "1810"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311809"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-ambassador-theatre-vault-0000000986"
+  - id: "playbill-311809-1983-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1983
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Tony Lo Bianco"
+    recipient_type: "person"
+    person_id: "105918"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-311809"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-ambassador-theatre-vault-0000000986"
 source_material:
   work: null
   author: null
@@ -360,6 +390,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -519,14 +552,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Play) | Tony Lo Bianco | nominated |
 | 1983 | Revival | A View From the Bridge | nominated |
+| 1983 | Outstanding Featured Actor in a Play | Alan Feinstein | won |
+| 1983 | Outstanding Actor in a Play | Tony Lo Bianco | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -550,3 +585,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -769,6 +769,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "playbill-6372-1966-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1966
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Cullum"
+    recipient_type: "person"
+    person_id: "57195"
+    productions:
+      - "On a Clear Day You Can See Forever"
+    production_ids:
+      - "bway-6372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-a-clear-day-you-can-see-forever-mark-hellinger-theatre-vault-0000005805"
 source_material:
   work: null
   author: null
@@ -796,6 +811,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1028,15 +1046,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Actor (Musical) | John Cullum | nominated |
 | 1966 | Actress (Musical) | Barbara Harris | nominated |
 | 1966 | Original Musical Score | Burton Lane and Alan Jay Lerner | nominated |
+| 1966 | Theatre World Award | John Cullum | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1067,3 +1086,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On a Clear Day You Can See Forever](https://en.wikipedia.org/wiki/On_a_Clear_Day_You_Can_See_Forever) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

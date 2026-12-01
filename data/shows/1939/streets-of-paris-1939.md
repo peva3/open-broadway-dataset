@@ -1134,7 +1134,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+No award nominations or wins recorded for this production.
 
 ## Adaptations and Recordings
 

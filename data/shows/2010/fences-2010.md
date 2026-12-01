@@ -548,6 +548,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329663-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Fences"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Chris Chalk"
+    recipient_type: "person"
+    person_id: "17684"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2010
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Branford Marsalis"
+    recipient_type: "person"
+    person_id: "12688"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2010
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Fences"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Fences"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2010
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: "63500"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2010
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Denzel Washington"
+    recipient_type: "person"
+    person_id: "23105"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
+  - id: "playbill-329663-2010-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2010
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Chris Chalk"
+    recipient_type: "person"
+    person_id: "17684"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-329663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-cort-theatre-vault-0000003462"
 source_material:
   work: null
   author: null
@@ -575,6 +725,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -755,9 +908,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 10 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Play) | Denzel Washington | won |
 | 2010 | Actress (Play) | Viola Davis | won |
@@ -769,8 +922,18 @@ Tony Awards: 3 wins, 7 nominations.
 | 2010 | Revival (Play) | Fences | won |
 | 2010 | Scenic Design (Play) | Santo Loquasto | nominated |
 | 2010 | Sound Design (Play) | Acme Sound Partners | nominated |
+| 2010 | Outstanding Revival of a Play | Fences | won |
+| 2010 | Outstanding Featured Actor in a Play | Chris Chalk | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Viola Davis | won |
+| 2010 | Outstanding Music in a Play | Branford Marsalis | won |
+| 2010 | Distinguished Revival of a Play | Fences | nominated |
+| 2010 | Outstanding Revival of a Play | Fences | won |
+| 2010 | Outstanding Actress in a Play | Viola Davis | won |
+| 2010 | Outstanding Director of a Play | Kenny Leon | nominated |
+| 2010 | Outstanding Actor in a Play | Denzel Washington | won |
+| 2010 | Theatre World Award | Chris Chalk | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -797,3 +960,4 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 - `wikipedia` — [Fences (play)](https://en.wikipedia.org/wiki/Fences_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

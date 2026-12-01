@@ -1388,6 +1388,276 @@ awards:
     note: "Music & Lyrics: William Finn"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-9580-2005-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2005
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "William Finn"
+    recipient_type: "person"
+    person_id: "110610"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2005
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "William Finn"
+    recipient_type: "person"
+    person_id: "110610"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jay Reiss"
+    recipient_type: "person"
+    person_id: "53342"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Dan Fogler"
+    recipient_type: "person"
+    person_id: "20645"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Sarah Saltzberg"
+    recipient_type: "person"
+    person_id: "98795"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-04"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Derrick Baskin"
+    recipient_type: "person"
+    person_id: "23153"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-05"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Deborah S. Craig"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-06"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jesse Tyler Ferguson"
+    recipient_type: "person"
+    person_id: "55132"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-07"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Lisa Howard"
+    recipient_type: "person"
+    person_id: "67996"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-ensemble-performance-08"
+    award: "Outstanding Ensemble Performance"
+    year: 2005
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jose Llana"
+    recipient_type: "person"
+    person_id: "59311"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2005
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The 25th Annual Putnam County Spelling Bee"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2005
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Rachel Sheinkin"
+    recipient_type: "person"
+    person_id: "90876"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2005
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The 25th Annual Putnam County Spelling Bee"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Dan Fogler"
+    recipient_type: "person"
+    person_id: "20645"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
+  - id: "playbill-9580-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Dan Fogler"
+    recipient_type: "person"
+    person_id: "20645"
+    productions:
+      - "The 25th Annual Putnam County Spelling Bee"
+    production_ids:
+      - "bway-9580"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-25th-annual-putnam-county-spelling-bee-circle-in-the-square-theatre-vault-0000003219"
 source_material:
   work: null
   author: null
@@ -1415,6 +1685,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1658,9 +1931,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 16 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Featured Role – Musical) | Dan Fogler | won |
 | 2005 | Actress (Featured Role – Musical) | Celia Keenan-Bolger | nominated |
@@ -1668,8 +1941,26 @@ Tony Awards: 2 wins, 4 nominations.
 | 2005 | Director (Musical) | James Lapine | nominated |
 | 2005 | Musical | The 25th Annual Putnam County Spelling Bee | nominated |
 | 2005 | Original Musical Score | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Outstanding Music | William Finn | nominated |
+| 2005 | Outstanding Lyrics | William Finn | nominated |
+| 2005 | Outstanding Ensemble Performance | Jay Reiss | won |
+| 2005 | Outstanding Ensemble Performance | Dan Fogler | won |
+| 2005 | Outstanding Ensemble Performance | Sarah Saltzberg | won |
+| 2005 | Outstanding Ensemble Performance | Celia Keenan-Bolger | won |
+| 2005 | Outstanding Ensemble Performance | Derrick Baskin | won |
+| 2005 | Outstanding Ensemble Performance | Deborah S. Craig | won |
+| 2005 | Outstanding Ensemble Performance | Jesse Tyler Ferguson | won |
+| 2005 | Outstanding Ensemble Performance | Lisa Howard | won |
+| 2005 | Outstanding Ensemble Performance | Jose Llana | won |
+| 2005 | Outstanding Musical | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Outstanding Director of a Musical | James Lapine | won |
+| 2005 | Outstanding Book of a Musical | Rachel Sheinkin | won |
+| 2005 | Distinguished Production of a Musical | The 25th Annual Putnam County Spelling Bee | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Dan Fogler | won |
+| 2005 | Theatre World Award | Celia Keenan-Bolger | won |
+| 2005 | Theatre World Award | Dan Fogler | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1698,3 +1989,4 @@ Marcy reveals more about her stressful life ("I Speak Six …
 - `wikipedia` — [The 25th Annual Putnam County Spelling Bee](https://en.wikipedia.org/wiki/The_25th_Annual_Putnam_County_Spelling_Bee) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1026,6 +1026,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "playbill-3759-1960-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1960
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Bye Bye Birdie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bye Bye Birdie"
+    production_ids:
+      - "bway-3759"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bye-bye-birdie-martin-beck-theatre-vault-0000008258"
 source_material:
   work: null
   author: null
@@ -1053,6 +1068,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1312,9 +1330,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 6 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actor (Featured Role – Musical) | Dick Van Dyke | won |
 | 1961 | Actor (Featured Role – Musical) | Dick Gautier | nominated |
@@ -1325,8 +1343,9 @@ Tony Awards: 5 wins, 4 nominations.
 | 1961 | Musical | Bye, Bye Birdie | won |
 | 1961 | Producer (Musical) | Edward Padula | won |
 | 1961 | Scenic Design (Musical) | Robert Randolph | nominated |
+| 1960 | Outstanding Musical | Bye Bye Birdie | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1358,3 +1377,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bye Bye Birdie](https://en.wikipedia.org/wiki/Bye_Bye_Birdie) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

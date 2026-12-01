@@ -344,6 +344,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "How I Learned to Drive"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "David Morse"
+    recipient_type: "person"
+    person_id: "22080"
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "How I Learned to Drive"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2022
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "How I Learned to Drive"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2022
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Johanna Day"
+    recipient_type: "person"
+    person_id: "56690"
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2022
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "David Morse"
+    recipient_type: "person"
+    person_id: "22080"
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-howilearnedtodrive-2022-04-03-2022-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2022
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "How I Learned to Drive"
+    production_ids:
+      - "pb-howilearnedtodrive-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-i-learned-to-drivesamuel-j-friedman-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -369,6 +474,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -520,15 +628,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 4 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Play | How I Learned to Drive | nominated |
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | David Morse | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | Mary-Louise Parker | nominated |
+| 2022 | Outstanding Revival of a Play | How I Learned to Drive | won |
+| 2022 | Distinguished Performance | David Morse | nominated |
+| 2022 | Outstanding Revival of a Play | How I Learned to Drive | nominated |
+| 2022 | Outstanding Revival of a Broadway or Off-Broadway Play | How I Learned to Drive | nominated |
+| 2022 | Special Achievement Award | Johanna Day | won |
+| 2022 | Special Achievement Award | David Morse | won |
+| 2022 | Special Achievement Award | Mary-Louise Parker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -554,3 +669,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

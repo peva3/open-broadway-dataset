@@ -398,6 +398,21 @@ awards:
     note: "by David Rabe. Produced by Icarus Productions, Frederick M. Zollo, Ivan Bloch and ERB Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-323851-1985-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1985
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Judith Ivey"
+    recipient_type: "person"
+    person_id: "60704"
+    productions:
+      - "Hurlyburly"
+    production_ids:
+      - "bway-323851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hurlyburly-ethel-barrymore-theatre-vault-0000004315"
 source_material:
   work: null
   author: null
@@ -425,6 +440,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -582,16 +600,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Featured Role – Play) | William Hurt | nominated |
 | 1985 | Actress (Featured Role – Play) | Judith Ivey | won |
 | 1985 | Actress (Featured Role – Play) | Sigourney Weaver | nominated |
 | 1985 | Play | Hurlyburly | nominated |
+| 1985 | Outstanding Featured Actress in a Play | Judith Ivey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -616,3 +635,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Hurlyburly](https://en.wikipedia.org/wiki/Hurlyburly) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

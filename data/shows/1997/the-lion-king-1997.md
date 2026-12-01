@@ -11166,6 +11166,426 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-5600-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 1998
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "Michael Curry"
+    recipient_type: "person"
+    person_id: "78569"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-puppet-design-01"
+    award: "Outstanding Puppet Design"
+    year: 1998
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Tsidii Le Loka"
+    recipient_type: "person"
+    person_id: "106282"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Garth Fagan"
+    recipient_type: "person"
+    person_id: "37662"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Robert Elhai"
+    recipient_type: "person"
+    person_id: "94049"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "David Metzger"
+    recipient_type: "person"
+    person_id: "22060"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-orchestrations-02"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Fowler"
+    recipient_type: "person"
+    person_id: "pbp-brucefowler"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1998
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Lion King"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1998
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Richard Hudson"
+    recipient_type: "person"
+    person_id: "92832"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1998
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Tony Meola"
+    recipient_type: "person"
+    person_id: "105935"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Geoff Hoyle"
+    recipient_type: "person"
+    person_id: "38169"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Max Casella"
+    recipient_type: "person"
+    person_id: "77307"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1998
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Lion King"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-best-musical-00"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "won"
+    recipient: "Elton John"
+    recipient_type: "person"
+    person_id: "30468"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-best-musical-01"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "won"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-best-musical-02"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "won"
+    recipient: "Irene Mecchi"
+    recipient_type: "person"
+    person_id: "pbp-irenemecchi"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-best-musical-03"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "won"
+    recipient: "Roger Allers"
+    recipient_type: "person"
+    person_id: "pbp-rogerallers"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Julie Taymor"
+    recipient_type: "person"
+    person_id: "61244"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Garth Fagan"
+    recipient_type: "person"
+    person_id: "37662"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1998
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Lion King"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Tsidii Le Loka"
+    recipient_type: "person"
+    person_id: "106282"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1998
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Richard Hudson"
+    recipient_type: "person"
+    person_id: "92832"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
+  - id: "playbill-5600-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Max Casella"
+    recipient_type: "person"
+    person_id: "77307"
+    productions:
+      - "The Lion King"
+    production_ids:
+      - "bway-5600"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lion-king-new-amsterdam-theatre-vault-0000008729"
 source_material:
   work: null
   author: null
@@ -11194,6 +11614,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -12017,9 +12440,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 6 wins, 5 nominations.
+Awards: 26 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Musical) | Samuel E. Wright | nominated |
 | 1998 | Actress (Featured Role – Musical) | Tsidii Le Loka | nominated |
@@ -12032,8 +12455,36 @@ Tony Awards: 6 wins, 5 nominations.
 | 1998 | Orchestrations | Robert Elhai, David Metzger and Bruce Fowler | nominated |
 | 1998 | Original Musical Score | The Lion King | nominated |
 | 1998 | Scenic Designer | Richard Hudson | won |
+| 1998 | Outstanding Lighting Design | Donald Holder | won |
+| 1998 | Outstanding Puppet Design | Michael Curry | won |
+| 1998 | Outstanding Puppet Design | Julie Taymor | won |
+| 1998 | Outstanding Featured Actress in a Musical | Tsidii Le Loka | won |
+| 1998 | Outstanding Director of a Musical | Julie Taymor | won |
+| 1998 | Outstanding Choreography | Garth Fagan | won |
+| 1998 | Outstanding Orchestrations | Robert Elhai | nominated |
+| 1998 | Outstanding Orchestrations | David Metzger | nominated |
+| 1998 | Outstanding Orchestrations | Bruce Fowler | nominated |
+| 1998 | Outstanding Musical | The Lion King | nominated |
+| 1998 | Outstanding Set Design for a Musical | Richard Hudson | won |
+| 1998 | Outstanding Sound Design | Tony Meola | won |
+| 1998 | Outstanding Featured Actor in a Musical | Geoff Hoyle | nominated |
+| 1998 | Outstanding Costume Design | Julie Taymor | won |
+| 1998 | Outstanding Featured Actor in a Musical | Max Casella | nominated |
+| 1998 | Distinguished Production of a Musical | The Lion King | nominated |
+| 1998 | Best Musical | Elton John | won |
+| 1998 | Best Musical | Tim Rice | won |
+| 1998 | Best Musical | Irene Mecchi | won |
+| 1998 | Best Musical | Roger Allers | won |
+| 1998 | Outstanding Director of a Musical | Julie Taymor | won |
+| 1998 | Outstanding Costume Design | Julie Taymor | won |
+| 1998 | Outstanding Choreography | Garth Fagan | won |
+| 1998 | Outstanding New Broadway Musical | The Lion King | nominated |
+| 1998 | Outstanding Lighting Design | Donald Holder | won |
+| 1998 | Outstanding Featured Actress in a Musical | Tsidii Le Loka | won |
+| 1998 | Outstanding Set Design | Richard Hudson | won |
+| 1998 | Theatre World Award | Max Casella | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -12064,3 +12515,4 @@ The chorus, dressed in colorful clothes with ornate bird puppets and kites, begi
 - `wikipedia` — [The Lion King (musical)](https://en.wikipedia.org/wiki/The_Lion_King_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

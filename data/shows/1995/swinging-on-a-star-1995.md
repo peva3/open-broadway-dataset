@@ -500,6 +500,96 @@ awards:
     note: "Produced by Richard Seader, Mary Burke Kramer, Paul B. Berkowsky, Angels of the Arts"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Lewis Cleale"
+    recipient_type: "person"
+    person_id: "67007"
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
+  - id: "playbill-7451-1996-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
+  - id: "playbill-7451-1996-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1996
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
+  - id: "playbill-7451-1996-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kathy Fitzgerald"
+    recipient_type: "person"
+    person_id: "62717"
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
+  - id: "playbill-7451-1996-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1996
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Swinging on a Star"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
+  - id: "playbill-7451-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Swinging on a Star"
+    production_ids:
+      - "bway-7451"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swinging-on-a-star-music-box-theatre-vault-0000002580"
 source_material:
   work: null
   author: null
@@ -527,6 +617,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -729,13 +822,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Musical | Swinging on a Star | nominated |
+| 1996 | Outstanding Featured Actor in a Musical | Lewis Cleale | nominated |
+| 1996 | Outstanding Featured Actor in a Musical | Michael McGrath | nominated |
+| 1996 | Outstanding Choreography | Kathleen Marshall | nominated |
+| 1996 | Outstanding Featured Actress in a Musical | Kathy Fitzgerald | nominated |
+| 1996 | Outstanding New Broadway Musical | Swinging on a Star | nominated |
+| 1996 | Theatre World Award | Michael McGrath | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -757,3 +856,4 @@ No plot summary recorded.
 - `wikipedia` — [Swinging on a Star (musical)](https://en.wikipedia.org/wiki/Swinging_on_a_Star_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

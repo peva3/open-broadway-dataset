@@ -645,6 +645,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1993
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Marshall Grant"
+    recipient_type: "person"
+    person_id: "22041"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1993
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1993
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1993
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ron Leibman"
+    recipient_type: "person"
+    person_id: "95642"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1993
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1993
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1993
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1993
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kathleen Chalfant"
+    recipient_type: "person"
+    person_id: "62449"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1993
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-best-play-00"
+    award: "Best Play"
+    year: 1993
+    category: "Best Play"
+    result: "won"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1994-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1994
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Angels in America: Millennium Approaches"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1994-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1994
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Jeffrey Wright"
+    recipient_type: "person"
+    person_id: "54370"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1993
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
+  - id: "playbill-311782-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "Angels in America: Millennium Approaches"
+    production_ids:
+      - "bway-311782"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-millennium-approaches-walter-kerr-theatre-vault-0000010052"
 source_material:
   work: null
   author: null
@@ -668,6 +893,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -853,9 +1081,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 5 nominations.
+Awards: 15 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Play) | Ron Leibman | won |
 | 1993 | Actor (Featured Role – Play) | Stephen Spinella | won |
@@ -866,8 +1094,23 @@ Tony Awards: 4 wins, 5 nominations.
 | 1993 | Lighting Designer | Jules Fisher | nominated |
 | 1993 | Play | Angels in America: Millennium Approaches | won |
 | 1993 | Scenic Designer | Robin Wagner | nominated |
+| 1993 | Outstanding Featured Actor in a Play | David Marshall Grant | nominated |
+| 1993 | Outstanding Lighting Design | Jules Fisher | nominated |
+| 1993 | Outstanding New Play | Tony Kushner | won |
+| 1993 | Outstanding Actor in a Play | Ron Leibman | won |
+| 1993 | Outstanding Director of a Play | George C. Wolfe | won |
+| 1993 | Outstanding Featured Actor in a Play | Joe Mantello | won |
+| 1993 | Outstanding Featured Actor in a Play | Stephen Spinella | won |
+| 1993 | Outstanding Featured Actress in a Play | Kathleen Chalfant | nominated |
+| 1993 | Outstanding Featured Actress in a Play | Marcia Gay Harden | nominated |
+| 1993 | Best Play | Tony Kushner | won |
+| 1994 | Outstanding New Broadway Play | Angels in America: Millennium Approaches | won |
+| 1994 | Outstanding Debut Performance | Jeffrey Wright | won |
+| 1993 | Pulitzer Prize for Drama | Tony Kushner | won |
+| 1993 | Theatre World Award | Stephen Spinella | won |
+| 1993 | Theatre World Award | Marcia Gay Harden | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -891,3 +1134,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

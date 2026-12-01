@@ -408,6 +408,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11372-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Anthony Chisholm"
+    recipient_type: "person"
+    person_id: "6146"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
+  - id: "playbill-11372-2007-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2007
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
+  - id: "playbill-11372-2007-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2007
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
+  - id: "playbill-11372-2007-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2007
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Radio Golf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
+  - id: "playbill-11372-2007-best-american-play-00"
+    award: "Best American Play"
+    year: 2007
+    category: "Best American Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
+  - id: "playbill-11372-2007-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2007
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Radio Golf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Radio Golf"
+    production_ids:
+      - "bway-11372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/radio-golf-cort-theatre-vault-0000003467"
 source_material:
   work: null
   author: null
@@ -435,6 +525,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -606,16 +699,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Featured Role – Play) | Anthony Chisholm | nominated |
 | 2007 | Actor (Featured Role – Play) | John Earl Jelks | nominated |
 | 2007 | Play | Radio Golf | nominated |
 | 2007 | Scenic Design (Play) | David Gallo | nominated |
+| 2007 | Outstanding Featured Actor in a Play | Anthony Chisholm | nominated |
+| 2007 | Outstanding Play | August Wilson | nominated |
+| 2007 | Outstanding Set Design for a Play | David Gallo | nominated |
+| 2007 | Distinguished Production of a Play | Radio Golf | nominated |
+| 2007 | Best American Play | August Wilson | won |
+| 2007 | Outstanding New Broadway Play | Radio Golf | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -638,3 +737,4 @@ A complication arises when Harmond discovers that the house at 1839 Wylie, slate
 - `wikipedia` — [Radio Golf](https://en.wikipedia.org/wiki/Radio_Golf) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

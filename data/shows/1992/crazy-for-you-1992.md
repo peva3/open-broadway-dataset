@@ -2239,6 +2239,216 @@ awards:
     note: "Produced by Roger Horchow and Elizabeth Williams"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-4146-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1992
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Bruce Adler"
+    recipient_type: "person"
+    person_id: "13115"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Michele Pawk"
+    recipient_type: "person"
+    person_id: "79390"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1992
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1992
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Roger Horchow"
+    recipient_type: "person"
+    person_id: "95395"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1992
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Crazy for You"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1992
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Robin Wagner"
+    recipient_type: "person"
+    person_id: "95189"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
+  - id: "playbill-4146-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Harry Groener"
+    recipient_type: "person"
+    person_id: "44009"
+    productions:
+      - "Crazy for You"
+    production_ids:
+      - "bway-4146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crazy-for-you-shubert-theatre-vault-0000010467"
 source_material:
   work: null
   author: null
@@ -2266,6 +2476,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2588,9 +2801,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 6 nominations.
+Awards: 10 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Musical) | Harry Groener | nominated |
 | 1992 | Actress (Musical) | Jodi Benson | nominated |
@@ -2601,8 +2814,22 @@ Tony Awards: 3 wins, 6 nominations.
 | 1992 | Director (Musical) | Mike Ockrent | nominated |
 | 1992 | Lighting Designer | Paul Gallo | nominated |
 | 1992 | Musical | Crazy for You | won |
+| 1992 | Outstanding Set Design | Robin Wagner | nominated |
+| 1992 | Outstanding Choreography | Susan Stroman | won |
+| 1992 | Outstanding Director of a Musical | Mike Ockrent | nominated |
+| 1992 | Outstanding Featured Actor in a Musical | Bruce Adler | nominated |
+| 1992 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1992 | Outstanding Featured Actress in a Musical | Michele Pawk | nominated |
+| 1992 | Outstanding Orchestrations | William David Brohn | nominated |
+| 1992 | Outstanding Musical | Roger Horchow | won |
+| 1992 | Outstanding New Broadway Musical | Crazy for You | won |
+| 1992 | Outstanding Choreography | Susan Stroman | won |
+| 1992 | Outstanding Set Design | Robin Wagner | won |
+| 1992 | Outstanding Costume Design | William Ivey Long | won |
+| 1992 | Outstanding Lighting Design | Paul Gallo | won |
+| 1992 | Outstanding Actor in a Musical | Harry Groener | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2636,3 +2863,4 @@ Zangler finds Tess, but refuses her …
 - `wikipedia` — [Crazy for You (musical)](https://en.wikipedia.org/wiki/Crazy_for_You_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

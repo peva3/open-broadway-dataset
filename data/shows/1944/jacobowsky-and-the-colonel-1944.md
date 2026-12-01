@@ -350,7 +350,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322663-1944-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1944
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Franz Werfel"
+    recipient_type: "person"
+    person_id: "36260"
+    productions:
+      - "Jacobowsky and the Colonel"
+    production_ids:
+      - "bway-322663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jacobowsky-and-the-colonel-martin-beck-theatre-vault-0000008300"
+  - id: "playbill-322663-1944-best-foreign-play-01"
+    award: "Best Foreign Play"
+    year: 1944
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "S. N. Behrman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jacobowsky and the Colonel"
+    production_ids:
+      - "bway-322663"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jacobowsky-and-the-colonel-martin-beck-theatre-vault-0000008300"
 source_material:
   work: null
   author: null
@@ -368,7 +398,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -377,6 +406,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jacobowsky and the Colonel
@@ -522,7 +554,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1944 | Best Foreign Play | Franz Werfel | won |
+| 1944 | Best Foreign Play | S. N. Behrman | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -541,10 +580,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

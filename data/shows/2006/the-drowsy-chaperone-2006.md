@@ -1416,6 +1416,441 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-10647-2006-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2006
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2006
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2006
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2006
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2006
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2006
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2006
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2006
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Don McKellar"
+    recipient_type: "person"
+    person_id: "24044"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2006
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2006
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Greg Morrison"
+    recipient_type: "person"
+    person_id: "41897"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2006
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Lisa Lambert"
+    recipient_type: "person"
+    person_id: "pbp-lisalambert"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2006
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Greg Morrison"
+    recipient_type: "person"
+    person_id: "41897"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2006
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Lisa Lambert"
+    recipient_type: "person"
+    person_id: "pbp-lisalambert"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Eddie Korbich"
+    recipient_type: "person"
+    person_id: "26768"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2006
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2006
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-best-musical-00"
+    award: "Best Musical"
+    year: 2006
+    category: "Best Musical"
+    result: "won"
+    recipient: "Greg Morrison"
+    recipient_type: "person"
+    person_id: "41897"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-best-musical-01"
+    award: "Best Musical"
+    year: 2006
+    category: "Best Musical"
+    result: "won"
+    recipient: "Lisa Lambert"
+    recipient_type: "person"
+    person_id: "pbp-lisalambert"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-best-musical-02"
+    award: "Best Musical"
+    year: 2006
+    category: "Best Musical"
+    result: "won"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-best-musical-03"
+    award: "Best Musical"
+    year: 2006
+    category: "Best Musical"
+    result: "won"
+    recipient: "Don McKellar"
+    recipient_type: "person"
+    person_id: "24044"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2006
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2006
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2006
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2006
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2006
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "The Drowsy Chaperone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
+  - id: "playbill-10647-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Drowsy Chaperone"
+    production_ids:
+      - "bway-10647"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-drowsy-chaperone-marquis-theatre-vault-0000008180"
 source_material:
   work: null
   author: null
@@ -1443,6 +1878,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1716,9 +2154,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 8 nominations.
+Awards: 24 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Musical) | Bob Martin | nominated |
 | 2006 | Actress (Musical) | Sutton Foster | nominated |
@@ -1733,8 +2171,37 @@ Tony Awards: 5 wins, 8 nominations.
 | 2006 | Orchestrations | Larry Blank | nominated |
 | 2006 | Original Musical Score | The Drowsy Chaperone | won |
 | 2006 | Scenic Design (Musical) | David Gallo | won |
+| 2006 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2006 | Outstanding Musical | The Drowsy Chaperone | won |
+| 2006 | Outstanding Featured Actress in a Musical | Beth Leavel | won |
+| 2006 | Outstanding Actor in a Musical | Bob Martin | nominated |
+| 2006 | Outstanding Set Design for a Musical | David Gallo | won |
+| 2006 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2006 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
+| 2006 | Outstanding Orchestrations | Larry Blank | nominated |
+| 2006 | Outstanding Book of a Musical | Bob Martin | won |
+| 2006 | Outstanding Book of a Musical | Don McKellar | won |
+| 2006 | Outstanding Sound Design | Acme Sound Partners | nominated |
+| 2006 | Outstanding Music | Greg Morrison | won |
+| 2006 | Outstanding Music | Lisa Lambert | won |
+| 2006 | Outstanding Lyrics | Greg Morrison | won |
+| 2006 | Outstanding Lyrics | Lisa Lambert | won |
+| 2006 | Outstanding Featured Actor in a Musical | Eddie Korbich | nominated |
+| 2006 | Outstanding Costume Design | Gregg Barnes | won |
+| 2006 | Distinguished Production of a Musical | The Drowsy Chaperone | nominated |
+| 2006 | Best Musical | Greg Morrison | won |
+| 2006 | Best Musical | Lisa Lambert | won |
+| 2006 | Best Musical | Bob Martin | won |
+| 2006 | Best Musical | Don McKellar | won |
+| 2006 | Outstanding New Broadway Musical | The Drowsy Chaperone | nominated |
+| 2006 | Outstanding Costume Design | Gregg Barnes | won |
+| 2006 | Outstanding Set Design | David Gallo | won |
+| 2006 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2006 | Outstanding Featured Actress in a Musical | Beth Leavel | won |
+| 2006 | Outstanding New Score | The Drowsy Chaperone | won |
+| 2006 | Theatre World Award | Bob Martin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1762,3 +2229,4 @@ In Janet's room, Janet is having doubts about whether Robert really loves her, a
 - `wikipedia` — [The Drowsy Chaperone](https://en.wikipedia.org/wiki/The_Drowsy_Chaperone) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

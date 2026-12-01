@@ -820,6 +820,156 @@ awards:
     note: "by Wendy Wasserstein. Produced by Lincoln Center Theatre, André Bishop, and Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-324027-1993-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1993
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Wendy Wasserstein"
+    recipient_type: "person"
+    person_id: "109717"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1993
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1993
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Robert Klein"
+    recipient_type: "person"
+    person_id: "94354"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1993
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Madeline Kahn"
+    recipient_type: "person"
+    person_id: "71322"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1993
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1993
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Sisters Rosensweig"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Alexander"
+    recipient_type: "person"
+    person_id: "52452"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Madeline Kahn"
+    recipient_type: "person"
+    person_id: "71322"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
+  - id: "playbill-324027-1993-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1993
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Robert Klein"
+    recipient_type: "person"
+    person_id: "94354"
+    productions:
+      - "The Sisters Rosensweig"
+    production_ids:
+      - "bway-324027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sisters-rosensweig-ethel-barrymore-theatre-vault-0000004305"
 source_material:
   work: null
   author: null
@@ -847,6 +997,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1030,17 +1183,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 7 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actress (Play) | Madeline Kahn | won |
 | 1993 | Actress (Play) | Jane Alexander | nominated |
 | 1993 | Costume Designer | Jane Greenwood | nominated |
 | 1993 | Director (Play) | Daniel Sullivan | nominated |
 | 1993 | Play | The Sisters Rosensweig | nominated |
+| 1993 | Outstanding New Play | Wendy Wasserstein | nominated |
+| 1993 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 1993 | Outstanding Actress in a Play | Jane Alexander | won |
+| 1993 | Outstanding Featured Actor in a Play | Robert Klein | nominated |
+| 1993 | Outstanding Featured Actress in a Play | Madeline Kahn | won |
+| 1993 | Outstanding Director of a Play | Daniel Sullivan | won |
+| 1993 | Outstanding New Broadway Play | The Sisters Rosensweig | won |
+| 1993 | Outstanding Actress in a Play | Jane Alexander | nominated |
+| 1993 | Outstanding Actress in a Play | Madeline Kahn | won |
+| 1993 | Outstanding Actor in a Play | Robert Klein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1062,3 +1225,4 @@ Sara, who lives in London, is a representative for a major Hong Kong bank and is
 - `wikipedia` — [The Sisters Rosensweig](https://en.wikipedia.org/wiki/The_Sisters_Rosensweig) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

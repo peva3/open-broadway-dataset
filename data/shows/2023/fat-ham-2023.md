@@ -487,6 +487,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2023
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Mikaal Sulaiman"
+    recipient_type: "person"
+    person_id: "pbp-mikaalsulaiman"
+    productions:
+      - "Fat Ham"
+    production_ids:
+      - "pb-fatham-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
+  - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2023
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "James Ijames"
+    recipient_type: "person"
+    person_id: "pbp-jamesijames"
+    productions:
+      - "Fat Ham"
+    production_ids:
+      - "pb-fatham-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
+  - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2023
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "James Ijames"
+    recipient_type: "person"
+    person_id: "pbp-jamesijames"
+    productions:
+      - "Fat Ham"
+    production_ids:
+      - "pb-fatham-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
+  - id: "playbill-pb-fatham-2023-03-26-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Marcel Spears"
+    recipient_type: "person"
+    person_id: "pbp-marcelspears"
+    productions:
+      - "Fat Ham"
+    production_ids:
+      - "pb-fatham-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
+  - id: "playbill-pb-fatham-2023-03-26-2023-outstanding-ensemble-in-an-off-broadway-show-00"
+    award: "Outstanding Ensemble in an Off-Broadway Show"
+    year: 2023
+    category: "Outstanding Ensemble in an Off-Broadway Show"
+    result: "won"
+    recipient: "James Ijames"
+    recipient_type: "person"
+    person_id: "pbp-jamesijames"
+    productions:
+      - "Fat Ham"
+    production_ids:
+      - "pb-fatham-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fat-ham-broadway-american-airlines-theatre-2023"
 source_material:
   work: null
   author: null
@@ -512,6 +587,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -673,17 +751,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Play | Fat Ham | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Nikki Crawford | nominated |
 | 2023 | Best Costume Design of a Play | Dominique Fawn Hill | nominated |
 | 2023 | Best Lighting Design of a Play | Bradley King | nominated |
 | 2023 | Best Direction of a Play | Saheem Ali | nominated |
+| 2023 | Outstanding Sound Design of a Play | Mikaal Sulaiman | nominated |
+| 2023 | Outstanding Play | James Ijames | nominated |
+| 2023 | Outstanding Production of a Play | James Ijames | nominated |
+| 2023 | Distinguished Performance | Marcel Spears | nominated |
+| 2023 | Outstanding Ensemble in an Off-Broadway Show | James Ijames | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -709,3 +792,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

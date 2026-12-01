@@ -332,6 +332,66 @@ awards:
     note: "Author: John Patrick Shanley Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330752-2014-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2014
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "John Patrick Shanley"
+    recipient_type: "person"
+    person_id: "58311"
+    productions:
+      - "Outside Mullingar"
+    production_ids:
+      - "bway-330752"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
+  - id: "playbill-330752-2014-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2014
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Peter Maloney"
+    recipient_type: "person"
+    person_id: "89312"
+    productions:
+      - "Outside Mullingar"
+    production_ids:
+      - "bway-330752"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
+  - id: "playbill-330752-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Outside Mullingar"
+    production_ids:
+      - "bway-330752"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
+  - id: "playbill-330752-2014-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2014
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Outside Mullingar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Outside Mullingar"
+    production_ids:
+      - "bway-330752"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/outside-mullingar-samuel-j-friedman-theatre-vault-0000014031"
 source_material:
   work: null
   author: null
@@ -360,6 +420,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -520,13 +583,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Play | Outside Mullingar | nominated |
+| 2014 | Outstanding Play | John Patrick Shanley | nominated |
+| 2014 | Outstanding Featured Actor in a Play | Peter Maloney | nominated |
+| 2014 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
+| 2014 | Outstanding New Broadway Play | Outside Mullingar | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -549,3 +616,4 @@ No plot summary recorded.
 - `wikipedia` — [Outside Mullingar](https://en.wikipedia.org/wiki/Outside_Mullingar) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

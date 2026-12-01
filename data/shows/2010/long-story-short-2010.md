@@ -188,7 +188,22 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329868-2011-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2011
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Colin Quinn"
+    recipient_type: "person"
+    person_id: "19335"
+    productions:
+      - "Colin Quinn: Long Story Short"
+    production_ids:
+      - "bway-329868"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/colin-quinn-long-story-shortbroadway-helen-hayes-theatre-2010"
 source_material:
   work: null
   author: null
@@ -206,7 +221,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -215,6 +229,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Long Story Short
@@ -341,7 +358,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Outstanding Solo Performance | Colin Quinn | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -360,10 +383,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

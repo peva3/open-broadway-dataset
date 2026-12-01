@@ -495,6 +495,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333313-2020-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2020
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Soldier's Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
+  - id: "playbill-333313-2020-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2020
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
+  - id: "playbill-333313-2020-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2020
+    category: "Outstanding Fight Choreography"
+    result: "won"
+    recipient: "Thomas Schall"
+    recipient_type: "person"
+    person_id: "104739"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
+  - id: "playbill-333313-2020-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2020
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Soldier's Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
+  - id: "playbill-333313-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
+  - id: "playbill-333313-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Blair Underwood"
+    recipient_type: "person"
+    person_id: "11701"
+    productions:
+      - "A Soldier's Play"
+    production_ids:
+      - "bway-333313"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-soldiers-playamerican-airlines-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -523,6 +613,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -693,9 +786,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Revival of a Play | A Soldier's Play | won |
 | 2020 | Best Performance by an Actor in a Leading Role in a Play | Blair Underwood | nominated |
@@ -704,8 +797,14 @@ Tony Awards: 2 wins, 5 nominations.
 | 2020 | Best Costume Design of a Play | Dede Ayite | nominated |
 | 2020 | Best Lighting Design of a Play | Allen Lee Hughes | nominated |
 | 2020 | Best Direction of a Play | Kenny Leon | nominated |
+| 2020 | Outstanding Revival of a Play | A Soldier's Play | won |
+| 2020 | Outstanding Featured Actor in a Play | David Alan Grier | nominated |
+| 2020 | Outstanding Fight Choreography | Thomas Schall | won |
+| 2020 | Outstanding Revival of a Play | A Soldier's Play | won |
+| 2020 | Distinguished Performance | David Alan Grier | nominated |
+| 2020 | Distinguished Performance | Blair Underwood | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -728,3 +827,4 @@ No plot summary recorded.
 - `wikipedia` — [A Soldier's Play](https://en.wikipedia.org/wiki/A_Soldier%27s_Play) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

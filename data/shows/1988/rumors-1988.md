@@ -684,6 +684,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-323944-1989-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1989
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Joseph G. Aulisi"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Rumors"
+    production_ids:
+      - "bway-323944"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/rumors-broadhurst-theatre-vault-0000002011"
 source_material:
   work: null
   author: null
@@ -711,6 +726,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,13 +894,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Featured Role – Play) | Christine Baranski | won |
+| 1989 | Outstanding Costume Design | Joseph G. Aulisi | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -908,3 +927,4 @@ As the guests finish dinner, the Cusacks and the Coopers have finally been infor
 - `wikipedia` — [Rumors (play)](https://en.wikipedia.org/wiki/Rumors_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

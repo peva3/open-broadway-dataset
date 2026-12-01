@@ -396,6 +396,21 @@ awards:
     note: "Producers: Manhattan Theatre Club, McCarter Theatre Center, Lynne Meadow, Barry Grove, Emily Mann, Jeffrey Woodward"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11405-2007-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2007
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Translations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Translations"
+    production_ids:
+      - "bway-11405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/translations-biltmore-theatre-vault-0000001515"
 source_material:
   work: null
   author: null
@@ -423,6 +438,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -605,13 +623,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Revival (Play) | Translations | nominated |
+| 2007 | Distinguished Revival of a Play | Translations | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -633,3 +652,4 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 - `wikipedia` — [Translations (play)](https://en.wikipedia.org/wiki/Translations_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

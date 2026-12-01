@@ -676,7 +676,97 @@ wikipedia:
   summary: "Broadway Bound is a semi-autobiographical play by Neil Simon. It is the last chapter in his Eugene trilogy, following Brighton Beach Memoirs and Biloxi Blues."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323917-1987-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1987
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Broadway Bound"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
+  - id: "playbill-323917-1987-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1987
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "John Randolph"
+    recipient_type: "person"
+    person_id: "58402"
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
+  - id: "playbill-323917-1987-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1987
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
+  - id: "playbill-323917-1987-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1987
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
+  - id: "playbill-323917-1987-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1987
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
+  - id: "playbill-323917-1987-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1987
+    category: "Pulitzer Prize for Drama"
+    result: "nominated"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "Broadway Bound"
+    production_ids:
+      - "bway-323917"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/broadway-bound-broadhurst-theatre-vault-0000002012"
 source_material:
   work: null
   author: null
@@ -688,7 +778,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -705,6 +794,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Broadway Bound
@@ -870,7 +962,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Outstanding New Play | Broadway Bound | nominated |
+| 1987 | Outstanding Featured Actor in a Play | John Randolph | won |
+| 1987 | Outstanding Actress in a Play | Linda Lavin | won |
+| 1987 | Outstanding Director of a Play | Gene Saks | nominated |
+| 1987 | Outstanding Actress in a Play | Linda Lavin | won |
+| 1987 | Pulitzer Prize for Drama | Neil Simon | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -886,10 +989,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Broadway Bound](https://en.wikipedia.org/wiki/Broadway_Bound) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

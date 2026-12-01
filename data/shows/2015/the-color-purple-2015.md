@@ -953,6 +953,201 @@ awards:
     note: "Producers: Scott Sanders Productions, Roy Furman, Oprah Winfrey, David Babani, Tom Siracusa, Caiola Productions, James Fantaci, Ted Liebowitz, Stephanie P. McClelland, James L. Nederlander, Darren Bagert, Candy Spelling, Adam Zotovich, Eric Falkenstein/Morris Berchard, Just for Laughs Theatricals/Tanya Link Productions, Adam S. Gordon, Jam Theatricals, Kelsey Grammer, Independent Presenters Netwo…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331203-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Cynthia Erivo"
+    recipient_type: "person"
+    person_id: "20198"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: "21111"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2016
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Joseph Joubert"
+    recipient_type: "person"
+    person_id: "59705"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2016
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Catherine Jayes"
+    recipient_type: "person"
+    person_id: "pbp-catherinejayes"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2016
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Jane Cox"
+    recipient_type: "person"
+    person_id: "52524"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2016
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Cynthia Erivo"
+    recipient_type: "person"
+    person_id: "20198"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: "21111"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Cynthia Erivo"
+    recipient_type: "person"
+    person_id: "20198"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
+  - id: "playbill-331203-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: "21111"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-331203"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple-bernard-b-jacobs-theatre-vault-0000014109"
 source_material:
   work: null
   author: null
@@ -980,6 +1175,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1205,16 +1403,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 8 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Musical) | Cynthia Erivo | won |
 | 2016 | Actress (Featured Role – Musical) | Danielle Brooks | nominated |
 | 2016 | Director (Musical) | John Doyle | nominated |
 | 2016 | Revival (Musical) | The Color Purple | won |
+| 2016 | Outstanding Revival of a Musical | The Color Purple | nominated |
+| 2016 | Outstanding Actress in a Musical | Cynthia Erivo | won |
+| 2016 | Outstanding Featured Actress in a Musical | Danielle Brooks | nominated |
+| 2016 | Outstanding Director of a Musical | John Doyle | won |
+| 2016 | Outstanding Orchestrations | Joseph Joubert | nominated |
+| 2016 | Outstanding Orchestrations | Catherine Jayes | nominated |
+| 2016 | Outstanding Lighting Design for a Musical | Jane Cox | nominated |
+| 2016 | Distinguished Revival of a Musical | The Color Purple | won |
+| 2016 | Outstanding Actress in a Musical | Cynthia Erivo | won |
+| 2016 | Outstanding Featured Actress in a Musical | Danielle Brooks | nominated |
+| 2016 | Outstanding Revival of a Musical | The Color Purple | nominated |
+| 2016 | Theatre World Award | Cynthia Erivo | won |
+| 2016 | Theatre World Award | Danielle Brooks | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1246,3 +1457,4 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

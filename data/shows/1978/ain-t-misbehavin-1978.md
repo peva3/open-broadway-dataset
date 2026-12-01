@@ -427,6 +427,156 @@ awards:
     note: "Produced by Emanuel Azenberg, Dasha Epstein, The Shubert Organization, Jane Gaynor, and Ron Dante"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-3084-1978-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1978
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Ain't Misbehavin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1978
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Arthur Faria"
+    recipient_type: "person"
+    person_id: "6989"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1978
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Charlaine Woodard"
+    recipient_type: "person"
+    person_id: "15831"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1978
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Nell Carter"
+    recipient_type: "person"
+    person_id: "84203"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1978
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "André De Shields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1978
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Ken Page"
+    recipient_type: "person"
+    person_id: "63210"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-best-musical-00"
+    award: "Best Musical"
+    year: 1978
+    category: "Best Musical"
+    result: "won"
+    recipient: "Richard Maltby, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-best-musical-01"
+    award: "Best Musical"
+    year: 1978
+    category: "Best Musical"
+    result: "won"
+    recipient: "Thomas \"Fats\" Waller"
+    recipient_type: "person"
+    person_id: "pbp-thomasfatswaller"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1978
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Armelia McQueen"
+    recipient_type: "person"
+    person_id: "6657"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
+  - id: "playbill-3084-1978-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1978
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Nell Carter"
+    recipient_type: "person"
+    person_id: "84203"
+    productions:
+      - "Ain't Misbehavin'"
+    production_ids:
+      - "bway-3084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-misbehavin-longacre-theatre-vault-0000006887"
 source_material:
   work: null
   author: null
@@ -455,6 +605,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -642,17 +795,27 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 10 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actress (Featured Role – Musical) | Nell Carter | won |
 | 1978 | Actress (Featured Role – Musical) | Charlaine Woodard | nominated |
 | 1978 | Choreographer | Arthur Faria | nominated |
 | 1978 | Director (Musical) | Richard Maltby, Jr. | won |
 | 1978 | Musical | Ain't Misbehavin' | won |
+| 1978 | Outstanding Musical | Ain't Misbehavin' | won |
+| 1978 | Outstanding Choreography | Arthur Faria | nominated |
+| 1978 | Outstanding Actress in a Musical | Charlaine Woodard | nominated |
+| 1978 | Outstanding Actress in a Musical | Nell Carter | won |
+| 1978 | Outstanding Actor in a Musical | André De Shields | nominated |
+| 1978 | Outstanding Actor in a Musical | Ken Page | won |
+| 1978 | Best Musical | Richard Maltby, Jr. | won |
+| 1978 | Best Musical | Thomas "Fats" Waller | won |
+| 1978 | Theatre World Award | Armelia McQueen | won |
+| 1978 | Theatre World Award | Nell Carter | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -678,3 +841,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Misbehavin' (musical)](https://en.wikipedia.org/wiki/Ain%27t_Misbehavin%27_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

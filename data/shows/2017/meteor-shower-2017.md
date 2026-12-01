@@ -369,6 +369,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Joey Parnes"
+    recipient_type: "person"
+    person_id: "56665"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meteorshoweropening"
+  - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meteorshoweropening"
+  - id: "playbill-332190-2018-outstanding-production-of-a-broadway-or-off-broadway-play-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Steve Martin"
+    recipient_type: "person"
+    person_id: "101549"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meteorshoweropening"
+  - id: "playbill-332190-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meteorshoweropening"
+  - id: "playbill-332190-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Amy Schumer"
+    recipient_type: "person"
+    person_id: "4432"
+    productions:
+      - "Meteor Shower"
+    production_ids:
+      - "bway-332190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/meteorshoweropening"
 source_material:
   work: null
   author: null
@@ -395,6 +470,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -549,13 +627,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Play) | Amy Schumer | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Joey Parnes | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Jerry Zaks | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Play | Steve Martin | nominated |
+| 2018 | Distinguished Performance | Laura Benanti | nominated |
+| 2018 | Distinguished Performance | Amy Schumer | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -576,3 +659,4 @@ In 1993, a meteor shower occurs in Ojai, California. Corky and her husband Norm 
 - `wikipedia` — [Meteor Shower (play)](https://en.wikipedia.org/wiki/Meteor_Shower_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -611,6 +611,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2026
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Stephen Adly Guirgis"
+    recipient_type: "person"
+    person_id: "101187"
+    productions:
+      - "Dog Day Afternoon"
+    production_ids:
+      - "pb-dogdayafternoon-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026"
+  - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jon Bernthal"
+    recipient_type: "person"
+    person_id: "pbp-jonbernthal"
+    productions:
+      - "Dog Day Afternoon"
+    production_ids:
+      - "pb-dogdayafternoon-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026"
+  - id: "playbill-pb-dogdayafternoon-2026-03-15-2026-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Jessica Hecht"
+    recipient_type: "person"
+    person_id: "55166"
+    productions:
+      - "Dog Day Afternoon"
+    production_ids:
+      - "pb-dogdayafternoon-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dog-day-afternoon-broadway-august-wilson-theatre-2026"
 source_material:
   work: null
   author: null
@@ -637,6 +682,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -808,15 +856,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Scenic Design of a Play | David Korins | nominated |
 | 2026 | Best Costume Design of a Play | Brenda Abbandandolo | nominated |
 | 2026 | Best Lighting Design of a Play | Isabella Byrd | nominated |
+| 2026 | Outstanding Production of a Play | Stephen Adly Guirgis | nominated |
+| 2026 | Distinguished Performance | Jon Bernthal | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Play | Jessica Hecht | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -843,3 +894,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

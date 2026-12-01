@@ -360,6 +360,21 @@ awards:
     note: "Author: Douglas Carter Beane; Producers: Roy Gabay, Susan Dietz, Morris Berchard, Steve Bozeman, Ted Snowdon, Jerry Frankel/Doug Nevin, Jennifer Manocherian/Ina Meibach, Second Stage Theatre, Carole Rothman, Ellen Richard"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11370-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Johnny Galecki"
+    recipient_type: "person"
+    person_id: "58934"
+    productions:
+      - "The Little Dog Laughed"
+    production_ids:
+      - "bway-11370"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-dog-laughed-cort-theatre-vault-0000003468"
 source_material:
   work: null
   author: null
@@ -387,6 +402,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -541,14 +559,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 2 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actress (Play) | Julie White | won |
 | 2007 | Play | The Little Dog Laughed | nominated |
+| 2007 | Theatre World Award | Johnny Galecki | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -570,3 +589,4 @@ The four characters are an actor, Mitchell; his acerbic agent Diane; a hustler n
 - `wikipedia` — [The Little Dog Laughed](https://en.wikipedia.org/wiki/The_Little_Dog_Laughed) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

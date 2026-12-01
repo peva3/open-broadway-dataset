@@ -335,7 +335,37 @@ wikipedia:
   summary: "Venus in Fur is a two-person play by David Ives set in modern New York City. The play had its premiere off-Broadway at the Classic Stage Company in 2010 and on Broadway in 2011."
   plot: "Thomas Novachek is the writer-director of a new play opening in New York City; this play-within-the-play is an adaptation of the 1870 novel Venus in Furs by  Leopold von Sacher-Masoch (the novel that inspired the term \"masochism\"). The play begins with Novachek on the telephone, lamenting the inadequacies of the actresses who had shown up that day to audition for the lead character, Wanda von Dunayev. Suddenly, at the last minute, a new actress called Vanda (Wanda) Jordan bursts in.  At first it's hard to imagine that she will please this very particular and exasperated writer/director: She's brash, vulgar and unschooled.  But she convinces him to let her audition for the part of Wanda von Dunayev, with the director/writer reading the part of Severin von Kushemski. Much happens during this dynamic reading, as lightning flashes and thunder crashes outside. Vanda shows astonishing insights into the novel and her character, and she performs what is in effect a terrific audition. They both become caught up in the characters they are reading. The balance of power is reversed, and the actress establishes dominance over the director, which is similar to what occurs in the novel."
   awards_text: "Nina Arianda won a Tony Award, the Clarence Derwent Award, Clive Barnes Award, and the Theatre World Award. She also received nominations for the 2010 Outer Critics Circle Award for Outstanding Actress in a Play, the 2010 Lucille Lortel Award, Outstanding Lead Actress, and the Drama League Award, Distinguished Performance. She won the 2011/12 Tony Award for Best Performance by an Actress in a Leading Role in a Play.\nOther nominations were the Lucille Lortel Award for Outstanding Director and Outstanding Costume Design (Anita Yavich), the Drama League Award for Distinguished Production of a Play, and the Tony Award for Best Play.\nFor the West End production, Natalie Dormer was nominated for WhatsOnStage.com Audience Award for Best Actress in a Play."
-awards: []
+awards:
+  - id: "playbill-329990-2012-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2012
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Hugh Dancy"
+    recipient_type: "person"
+    person_id: "47649"
+    productions:
+      - "Venus in Fur"
+    production_ids:
+      - "bway-329990"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/venus-in-fur-samuel-j-friedman-theatre-vault-0000013742"
+  - id: "playbill-329990-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Venus in Fur"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Venus in Fur"
+    production_ids:
+      - "bway-329990"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/venus-in-fur-samuel-j-friedman-theatre-vault-0000013742"
 source_material:
   work: null
   author: null
@@ -346,7 +376,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -363,6 +392,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Venus in Fur
@@ -544,7 +576,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2012 | Outstanding Actor in a Play | Hugh Dancy | nominated |
+| 2012 | Distinguished Production of a Play | Venus in Fur | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -559,10 +598,10 @@ Thomas Novachek is the writer-director of a new play opening in New York City; t
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Venus in Fur](https://en.wikipedia.org/wiki/Venus_in_Fur) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

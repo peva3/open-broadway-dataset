@@ -941,7 +941,7 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+No award nominations or wins recorded for this production.
 
 ## Adaptations and Recordings
 

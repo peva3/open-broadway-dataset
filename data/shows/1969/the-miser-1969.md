@@ -309,7 +309,22 @@ wikipedia:
   summary: "The Miser (French: L'Avare; pronounced [lavaʁ]) is a five-act comedy in prose by the French playwright Molière. It was first performed on September 9, 1668, in the theatre of the Palais-Royal in Paris.\nThis is a character comedy whose main character, Harpagon, is characterised by his caricatured avarice. Harpagon is an elderly widower who wishes to have an arranged marriage to the impoverished young woman Mariane, while securing another arranged marriage for his unwilling daughter Élise. He is initially unaware that Mariane is the girlfriend of his own son, or that Élise has a boyfriend. Meanwhile, Harpagon is stubbornly protecting a cassette full of gold. When his gold is stolen, Harpagon considers the entire urban and suburban population to be suspects for the crime. The five acts comprise five, five, nine, seven and six scenes respectively. \nThe characters break the fourth wall by speaking to the audience, though the other characters demand to know who is being spoken to."
   plot: "Act I\nLa Flèche is waiting for his master in Harpagon's house. Valère explains to the audience how he has assumed the role of a servant to be closer to Élise. They met when he rescued her from drowning and they fell in love. Harpagon enters, angry with La Flèche for hanging around. He suspects him of stealing something from him. La Flèche is angry at being suspected and points out that Harpagon is so careful with his money that it would be impossible to steal it. Harpagon confides in the audience expressing anxiety about the large sum of money he has buried in the garden. As Cléante and Élise enter he is again fearful that they might have heard what he is saying about the hidden money. When they approach Harpagon thinks that they are plotting to steal from him. They are actually trying to work out how to broach the subject of marriage with him since they have both found people they want to marry. Harpagon also wants to discuss marriage with them and he mentions a young girl called Mariane. Harpagon wants to know what Cléante thinks of her. Cléante is shocked and rushes off the stage. Meanwhile, Harpagon says that Élise has to marry Seigneur Anselme. Harpagon asks Valère for his opinion on the matter. Valère is trying to suck up and agrees with Harpagon's idea. Valère reassures Élise that somehow they will sort things out later.\nAct II\nCléante expresses his frustration that he and his father are rivals in love with the same woman but plans to keep his own sentiments secret while he tries to secure funds to help Mariane and her mother. Cléante has dispatched La Flèche to meet with a money-lender. Maitre Simon has acted as an intermediary between La Flèche and the money-lender until the deal is done so as to protect his identity. La Flèche explains that there are some conditions attached to the loan. Cléante is ready to accept them whatever they are, so long as he can get money to give to his beloved. When La Flèche refers to them as 'several small conditions' it is rather an understatement. Cléante is resentful but feels trapped by his desire for the money. Meanwhile, Maitre Simon enters with Harpagon discussing a young man who wants to borrow from Harpagon. Harpagon is displeased that Cléante is trying to borrow money from someone else. Cléante, dismissed by his father, expresses disgust and leaves.\nAct III\nThe scene begins with Harpagon calling his household together to issue instructions in preparation for Mariane's arrival for dinner. When it is Master Jacques's turn, he wants to know whether he is being consulted as coachman or cook. Master Jacques insists that he can only produce excellent food if given money. Harpagon wants his carriage cleaning and horses getting ready. Mariane enters. She is shocked at how unattractive Harpagon is when they first meet and then even more shocked to be introduced to Harpagon's son, who is no other than the man with whom she is herself in love. Cléante begins complimenting her which makes Harpagon very agitated because to him, Cléante's words sound insulting and offensive. Cléante pays her compliments on his father's behalf and tells her of an expensive array of delicacies and drinks he has arranged. He then insists they takes as a present, the diamond ring on his father's hand. Harpagon becomes angry with Cléante for wasting his money, but hides his anger from Mariane. Élise arrives, is introduced to Mariane, announcing that someone has brought Harpagon some money. Harpagon quickly exits while Cléante and Élise escort Mariane on a tour of the garden.\nAct IV\nHarpagon sees Cléante kissing Mariane's hand and suspects that something is happening between them. Harpagon wants Cléante to tell him his feelings about Mariane. Cléante expresses a lack of interest in her. Harpagon tricks Cléante into confessing his true feelings by suggesting he is having second thoughts about taking her as his wife, and would have given her to Cléante if he thought that Cléante had any feelings for her. Through …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322102-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Blythe Danner"
+    recipient_type: "person"
+    person_id: "11908"
+    productions:
+      - "The Miser"
+    production_ids:
+      - "bway-322102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-miser-vivian-beaumont-theatre-vault-0000011296"
 source_material:
   work: null
   author: null
@@ -323,7 +338,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -337,6 +351,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Miser
@@ -473,7 +490,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Theatre World Award | Blythe Danner | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -497,7 +520,6 @@ Harpagon sees Cléante kissing Mariane's hand and suspects that something is hap
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -505,3 +527,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miser](https://en.wikipedia.org/wiki/The_Miser) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

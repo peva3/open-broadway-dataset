@@ -306,6 +306,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-311563-1986-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1986
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ed Harris"
+    recipient_type: "person"
+    person_id: "26573"
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1986
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Precious Sons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1986
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Judith Ivey"
+    recipient_type: "person"
+    person_id: "60704"
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1986
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Anthony Rapp"
+    recipient_type: "person"
+    person_id: "6248"
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1986
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Joseph G. Aulisi"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1986
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Anthony Rapp"
+    recipient_type: "person"
+    person_id: "6248"
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
+  - id: "playbill-311563-1986-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1986
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ed Harris"
+    recipient_type: "person"
+    person_id: "26573"
+    productions:
+      - "Precious Sons"
+    production_ids:
+      - "bway-311563"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/precious-sons-longacre-theatre-vault-0000006874"
 source_material:
   work: null
   author: null
@@ -330,6 +435,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -483,13 +591,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Play) | Ed Harris | nominated |
+| 1986 | Outstanding Actor in a Play | Ed Harris | won |
+| 1986 | Outstanding New Play | Precious Sons | nominated |
+| 1986 | Outstanding Actress in a Play | Judith Ivey | nominated |
+| 1986 | Outstanding Featured Actor in a Play | Anthony Rapp | nominated |
+| 1986 | Outstanding Costume Design | Joseph G. Aulisi | nominated |
+| 1986 | Outstanding Debut Performance | Anthony Rapp | won |
+| 1986 | Theatre World Award | Ed Harris | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -513,3 +628,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

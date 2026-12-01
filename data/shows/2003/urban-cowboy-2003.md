@@ -701,6 +701,51 @@ awards:
     note: "Music & Lyrics: Jeff Blumenkrantz, Bob Stillman, Jason Robert Brown, Danny Arena, Sara Light, Lauren Lucas, Jerry Silverstein, Martie Maguire, Wayland D. Holyfield, Bob Lee House, Carl L. Byrd, Pevin Byrd-Munoz, Luke Reed, Roger Brown, Jerry Chestnut, Marcus Hummon, Clint Black, James Hayden Nicholas, Tommy Conners, Skip Ewing, Charles Daniels, Tom Crain, Fred Edwards, Taz DiGregorio, Jim Marshal…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-7685-2003-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sally Mayes"
+    recipient_type: "person"
+    person_id: "97957"
+    productions:
+      - "Urban Cowboy"
+    production_ids:
+      - "bway-7685"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urban-cowboy-broadhurst-theatre-vault-0000001996"
+  - id: "playbill-7685-2003-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2003
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Urban Cowboy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urban Cowboy"
+    production_ids:
+      - "bway-7685"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urban-cowboy-broadhurst-theatre-vault-0000001996"
+  - id: "playbill-7685-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jenn Colella"
+    recipient_type: "person"
+    person_id: "54409"
+    productions:
+      - "Urban Cowboy"
+    production_ids:
+      - "bway-7685"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urban-cowboy-broadhurst-theatre-vault-0000001996"
 source_material:
   work: null
   author: null
@@ -729,6 +774,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -982,14 +1030,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Choreographer | Melinda Roy | nominated |
 | 2003 | Original Musical Score | Urban Cowboy The Musical | nominated |
+| 2003 | Outstanding Featured Actress in a Musical | Sally Mayes | nominated |
+| 2003 | Outstanding New Broadway Musical | Urban Cowboy | nominated |
+| 2003 | Outstanding Actress in a Musical | Jenn Colella | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1012,3 +1063,4 @@ No plot summary recorded.
 - `wikipedia` — [Urban Cowboy (musical)](https://en.wikipedia.org/wiki/Urban_Cowboy_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

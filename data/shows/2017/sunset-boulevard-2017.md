@@ -856,7 +856,67 @@ wikipedia:
   summary: "Sunset Boulevard is a musical with music by Andrew Lloyd Webber, and lyrics and libretto by Don Black and Christopher Hampton, based on the 1950 film. The plot follows Norma Desmond, a faded star of the silent-screen era, living in her decaying mansion on Sunset Boulevard in 1949 Los Angeles. When young screenwriter Joe Gillis accidentally crosses her path, she sees an opportunity to make her return to the big screen, with romance and tragedy to follow.\nOpening first in London in 1993, the musical has had several long runs internationally and enjoyed extensive tours. However, it has been the subject of several legal battles and ultimately lost money due to its extraordinary running costs. The 1994 Broadway production was nominated for 11 Tony Awards, winning 7, including best musical.  The 2023 West End revival was nominated for 11 Olivier Awards, winning 7, including best musical revival. The 2024 Broadway revival was nominated for 7 Tony Awards and won 3, including Best Revival of a Musical."
   plot: "The place: A mansion on Sunset Boulevard, Los Angeles, 5 a.m. A homicide has been reported. Joe Gillis sets the scene (\"Prologue\"), noting that \"an old-time movie star is involved / Maybe the biggest star of all\", and that, if you want to know the \"real facts\", \"you've come to the right party.\"\nFlashback to... Hollywood, 1949 – where a down-on-his-luck screenwriter, Joe Gillis, is trying to hustle up some work at Paramount Studios (\"Let's Have Lunch\"). His appointment with a producer goes poorly when the executive rejects both Joe's proposed script and a loan to bring his car payments up to date. Joe does, however, meet Betty Schaefer, a pretty, young script editor who suggests they collaborate to rework one of his earlier screenplays (\"Every Movie's a Circus\"). As they chat, car repossession agents spot Joe, who quickly escapes.\nDuring the ensuing chase, Joe evades his pursuers by pulling in to the garage of a palatial but dilapidated mansion on Sunset Boulevard. Beckoned inside the house, Joe encounters Norma Desmond (\"Surrender\"), a star actress of the silent-film era. Taken aback, Joe comments, \"You used to be in pictures; you used to be big,\" to which Norma retorts, \"I am big – it's the pictures that got small!\" (\"With One Look\")\nThe gloomy estate is inhabited only by Norma and Max von Mayerling, her loyal butler and chauffeur. Although decades past her prime and mostly forgotten by the public, Norma is convinced she is as beautiful and popular as ever. Max perpetuates this illusion by shielding her from the realities of life out of the limelight and by writing her letters purportedly from still-devoted fans. Norma informs Joe that she plans to make her comeback with Salome, a script she has written for Cecil B. DeMille to direct with her in the starring role as the teenage biblical temptress (\"Salome\"). Dubious but sensing opportunity, Joe accepts her offer to work on editing the script. Norma insists that Joe stay in her home while they collaborate on Salome (\"The Greatest Star of All\").\nJoe immediately realizes the script is incoherent, but because Norma won't allow a major rewrite, the revision drags on for months. During this time Joe is virtually imprisoned within the house, but he does break away to fulfill his commitment to Betty. Their working relationship blossoms into a romance that has her reconsidering her engagement to Joe's best friend, Artie Green (\"Girl Meets Boy\").\nBlind to Joe's opportunism, Norma lavishes him with gifts that include a wardrobe makeover and he becomes her kept man (\"The Lady's Paying\"). She declares her love for him and turns quite possessive (\"The Perfect Year\"); when he leaves her to attend Artie's New Year's Eve party (\"This Time Next Year\"), she is distraught and attempts suicide. As a conciliatory gesture, Joe reluctantly returns to work on Salome.\n\nJoe is now living in luxury at Norma Desmond's mansion, for reasons he bluntly states are mercenary (\"Sunset Boulevard\"). A cryptic message from Paramount has Norma certain that DeMille is eager to discuss her script (\"There's Been A Call\"). She drops in on the set of his current film and is greeted warmly by former colleagues and the famed director himself, but he is non-committal about Salome (\"As If We Never Said Goodbye\"). Meanwhile, Max discovers the studio had called to ask about Norma's Isotta Fraschini, not her screenplay. However, a delusional Norma leaves the lot convinced she'll soon be back in front of the cameras and begins to prepare for the role (\"Eternal Youth Is Worth a Little Suffering\").\nIncreasingly paranoid, Norma deduces that Joe and Betty are more than just friends (\"Too Much in Love to Care\"). Max tells Joe of the depth of his commitment to protecting Norma from discovering the truth, revealing that he was Norma's first husband and has stayed with her all these years (\"New Ways to Dream\" (reprise)). She calls Betty to reveal Joe's secret life at the mansion, but he overhears and grabs the phone to tell Betty to …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331692-2017-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2017
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-331692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
+  - id: "playbill-331692-2017-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2017
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-331692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
+  - id: "playbill-331692-2017-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2017
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-331692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
+  - id: "playbill-331692-2017-john-willis-award-for-lifetime-achievement-00"
+    award: "John Willis Award for Lifetime Achievement"
+    year: 2017
+    category: "John Willis Award for Lifetime Achievement"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-331692"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-palace-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -866,7 +926,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -883,6 +942,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Sunset Boulevard
@@ -1128,7 +1190,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Lighting Design for a Musical | Mark Henderson | nominated |
+| 2017 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
+| 2017 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
+| 2017 | John Willis Award for Lifetime Achievement | Glenn Close | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1150,10 +1221,10 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

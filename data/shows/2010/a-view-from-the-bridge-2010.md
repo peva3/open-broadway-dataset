@@ -586,6 +586,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324719-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Scarlett Johansson"
+    recipient_type: "person"
+    person_id: "98903"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2010
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2010
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2010
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A View from the Bridge"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
+  - id: "playbill-324719-2010-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2010
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Scarlett Johansson"
+    recipient_type: "person"
+    person_id: "98903"
+    productions:
+      - "A View from the Bridge"
+    production_ids:
+      - "bway-324719"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-view-from-the-bridge-cort-theatre-vault-0000003463"
 source_material:
   work: null
   author: null
@@ -613,6 +718,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -799,9 +907,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Play) | Liev Schreiber | nominated |
 | 2010 | Actress (Featured Role – Play) | Scarlett Johansson | won |
@@ -809,8 +917,15 @@ Tony Awards: 1 win, 5 nominations.
 | 2010 | Director (Play) | Gregory Mosher | nominated |
 | 2010 | Revival (Play) | A View from the Bridge | nominated |
 | 2010 | Sound Design (Play) | Scott Lehrer | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Scarlett Johansson | nominated |
+| 2010 | Outstanding Revival of a Play | A View from the Bridge | won |
+| 2010 | Outstanding Actor in a Play | Liev Schreiber | won |
+| 2010 | Distinguished Revival of a Play | A View from the Bridge | won |
+| 2010 | Outstanding Actor in a Play | Liev Schreiber | nominated |
+| 2010 | Outstanding Revival of a Play | A View from the Bridge | nominated |
+| 2010 | Theatre World Award | Scarlett Johansson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -832,3 +947,4 @@ The action is narrated by Alfieri, who was raised in 1900s Italy but is now work
 - `wikipedia` — [A View from the Bridge](https://en.wikipedia.org/wiki/A_View_from_the_Bridge) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

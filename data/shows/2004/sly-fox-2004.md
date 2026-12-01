@@ -621,7 +621,37 @@ wikipedia:
   summary: "Sly Fox is a comedic play by Larry Gelbart, based on Ben Jonson's Volpone (The Fox), updating the setting from Renaissance Venice to 19th century San Francisco, and changing the tone from satire to farce.\nThe play revolves around the character of the very wealthy Foxwell J. Sly, and his indentured servant Simon Able. Sly has the town duped into believing that he is dying, and four citizens vie for his inheritance. Jethro Crouch is willing to will away his son’s inheritance to Sly on the promise that he receives Sly’s money after Sly has died; Abner Truckle solicits his wife to Sly under the impression that it will sway Sly to name him as his heir; Lawyer Craven defends the dignity of Sly in court after the Captain discovers him molesting Mrs. Truckle, for the same promise of riches; Merrilee Fancy, the most popular harlot in the bay town, finds herself in the family way and hopes to marry Sly for his wealth. None of them realize the trick, and even Able, Sly’s closest confidant and student, is unable to outfox the master of deception.\nIt premiered on Broadway December 14, 1976 at the Broadhurst Theatre. Directed by Arthur Penn, the play featured George C. Scott, Bob Dishy, Hector …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11489-2004-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2004
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Sly Fox"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sly Fox"
+    production_ids:
+      - "bway-11489"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sly-fox-ethel-barrymore-theatre-vault-0000004295"
+  - id: "playbill-11489-2004-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2004
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "René Auberjonois"
+    recipient_type: "person"
+    person_id: "92259"
+    productions:
+      - "Sly Fox"
+    production_ids:
+      - "bway-11489"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sly-fox-ethel-barrymore-theatre-vault-0000004295"
 source_material:
   work: null
   author: null
@@ -633,7 +663,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -650,6 +679,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Sly Fox
@@ -851,7 +883,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2004 | Outstanding Revival of a Play | Sly Fox | nominated |
+| 2004 | Outstanding Featured Actor in a Play | René Auberjonois | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -867,10 +906,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sly Fox](https://en.wikipedia.org/wiki/Sly_Fox) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

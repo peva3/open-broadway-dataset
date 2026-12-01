@@ -325,6 +325,21 @@ awards:
     note: "by Neil Simon. Produced by Emanuel Azenberg and Eugene V. Wolsk"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-323259-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Jack Albertson"
+    recipient_type: "person"
+    person_id: "50041"
+    productions:
+      - "The Sunshine Boys"
+    production_ids:
+      - "bway-323259"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sunshine-boys-broadhurst-theatre-vault-0000002030"
 source_material:
   work: null
   author: null
@@ -351,6 +366,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -502,15 +520,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Play) | Jack Albertson | nominated |
 | 1973 | Director (Play) | Alan Arkin | nominated |
 | 1973 | Play | The Sunshine Boys | nominated |
+| 1973 | Outstanding Performance | Jack Albertson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -538,3 +557,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sunshine Boys](https://en.wikipedia.org/wiki/The_Sunshine_Boys) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

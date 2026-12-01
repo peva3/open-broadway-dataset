@@ -497,6 +497,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Rickey Tripp"
+    recipient_type: "person"
+    person_id: "93371"
+    productions:
+      - "A Wonderful World: The Louis Armstrong Musical"
+    production_ids:
+      - "pb-awonderfulworldthelouisarmstrongmusical-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
+  - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "DeWitt Fleming, Jr."
+    recipient_type: "person"
+    person_id: "pbp-dewittflemingjr"
+    productions:
+      - "A Wonderful World: The Louis Armstrong Musical"
+    production_ids:
+      - "pb-awonderfulworldthelouisarmstrongmusical-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
+  - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "DeWitt Fleming, Jr."
+    recipient_type: "person"
+    person_id: "pbp-dewittflemingjr"
+    productions:
+      - "A Wonderful World: The Louis Armstrong Musical"
+    production_ids:
+      - "pb-awonderfulworldthelouisarmstrongmusical-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
+  - id: "playbill-pb-awonderfulworldthelouisarmstrongmusical-2024-10-20-2025-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2025
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "A Wonderful World: The Louis Armstrong Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Wonderful World: The Louis Armstrong Musical"
+    production_ids:
+      - "pb-awonderfulworldthelouisarmstrongmusical-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-wonderful-world-the-louis-armstrong-musical-broadway-studio-54-2024"
 source_material:
   work: null
   author: null
@@ -524,6 +584,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -731,13 +794,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Leading Role in a Musical | James Monroe Iglehart | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | Rickey Tripp | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | DeWitt Fleming, Jr. | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | DeWitt Fleming, Jr. | nominated |
+| 2025 | Outstanding Ensemble in a Broadway Show | A Wonderful World: The Louis Armstrong Musical | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -764,3 +831,4 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -316,7 +316,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Thanksgiving Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Thanksgiving Play"
+    production_ids:
+      - "pb-thethanksgivingplay-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "D'Arcy Carden"
+    recipient_type: "person"
+    person_id: "pbp-darcycarden"
+    productions:
+      - "The Thanksgiving Play"
+    production_ids:
+      - "pb-thethanksgivingplay-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
+  - id: "playbill-pb-thethanksgivingplay-2023-03-26-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "D'Arcy Carden"
+    recipient_type: "person"
+    person_id: "pbp-darcycarden"
+    productions:
+      - "The Thanksgiving Play"
+    production_ids:
+      - "pb-thethanksgivingplay-2023-03-26"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-thanksgiving-play-broadway-helen-hayes-theatre-2023"
 source_material:
   work: null
   author: null
@@ -330,7 +375,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -342,6 +386,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Thanksgiving Play
@@ -494,7 +541,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Revival of a Play | The Thanksgiving Play | nominated |
+| 2023 | Distinguished Performance | D'Arcy Carden | nominated |
+| 2023 | Outstanding Debut Performance | D'Arcy Carden | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -510,7 +565,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -520,3 +574,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

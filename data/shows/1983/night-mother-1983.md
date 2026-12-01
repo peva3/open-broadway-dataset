@@ -240,6 +240,66 @@ awards:
     note: "by Marsha Norman. Produced by Dann Byck, Wendell Cherry, The Shubert Organization and Frederick M. Zollo"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-323821-1983-best-play-00"
+    award: "Best Play"
+    year: 1983
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "'night, Mother"
+    production_ids:
+      - "bway-323821"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
+  - id: "playbill-323821-1983-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1983
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Anne Pitoniak"
+    recipient_type: "person"
+    person_id: "5895"
+    productions:
+      - "'night, Mother"
+    production_ids:
+      - "bway-323821"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
+  - id: "playbill-323821-1983-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1983
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Marsha Norman"
+    recipient_type: "person"
+    person_id: "74954"
+    productions:
+      - "'night, Mother"
+    production_ids:
+      - "bway-323821"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
+  - id: "playbill-323821-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anne Pitoniak"
+    recipient_type: "person"
+    person_id: "5895"
+    productions:
+      - "'night, Mother"
+    production_ids:
+      - "bway-323821"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-mother-john-golden-theatre-vault-0000008400"
 source_material:
   work: null
   author: null
@@ -266,6 +326,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -397,16 +460,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actress (Play) | Kathy Bates | nominated |
 | 1983 | Actress (Play) | Anne Pitoniak | nominated |
 | 1983 | Director (Play) | Tom Moore | nominated |
 | 1983 | Play | Night, Mother | nominated |
+| 1983 | Best Play | Marsha Norman | nominated |
+| 1983 | Outstanding Actress in a Play | Anne Pitoniak | won |
+| 1983 | Pulitzer Prize for Drama | Marsha Norman | won |
+| 1983 | Theatre World Award | Anne Pitoniak | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -432,3 +499,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — ['night, Mother](https://en.wikipedia.org/wiki/%27night%2C_Mother) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

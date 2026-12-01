@@ -975,7 +975,157 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2023
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Steven Hoggett"
+    recipient_type: "person"
+    person_id: "101660"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Jess LeProtto"
+    recipient_type: "person"
+    person_id: "55081"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2023
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "A Beautiful Noise, The Neil Diamond Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2023
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Luc Verschueren"
+    recipient_type: "person"
+    person_id: "69730"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Mark Jacoby"
+    recipient_type: "person"
+    person_id: "74675"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2023
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Anthony McCarten"
+    recipient_type: "person"
+    person_id: "pbp-anthonymccarten"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Will Swenson"
+    recipient_type: "person"
+    person_id: "110052"
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
+  - id: "playbill-pb-abeautifulnoisetheneildiamondmusical-2022-11-06-2023-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2023
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Beautiful Noise, The Neil Diamond Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Beautiful Noise, The Neil Diamond Musical"
+    production_ids:
+      - "pb-abeautifulnoisetheneildiamondmusical-2022-11-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-beautiful-noise-the-neil-diamond-musical-broadway-broadhurst-theatre-2022"
 source_material:
   work: null
   author: null
@@ -991,7 +1141,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -1003,6 +1152,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Beautiful Noise, The Neil Diamond Musical
@@ -1219,7 +1371,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 7 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Choreography in a Broadway Show | Steven Hoggett | won |
+| 2023 | Outstanding Dancer in a Broadway Show | Robyn Hurder | won |
+| 2023 | Outstanding Dancer in a Broadway Show | Jess LeProtto | won |
+| 2023 | Outstanding Ensemble in a Broadway Show | A Beautiful Noise, The Neil Diamond Musical | nominated |
+| 2023 | Outstanding Wig and Hair | Luc Verschueren | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Robyn Hurder | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Mark Jacoby | nominated |
+| 2023 | Outstanding Production of a Musical | Anthony McCarten | nominated |
+| 2023 | Distinguished Performance | Will Swenson | nominated |
+| 2023 | Outstanding New Broadway Musical | A Beautiful Noise, The Neil Diamond Musical | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1236,7 +1403,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -1246,3 +1412,4 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

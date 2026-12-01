@@ -322,6 +322,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-321729-1973-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1973
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "James Prideaux"
+    recipient_type: "person"
+    person_id: "52035"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
+  - id: "playbill-321729-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
+  - id: "playbill-321729-1973-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1973
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Julie Harris"
+    recipient_type: "person"
+    person_id: "61183"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
+  - id: "playbill-321729-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Brian Farrell"
+    recipient_type: "person"
+    person_id: "12852"
+    productions:
+      - "The Last of Mrs. Lincoln"
+    production_ids:
+      - "bway-321729"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-last-of-mrs-lincoln-anta-playhouse-vault-0000005264"
 source_material:
   work: null
   author: null
@@ -349,6 +409,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -485,14 +548,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Julie Harris | won |
 | 1973 | Actress (Featured Role – Play) | Leora Dana | won |
+| 1973 | Most Promising Playwright | James Prideaux | won |
+| 1973 | Outstanding Performance | Julie Harris | won |
+| 1973 | Outstanding Actress in a Play | Julie Harris | won |
+| 1973 | Theatre World Award | Brian Farrell | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -517,3 +584,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Last of Mrs. Lincoln](https://en.wikipedia.org/wiki/The_Last_of_Mrs._Lincoln) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

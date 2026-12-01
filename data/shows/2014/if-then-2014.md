@@ -926,6 +926,66 @@ awards:
     note: "Music: Tom Kitt Lyrics: Brian Yorkey"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330657-2014-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2014
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
+  - id: "playbill-330657-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Idina Menzel"
+    recipient_type: "person"
+    person_id: "48089"
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
+  - id: "playbill-330657-2014-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
+  - id: "playbill-330657-2014-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Brian Yorkey"
+    recipient_type: "person"
+    person_id: "12971"
+    productions:
+      - "If/Then"
+    production_ids:
+      - "bway-330657"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/if-then-richard-rodgers-theatre-vault-0000014003"
 source_material:
   work: null
   author: null
@@ -953,6 +1013,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1186,14 +1249,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Idina Menzel | nominated |
 | 2014 | Original Musical Score | If/Then | nominated |
+| 2014 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2014 | Outstanding Actress in a Musical | Idina Menzel | nominated |
+| 2014 | Outstanding New Score | Tom Kitt | nominated |
+| 2014 | Outstanding New Score | Brian Yorkey | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1218,3 +1285,4 @@ Five years after the opening scene, Liz and Beth both meet their friends in the 
 - `wikipedia` — [If/Then](https://en.wikipedia.org/wiki/If/Then) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

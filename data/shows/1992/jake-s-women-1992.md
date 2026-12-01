@@ -460,6 +460,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-323996-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Alan Alda"
+    recipient_type: "person"
+    person_id: "1743"
+    productions:
+      - "Jake's Women"
+    production_ids:
+      - "bway-323996"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jakes-women-neil-simon-theatre-vault-0000000858"
+  - id: "playbill-323996-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Helen Shaver"
+    recipient_type: "person"
+    person_id: "45589"
+    productions:
+      - "Jake's Women"
+    production_ids:
+      - "bway-323996"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jakes-women-neil-simon-theatre-vault-0000000858"
+  - id: "playbill-323996-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Talia Balsam"
+    recipient_type: "person"
+    person_id: "102956"
+    productions:
+      - "Jake's Women"
+    production_ids:
+      - "bway-323996"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jakes-women-neil-simon-theatre-vault-0000000858"
 source_material:
   work: null
   author: null
@@ -487,6 +532,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -646,13 +694,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Alan Alda | nominated |
+| 1992 | Outstanding Actor in a Play | Alan Alda | nominated |
+| 1992 | Theatre World Award | Helen Shaver | won |
+| 1992 | Theatre World Award | Talia Balsam | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -684,3 +735,4 @@ Suddenly, Jake hears the voice of his late mother. She informs him of her forgiv
 - `wikipedia` — [Jake's Women](https://en.wikipedia.org/wiki/Jake%27s_Women) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

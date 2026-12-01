@@ -296,6 +296,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Topdog/Underdog"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2023
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Yahya Abdul-Mateen II"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Corey Hawkins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Topdog/Underdog"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Corey Hawkins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2023
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2023
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
+  - id: "playbill-pb-topdogunderdog-2022-10-02-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Yahya Abdul-Mateen II"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Topdog/Underdog"
+    production_ids:
+      - "pb-topdogunderdog-2022-10-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/topdog-underdog-broadway-john-golden-theatre-2022"
 source_material:
   work: null
   author: null
@@ -321,6 +456,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -453,15 +591,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Play | Suzan-Lori Parks' Topdog/ Underdog | won |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Corey Hawkins | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Yahya Abdul-Mateen II | nominated |
+| 2023 | Outstanding Revival of a Play | Topdog/Underdog | nominated |
+| 2023 | Outstanding Direction of a Play | Kenny Leon | nominated |
+| 2023 | Distinguished Performance | Yahya Abdul-Mateen II | nominated |
+| 2023 | Distinguished Performance | Corey Hawkins | nominated |
+| 2023 | Outstanding Revival of a Play | Topdog/Underdog | won |
+| 2023 | Outstanding Lead Performer in a Broadway Play | Corey Hawkins | nominated |
+| 2023 | Outstanding Costume Design | Dede Ayite | nominated |
+| 2023 | Outstanding Director of a Play | Kenny Leon | nominated |
+| 2023 | Outstanding Debut Performance | Yahya Abdul-Mateen II | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -487,3 +634,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

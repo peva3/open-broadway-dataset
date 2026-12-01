@@ -464,6 +464,141 @@ awards:
     note: "Producers: Jordan Roth, Jujamcyn Theaters, Spencer Ross, Bruce Robert Harris and Jack W. Batman, AC Orange Entertainment Ltd., Grove Entertainment, Stephanie P. McClelland, Eric Falkenstein, Harbor Entertainment, Joe Everett Michaels/Robert F. Ryan, Daryl Roth"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331641-2017-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2017
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2017
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Susan Hilferty"
+    recipient_type: "person"
+    person_id: "102108"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2017
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Josh Marquette"
+    recipient_type: "person"
+    person_id: "60315"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Present Laughter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kate Burton"
+    recipient_type: "person"
+    person_id: "62001"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2017
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Susan Hilferty"
+    recipient_type: "person"
+    person_id: "102108"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2017
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Kevin Kline"
+    recipient_type: "person"
+    person_id: "63655"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
+  - id: "playbill-331641-2017-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2017
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Cobie Smulders"
+    recipient_type: "person"
+    person_id: "19238"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-331641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-st-james-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -491,6 +626,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -658,16 +796,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 4 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Play) | Kevin Kline | won |
 | 2017 | Actress (Play) | Cate Blanchett | nominated |
 | 2017 | Costume Design (Play) | Susan Hilferty | nominated |
 | 2017 | Revival (Play) | Present Laughter | nominated |
+| 2017 | Outstanding Actor in a Play | Kevin Kline | won |
+| 2017 | Outstanding Costume Design of a Play | Susan Hilferty | nominated |
+| 2017 | Outstanding Wig and Hair Design | Josh Marquette | nominated |
+| 2017 | Outstanding Revival of a Play | Present Laughter | nominated |
+| 2017 | Distinguished Performance | Kate Burton | nominated |
+| 2017 | Distinguished Performance | Kevin Kline | nominated |
+| 2017 | Outstanding Costume Design | Susan Hilferty | nominated |
+| 2017 | Outstanding Actor in a Play | Kevin Kline | won |
+| 2017 | Outstanding Debut Performance | Cobie Smulders | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -689,3 +836,4 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

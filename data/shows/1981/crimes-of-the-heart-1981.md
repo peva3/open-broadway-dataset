@@ -340,6 +340,126 @@ awards:
     note: "by Beth Henley. Produced by Warner Theater Productions, Inc., Claire Nichtern, Mary Lea Johnson, Martin Richards, and Francine Le Frak"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-311582-1981-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1981
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Crimes of the Heart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1981-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1981
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Melvin Bernhardt"
+    recipient_type: "person"
+    person_id: "78163"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Mary Beth Hurt"
+    recipient_type: "person"
+    person_id: "75596"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1981-best-american-play-00"
+    award: "Best American Play"
+    year: 1981
+    category: "Best American Play"
+    result: "won"
+    recipient: "Beth Henley"
+    recipient_type: "person"
+    person_id: "10306"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1982-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1982
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Lizbeth MacKay"
+    recipient_type: "person"
+    person_id: "68167"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1981-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1981
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Beth Henley"
+    recipient_type: "person"
+    person_id: "10306"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lizbeth MacKay"
+    recipient_type: "person"
+    person_id: "68167"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
+  - id: "playbill-311582-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter MacNicol"
+    recipient_type: "person"
+    person_id: "89310"
+    productions:
+      - "Crimes of the Heart"
+    production_ids:
+      - "bway-311582"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/crimes-of-the-heart-john-golden-theatre-vault-0000008401"
 source_material:
   work: null
   author: null
@@ -366,6 +486,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -520,16 +643,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 5 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actress (Featured Role – Play) | Mia Dillon | nominated |
 | 1982 | Actress (Featured Role – Play) | Mary Beth Hurt | nominated |
 | 1982 | Director (Play) | Melvin Bernhardt | nominated |
 | 1982 | Play | Crimes of the Heart | nominated |
+| 1981 | Outstanding New Play | Crimes of the Heart | nominated |
+| 1981 | Outstanding Director of a Play | Melvin Bernhardt | nominated |
+| 1981 | Outstanding Actress in a Play | Mary Beth Hurt | nominated |
+| 1981 | Best American Play | Beth Henley | won |
+| 1982 | Outstanding Debut Performance | Lizbeth MacKay | won |
+| 1981 | Pulitzer Prize for Drama | Beth Henley | won |
+| 1982 | Theatre World Award | Lizbeth MacKay | won |
+| 1982 | Theatre World Award | Peter MacNicol | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -553,3 +684,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Crimes of the Heart](https://en.wikipedia.org/wiki/Crimes_of_the_Heart) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

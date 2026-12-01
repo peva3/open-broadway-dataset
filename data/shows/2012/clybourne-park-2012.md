@@ -491,6 +491,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330235-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Clybourne Park"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871"
+  - id: "playbill-330235-2011-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2011
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Bruce Norris"
+    recipient_type: "person"
+    person_id: "13226"
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871"
+  - id: "playbill-330235-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Crystal Dickinson"
+    recipient_type: "person"
+    person_id: "pbp-crystaldickinson"
+    productions:
+      - "Clybourne Park"
+    production_ids:
+      - "bway-330235"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clybourne-park-walter-kerr-theatre-vault-0000013871"
 source_material:
   work: null
   author: null
@@ -518,6 +563,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -674,16 +722,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Featured Role – Play) | Jeremy Shamos | nominated |
 | 2012 | Director (Play) | Pam MacKinnon | nominated |
 | 2012 | Play | Clybourne Park | won |
 | 2012 | Scenic Design (Play) | Daniel Ostling | nominated |
+| 2012 | Distinguished Production of a Play | Clybourne Park | nominated |
+| 2011 | Pulitzer Prize for Drama | Bruce Norris | won |
+| 2012 | Theatre World Award | Crystal Dickinson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -710,3 +761,4 @@ Hansberry's parents bought a house in the white neighborhood known as the Washin
 - `wikipedia` — [Clybourne Park](https://en.wikipedia.org/wiki/Clybourne_Park) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -843,6 +843,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-6150-1993-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1993
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
+  - id: "playbill-6150-1993-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1993
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Josh Mostel"
+    recipient_type: "person"
+    person_id: "60318"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
+  - id: "playbill-6150-1993-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1993
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
+  - id: "playbill-6150-1993-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1993
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Lainie Kazan"
+    recipient_type: "person"
+    person_id: "64515"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
+  - id: "playbill-6150-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "My Favorite Year"
+    production_ids:
+      - "bway-6150"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-favorite-year-vivian-beaumont-theatre-vault-0000011247"
 source_material:
   work: null
   author: null
@@ -870,6 +945,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1127,15 +1205,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Musical) | Tim Curry | nominated |
 | 1993 | Actress (Featured Role – Musical) | Andrea Martin | won |
 | 1993 | Actress (Featured Role – Musical) | Lainie Kazan | nominated |
+| 1993 | Outstanding Featured Actress in a Musical | Andrea Martin | won |
+| 1993 | Outstanding Featured Actor in a Musical | Josh Mostel | nominated |
+| 1993 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 1993 | Outstanding Actress in a Musical | Lainie Kazan | nominated |
+| 1993 | Theatre World Award | Andrea Martin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1157,3 +1240,4 @@ In the 1950s, Benjy Stone (a Mel Brooks-type) is a sketch writer for a live tele
 - `wikipedia` — [My Favorite Year (musical)](https://en.wikipedia.org/wiki/My_Favorite_Year_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

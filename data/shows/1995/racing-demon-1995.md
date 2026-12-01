@@ -460,6 +460,36 @@ awards:
     note: "by David Hare. Produced by Lincoln Center Theater, André Bishop, Bernard Gersten"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-324051-1996-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1996
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Racing Demon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Racing Demon"
+    production_ids:
+      - "bway-324051"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240"
+  - id: "playbill-324051-1996-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1996
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Racing Demon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Racing Demon"
+    production_ids:
+      - "bway-324051"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/racing-demon-vivian-beaumont-theatre-vault-0000011240"
 source_material:
   work: null
   author: null
@@ -488,6 +518,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -683,13 +716,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Play | Racing Demon | nominated |
+| 1996 | Distinguished Production of a Play | Racing Demon | nominated |
+| 1996 | Outstanding New Broadway Play | Racing Demon | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -712,3 +747,4 @@ No plot summary recorded.
 - `wikipedia` — [Racing Demon (play)](https://en.wikipedia.org/wiki/Racing_Demon_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

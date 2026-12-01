@@ -435,6 +435,51 @@ awards:
     note: "by David Henry Hwang. Produced by Benjamin Mordecai, Dori Berinstein, John Kao, Talia Shire, John F. Kennedy Center for the Performing Arts, South coast Repertory, The Joseph Papp Public Theater/New York Shakespeare Festival, American Conservatory Theater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-324085-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Julyana Soelistyo"
+    recipient_type: "person"
+    person_id: "61370"
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-child-longacre-theatre-vault-0000006862"
+  - id: "playbill-324085-1998-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1998
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Golden Child"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-child-longacre-theatre-vault-0000006862"
+  - id: "playbill-324085-1998-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1998
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Straiges"
+    recipient_type: "person"
+    person_id: "105972"
+    productions:
+      - "Golden Child"
+    production_ids:
+      - "bway-324085"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/golden-child-longacre-theatre-vault-0000006862"
 source_material:
   work: null
   author: null
@@ -462,6 +507,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -643,15 +691,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Featured Role – Play) | Julyana Soelistyo | nominated |
 | 1998 | Costume Designer | Martin Pakledinaz | nominated |
 | 1998 | Play | Golden Child | nominated |
+| 1998 | Outstanding Featured Actress in a Play | Julyana Soelistyo | nominated |
+| 1998 | Outstanding New Broadway Play | Golden Child | nominated |
+| 1998 | Outstanding Set Design | Tony Straiges | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -676,3 +727,4 @@ Back in the present, Andrew is afraid he'll fail as a father and husband like Ti
 - `wikipedia` — [Golden Child (play)](https://en.wikipedia.org/wiki/Golden_Child_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

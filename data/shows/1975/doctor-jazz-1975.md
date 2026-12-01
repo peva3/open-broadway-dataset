@@ -601,6 +601,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-4273-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lola Falana"
+    recipient_type: "person"
+    person_id: "68414"
+    productions:
+      - "Doctor Jazz"
+    production_ids:
+      - "bway-4273"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doctor-jazz-winter-garden-theatre-vault-0000011541"
 source_material:
   work: null
   author: null
@@ -628,6 +643,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -819,15 +837,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Musical) | Lola Falana | nominated |
 | 1975 | Choreographer | Donald McKayle | nominated |
 | 1975 | Costume Designer | Raoul Pene Du Bois | nominated |
+| 1975 | Theatre World Award | Lola Falana | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -852,3 +871,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Doctor Jazz (musical)](https://en.wikipedia.org/wiki/Doctor_Jazz_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

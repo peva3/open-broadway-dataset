@@ -342,7 +342,37 @@ wikipedia:
   summary: "American Utopia is the eighth studio album by American rock musician David Byrne, released on March 9, 2018, through Todo Mundo and Nonesuch Records. Although the album is credited solely to David Byrne, longtime collaborator Brian Eno wrote 8 of the 10 songs, and played on four of them. This release is Byrne's first solo-credited studio album since 2004's Grown Backwards, and serves as a musical component of a larger multimedia project titled Reasons to Be Cheerful, which attempts to spread positivity. Byrne announced the album and released its lead single, \"Everybody's Coming to My House\", on January 8, 2018. A second single, \"This Is That\", was released on January 31."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333100-2022-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Annie-B Parson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "David Byrne's American Utopia"
+    production_ids:
+      - "bway-333100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020"
+  - id: "playbill-333100-2022-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2022
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "David Byrne's American Utopia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "David Byrne's American Utopia"
+    production_ids:
+      - "bway-333100"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/david-byrnes-american-utopiahudson-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -356,7 +386,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -370,6 +399,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # American Utopia
@@ -515,7 +547,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding Choreography in a Broadway Show | Annie-B Parson | nominated |
+| 2022 | Outstanding Ensemble in a Broadway Show | David Byrne's American Utopia | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -532,7 +571,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -540,3 +578,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [American Utopia](https://en.wikipedia.org/wiki/American_Utopia) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

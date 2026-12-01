@@ -1099,6 +1099,276 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329975-2012-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2012
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2012
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2012
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2012
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: "61692"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2012
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Elaine Paige"
+    recipient_type: "person"
+    person_id: "28914"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2012
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Eric Schaeffer"
+    recipient_type: "person"
+    person_id: "31244"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2012
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2012
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2012
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2012
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2012
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2012
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2012
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
+  - id: "playbill-329975-2012-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2012
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-329975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-marquis-theatre-vault-0000013739"
 source_material:
   work: null
   author: null
@@ -1125,6 +1395,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1384,9 +1657,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 7 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Musical) | Danny Burstein | nominated |
 | 2012 | Actor (Musical) | Ron Raines | nominated |
@@ -1396,8 +1669,26 @@ Tony Awards: 1 win, 7 nominations.
 | 2012 | Lighting Design (Musical) | Natasha Katz | nominated |
 | 2012 | Revival (Musical) | Follies | nominated |
 | 2012 | Sound Design (Musical) | Kai Harada | nominated |
+| 2012 | Outstanding Male Dancer in a Broadway Show | Danny Burstein | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Jan Maxwell | nominated |
+| 2012 | Outstanding Choreography | Warren Carlyle | nominated |
+| 2012 | Outstanding Set Design | Derek McLane | nominated |
+| 2012 | Outstanding Costume Design | Gregg Barnes | won |
+| 2012 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
+| 2012 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Elaine Paige | nominated |
+| 2012 | Outstanding Director of a Musical | Eric Schaeffer | nominated |
+| 2012 | Outstanding Revival of a Musical | Follies | won |
+| 2012 | Outstanding Actor in a Musical | Danny Burstein | won |
+| 2012 | Outstanding Actress in a Musical | Jan Maxwell | nominated |
+| 2012 | Distinguished Revival of a Musical | Follies | won |
+| 2012 | Outstanding Revival of a Musical | Follies | won |
+| 2012 | Outstanding Actress in a Musical | Jan Maxwell | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Jayne Houdyshell | nominated |
+| 2012 | Outstanding Costume Design | Gregg Barnes | nominated |
+| 2012 | Outstanding Actor in a Musical | Danny Burstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1423,3 +1714,4 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

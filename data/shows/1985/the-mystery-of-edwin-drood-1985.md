@@ -1438,6 +1438,306 @@ awards:
     note: "Rupert Holmes"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-6168-1986-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1986
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1986
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti Cohenour"
+    recipient_type: "person"
+    person_id: "87339"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Joe Grifasi"
+    recipient_type: "person"
+    person_id: "56336"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1986
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1986
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Shaw"
+    recipient_type: "person"
+    person_id: "12147"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1986
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Howard McGillin"
+    recipient_type: "person"
+    person_id: "47485"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1986
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Lindsay W. Davis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1986
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1986
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1986
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1986
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "George Rose"
+    recipient_type: "person"
+    person_id: "39328"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1986
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Cleo Laine"
+    recipient_type: "person"
+    person_id: "18994"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jana Schneider"
+    recipient_type: "person"
+    person_id: "52446"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1986
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Wilford Leach"
+    recipient_type: "person"
+    person_id: "109861"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1986
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1986
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Lindsay W. Davis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1986
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1986
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Bob Shaw"
+    recipient_type: "person"
+    person_id: "12147"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1986
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Howard McGillin"
+    recipient_type: "person"
+    person_id: "47485"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
+  - id: "playbill-6168-1986-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1986
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Cleo Laine"
+    recipient_type: "person"
+    person_id: "18994"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-6168"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-imperial-theatre-vault-0000006037"
 source_material:
   work: null
   author: null
@@ -1465,6 +1765,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1744,9 +2047,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 6 nominations.
+Awards: 19 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Musical) | George Rose | won |
 | 1986 | Actress (Musical) | Cleo Laine | nominated |
@@ -1759,8 +2062,28 @@ Tony Awards: 5 wins, 6 nominations.
 | 1986 | Director (Musical) | Wilford Leach | won |
 | 1986 | Musical | The Mystery of Edwin Drood | won |
 | 1986 | Original Musical Score | The Mystery of Edwin Drood | won |
+| 1986 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 1986 | Outstanding Actress in a Musical | Patti Cohenour | nominated |
+| 1986 | Outstanding Featured Actor in a Musical | Joe Grifasi | nominated |
+| 1986 | Outstanding Orchestrations | Rupert Holmes | won |
+| 1986 | Outstanding Set Design | Bob Shaw | nominated |
+| 1986 | Outstanding Actor in a Musical | Howard McGillin | nominated |
+| 1986 | Outstanding Costume Design | Lindsay W. Davis | won |
+| 1986 | Outstanding Music | Rupert Holmes | won |
+| 1986 | Outstanding Book of a Musical | Rupert Holmes | won |
+| 1986 | Outstanding Musical | The Mystery of Edwin Drood | won |
+| 1986 | Outstanding Actor in a Musical | George Rose | won |
+| 1986 | Outstanding Actress in a Musical | Cleo Laine | nominated |
+| 1986 | Outstanding Featured Actress in a Musical | Jana Schneider | won |
+| 1986 | Outstanding Director of a Musical | Wilford Leach | won |
+| 1986 | Outstanding New Broadway Musical | The Mystery of Edwin Drood | won |
+| 1986 | Outstanding Costume Design | Lindsay W. Davis | won |
+| 1986 | Outstanding Lighting Design | Paul Gallo | won |
+| 1986 | Outstanding Set Design | Bob Shaw | won |
+| 1986 | Theatre World Award | Howard McGillin | won |
+| 1986 | Theatre World Award | Cleo Laine | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1782,3 +2105,4 @@ The following synopsis represents one particular version of the plot, though lic
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

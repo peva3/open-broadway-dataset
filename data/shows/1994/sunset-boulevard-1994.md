@@ -1808,6 +1808,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-7386-1995-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1995
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
+  - id: "playbill-7386-1995-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1995
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
+  - id: "playbill-7386-1995-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1995
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "George Hearn"
+    recipient_type: "person"
+    person_id: "38879"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
+  - id: "playbill-7386-1995-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1995
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
+  - id: "playbill-7386-1995-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1995
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Glenn Close"
+    recipient_type: "person"
+    person_id: "40958"
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
+  - id: "playbill-7386-1995-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1995
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "bway-7386"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-minskoff-theatre-vault-0000002334"
 source_material:
   work: null
   author: null
@@ -1835,6 +1925,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2143,9 +2236,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 7 wins, 4 nominations.
+Awards: 10 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actor (Musical) | Alan Campbell | nominated |
 | 1995 | Actress (Musical) | Glenn Close | won |
@@ -2158,8 +2251,14 @@ Tony Awards: 7 wins, 4 nominations.
 | 1995 | Musical | Sunset Boulevard | won |
 | 1995 | Original Musical Score | Sunset Boulevard | won |
 | 1995 | Scenic Designer | John Napier | won |
+| 1995 | Outstanding Actress in a Musical | Glenn Close | won |
+| 1995 | Outstanding Director of a Musical | Trevor Nunn | nominated |
+| 1995 | Outstanding Actor in a Musical | George Hearn | nominated |
+| 1995 | Outstanding Musical | Sunset Boulevard | nominated |
+| 1995 | Outstanding Actress in a Musical | Glenn Close | won |
+| 1995 | Outstanding New Broadway Musical | Sunset Boulevard | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2189,3 +2288,4 @@ Increasingly paranoid, Norma deduces that Joe and Betty are more than just frien
 - `wikipedia` — [Sunset Boulevard (musical)](https://en.wikipedia.org/wiki/Sunset_Boulevard_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -645,6 +645,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-4873-1975-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1975
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Goodtime Charley"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Richard B. Shull"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1975
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1975
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1975
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Peter Hunt"
+    recipient_type: "person"
+    person_id: "89233"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1975
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Feder"
+    recipient_type: "person"
+    person_id: "pbp-feder"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
+  - id: "playbill-4873-1975-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1975
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Goodtime Charley"
+    production_ids:
+      - "bway-4873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/goodtime-charley-palace-theatre-vault-0000009167"
 source_material:
   work: null
   author: null
@@ -672,6 +777,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -867,9 +975,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 0 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Musical) | Joel Grey | nominated |
 | 1975 | Actress (Musical) | Ann Reinking | nominated |
@@ -878,8 +986,15 @@ Tony Awards: 0 wins, 7 nominations.
 | 1975 | Costume Designer | Willa Kim | nominated |
 | 1975 | Lighting Designer | Abe Feder | nominated |
 | 1975 | Scenic Designer | Rouben Ter-Arutunian | nominated |
+| 1975 | Outstanding Musical | Goodtime Charley | nominated |
+| 1975 | Outstanding Featured Actor in a Musical | Richard B. Shull | nominated |
+| 1975 | Outstanding Actress in a Musical | Ann Reinking | nominated |
+| 1975 | Outstanding Actor in a Musical | Joel Grey | nominated |
+| 1975 | Outstanding Director of a Musical | Peter Hunt | nominated |
+| 1975 | Outstanding Lighting Design | Feder | nominated |
+| 1975 | Outstanding Costume Design | Willa Kim | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -904,3 +1019,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Goodtime Charley](https://en.wikipedia.org/wiki/Goodtime_Charley) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

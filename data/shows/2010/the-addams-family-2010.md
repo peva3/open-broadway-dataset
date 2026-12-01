@@ -1474,6 +1474,261 @@ awards:
     note: "Music & Lyrics: Andrew Lippa"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-11338-2010-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2010
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lippa"
+    recipient_type: "person"
+    person_id: "4749"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2010
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Andrew Lippa"
+    recipient_type: "person"
+    person_id: "4749"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2010
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2010
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Phelim McDermott"
+    recipient_type: "person"
+    person_id: "89541"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Julian Crouch"
+    recipient_type: "person"
+    person_id: "61062"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-set-design-02"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Basil Twist"
+    recipient_type: "person"
+    person_id: "8684"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Kevin Chamberlin"
+    recipient_type: "person"
+    person_id: "63612"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2010
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Addams Family"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Addams Family"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Kevin Chamberlin"
+    recipient_type: "person"
+    person_id: "63612"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: "8957"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2010
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Phelim McDermott"
+    recipient_type: "person"
+    person_id: "89541"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
+  - id: "playbill-11338-2010-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Julian Crouch"
+    recipient_type: "person"
+    person_id: "61062"
+    productions:
+      - "The Addams Family"
+    production_ids:
+      - "bway-11338"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-addams-family-lunt-fontanne-theatre-vault-0000005010"
 source_material:
   work: null
   author: null
@@ -1501,6 +1756,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1820,14 +2078,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 5 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Featured Role – Musical) | Kevin Chamberlin | nominated |
 | 2010 | Original Musical Score | The Addams Family | nominated |
+| 2010 | Outstanding Music | Andrew Lippa | nominated |
+| 2010 | Outstanding Lyrics | Andrew Lippa | nominated |
+| 2010 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
+| 2010 | Outstanding Actor in a Musical | Nathan Lane | nominated |
+| 2010 | Outstanding Set Design | Phelim McDermott | won |
+| 2010 | Outstanding Set Design | Julian Crouch | won |
+| 2010 | Outstanding Set Design | Basil Twist | won |
+| 2010 | Outstanding Featured Actor in a Musical | Kevin Chamberlin | nominated |
+| 2010 | Outstanding Musical | The Addams Family | nominated |
+| 2010 | Distinguished Production of a Musical | The Addams Family | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Kevin Chamberlin | nominated |
+| 2010 | Outstanding Actress in a Musical | Bebe Neuwirth | nominated |
+| 2010 | Outstanding Actor in a Musical | Nathan Lane | nominated |
+| 2010 | Outstanding Set Design | Phelim McDermott | won |
+| 2010 | Outstanding Set Design | Julian Crouch | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1855,3 +2130,4 @@ The now reunited families then deduce that Pugsley stole the potion so that Wedn
 - `wikipedia` — [The Addams Family (musical)](https://en.wikipedia.org/wiki/The_Addams_Family_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

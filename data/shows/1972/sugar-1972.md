@@ -701,6 +701,51 @@ awards:
     note: "Produced by David Merrick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-7359-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Robert Morse"
+    recipient_type: "person"
+    person_id: "94569"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sugar-majestic-theatre-vault-0000007833"
+  - id: "playbill-7359-1972-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1972
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Morse"
+    recipient_type: "person"
+    person_id: "94569"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sugar-majestic-theatre-vault-0000007833"
+  - id: "playbill-7359-1972-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1972
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Elaine Joyce"
+    recipient_type: "person"
+    person_id: "28890"
+    productions:
+      - "Sugar"
+    production_ids:
+      - "bway-7359"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sugar-majestic-theatre-vault-0000007833"
 source_material:
   work: null
   author: null
@@ -727,6 +772,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -953,16 +1001,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Musical) | Robert Morse | nominated |
 | 1973 | Choreographer | Gower Champion | nominated |
 | 1973 | Director (Musical) | Gower Champion | nominated |
 | 1973 | Musical | Sugar | nominated |
+| 1972 | Outstanding Performance | Robert Morse | won |
+| 1972 | Outstanding Actor in a Musical | Robert Morse | won |
+| 1972 | Theatre World Award | Elaine Joyce | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -989,3 +1040,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sugar (musical)](https://en.wikipedia.org/wiki/Sugar_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

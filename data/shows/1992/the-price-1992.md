@@ -271,6 +271,36 @@ awards:
     note: "Produced by Roundabout Theatre Co., and Todd Haimes"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-324391-1993-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1993
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Price"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-324391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-criterion-center-stage-right-vault-0000003837"
+  - id: "playbill-324391-1993-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1993
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Eli Wallach"
+    recipient_type: "person"
+    person_id: "29303"
+    productions:
+      - "The Price"
+    production_ids:
+      - "bway-324391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-price-criterion-center-stage-right-vault-0000003837"
 source_material:
   work: null
   author: null
@@ -299,6 +329,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -449,13 +482,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Revival | The Price | nominated |
+| 1993 | Outstanding Revival of a Play | The Price | nominated |
+| 1993 | Outstanding Featured Actor in a Play | Eli Wallach | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -478,3 +513,4 @@ No plot summary recorded.
 - `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

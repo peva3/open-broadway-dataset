@@ -182,7 +182,22 @@ wikipedia:
   summary: "Of Mice and Men is a play adapted from John Steinbeck's 1937 novel of the same name. The play, which predates the Tony Awards and the Drama Desk Awards, earned the 1938 New York Drama Critics' Circle Best Play."
   plot: "George, an affable migrant farm worker, and Lennie, a towering simple-minded pleasantly humble young man, are the subjects. They are bound by George's devotion and Lennie's \"pathetic helplessness\". George's guardianship keeps Lennie out of trouble, but we soon see this is a slippery slope. Lennie's displays of love result in several deaths ranging from mice and puppies to a beautiful woman. Eventually, in the face of a lynch mob, George kills Lennie to put him out of his misery."
   awards_text: "The production was chosen as Best American Play of the 1937-1938 season by the New York Drama Critics' Circle. The 2014 production earned two Tony Award nominations at the 68th Tony Awards (O'Dowd—Leading Actor and Japhy Weideman—Lighting Design)."
-awards: []
+awards:
+  - id: "playbill-316375-1938-best-american-play-00"
+    award: "Best American Play"
+    year: 1938
+    category: "Best American Play"
+    result: "won"
+    recipient: "John Steinbeck"
+    recipient_type: "person"
+    person_id: "58604"
+    productions:
+      - "Of Mice and Men"
+    production_ids:
+      - "bway-316375"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/of-mice-and-men-music-box-theatre-vault-0000002676"
 source_material:
   work: null
   author: null
@@ -198,7 +213,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -212,6 +226,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Of Mice and Men
@@ -328,7 +345,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1938 | Best American Play | John Steinbeck | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -346,7 +369,6 @@ George, an affable migrant farm worker, and Lennie, a towering simple-minded ple
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -354,3 +376,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Of Mice and Men (play)](https://en.wikipedia.org/wiki/Of_Mice_and_Men_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

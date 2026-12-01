@@ -1557,6 +1557,471 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-10474-2009-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Martin Koch"
+    recipient_type: "person"
+    person_id: "75291"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2009
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Lee Hall"
+    recipient_type: "person"
+    person_id: "65624"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Peter Darling"
+    recipient_type: "person"
+    person_id: "89096"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Haydn Gwynne"
+    recipient_type: "person"
+    person_id: "44679"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gregory Jbara"
+    recipient_type: "person"
+    person_id: "41982"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2009
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Billy Elliot: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2009
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2009
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Elton John"
+    recipient_type: "person"
+    person_id: "30468"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2009
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2009
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Billy Elliot: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2009
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Billy Elliot: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-best-musical-00"
+    award: "Best Musical"
+    year: 2009
+    category: "Best Musical"
+    result: "won"
+    recipient: "Elton John"
+    recipient_type: "person"
+    person_id: "30468"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-best-musical-01"
+    award: "Best Musical"
+    year: 2009
+    category: "Best Musical"
+    result: "won"
+    recipient: "Lee Hall"
+    recipient_type: "person"
+    person_id: "65624"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2009
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "Billy Elliot: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Peter Darling"
+    recipient_type: "person"
+    person_id: "89096"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-special-award-00"
+    award: "Special Award"
+    year: 2009
+    category: "Special Award"
+    result: "won"
+    recipient: "Kiril Kulish"
+    recipient_type: "person"
+    person_id: "63917"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-special-award-01"
+    award: "Special Award"
+    year: 2009
+    category: "Special Award"
+    result: "won"
+    recipient: "Trent Kowalik"
+    recipient_type: "person"
+    person_id: "106119"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-special-award-02"
+    award: "Special Award"
+    year: 2009
+    category: "Special Award"
+    result: "won"
+    recipient: "David Alvarez"
+    recipient_type: "person"
+    person_id: "21491"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2009
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Ian MacNeil"
+    recipient_type: "person"
+    person_id: "47936"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2009
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Billy Elliot: The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2009
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Haydn Gwynne"
+    recipient_type: "person"
+    person_id: "44679"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Carole Shelley"
+    recipient_type: "person"
+    person_id: "14880"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Gregory Jbara"
+    recipient_type: "person"
+    person_id: "41982"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Nicky Gillibrand"
+    recipient_type: "person"
+    person_id: "84737"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kiril Kulish"
+    recipient_type: "person"
+    person_id: "63917"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Trent Kowalik"
+    recipient_type: "person"
+    person_id: "106119"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Haydn Gwynne"
+    recipient_type: "person"
+    person_id: "44679"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
+  - id: "playbill-10474-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Alvarez"
+    recipient_type: "person"
+    person_id: "21491"
+    productions:
+      - "Billy Elliot: The Musical"
+    production_ids:
+      - "bway-10474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/billy-elliot-the-musical-imperial-theatre-vault-0000006027"
 source_material:
   work: null
   author: null
@@ -1583,6 +2048,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1997,9 +2465,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 9 wins, 5 nominations.
+Awards: 37 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Musical) | David Alvarez, Trent Kowalik, and Kiril Kulish | won |
 | 2009 | Actor (Featured Role – Musical) | Gregory Jbara | won |
@@ -2015,8 +2483,39 @@ Tony Awards: 9 wins, 5 nominations.
 | 2009 | Original Musical Score | Billy Elliot, The Musical | nominated |
 | 2009 | Scenic Design (Musical) | Ian MacNeil | won |
 | 2009 | Sound Design (Musical) | Paul Arditti | won |
+| 2009 | Outstanding Orchestrations | Martin Koch | won |
+| 2009 | Outstanding Book of a Musical | Lee Hall | won |
+| 2009 | Outstanding Choreography | Peter Darling | won |
+| 2009 | Outstanding Featured Actress in a Musical | Haydn Gwynne | won |
+| 2009 | Outstanding Featured Actor in a Musical | Gregory Jbara | won |
+| 2009 | Outstanding Musical | Billy Elliot: The Musical | won |
+| 2009 | Outstanding Sound Design | Paul Arditti | won |
+| 2009 | Outstanding Music | Elton John | won |
+| 2009 | Outstanding Lighting Design for a Musical | Rick Fisher | won |
+| 2009 | Outstanding Director of a Musical | Stephen Daldry | won |
+| 2009 | Distinguished Production of a Musical | Billy Elliot: The Musical | won |
+| 2009 | Outstanding New Broadway Musical | Billy Elliot: The Musical | won |
+| 2009 | Best Musical | Elton John | won |
+| 2009 | Best Musical | Lee Hall | won |
+| 2009 | Outstanding New Score | Billy Elliot: The Musical | won |
+| 2009 | Outstanding Choreography | Peter Darling | won |
+| 2009 | Special Award | Kiril Kulish | won |
+| 2009 | Special Award | Trent Kowalik | won |
+| 2009 | Special Award | David Alvarez | won |
+| 2009 | Outstanding Set Design | Ian MacNeil | nominated |
+| 2009 | Outstanding New Broadway Musical | Billy Elliot: The Musical | won |
+| 2009 | Outstanding Lighting Design | Rick Fisher | won |
+| 2009 | Outstanding Featured Actress in a Musical | Haydn Gwynne | won |
+| 2009 | Outstanding Featured Actress in a Musical | Carole Shelley | nominated |
+| 2009 | Outstanding Featured Actor in a Musical | Gregory Jbara | won |
+| 2009 | Outstanding Director of a Musical | Stephen Daldry | won |
+| 2009 | Outstanding Costume Design | Nicky Gillibrand | nominated |
+| 2009 | Theatre World Award | Kiril Kulish | won |
+| 2009 | Theatre World Award | Trent Kowalik | won |
+| 2009 | Theatre World Award | Haydn Gwynne | won |
+| 2009 | Theatre World Award | David Alvarez | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2047,3 +2546,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Billy Elliot the Musical](https://en.wikipedia.org/wiki/Billy_Elliot_the_Musical) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -752,7 +752,52 @@ wikipedia:
   summary: "Plain and Fancy is a musical comedy with a book by Joseph Stein and Will Glickman, lyrics by Arnold B. Horwitt, and music by Albert Hague. One of the first depictions of an Amish community in American popular culture, it includes a traditional barn raising and an old-fashioned country wedding. The musical ran on Broadway in 1955–56, and has been produced yearly at the Round Barn Theatre in Nappanee, Indiana since 1986."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-6681-1955-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1955
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Daniels"
+    recipient_type: "person"
+    person_id: "21655"
+    productions:
+      - "Plain and Fancy"
+    production_ids:
+      - "bway-6681"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
+  - id: "playbill-6681-1955-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1955
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Barbara Cook"
+    recipient_type: "person"
+    person_id: "8186"
+    productions:
+      - "Plain and Fancy"
+    production_ids:
+      - "bway-6681"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
+  - id: "playbill-6681-1955-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1955
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Shirl Conway"
+    recipient_type: "person"
+    person_id: "99871"
+    productions:
+      - "Plain and Fancy"
+    production_ids:
+      - "bway-6681"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plain-and-fancy-mark-hellinger-theatre-vault-0000005811"
 source_material:
   work: null
   author: null
@@ -767,7 +812,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -781,6 +825,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Plain and Fancy
@@ -998,7 +1045,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Theatre World Award | David Daniels | won |
+| 1955 | Theatre World Award | Barbara Cook | won |
+| 1955 | Theatre World Award | Shirl Conway | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1016,7 +1071,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -1024,3 +1078,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plain and Fancy](https://en.wikipedia.org/wiki/Plain_and_Fancy) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

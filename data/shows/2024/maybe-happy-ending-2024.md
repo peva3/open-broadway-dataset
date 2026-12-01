@@ -1241,6 +1241,486 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2025
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2025
+    category: "Outstanding Scenic Design of a Musical"
+    result: "won"
+    recipient: "Dane Laffrey"
+    recipient_type: "person"
+    person_id: "20838"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-of-a-musical-01"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2025
+    category: "Outstanding Scenic Design of a Musical"
+    result: "won"
+    recipient: "George Reeve"
+    recipient_type: "person"
+    person_id: "pbp-georgereeve"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2025
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2025
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2025
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Maybe Happy Ending"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Darren Criss"
+    recipient_type: "person"
+    person_id: "21321"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Helen J Shen"
+    recipient_type: "person"
+    person_id: "pbp-helenjshen"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Darren Criss"
+    recipient_type: "person"
+    person_id: "21321"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Helen J Shen"
+    recipient_type: "person"
+    person_id: "pbp-helenjshen"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-best-musical-00"
+    award: "Best Musical"
+    year: 2025
+    category: "Best Musical"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-best-musical-01"
+    award: "Best Musical"
+    year: 2025
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2025
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Maybe Happy Ending"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Darren Criss"
+    recipient_type: "person"
+    person_id: "21321"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "won"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "won"
+    recipient: "Hue Park"
+    recipient_type: "person"
+    person_id: "pbp-huepark"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2025
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Will Aronson"
+    recipient_type: "person"
+    person_id: "pbp-willaronson"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Dane Laffrey"
+    recipient_type: "person"
+    person_id: "20838"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2025
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ben Stanton"
+    recipient_type: "person"
+    person_id: "9304"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2025
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
+  - id: "playbill-pb-maybehappyending-2024-10-20-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Helen J Shen"
+    recipient_type: "person"
+    person_id: "pbp-helenjshen"
+    productions:
+      - "Maybe Happy Ending"
+    production_ids:
+      - "pb-maybehappyending-2024-10-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/maybe-happy-ending-broadway-belasco-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1266,6 +1746,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1454,9 +1937,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 6 wins, 4 nominations.
+Awards: 28 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Musical | Maybe Happy Ending | won |
 | 2025 | Best Book of a Musical | Maybe Happy Ending | won |
@@ -1468,8 +1951,40 @@ Tony Awards: 6 wins, 4 nominations.
 | 2025 | Best Sound Design of a Musical | Peter Hylenski | nominated |
 | 2025 | Best Direction of a Musical | Michael Arden | won |
 | 2025 | Best Orchestrations | Will Aronson | nominated |
+| 2025 | Outstanding Lyrics | Will Aronson | won |
+| 2025 | Outstanding Lyrics | Hue Park | won |
+| 2025 | Outstanding Book of a Musical | Will Aronson | won |
+| 2025 | Outstanding Book of a Musical | Hue Park | won |
+| 2025 | Outstanding Orchestrations | Will Aronson | nominated |
+| 2025 | Outstanding Scenic Design of a Musical | Dane Laffrey | won |
+| 2025 | Outstanding Scenic Design of a Musical | George Reeve | won |
+| 2025 | Outstanding Music | Will Aronson | won |
+| 2025 | Outstanding Music | Hue Park | won |
+| 2025 | Outstanding Musical | Maybe Happy Ending | won |
+| 2025 | Outstanding Lead Performance in a Musical | Darren Criss | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Helen J Shen | nominated |
+| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
+| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
+| 2025 | Distinguished Performance | Darren Criss | nominated |
+| 2025 | Distinguished Performance | Helen J Shen | nominated |
+| 2025 | Outstanding Production of a Musical | Will Aronson | won |
+| 2025 | Outstanding Production of a Musical | Hue Park | won |
+| 2025 | Best Musical | Will Aronson | won |
+| 2025 | Best Musical | Hue Park | won |
+| 2025 | Outstanding Direction of a Musical | Michael Arden | won |
+| 2025 | Outstanding New Broadway Musical | Maybe Happy Ending | won |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Darren Criss | nominated |
+| 2025 | Outstanding Book of a Musical | Will Aronson | won |
+| 2025 | Outstanding Book of a Musical | Hue Park | won |
+| 2025 | Outstanding Score | Will Aronson | won |
+| 2025 | Outstanding Score | Hue Park | won |
+| 2025 | Outstanding Orchestrations | Will Aronson | nominated |
+| 2025 | Outstanding Scenic Design | Dane Laffrey | nominated |
+| 2025 | Outstanding Lighting Design | Ben Stanton | nominated |
+| 2025 | Outstanding Sound Design | Peter Hylenski | nominated |
+| 2025 | Outstanding Debut Performance | Helen J Shen | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1495,3 +2010,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

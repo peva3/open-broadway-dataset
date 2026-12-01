@@ -450,6 +450,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-aintnomo-2022-11-13-2023-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2023
+    category: "Outstanding Wig and Hair"
+    result: "won"
+    recipient: "Mia Neal"
+    recipient_type: "person"
+    person_id: "pbp-mianeal"
+    productions:
+      - "Ain't No Mo'"
+    production_ids:
+      - "pb-aintnomo-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-no-mo-broadway-belasco-theatre-2022"
+  - id: "playbill-pb-aintnomo-2022-11-13-2023-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2023
+    category: "Outstanding Costume Design of a Play"
+    result: "won"
+    recipient: "Emilio Sosa"
+    recipient_type: "person"
+    person_id: "30660"
+    productions:
+      - "Ain't No Mo'"
+    production_ids:
+      - "pb-aintnomo-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-no-mo-broadway-belasco-theatre-2022"
+  - id: "playbill-pb-aintnomo-2022-11-13-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jordan E. Cooper"
+    recipient_type: "person"
+    person_id: "pbp-jordanecooper"
+    productions:
+      - "Ain't No Mo'"
+    production_ids:
+      - "pb-aintnomo-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-no-mo-broadway-belasco-theatre-2022"
 source_material:
   work: null
   author: null
@@ -475,6 +520,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,9 +674,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Play | Ain't No Mo' | nominated |
 | 2023 | Best Performance by an Actor in a Featured Role in a Play | Jordan E. Cooper | nominated |
@@ -636,8 +684,11 @@ Tony Awards: 0 wins, 6 nominations.
 | 2023 | Best Costume Design of a Play | Emilio Sosa | nominated |
 | 2023 | Best Sound Design of a Play | Jonathan Deans & Taylor Williams | nominated |
 | 2023 | Best Direction of a Play | Stevie Walker-Webb | nominated |
+| 2023 | Outstanding Wig and Hair | Mia Neal | won |
+| 2023 | Outstanding Costume Design of a Play | Emilio Sosa | won |
+| 2023 | Distinguished Performance | Jordan E. Cooper | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -663,3 +714,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

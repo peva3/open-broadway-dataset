@@ -787,7 +787,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actress (Musical) | Elizabeth Seal | won |
 | 1961 | Actor (Featured Role – Musical) | Clive Revill | nominated |
@@ -797,7 +797,7 @@ Tony Awards: 1 win, 6 nominations.
 | 1961 | Director (Musical) | Peter Brook | nominated |
 | 1961 | Musical | Irma La Douce | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

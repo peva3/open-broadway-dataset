@@ -1980,6 +1980,351 @@ awards:
     note: "Music: Jeanine Tesori Lyrics: Dick Scanlan"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-7521-2002-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2002
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Thoroughly Modern Millie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Harriet Harris"
+    recipient_type: "person"
+    person_id: "43544"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2002
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Dick Scanlan"
+    recipient_type: "person"
+    person_id: "23520"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2002
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Richard Morris"
+    recipient_type: "person"
+    person_id: "92992"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2002
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Ralph Burns"
+    recipient_type: "person"
+    person_id: "91023"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2002
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2002
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2002
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Dick Scanlan"
+    recipient_type: "person"
+    person_id: "23520"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2002
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2002
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Thoroughly Modern Millie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2002
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Thoroughly Modern Millie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Angela Christian"
+    recipient_type: "person"
+    person_id: "4947"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2002
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
+  - id: "playbill-7521-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Thoroughly Modern Millie"
+    production_ids:
+      - "bway-7521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoroughly-modern-millie-marquis-theatre-vault-0000008183"
 source_material:
   work: null
   author: null
@@ -2007,6 +2352,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2348,9 +2696,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 5 nominations.
+Awards: 13 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Musical) | Gavin Creel | nominated |
 | 2002 | Actress (Musical) | Sutton Foster | won |
@@ -2363,8 +2711,31 @@ Tony Awards: 6 wins, 5 nominations.
 | 2002 | Musical | Thoroughly Modern Millie | won |
 | 2002 | Orchestrations | Doug Besterman & Ralph Burns | won |
 | 2002 | Original Musical Score | Thoroughly Modern Millie | nominated |
+| 2002 | Outstanding Musical | Thoroughly Modern Millie | won |
+| 2002 | Outstanding Actress in a Musical | Sutton Foster | won |
+| 2002 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Harriet Harris | won |
+| 2002 | Outstanding Director of a Musical | Michael Mayer | won |
+| 2002 | Outstanding Choreography | Rob Ashford | nominated |
+| 2002 | Outstanding Book of a Musical | Dick Scanlan | nominated |
+| 2002 | Outstanding Book of a Musical | Richard Morris | nominated |
+| 2002 | Outstanding Orchestrations | Ralph Burns | won |
+| 2002 | Outstanding Orchestrations | Doug Besterman | won |
+| 2002 | Outstanding Set Design for a Musical | David Gallo | nominated |
+| 2002 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2002 | Outstanding Lyrics | Dick Scanlan | nominated |
+| 2002 | Outstanding Music | Jeanine Tesori | nominated |
+| 2002 | Distinguished Production of a Musical | Thoroughly Modern Millie | nominated |
+| 2002 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2002 | Outstanding Director of a Musical | Michael Mayer | nominated |
+| 2002 | Outstanding New Broadway Musical | Thoroughly Modern Millie | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
+| 2002 | Outstanding Featured Actress in a Musical | Angela Christian | nominated |
+| 2002 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2002 | Outstanding Choreography | Rob Ashford | nominated |
+| 2002 | Outstanding Actress in a Musical | Sutton Foster | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2393,3 +2764,4 @@ At Sincere Trust, Millie tells the other stenographers that …
 - `wikipedia` — [Thoroughly Modern Millie (musical)](https://en.wikipedia.org/wiki/Thoroughly_Modern_Millie_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

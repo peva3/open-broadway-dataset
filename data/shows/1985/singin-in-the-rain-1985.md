@@ -958,6 +958,96 @@ awards:
     note: "by Betty Comden and Adolph Green"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-7184-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Peter Martins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
+  - id: "playbill-7184-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
+  - id: "playbill-7184-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Gene Kelly"
+    recipient_type: "person"
+    person_id: "37970"
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
+  - id: "playbill-7184-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Stanley Donen"
+    recipient_type: "person"
+    person_id: "100861"
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
+  - id: "playbill-7184-1986-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Faye Grant"
+    recipient_type: "person"
+    person_id: "33554"
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
+  - id: "playbill-7184-1986-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1986
+    category: "Outstanding Special Effects"
+    result: "won"
+    recipient: "J&M Special Effects"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Singin' in the Rain"
+    production_ids:
+      - "bway-7184"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/singin-in-the-rain-george-gershwin-theatre-vault-0000013332"
 source_material:
   work: null
   author: null
@@ -984,6 +1074,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1229,14 +1322,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Musical) | Don Correia | nominated |
 | 1986 | Book (Musical) | Singin' in the Rain | nominated |
+| 1986 | Outstanding Choreography | Peter Martins | nominated |
+| 1986 | Outstanding Choreography | Twyla Tharp | nominated |
+| 1986 | Outstanding Choreography | Gene Kelly | nominated |
+| 1986 | Outstanding Choreography | Stanley Donen | nominated |
+| 1986 | Outstanding Featured Actress in a Musical | Faye Grant | nominated |
+| 1986 | Outstanding Special Effects | J&M Special Effects | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1262,3 +1361,4 @@ Don and Lina take diction courses in order to perfect their speech for their upc
 - `wikipedia` — [Singin' in the Rain (musical)](https://en.wikipedia.org/wiki/Singin%27_in_the_Rain_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -109,7 +109,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321756-1974-outstanding-new-playwright-00"
+    award: "Outstanding New Playwright"
+    year: 1974
+    category: "Outstanding New Playwright"
+    result: "won"
+    recipient: "David W. Rintels"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Clarence Darrow"
+    production_ids:
+      - "bway-321756"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clarence-darrow-helen-hayes-theatre-vault-0000004481"
+  - id: "playbill-321756-1974-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1974
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Henry Fonda"
+    recipient_type: "person"
+    person_id: "46122"
+    productions:
+      - "Clarence Darrow"
+    production_ids:
+      - "bway-321756"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clarence-darrow-helen-hayes-theatre-vault-0000004481"
 source_material:
   work: null
   author: null
@@ -126,7 +156,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -135,6 +164,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Clarence Darrow
@@ -234,7 +266,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Outstanding New Playwright | David W. Rintels | won |
+| 1974 | Outstanding Performance | Henry Fonda | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -252,10 +291,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

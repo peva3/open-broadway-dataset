@@ -281,7 +281,22 @@ wikipedia:
   summary: "Design for Living is a comedy play written by Noël Coward in 1932. It concerns a trio of artistic characters, Gilda, Otto and Leo, and their complicated three-way relationship. Originally written to star Lynn Fontanne, Alfred Lunt and Coward, it was premiered on Broadway, partly because its risqué subject matter was thought unacceptable to the official censor in London. It was not until 1939 that a London production was presented.\nDesign for Living was a success on Broadway in 1933, but it has been revived less often than Coward's other major comedies. Coward said, \"it was liked and disliked, and hated and admired, but never, I think, sufficiently loved by any but its three leading actors.\" The play was adapted into a film in 1933, directed by Ernst Lubitsch, with a screenplay by Ben Hecht, and starring Fredric March, Gary Cooper, and Miriam Hopkins. The play was first seen in London in 1939 and has enjoyed a number of stage revivals."
   plot: "Otto's \"rather shabby\" studio in Paris, 1932\nGilda is an interior designer who lives with the painter Otto, who was previously attached to Leo, an author. She is visited by Ernest Friedman, an art dealer and friend of all three. He is excited about his newly acquired Matisse and wants to show it to Otto. Gilda says that Otto is in bed, ill, and cannot be disturbed. Ernest tells her that Leo is back in Paris after making a success in New York. Otto enters from the street, carrying luggage, and very clearly not bedridden as Gilda has told Ernest. Ernest prudently takes his leave. After he and Otto have gone out to find Leo, supposedly at the George V Hotel, Leo enters from Gilda's bedroom where he has spent the night with her. They discuss what they should say to Otto, whom they both love. On his return they tell him that they have slept together in his absence, and after a furious row he renounces both of them and storms out of the room.\n\nLeo's flat in London eighteen months later\nScene 1\nLeo and Gilda are now living together. His plays are now immensely successful. A journalist and press photographer call to do a feature on him. During the interview Leo makes several remarks that show how shallow he finds success.\n\nScene 2\nA few days later, Leo is away, and Otto turns up. He too has now become successful. Otto and Gilda dine together and their old love is rekindled. They embrace passionately.\nScene 3\nThe next morning, Otto is still asleep when Ernest calls on Gilda. She tells him she is leaving Leo, and they exit together. Leo returns to discover Otto, who at once acknowledges that he has spent the night with Gilda. Before the ensuing row develops too far they spot the notes Gilda has left for them both. They are both horrified that she has gone, and they drown their sorrows in brandy and then sherry. They embrace, sobbing helplessly.\n\nErnest's penthouse in New York, two years later.\nScene 1\nGilda has married Ernest and become a commercially successful designer. Ernest is away, and Gilda is giving a reception for some important clients. It is gatecrashed by Otto and Leo, in impeccable evening dress, determined to reclaim her. They frighten her guests into leaving, and Gilda pretends to bid them goodnight along with her other guests, but secretly gives them a key and tells them to return later.\n\nScene 2\nErnest returns the next morning to find Otto and Leo in his apartment, wearing his pyjamas. Gilda, however, has not been there. She has been to a hotel overnight to allow herself time to think. When she returns, Otto and Leo explain to an incredulous and incandescent Ernest that Gilda's formal status as his wife is irrelevant. She slowly realises that the attraction the two exert for her is irresistible. As Ernest rushes out denouncing their \"disgusting three-sided erotic hotch-potch,\" Gilda, Otto and Leo fall together on a sofa in gales of laughter."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311725-1985-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1985
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Design for Living"
+    production_ids:
+      - "bway-311725"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/design-for-living-circle-in-the-square-theatre-vault-0000003264"
 source_material:
   work: null
   author: null
@@ -293,7 +308,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -307,6 +321,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Design For Living
@@ -453,7 +470,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Costume Design | Ann Roth | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -485,7 +508,6 @@ Ernest returns the next morning to find Otto and Leo in his apartment, wearing h
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -493,3 +515,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Design for Living](https://en.wikipedia.org/wiki/Design_for_Living) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

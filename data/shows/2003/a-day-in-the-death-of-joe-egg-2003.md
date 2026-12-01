@@ -461,6 +461,111 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy, Sonia Friedman Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-11506-2003-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2003
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2003
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Eddie Izzard"
+    recipient_type: "person"
+    person_id: "26757"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2003
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2003
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "A Day in the Death of Joe Egg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2003
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Victoria Hamilton"
+    recipient_type: "person"
+    person_id: "107286"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2003
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Eddie Izzard"
+    recipient_type: "person"
+    person_id: "26757"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
+  - id: "playbill-11506-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Victoria Hamilton"
+    recipient_type: "person"
+    person_id: "107286"
+    productions:
+      - "A Day in the Death of Joe Egg"
+    production_ids:
+      - "bway-11506"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-day-in-the-death-of-joe-egg-american-airlines-theatre-vault-0000010386"
 source_material:
   work: null
   author: null
@@ -488,6 +593,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -671,16 +779,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 5 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Eddie Izzard | nominated |
 | 2003 | Actress (Play) | Victoria Hamilton | nominated |
 | 2003 | Director (Play) | Laurence Boswell | nominated |
 | 2003 | Revival (Play) | A Day in the Death of Joe Egg | nominated |
+| 2003 | Outstanding Revival of a Play | A Day in the Death of Joe Egg | nominated |
+| 2003 | Outstanding Actor in a Play | Eddie Izzard | won |
+| 2003 | Distinguished Production of a Revival | A Day in the Death of Joe Egg | won |
+| 2003 | Outstanding Revival of a Play | A Day in the Death of Joe Egg | won |
+| 2003 | Outstanding Actress in a Play | Victoria Hamilton | nominated |
+| 2003 | Outstanding Actor in a Play | Eddie Izzard | won |
+| 2003 | Theatre World Award | Victoria Hamilton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -702,3 +817,4 @@ The play centres on a British couple, Bri and Sheila, who are struggling to save
 - `wikipedia` — [A Day in the Death of Joe Egg](https://en.wikipedia.org/wiki/A_Day_in_the_Death_of_Joe_Egg) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

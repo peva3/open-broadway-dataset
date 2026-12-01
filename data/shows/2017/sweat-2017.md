@@ -514,6 +514,141 @@ awards:
     note: "Author: Lynn Nottage Producers: Stuart Thompson, Louise L. Gund, Tulchin Bartner Productions, Jon B. Platt, Roy Furman, Len Blavatnik, Shelly Mitchell, Scott Rudin, Ted Snowdon, Kevin Emrick, True Love Productions, John Gore, Deborah Taylor/Richard Winkler, The Public Theater, Oskar Eustis, Patrick Willingham"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331748-2017-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2017
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Lynn Nottage"
+    recipient_type: "person"
+    person_id: "70461"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2017
+    category: "Outstanding Fight Choreography"
+    result: "won"
+    recipient: "U. Jonathan Toppo"
+    recipient_type: "person"
+    person_id: "pbp-ujonathantoppo"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2017
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Sweat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Michelle Wilson"
+    recipient_type: "person"
+    person_id: "79456"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Johanna Day"
+    recipient_type: "person"
+    person_id: "56690"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2017
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Sweat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2017
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Kate Whoriskey"
+    recipient_type: "person"
+    person_id: "62140"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2017
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Johanna Day"
+    recipient_type: "person"
+    person_id: "56690"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
+  - id: "playbill-331748-2017-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2017
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Carlo Albán"
+    recipient_type: "person"
+    person_id: "14468"
+    productions:
+      - "Sweat"
+    production_ids:
+      - "bway-331748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweat-studio-54-2016-2017"
 source_material:
   work: null
   author: null
@@ -541,6 +676,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -716,15 +854,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Featured Role – Play) | Johanna Day | nominated |
 | 2017 | Actress (Featured Role – Play) | Michelle Wilson | nominated |
 | 2017 | Play | Sweat | nominated |
+| 2017 | Outstanding Play | Lynn Nottage | nominated |
+| 2017 | Outstanding Fight Choreography | U. Jonathan Toppo | won |
+| 2017 | Outstanding Play | Sweat | nominated |
+| 2017 | Distinguished Performance | Michelle Wilson | nominated |
+| 2017 | Distinguished Performance | Johanna Day | nominated |
+| 2017 | Outstanding New Broadway Play | Sweat | nominated |
+| 2017 | Outstanding Director of a Play | Kate Whoriskey | nominated |
+| 2017 | Outstanding Featured Actress in a Play | Johanna Day | nominated |
+| 2017 | Outstanding Debut Performance | Carlo Albán | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -749,3 +896,4 @@ The play also examines the disintegration of a friendship, after two of the wome
 - `wikipedia` — [Sweat (play)](https://en.wikipedia.org/wiki/Sweat_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

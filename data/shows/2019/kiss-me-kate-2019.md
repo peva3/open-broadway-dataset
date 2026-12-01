@@ -849,6 +849,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332470-2019-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2019
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2019
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Darius Barnes"
+    recipient_type: "person"
+    person_id: "21275"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "James T. Lane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rick Faugno"
+    recipient_type: "person"
+    person_id: "93319"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Corbin Bleu"
+    recipient_type: "person"
+    person_id: "19721"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2019
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Corbin Bleu"
+    recipient_type: "person"
+    person_id: "19721"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2019
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2019
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2019
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
+  - id: "playbill-332470-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Stephanie Styles"
+    recipient_type: "person"
+    person_id: "101176"
+    productions:
+      - "Kiss Me, Kate"
+    production_ids:
+      - "bway-332470"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kiss-me-katestudio-54-2018-2019"
 source_material:
   work: null
   author: null
@@ -876,6 +1086,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1119,16 +1332,30 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 4 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Revival of a Musical | Kiss Me, Kate | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Kelli O'Hara | nominated |
 | 2019 | Best Choreography | Warren Carlyle | nominated |
 | 2019 | Best Orchestrations | Larry Hochman | nominated |
+| 2019 | Outstanding Choreography in a Broadway Show | Warren Carlyle | nominated |
+| 2019 | Outstanding Ensemble in a Broadway Show | Darius Barnes | nominated |
+| 2019 | Outstanding Male Dancer in a Broadway Show | James T. Lane | nominated |
+| 2019 | Outstanding Male Dancer in a Broadway Show | Rick Faugno | nominated |
+| 2019 | Outstanding Male Dancer in a Broadway Show | Corbin Bleu | nominated |
+| 2019 | Outstanding Choreography | Warren Carlyle | won |
+| 2019 | Outstanding Featured Actor in a Musical | Corbin Bleu | nominated |
+| 2019 | Outstanding Revival of a Musical | Roundabout Theatre Company | nominated |
+| 2019 | Outstanding Revival of a Broadway or Off-Broadway Musical | Roundabout Theatre Company | won |
+| 2019 | Distinguished Performance | Kelli O'Hara | nominated |
+| 2019 | Outstanding Actress in a Musical | Kelli O'Hara | nominated |
+| 2019 | Outstanding Choreographer | Warren Carlyle | won |
+| 2019 | Outstanding Revival of a Musical | Roundabout Theatre Company | nominated |
+| 2019 | Outstanding Debut Performance | Stephanie Styles | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1156,3 +1383,4 @@ During the show's intermission, the cast and crew relax in the alley behind the 
 - `wikipedia` — [Kiss Me, Kate](https://en.wikipedia.org/wiki/Kiss_Me%2C_Kate) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

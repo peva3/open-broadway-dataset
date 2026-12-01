@@ -442,7 +442,22 @@ wikipedia:
   summary: "Macbeth is a 1948 American film adaptation of William Shakespeare's tragedy, written, co-produced, and directed by Orson Welles. It stars Welles in the titular role, along with Jeanette Nolan (in her feature film debut) as Lady Macbeth, Dan O'Herlihy as Macduff, and Roddy McDowall as Malcolm. The film tells the story of the Scottish general who becomes the King of Scotland through treachery and murder.\nProduced and distributed by poverty row studio Republic Pictures, Macbeth utilized stylized expressionist and atmospheric production design to help compensate for its low-budget. The film's initial critical failure led Republic to re-edit the film against Welles' wishes, his original director's cut was eventually restored and released in 1980. Retrospective reviews have been far more positive, with Turner Classic Movies describing it as a \"unique cinematic treasure.\""
   plot: "In the Middle Ages, Macbeth and Banquo are approached by the Three Witches. They address Macbeth, hailing him as the \"Thane of Cawdor\" and the future king of Scotland. King Duncan's men arrive and congratulate Macbeth of his victory, awarding him the title of Thane of Cawdor. Macbeth sends a letter to his wife about the Three Witches' prophecy, in which she questions whether Macbeth is capable of murdering Duncan.\nDuncan welcomes and praises Macbeth, declaring he will spend the night at Macbeth's castle. Later that night, Macbeth expresses discomfort with killing Duncan. Lady Macbeth overrides her husband's objections by challenging his manhood and persuades him to kill Duncan. Offscreen, Macbeth murders Duncan but returns back to his wife with the daggers. When Duncan is found dead, Macbeth frames Duncan's two servants by placing the bloody daggers on them. Remembering the prophecy, Banquo is suspicious of Macbeth's potential role in murdering Duncan. Returning to his wife, Macbeth expresses his guilt and he proclaims he will never be able to sleep again.\nDuncan's sons Malcolm and Donalbain have fled, in which Macbeth is crowned the new king of Scotland. Worried that Banquo's descendants would rule Scotland, Macbeth invites Banquo to a royal banquet. He sends two men to successfully murder Banquo, but his son Fleance escapes. At the banquet, Macbeth becomes haunted after seeing Banquo's ghost. The others panic at Macbeth raging at an empty chair, until a desperate Lady Macbeth tells them that her husband is merely afflicted with a harmless malady.\nEnraged, Macbeth is warned by the Three Witches to beware of Macduff, who has fled to England. Macbeth frames Macduff as a traitor and sends soldiers to kill him. When the soldiers arrive at Macduff's castle, everyone is put to death, including Lady Macduff and their young son. Back in England, Ross informs Macduff that his family has been killed, to which Macduff swears revenge. Together, with Malcolm and Donalbain, they return to Scotland with a massive army to wage war against Macbeth.\nBack in Scotland, Macbeth learns of the approaching English army and has a doctor tend to Lady Macbeth, who is suffering from hallucinations. Wracked with guilt over the murders, Lady Macbeth sleepwalks throughout the castle and falls over a steep cliff to her death. Shortly after, the English army invade, covering themselves by cutting down tree branches. They storm the castle, where Macduff battles Macbeth in a sword fight. Macduff beheads Macbeth, and Ross presents the crown to Malcolm."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321975-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Whitfield Connor"
+    recipient_type: "person"
+    person_id: "109793"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-321975"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-national-theatre-vault-0000002810"
 source_material:
   work: null
   author: null
@@ -459,7 +474,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -473,6 +487,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Macbeth
@@ -624,7 +641,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Theatre World Award | Whitfield Connor | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -647,7 +670,6 @@ Back in Scotland, Macbeth learns of the approaching English army and has a docto
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -655,3 +677,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Macbeth (1948 film)](https://en.wikipedia.org/wiki/Macbeth_%281948_film%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

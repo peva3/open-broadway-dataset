@@ -253,7 +253,82 @@ wikipedia:
   summary: "No Place to Be Somebody is a 1969 play written by American playwright Charles Gordone.\nIt was during his employment as a bartender in Greenwich Village that Gordone found the inspiration for his first major work, No Place to Be Somebody, for which he received the 1970 Pulitzer Prize for Drama.  Gordone's Pulitzer signified two \"firsts\": he was the first African American playwright to receive a Pulitzer, and No Place to Be Somebody was the first off-Broadway play to receive the award.\nWritten over the course of seven years, the play explores racial tensions in a Civil Rights-era story about a black bartender who tries to outsmart a white mobster syndicate. In his final speech, in June 1995, delivered at the Museum of the American West in Los Angeles, Gordone described the play as being \"about country folk who had migrated to the big city, seeking the urban myth of success, only to find disappointment, despair, and death.\" After an experimental production directed by Gordone, in November  1967, the play was produced in a showcase of three weekends at The Other Stage in Joe Papp's Public Theater in South Manhattan by director Edward Cornell. The play was then launched on May 4, 1969 …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-318236-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Nathan George"
+    recipient_type: "person"
+    person_id: "pbp-nathangeorge"
+    productions:
+      - "No Place to Be Somebody"
+    production_ids:
+      - "bway-318236"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
+  - id: "playbill-318236-1969-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1969
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "Charles Gordone"
+    recipient_type: "person"
+    person_id: "16365"
+    productions:
+      - "No Place to Be Somebody"
+    production_ids:
+      - "bway-318236"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
+  - id: "playbill-318236-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Ron O'Neal"
+    recipient_type: "person"
+    person_id: "95663"
+    productions:
+      - "No Place to Be Somebody"
+    production_ids:
+      - "bway-318236"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
+  - id: "playbill-318236-1970-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1970
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Charles Gordone"
+    recipient_type: "person"
+    person_id: "16365"
+    productions:
+      - "No Place to Be Somebody"
+    production_ids:
+      - "bway-318236"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
+  - id: "playbill-318236-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ron O'Neal"
+    recipient_type: "person"
+    person_id: "95663"
+    productions:
+      - "No Place to Be Somebody"
+    production_ids:
+      - "bway-318236"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-place-to-be-somebody-anta-playhouse-vault-0000005279"
 source_material:
   work: null
   author: null
@@ -268,7 +343,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -282,6 +356,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # No Place to Be Somebody
@@ -408,7 +485,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 5 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Outstanding Performance | Nathan George | won |
+| 1969 | Most Promising Playwright | Charles Gordone | won |
+| 1969 | Outstanding Performance | Ron O'Neal | won |
+| 1970 | Pulitzer Prize for Drama | Charles Gordone | won |
+| 1969 | Theatre World Award | Ron O'Neal | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -426,7 +513,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -434,3 +520,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Place to Be Somebody](https://en.wikipedia.org/wiki/No_Place_to_Be_Somebody) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

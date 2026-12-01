@@ -796,6 +796,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332139-2018-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2018
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2018
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Angélica Beliard"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Ariana DeBose"
+    recipient_type: "person"
+    person_id: "6521"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Des McAnuff"
+    recipient_type: "person"
+    person_id: "23162"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Colman Domingo"
+    recipient_type: "person"
+    person_id: "19386"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Robert Cary"
+    recipient_type: "person"
+    person_id: "93860"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Tommy Mottola"
+    recipient_type: "person"
+    person_id: "pbp-tommymottola"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ariana DeBose"
+    recipient_type: "person"
+    person_id: "6521"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
+  - id: "playbill-332139-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "Summer: The Donna Summer Musical"
+    production_ids:
+      - "bway-332139"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/summer-the-donna-summer-musical-lunt-fontanne-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -824,6 +974,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1077,14 +1230,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Musical) | LaChanze | nominated |
 | 2018 | Actress (Featured Role – Musical) | Ariana DeBose | nominated |
+| 2018 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | won |
+| 2018 | Outstanding Ensemble in a Broadway Show | Angélica Beliard | nominated |
+| 2018 | Outstanding Female Dancer in a Broadway Show | Ariana DeBose | won |
+| 2018 | Outstanding Actress in a Musical | LaChanze | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Des McAnuff | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Colman Domingo | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Robert Cary | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tommy Mottola | nominated |
+| 2018 | Distinguished Performance | Ariana DeBose | nominated |
+| 2018 | Distinguished Performance | LaChanze | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1107,3 +1270,4 @@ No plot summary recorded.
 - `wikipedia` — [Summer: The Donna Summer Musical](https://en.wikipedia.org/wiki/Summer%3A_The_Donna_Summer_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

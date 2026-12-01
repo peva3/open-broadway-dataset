@@ -602,6 +602,66 @@ awards:
     note: "Produced by Bill Kenwright"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-311794-1996-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1996
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "An Ideal Husband"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
+  - id: "playbill-311794-1996-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1996
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Martin Shaw"
+    recipient_type: "person"
+    person_id: "75357"
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
+  - id: "playbill-311794-1997-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1997
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "An Ideal Husband"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
+  - id: "playbill-311794-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "An Ideal Husband"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Ideal Husband"
+    production_ids:
+      - "bway-311794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-ideal-husband-ethel-barrymore-theatre-vault-0000004303"
 source_material:
   work: null
   author: null
@@ -629,6 +689,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -803,15 +866,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Play) | Martin Shaw | nominated |
 | 1996 | Director (Play) | Peter Hall | nominated |
 | 1996 | Revival (Play) | An Ideal Husband | nominated |
+| 1996 | Outstanding Revival of a Play | An Ideal Husband | nominated |
+| 1996 | Outstanding Featured Actor in a Play | Martin Shaw | won |
+| 1997 | Distinguished Production of a Revival | An Ideal Husband | nominated |
+| 1996 | Theatre World Award | An Ideal Husband | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -845,3 +912,4 @@ When Mrs Cheveley and Lord Goring confront each other, she makes a proposal. Cla
 - `wikipedia` — [An Ideal Husband](https://en.wikipedia.org/wiki/An_Ideal_Husband) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

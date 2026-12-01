@@ -1043,7 +1043,82 @@ wikipedia:
   summary: "All Shook Up is an American jukebox musical with music from the Elvis Presley songbook and with a book by Joe DiPietro.\nThe show concerns the repressed residents of an unnamed American town in the Midwest during the summer of 1955 who experience an awakening when a leather-clad guitar-strumming roustabout rolls into town. The story takes inspiration from the comedies of William Shakespeare, particularly Twelfth Night, As You Like It, A Midsummer Night's Dream, and Much Ado About Nothing. It explores themes such as authoritarianism, segregation, and homosexuality.\nThe musical premiered on Broadway in 2005."
   plot: "This synopsis is based on the current licensed version"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-3137-2005-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2005
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "All Shook Up"
+    production_ids:
+      - "bway-3137"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
+  - id: "playbill-3137-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jenn Gambatese"
+    recipient_type: "person"
+    person_id: "54410"
+    productions:
+      - "All Shook Up"
+    production_ids:
+      - "bway-3137"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
+  - id: "playbill-3137-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Cheyenne Jackson"
+    recipient_type: "person"
+    person_id: "17582"
+    productions:
+      - "All Shook Up"
+    production_ids:
+      - "bway-3137"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
+  - id: "playbill-3137-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "All Shook Up"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All Shook Up"
+    production_ids:
+      - "bway-3137"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
+  - id: "playbill-3137-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Cheyenne Jackson"
+    recipient_type: "person"
+    person_id: "17582"
+    productions:
+      - "All Shook Up"
+    production_ids:
+      - "bway-3137"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-shook-up-palace-theatre-vault-0000009141"
 source_material:
   work: null
   author: null
@@ -1054,7 +1129,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1071,6 +1145,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # All Shook Up
@@ -1359,7 +1436,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Outstanding Set Design for a Musical | David Rockwell | nominated |
+| 2005 | Outstanding Actress in a Musical | Jenn Gambatese | nominated |
+| 2005 | Outstanding Actor in a Musical | Cheyenne Jackson | nominated |
+| 2005 | Outstanding New Broadway Musical | All Shook Up | nominated |
+| 2005 | Theatre World Award | Cheyenne Jackson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1374,10 +1461,10 @@ This synopsis is based on the current licensed version
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All Shook Up (musical)](https://en.wikipedia.org/wiki/All_Shook_Up_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

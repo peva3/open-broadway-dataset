@@ -309,7 +309,22 @@ wikipedia:
   summary: "Whodunnit? is a play written by Anthony Shaffer in 1977, originally called The Case of the Oily Levantine."
   plot: "Whodunnit? is a comedy / mystery play.  The first act follows the traditional conventions of a country house mystery with an assortment of suspects, but in the second act it becomes apparent that nobody is truly what they seem."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323804-1983-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1983
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Andrew Jackness"
+    recipient_type: "person"
+    person_id: "4724"
+    productions:
+      - "Whodunnit"
+    production_ids:
+      - "bway-323804"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/whodunnit-biltmore-theatre-vault-0000001531"
 source_material:
   work: null
   author: null
@@ -322,7 +337,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -336,6 +350,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Whodunnit
@@ -491,7 +508,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Outstanding Set Design | Andrew Jackness | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -507,7 +530,6 @@ Whodunnit? is a comedy / mystery play.  The first act follows the traditional co
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -515,3 +537,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Whodunnit (play)](https://en.wikipedia.org/wiki/Whodunnit_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -926,6 +926,66 @@ awards:
     note: "Produced by Bill Kenwright"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-3575-1993-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1993
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Mark Michael Hutchinson"
+    recipient_type: "person"
+    person_id: "74731"
+    productions:
+      - "Blood Brothers"
+    production_ids:
+      - "bway-3575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
+  - id: "playbill-3575-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Con O'Neill"
+    recipient_type: "person"
+    person_id: "19412"
+    productions:
+      - "Blood Brothers"
+    production_ids:
+      - "bway-3575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
+  - id: "playbill-3575-1994-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1994
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Blood Brothers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Blood Brothers"
+    production_ids:
+      - "bway-3575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
+  - id: "playbill-3575-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephanie Lawrence"
+    recipient_type: "person"
+    person_id: "101153"
+    productions:
+      - "Blood Brothers"
+    production_ids:
+      - "bway-3575"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/blood-brothers-music-box-theatre-vault-0000002581"
 source_material:
   work: null
   author: null
@@ -952,6 +1012,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1185,9 +1248,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Musical) | Con O'Neill | nominated |
 | 1993 | Actress (Musical) | Stephanie Lawrence | nominated |
@@ -1195,8 +1258,12 @@ Tony Awards: 0 wins, 6 nominations.
 | 1993 | Book (Musical) | Blood Brothers | nominated |
 | 1993 | Director (Musical) | Bill Kenwright and Bob Tomson | nominated |
 | 1993 | Musical | Blood Brothers | nominated |
+| 1993 | Outstanding Featured Actor in a Musical | Mark Michael Hutchinson | won |
+| 1993 | Outstanding Actor in a Musical | Con O'Neill | nominated |
+| 1994 | Outstanding New Broadway Musical | Blood Brothers | nominated |
+| 1993 | Theatre World Award | Stephanie Lawrence | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1227,3 +1294,4 @@ Act Two rejoins the twins when they are 14 years old, some time in the early-to-
 - `wikipedia` — [Blood Brothers (musical)](https://en.wikipedia.org/wiki/Blood_Brothers_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

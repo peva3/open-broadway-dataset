@@ -616,6 +616,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Justin Peck"
+    recipient_type: "person"
+    person_id: "61592"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ben Cook"
+    recipient_type: "person"
+    person_id: "9159"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Gaby Diaz"
+    recipient_type: "person"
+    person_id: "pbp-gabydiaz"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rachel Lockhart"
+    recipient_type: "person"
+    person_id: "pbp-rachellockhart"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Byron Tittle"
+    recipient_type: "person"
+    person_id: "pbp-byrontittle"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ricky Ubeda"
+    recipient_type: "person"
+    person_id: "93388"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2024
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Illinoise"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Justin Peck"
+    recipient_type: "person"
+    person_id: "61592"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-illinoise-2024-04-28-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Jackie Sibblies Drury"
+    recipient_type: "person"
+    person_id: "pbp-jackiesibbliesdrury"
+    productions:
+      - "Illinoise"
+    production_ids:
+      - "pb-illinoise-2024-04-28"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/illinoise-broadway-st-james-theatre-2024"
 source_material:
   work: null
   author: null
@@ -641,6 +776,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -828,16 +966,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Musical | Illinoise | nominated |
 | 2024 | Best Lighting Design of a Musical | Brandon Stirling Baker | nominated |
 | 2024 | Best Choreography | Justin Peck | won |
 | 2024 | Best Orchestrations | Timo Andres | nominated |
+| 2024 | Outstanding Choreography in a Broadway Show | Justin Peck | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Ben Cook | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Gaby Diaz | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Rachel Lockhart | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Byron Tittle | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Ricky Ubeda | nominated |
+| 2024 | Outstanding Ensemble in a Broadway Show | Illinoise | won |
+| 2024 | Outstanding Production of a Musical | Justin Peck | nominated |
+| 2024 | Outstanding Production of a Musical | Jackie Sibblies Drury | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -863,3 +1010,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -753,6 +753,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-6335-1991-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1991
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Dan Siretta"
+    recipient_type: "person"
+    person_id: "20749"
+    productions:
+      - "Oh, Kay!"
+    production_ids:
+      - "bway-6335"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oh-kay-richard-rodgers-theatre-vault-0000003083"
+  - id: "playbill-6335-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kevin Ramsey"
+    recipient_type: "person"
+    person_id: "63703"
+    productions:
+      - "Oh, Kay!"
+    production_ids:
+      - "bway-6335"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oh-kay-richard-rodgers-theatre-vault-0000003083"
 source_material:
   work: null
   author: null
@@ -779,6 +809,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1035,14 +1068,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Musical) | Gregg Burge | nominated |
 | 1991 | Choreographer | Dan Siretta | nominated |
+| 1991 | Outstanding Choreography | Dan Siretta | nominated |
+| 1991 | Theatre World Award | Kevin Ramsey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1068,3 +1103,4 @@ Wedding photographs of the "Bride and Groom" are being taken, and Kay, still dis
 - `wikipedia` — [Oh, Kay!](https://en.wikipedia.org/wiki/Oh%2C_Kay%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

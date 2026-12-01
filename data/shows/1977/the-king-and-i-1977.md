@@ -897,7 +897,52 @@ wikipedia:
   summary: "The King and I is the fifth musical by the team of Rodgers and Hammerstein. It is based on Margaret Landon's novel Anna and the King of Siam (1944), which is in turn derived from the memoirs of Anna Leonowens, governess to the children of King Mongkut of Siam in the early 1860s. The musical's plot relates the experiences of Anna, a British schoolteacher who is hired as part of the King's drive to modernize his country.  The relationship between the King and Anna is marked by conflict through much of the piece, as well as by a love to which neither can admit. The musical premiered on March 29, 1951, at Broadway's St. James Theatre. It ran for nearly three years, making it the fourth-longest-running Broadway musical in history at the time, and has had many tours and revivals.\nIn 1950, theatrical attorney Fanny Holtzmann was looking for a part for her client, veteran leading lady Gertrude Lawrence.  Holtzmann realized that Landon's book would provide an ideal vehicle and contacted Rodgers and Hammerstein, who were initially reluctant but agreed to write the musical.  The pair initially sought Rex Harrison to play the supporting part of the King, a role he had played in the 1946 film …"
   plot: "In 1862, a strong-willed, widowed schoolteacher, Anna Leonowens, arrives in Bangkok, Siam (later known as Thailand) at the request of the King of Siam to tutor his many children.  Anna's young son, Louis, fears the severe countenance of the King's prime minister, the Kralahome, but Anna refuses to be intimidated (\"I Whistle a Happy Tune\"). The Kralahome has come to escort them to the palace, where they are expected to live – a violation of Anna's contract, which calls for them to live in a separate house.  She considers returning to Singapore aboard the vessel that brought them, but goes with her son and the Kralahome.\n\nSeveral weeks pass, during which Anna and Louis are confined to their palace rooms.  The King receives a gift from the king of Burma, a lovely slave girl named Tuptim, to be one of his many wives.  She is escorted by Lun Tha, a scholar who has come to copy a design for a temple, and the two are secretly in love.  Tuptim, left alone, declares that the King may own her, but not her heart (\"My Lord and Master\").  The King gives Anna her first audience. The schoolteacher is a part of his plan for the modernization of Siam; he is impressed when she already knows this.  She raises the issue of her house with him, he dismisses her protests and orders her to talk with his wives.  They are interested in her, and she tells them of her late husband, Tom (\"Hello, Young Lovers\").  The King presents her new pupils; Anna is to teach those of his children whose mothers are in favor with him – several dozen – and is to teach their mothers as well.  The princes and princesses enter in procession (\"March of the Royal Siamese Children\").  Anna is charmed by the children, and formality breaks down after the ceremony as they crowd around her.\nAnna has not given up on the house, and teaches the children proverbs and songs extolling the virtues of home life, to the King's irritation.  The King has enough worries without battling the schoolteacher, and wonders why the world has become so complicated (\"A Puzzlement\").  The children and wives are hard at work learning English (\"The Royal Bangkok Academy\").  The children are surprised by a map showing how small Siam is compared with the rest of the world (\"Getting to Know You\").  As the crown prince, Chulalongkorn, disputes the map, the King enters a chaotic schoolroom.  He orders the pupils to believe the teacher but complains to Anna about her lessons about \"home\".  Anna stands her ground and insists on the letter of her contract, threatening to leave Siam, much to the dismay of wives and children.  The King orders her to obey as \"my servant\"; she repudiates the term and hurries away.  The King dismisses school, then leaves, uncertain of his next action. Meanwhile, Lun Tha comes upon Tuptim, and they muse about having to hide their relationship (\"We Kiss in a Shadow\").\n\nIn her room, Anna replays the confrontation in her mind, her anger building (\"Shall I Tell You What I Think of You?\").  Lady Thiang, the King's head wife, tells Anna that the King is troubled by his portrayal in the West as a barbarian, as the British are being urged to take over Siam as a protectorate.  Anna is shocked by the accusations – the King is a polygamist, but he is no barbarian – but she is reluctant to see him after their argument.  Lady Thiang convinces her that the King is deserving of support (\"Something Wonderful\").  Anna goes to him and finds him anxious for reconciliation.  The King tells her that the British are sending an envoy to Bangkok to evaluate the situation.  Anna \"guesses\" – the only guise in which the King will accept advice – that the King will receive the envoy in European style, and that the wives will be dressed in Western fashion.  Tuptim has been writing a play based on a book that Anna has lent her, Uncle Tom's Cabin, that can be presented to the guests.  News is brought to the King that the British are arriving much earlier than thought, and so Anna and the wives are to stay up all …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5435-1978-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1978
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5435"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
+  - id: "playbill-5435-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5435"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
+  - id: "playbill-5435-1977-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1977
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Yul Brynner"
+    recipient_type: "person"
+    person_id: "112343"
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5435"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-uris-theatre-vault-0000011062"
 source_material:
   work: null
   author: null
@@ -910,7 +955,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -924,6 +968,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The King and I
@@ -1171,7 +1218,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Outstanding Actress in a Musical | Angela Lansbury | nominated |
+| 1977 | Outstanding Musical | The King and I | nominated |
+| 1977 | Outstanding Actor in a Musical | Yul Brynner | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1192,7 +1247,6 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -1200,3 +1254,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

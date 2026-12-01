@@ -410,6 +410,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329800-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Brief Encounter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
+  - id: "playbill-329800-2011-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2011
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Malcolm Rippeth"
+    recipient_type: "person"
+    person_id: "71785"
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
+  - id: "playbill-329800-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Neil Murray"
+    recipient_type: "person"
+    person_id: "84155"
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
+  - id: "playbill-329800-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Emma Rice"
+    recipient_type: "person"
+    person_id: "30894"
+    productions:
+      - "Brief Encounter"
+    production_ids:
+      - "bway-329800"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brief-encounter-studio-54-vault-0000013662"
 source_material:
   work: null
   author: null
@@ -437,6 +497,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -622,14 +685,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Play) | Hannah Yelland | nominated |
 | 2011 | Sound Design (Play) | Simon Baker | nominated |
+| 2010 | Distinguished Production of a Musical | Brief Encounter | nominated |
+| 2011 | Outstanding Lighting Design | Malcolm Rippeth | nominated |
+| 2011 | Outstanding Set Design | Neil Murray | won |
+| 2011 | Outstanding Director of a Play | Emma Rice | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -661,3 +728,4 @@ A parallel subplot involves the interactions of the station and refreshment room
 - `wikipedia` — [Brief Encounter](https://en.wikipedia.org/wiki/Brief_Encounter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

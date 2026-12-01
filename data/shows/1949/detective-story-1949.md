@@ -365,7 +365,22 @@ wikipedia:
   summary: "Detective Story is a 1949 play in three acts by American playwright Sidney Kingsley. The play opened on Broadway at the Hudson Theatre on March 23, 1949, where it played until the production moved to the Broadhurst Theatre on July 3, 1950. The production closed on August 12, 1950, after 581  performances. The cast notably included Lydia Clarke who won a Theatre World Award for her performance.\nOther cast members included Ralph Bellamy as Detective Jim McLeod, Meg Mundy  as Mary McLeod, James Westerfield as Detective Lou Brody, Joan Copeland as Susan Carmichael, Harry Worth as Dr. Kurt Schneider, and Maureen Stapleton as Miss Hatch.  The burglars were played by Joseph Wiseman and Michael Strong, who repeated their performance in the 1951 film version. Kingsley was awarded an Edgar from the Mystery Writers of America for Best Mystery Play.  The play was selected as one of the best plays of 1948–1949, with an excerpted version published in \"The Burns Mantle Best Plays of 1948-1949.\"\nIn April 1950 the play opened at London's Prince's Theatre. with George Margo, Ronan O'Casey and Douglass Montgomery.\nIn 1951, a short-lived production was staged at Harlem's Apollo Theater, with Sidney …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322758-1950-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1950
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lydia Clarke"
+    recipient_type: "person"
+    person_id: "pbp-lydiaclarke"
+    productions:
+      - "Detective Story"
+    production_ids:
+      - "bway-322758"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/detective-story-hudson-theatre-vault-0000005849"
 source_material:
   work: null
   author: null
@@ -382,7 +397,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -396,6 +410,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Detective Story
@@ -545,7 +562,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1950 | Theatre World Award | Lydia Clarke | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -564,7 +587,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -572,3 +594,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Detective Story (play)](https://en.wikipedia.org/wiki/Detective_Story_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

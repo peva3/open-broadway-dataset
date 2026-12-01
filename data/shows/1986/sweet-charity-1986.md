@@ -1039,6 +1039,111 @@ awards:
     note: "Produced by Jerome Minskoff, James M. Nederlander, Arthur Rubin and Joseph Harris"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-7429-1986-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1986
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: "8957"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael Rupert"
+    recipient_type: "person"
+    person_id: "79135"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1986
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Debbie Allen"
+    recipient_type: "person"
+    person_id: "22625"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1986
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Ralph Burns"
+    recipient_type: "person"
+    person_id: "91023"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1986
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
+  - id: "playbill-7429-1986-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1986
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mark Jacoby"
+    recipient_type: "person"
+    person_id: "74675"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-minskoff-theatre-vault-0000002342"
 source_material:
   work: null
   author: null
@@ -1066,6 +1171,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1308,17 +1416,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 1 nomination.
+Awards: 7 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actress (Musical) | Debbie Allen | nominated |
 | 1986 | Actor (Featured Role – Musical) | Michael Rupert | won |
 | 1986 | Actress (Featured Role – Musical) | Bebe Neuwirth | won |
 | 1986 | Costume Designer | Patricia Zipprodt | won |
 | 1986 | Revival | Sweet Charity | won |
+| 1986 | Outstanding Director of a Musical | Bob Fosse | nominated |
+| 1986 | Outstanding Featured Actress in a Musical | Bebe Neuwirth | nominated |
+| 1986 | Outstanding Featured Actor in a Musical | Michael Rupert | won |
+| 1986 | Outstanding Actress in a Musical | Debbie Allen | nominated |
+| 1986 | Outstanding Orchestrations | Ralph Burns | nominated |
+| 1986 | Outstanding Choreography | Bob Fosse | won |
+| 1986 | Theatre World Award | Mark Jacoby | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1344,3 +1459,4 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

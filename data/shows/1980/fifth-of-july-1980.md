@@ -386,6 +386,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-323649-1981-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1981
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Fifth of July"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1981-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1981
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Swoosie Kurtz"
+    recipient_type: "person"
+    person_id: "102441"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1981-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1981
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1981-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1981
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jeff Daniels"
+    recipient_type: "person"
+    person_id: "54162"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1981-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1981
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1978-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1978
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Fifth of July"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
+  - id: "playbill-323649-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Swoosie Kurtz"
+    recipient_type: "person"
+    person_id: "102441"
+    productions:
+      - "Fifth of July"
+    production_ids:
+      - "bway-323649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fifth-of-july-new-apollo-theatre-vault-0000001253"
 source_material:
   work: null
   author: null
@@ -412,6 +517,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -574,17 +682,24 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 4 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actress (Featured Role – Play) | Swoosie Kurtz | won |
 | 1981 | Director (Play) | Marshall W. Mason | nominated |
 | 1981 | Lighting Designer | Dennis Parichy | nominated |
 | 1981 | Play | Fifth of July | nominated |
 | 1981 | Scenic Designer | John Lee Beatty | nominated |
+| 1981 | Outstanding New Play | Fifth of July | nominated |
+| 1981 | Outstanding Featured Actress in a Play | Swoosie Kurtz | won |
+| 1981 | Outstanding Set Design | John Lee Beatty | won |
+| 1981 | Outstanding Featured Actor in a Play | Jeff Daniels | nominated |
+| 1981 | Outstanding Lighting Design | Dennis Parichy | nominated |
+| 1978 | Outstanding New Play | Fifth of July | nominated |
+| 1981 | Outstanding Actress in a Play | Swoosie Kurtz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -608,3 +723,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fifth of July (play)](https://en.wikipedia.org/wiki/Fifth_of_July_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

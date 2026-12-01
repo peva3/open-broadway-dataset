@@ -495,6 +495,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-11494-2003-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2003
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Our Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Our Town"
+    production_ids:
+      - "bway-11494"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-booth-theatre-vault-0000001664"
 source_material:
   work: null
   author: null
@@ -521,6 +536,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -713,13 +731,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Play) | Paul Newman | nominated |
+| 2003 | Outstanding Revival of a Play | Our Town | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -750,3 +769,4 @@ Nonetheless, the wedding completes and George and Emily leave, ending Act II, as
 - `wikipedia` — [Our Town](https://en.wikipedia.org/wiki/Our_Town) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

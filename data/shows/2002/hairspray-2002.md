@@ -3628,6 +3628,561 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-4978-2003-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2003
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2003
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2003
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Mark O'Donnell"
+    recipient_type: "person"
+    person_id: "74753"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2003
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2003
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Corey Reynolds"
+    recipient_type: "person"
+    person_id: "19752"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Dick Latessa"
+    recipient_type: "person"
+    person_id: "23494"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Marissa Jaret Winokur"
+    recipient_type: "person"
+    person_id: "74279"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2003
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2003
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2003
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2003
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kerry Butler"
+    recipient_type: "person"
+    person_id: "63562"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 2003
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2003
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2003
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-best-musical-00"
+    award: "Best Musical"
+    year: 2003
+    category: "Best Musical"
+    result: "won"
+    recipient: "Scott Wittman"
+    recipient_type: "person"
+    person_id: "99090"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-best-musical-01"
+    award: "Best Musical"
+    year: 2003
+    category: "Best Musical"
+    result: "won"
+    recipient: "Marc Shaiman"
+    recipient_type: "person"
+    person_id: "72057"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-best-musical-02"
+    award: "Best Musical"
+    year: 2003
+    category: "Best Musical"
+    result: "won"
+    recipient: "Mark O'Donnell"
+    recipient_type: "person"
+    person_id: "74753"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-best-musical-03"
+    award: "Best Musical"
+    year: 2003
+    category: "Best Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kerry Butler"
+    recipient_type: "person"
+    person_id: "63562"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Corey Reynolds"
+    recipient_type: "person"
+    person_id: "19752"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2003
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Hairspray"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Dick Latessa"
+    recipient_type: "person"
+    person_id: "23494"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Marissa Jaret Winokur"
+    recipient_type: "person"
+    person_id: "74279"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2003
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2003
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2003
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2003
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marissa Jaret Winokur"
+    recipient_type: "person"
+    person_id: "74279"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
+  - id: "playbill-4978-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jackie Hoffman"
+    recipient_type: "person"
+    person_id: "50805"
+    productions:
+      - "Hairspray"
+    production_ids:
+      - "bway-4978"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hairspray-neil-simon-theatre-vault-0000000844"
 source_material:
   work: null
   author: null
@@ -3655,6 +4210,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -4112,9 +4670,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 8 wins, 5 nominations.
+Awards: 33 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actor (Musical) | Harvey Fierstein | won |
 | 2003 | Actress (Musical) | Marissa Jaret Winokur | won |
@@ -4129,8 +4687,45 @@ Tony Awards: 8 wins, 5 nominations.
 | 2003 | Orchestrations | Harold Wheeler | nominated |
 | 2003 | Original Musical Score | Hairspray | won |
 | 2003 | Scenic Designer | David Rockwell | nominated |
+| 2003 | Outstanding Musical | Hairspray | won |
+| 2003 | Outstanding Orchestrations | Harold Wheeler | won |
+| 2003 | Outstanding Book of a Musical | Mark O'Donnell | won |
+| 2003 | Outstanding Book of a Musical | Thomas Meehan | won |
+| 2003 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2003 | Outstanding Director of a Musical | Jack O'Brien | won |
+| 2003 | Outstanding Featured Actor in a Musical | Corey Reynolds | nominated |
+| 2003 | Outstanding Featured Actor in a Musical | Dick Latessa | won |
+| 2003 | Outstanding Actress in a Musical | Marissa Jaret Winokur | won |
+| 2003 | Outstanding Actor in a Musical | Harvey Fierstein | won |
+| 2003 | Outstanding Set Design for a Musical | David Rockwell | nominated |
+| 2003 | Outstanding Music | Marc Shaiman | won |
+| 2003 | Outstanding Lyrics | Scott Wittman | won |
+| 2003 | Outstanding Lyrics | Marc Shaiman | won |
+| 2003 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
+| 2003 | Outstanding Costume Design | William Ivey Long | won |
+| 2003 | Outstanding Performance | Harvey Fierstein | won |
+| 2003 | Distinguished Production of a Musical | Hairspray | won |
+| 2003 | Outstanding New Broadway Musical | Hairspray | won |
+| 2003 | Best Musical | Scott Wittman | won |
+| 2003 | Best Musical | Marc Shaiman | won |
+| 2003 | Best Musical | Mark O'Donnell | won |
+| 2003 | Best Musical | Thomas Meehan | won |
+| 2003 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
+| 2003 | Outstanding Featured Actor in a Musical | Corey Reynolds | nominated |
+| 2003 | Outstanding New Broadway Musical | Hairspray | won |
+| 2003 | Outstanding Featured Actor in a Musical | Matthew Morrison | nominated |
+| 2003 | Outstanding Featured Actor in a Musical | Dick Latessa | nominated |
+| 2003 | Outstanding Actress in a Musical | Marissa Jaret Winokur | won |
+| 2003 | Outstanding Actor in a Musical | Harvey Fierstein | nominated |
+| 2003 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2003 | Outstanding Costume Design | William Ivey Long | won |
+| 2003 | Outstanding Director of a Musical | Jack O'Brien | won |
+| 2003 | Outstanding Set Design | David Rockwell | nominated |
+| 2003 | Outstanding Choreography | Jerry Mitchell | nominated |
+| 2003 | Theatre World Award | Marissa Jaret Winokur | won |
+| 2003 | Theatre World Award | Jackie Hoffman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -4158,3 +4753,4 @@ After the march, most of the women are locked up in a women's penitentiary ("The
 - `wikipedia` — [Hairspray (musical)](https://en.wikipedia.org/wiki/Hairspray_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

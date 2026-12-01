@@ -588,7 +588,142 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Peter Chursin"
+    recipient_type: "person"
+    person_id: "89067"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Dylis Croman"
+    recipient_type: "person"
+    person_id: "26009"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jacob Guzman"
+    recipient_type: "person"
+    person_id: "50873"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Kolton Krouse"
+    recipient_type: "person"
+    person_id: "64096"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Mattie Love"
+    recipient_type: "person"
+    person_id: "pbp-mattielove"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2023
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Khori Michelle Petinaud"
+    recipient_type: "person"
+    person_id: "63749"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2023
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Dancin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2023
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "David Grill"
+    recipient_type: "person"
+    person_id: "pbp-davidgrill"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
+  - id: "playbill-pb-dancin-2023-03-05-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Dancin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "pb-dancin-2023-03-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadway-music-box-theatre-2023"
 source_material:
   work: null
   author: null
@@ -602,7 +737,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -614,6 +748,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Dancin'
@@ -815,7 +952,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 7 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Dancer in a Broadway Show | Peter Chursin | nominated |
+| 2023 | Outstanding Dancer in a Broadway Show | Dylis Croman | nominated |
+| 2023 | Outstanding Dancer in a Broadway Show | Jacob Guzman | nominated |
+| 2023 | Outstanding Dancer in a Broadway Show | Kolton Krouse | nominated |
+| 2023 | Outstanding Dancer in a Broadway Show | Mattie Love | won |
+| 2023 | Outstanding Dancer in a Broadway Show | Khori Michelle Petinaud | nominated |
+| 2023 | Outstanding Ensemble in a Broadway Show | Dancin' | won |
+| 2023 | Outstanding Lighting Design of a Musical | David Grill | nominated |
+| 2023 | Outstanding Revival of a Musical | Dancin' | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -831,7 +982,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -841,3 +991,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

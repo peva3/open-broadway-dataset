@@ -845,6 +845,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329812-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Merchant of Venice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2011
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Lily Rabe"
+    recipient_type: "person"
+    person_id: "67666"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2011
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Mark Wendland"
+    recipient_type: "person"
+    person_id: "74837"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Merchant of Venice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Merchant of Venice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2011
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Al Pacino"
+    recipient_type: "person"
+    person_id: "1651"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
+  - id: "playbill-329812-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Heather Lind"
+    recipient_type: "person"
+    person_id: "44873"
+    productions:
+      - "The Merchant of Venice"
+    production_ids:
+      - "bway-329812"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-merchant-of-venice-broadhurst-theatre-vault-0000013659"
 source_material:
   work: null
   author: null
@@ -872,6 +1037,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1095,9 +1263,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 1 win, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Play) | Al Pacino | nominated |
 | 2011 | Actress (Play) | Lily Rabe | nominated |
@@ -1106,8 +1274,19 @@ Tony Awards: 0 wins, 7 nominations.
 | 2011 | Lighting Design (Play) | Kenneth Posner | nominated |
 | 2011 | Revival (Play) | The Merchant of Venice | nominated |
 | 2011 | Scenic Design (Play) | Mark Wendland | nominated |
+| 2011 | Outstanding Revival of a Play | The Merchant of Venice | nominated |
+| 2011 | Outstanding Sound Design of a Play | Acme Sound Partners | nominated |
+| 2011 | Outstanding Actor in a Play | Al Pacino | nominated |
+| 2011 | Outstanding Actress in a Play | Lily Rabe | nominated |
+| 2011 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2011 | Outstanding Music in a Play | Dan Moses Schreier | nominated |
+| 2011 | Outstanding Set Design | Mark Wendland | nominated |
+| 2011 | Distinguished Revival of a Play | The Merchant of Venice | nominated |
+| 2011 | Outstanding Revival of a Play | The Merchant of Venice | nominated |
+| 2011 | Outstanding Actor in a Play | Al Pacino | nominated |
+| 2011 | Theatre World Award | Heather Lind | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1136,3 +1315,4 @@ The climax of the play is set in the court of the Duke of Venice. Shylock refuse
 - `wikipedia` — [The Merchant of Venice](https://en.wikipedia.org/wiki/The_Merchant_of_Venice) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

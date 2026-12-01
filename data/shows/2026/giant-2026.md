@@ -416,6 +416,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-giant-2026-03-15-2026-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2026
+    category: "Outstanding Lead Performance in a Play"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Giant"
+    production_ids:
+      - "pb-giant-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
+  - id: "playbill-pb-giant-2026-03-15-2026-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2026
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Mark Rosenblatt"
+    recipient_type: "person"
+    person_id: "pbp-markrosenblatt"
+    productions:
+      - "Giant"
+    production_ids:
+      - "pb-giant-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
+  - id: "playbill-pb-giant-2026-03-15-2026-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2026
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Mark Rosenblatt"
+    recipient_type: "person"
+    person_id: "pbp-markrosenblatt"
+    productions:
+      - "Giant"
+    production_ids:
+      - "pb-giant-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
+  - id: "playbill-pb-giant-2026-03-15-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Giant"
+    production_ids:
+      - "pb-giant-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
+  - id: "playbill-pb-giant-2026-03-15-2026-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2026
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Rachael Stirling"
+    recipient_type: "person"
+    person_id: "pbp-rachaelstirling"
+    productions:
+      - "Giant"
+    production_ids:
+      - "pb-giant-2026-03-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/giant-broadway-music-box-theatre-2026"
 source_material:
   work: null
   author: null
@@ -442,6 +517,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -580,16 +658,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Play | Giant | nominated |
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | John Lithgow | won |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Aya Cash | nominated |
 | 2026 | Best Direction of a Play | Nicholas Hytner | nominated |
+| 2026 | Outstanding Lead Performance in a Play | John Lithgow | won |
+| 2026 | Outstanding Production of a Play | Mark Rosenblatt | nominated |
+| 2026 | Outstanding New Broadway Play | Mark Rosenblatt | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | John Lithgow | nominated |
+| 2026 | Dorothy Loudon Award for Excellence in the Theater | Rachael Stirling | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -616,3 +699,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

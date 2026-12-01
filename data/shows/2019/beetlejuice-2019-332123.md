@@ -1220,7 +1220,307 @@ wikipedia:
   summary: "Beetlejuice The Musical. The Musical. The Musical., or simply Beetlejuice, is a musical with music and lyrics by Eddie Perfect and book by Scott Brown and Anthony King. It is based on the 1988 film of the same name. The story concerns a deceased couple who try to haunt the new inhabitants of their former home and call for help from a devious bio-exorcist ghost named after the star Betelgeuse (which is pronounced, and often spelled, \"Beetlejuice\"), who is summoned by saying his name three times. One of the new inhabitants is a young girl, Lydia, who is dealing with her mother's death and her neglectful father.\nThe musical had a tryout at the National Theatre, Washington, D.C., in October 2018, prior to opening on Broadway at the Winter Garden Theatre on April 25, 2019. It is produced by Warner Bros. Theatre Ventures (a unit of franchise owner Warner Bros.). Due to the COVID-19 pandemic, the show played its final performance at the Winter Garden on March 10, 2020. It reopened at the Marquis Theatre on Broadway on April 8, 2022, and closed on January 8, 2023. The show reopened again at the Palace Theatre on October 8, 2025, in a limited engagement that ran until January 3, 2026. A US …"
   plot: "A group of people at a graveyard mourn the passing of Emily Deetz. Emily's daughter, Lydia, reflects on the death of her mother and her own inability to be noticed by her father, Charles (\"Prologue: Invisible\"). A millennia-old demon named Beetlejuice appears and mocks the idea of living life to the fullest, as it will all be worthless once death comes (\"The Whole 'Being Dead' Thing\"). Beetlejuice then addresses the audience directly, explaining that, as a demon, he is invisible to all living beings unless he gets a living person to say his name three times, and reveals that he has come up with a plan to accomplish this.\nBeetlejuice then introduces Adam and Barbara Maitland, a normal married couple who desperately want to start a family, who are not emotionally ready and project their insecurities onto their hobbies. As the Maitlands reason to themselves why they are not ready for a child, they fall to their deaths through unstable floorboards in their home (\"Ready, Set, Not Yet\"). The Handbook for the Recently Deceased falls from the sky, but Beetlejuice burns it, wanting the newly deceased Maitlands to haunt their house and get a living person to say his name three times. When the Maitlands awaken from their fall and realize that they are dead, Beetlejuice reveals himself to the couple and offers to help them adjust to the Afterlife (\"The Whole 'Being Dead' Thing, Pt. 2\"). He reveals to the Maitlands that a new family, the Deetzes, have bought their house and that in order to remain alone, they will have to scare them away, so the Maitlands accept his help (\"The Whole 'Being Dead' Thing, Pt. 3\").\nWhile moving in, Charles reveals to Lydia that he wants to start a gated community, using the house as a flagship model home, and is holding a dinner party with some business friends. Lydia expresses her desire for her mother to return, mentioning the fact that nobody seems to care that she is gone. Praying for her to send a sign that she is still there, Lydia vows to make her father acknowledge the fact that tragedy struck their family (\"Dead Mom\"). In the attic, Beetlejuice is trying to teach the Maitlands how to be scary. Despite his best attempts, they prove to be not scary at all (\"Fright of Their Lives\"). Beetlejuice becomes frustrated with the couple and abandons them, so they vow to scare the Deetz family away themselves (\"Ready, Set, Not Yet\" (reprise)). Meanwhile, Delia, a woman whom Charles hired to be Lydia's life coach and his secret lover, tells Lydia how everything happens for a reason but fails to get her in a positive state of mind (\"No Reason\"). After their session, Lydia meets the Maitlands as they are roaming the house trying to scare the Deetzes. Lydia wants to leave the house just as much as the Maitlands want her family out, so she tries to convince her dad that the house is haunted, only to find out that he and Delia are engaged.\nFeeling as if Charles is just trying to replace her mother, Lydia flees to the roof, considering suicide, where a depressed Beetlejuice laments that he will never be seen (\"Invisible\" (reprise)). He becomes ecstatic however when he realizes Lydia can see him; he advises her not to kill herself, with the intention of getting her to free him from his curse. Lydia teases Beetlejuice but does not say his name the necessary three times. The Maitlands come to check on Lydia, only to be possessed by Beetlejuice into saying positive things about him to further convince Lydia. Upon learning about possession and that any ghost can do it, regardless of skill, Lydia decides not to work with Beetlejuice and instead work with the Maitlands to ruin Charles' party (\"Say My Name\").\nAt the dinner party, Barbara and Adam possess Charles, Delia, and their guests (\"Day-O (The Banana Boat Song)\"). However, instead of being scared, the investors see the ghosts as a selling point; making them more interested in Charles' project. Feeling desperate, Lydia resorts to summoning Beetlejuice. Now visible to the …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332123-2019-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Leslie Rodriguez Kritzer"
+    recipient_type: "person"
+    person_id: "pbp-leslierodriguezkritzer"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 2019
+    category: "Outstanding Puppet Design"
+    result: "nominated"
+    recipient: "Michael Curry"
+    recipient_type: "person"
+    person_id: "78568"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2019
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2019
+    category: "Outstanding Costume Design for a Musical"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2019
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-scenic-design-for-a-musical-00"
+    award: "Outstanding Scenic Design for a Musical"
+    year: 2019
+    category: "Outstanding Scenic Design for a Musical"
+    result: "nominated"
+    recipient: "Beetlejuice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Peter Nigrini"
+    recipient_type: "person"
+    person_id: "89359"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Peter Nigrini"
+    recipient_type: "person"
+    person_id: "89359"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Scott Brown"
+    recipient_type: "person"
+    person_id: "pbp-scottbrown"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Anthony King"
+    recipient_type: "person"
+    person_id: "6197"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Eddie Perfect"
+    recipient_type: "person"
+    person_id: "26797"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Scott Brown"
+    recipient_type: "person"
+    person_id: "pbp-scottbrown"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Anthony King"
+    recipient_type: "person"
+    person_id: "6197"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Alex Brightman"
+    recipient_type: "person"
+    person_id: "2461"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Leslie Rodriguez Kritzer"
+    recipient_type: "person"
+    person_id: "pbp-leslierodriguezkritzer"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2019
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Leslie Rodriguez Kritzer"
+    recipient_type: "person"
+    person_id: "pbp-leslierodriguezkritzer"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Peter Nigrini"
+    recipient_type: "person"
+    person_id: "89359"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2019
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
+  - id: "playbill-332123-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Sophia Anne Caruso"
+    recipient_type: "person"
+    person_id: "100593"
+    productions:
+      - "Beetlejuice"
+    production_ids:
+      - "bway-332123"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beetlejuicewinter-garden-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1231,7 +1531,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1248,6 +1547,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Beetlejuice
@@ -1498,7 +1800,32 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 17 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Outstanding Female Dancer in a Broadway Show | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Outstanding Puppet Design | Michael Curry | nominated |
+| 2019 | Outstanding Wig and Hair Design | Charles G. LaPointe | nominated |
+| 2019 | Outstanding Costume Design for a Musical | William Ivey Long | nominated |
+| 2019 | Outstanding Set Design for a Musical | David Korins | won |
+| 2019 | Outstanding Scenic Design for a Musical | Beetlejuice | nominated |
+| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
+| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
+| 2019 | Outstanding Book of a Musical | Scott Brown | nominated |
+| 2019 | Outstanding Book of a Musical | Anthony King | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Eddie Perfect | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Scott Brown | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Anthony King | nominated |
+| 2019 | Distinguished Performance | Alex Brightman | nominated |
+| 2019 | Distinguished Performance | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Leslie Rodriguez Kritzer | nominated |
+| 2019 | Outstanding Projection Design | Peter Nigrini | nominated |
+| 2019 | Outstanding Scenic Design | David Korins | won |
+| 2019 | Outstanding Debut Performance | Sophia Anne Caruso | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1517,10 +1844,10 @@ At the dinner party, Barbara and Adam possess Charles, Delia, and their guests (
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Beetlejuice (musical)](https://en.wikipedia.org/wiki/Beetlejuice_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

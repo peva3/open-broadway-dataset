@@ -270,7 +270,82 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2877-1981-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1981
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Lena Horne: The Lady and Her Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lena Horne: The Lady and Her Music"
+    production_ids:
+      - "bway-2877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
+  - id: "playbill-2877-1981-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1981
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Thomas R. Skelton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lena Horne: The Lady and Her Music"
+    production_ids:
+      - "bway-2877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
+  - id: "playbill-2877-1981-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1981
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Arthur Faria"
+    recipient_type: "person"
+    person_id: "6989"
+    productions:
+      - "Lena Horne: The Lady and Her Music"
+    production_ids:
+      - "bway-2877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
+  - id: "playbill-2877-1981-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1981
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Lena Horne"
+    recipient_type: "person"
+    person_id: "65943"
+    productions:
+      - "Lena Horne: The Lady and Her Music"
+    production_ids:
+      - "bway-2877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
+  - id: "playbill-2877-1981-special-citation-00"
+    award: "Special Citation"
+    year: 1981
+    category: "Special Citation"
+    result: "won"
+    recipient: "Lena Horne"
+    recipient_type: "person"
+    person_id: "65943"
+    productions:
+      - "Lena Horne: The Lady and Her Music"
+    production_ids:
+      - "bway-2877"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lena-horne-the-lady-and-her-music-nederlander-theatre-vault-0000002722"
 source_material:
   work: null
   author: null
@@ -284,7 +359,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -293,6 +367,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Lena Horne: "The Lady and Her Music"
@@ -440,7 +517,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Outstanding Musical | Lena Horne: The Lady and Her Music | nominated |
+| 1981 | Outstanding Lighting Design | Thomas R. Skelton | nominated |
+| 1981 | Outstanding Director of a Musical | Arthur Faria | nominated |
+| 1981 | Outstanding Actress in a Musical | Lena Horne | won |
+| 1981 | Special Citation | Lena Horne | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -456,10 +543,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

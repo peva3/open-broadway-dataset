@@ -751,7 +751,127 @@ wikipedia:
   summary: "Side Show is a musical by Bill Russell (book and lyrics) and Henry Krieger (music) based on the lives of Daisy and Violet Hilton, conjoined twins who became famous stage performers in the 1930s.\nThe musical opened October 16, 1997, on Broadway; Robert Longbottom directed and choreographed, and the cast starred Emily Skinner as Daisy and Alice Ripley as Violet. Despite receiving some positive reviews, the show closed after 91 performances.  A Broadway revival opened in November 2014, and closed after 56 performances."
   plot: "The Boss, the ringmaster of a sideshow, introduces the exhibits: the bearded lady, a geek, the Cannibal King, the seraglio of a Hashemite sheik, and, lastly, his star attraction, the Siamese twins (\"Come Look at the Freaks\"). Buddy Foster, an aspiring musician, brings Terry Connor, a press agent and talent scout for the Orpheum Circuit, to see the Siamese twins, persuading him to enter the show all the way. Coerced ominously in by the Boss, Buddy thinks he could help them create an act and convinces Terry to meet them. The two men interrupt a birthday party for the girls (\"Happy Birthday To You And To You\").\nTerry asks their names and they respond, \"I'm Daisy\" and \"I'm Violet\". He then asks them their dreams (\"Like Everyone Else\"); Violet, the gentler of the two, wants a life of a husband and home; Daisy, on the other hand, seeks fame and fortune. Terry tells them he wants to help their dreams come true (\"You Deserve a Better Life\"). After the Boss rudely refuses Terry's offer to be cut in on the twins' potential vaudeville career (\"Crazy, Deaf and Blind\"), Terry devises a scheme whereby Buddy will teach the girls a song. Jake, who plays the Cannibal King in the sideshow and is the twins' friend and protector, begs them to consider what they're getting into and the whole sideshow family adds its opinion (\"The Devil You Know\").\nTwo weeks later, Terry returns to see the twins perform and Buddy tells him how the personal dynamics with the girls are getting sticky (\"More Than We Bargained For\"). Before their secret late-night performance, the twins confess to each other how infatuated they are with the two men who've come into their lives (\"Feelings You've Got to Hide\").\nThe Hilton Sisters' secret debut is a great success (\"When I'm By Your Side\"). But the Boss discovers the subterfuge and physically threatens the twins when they tell him they're leaving the sideshow. Jake comes to their rescue and the other attractions threaten to leave also, causing the Boss to back down. Daisy, Violet and Jake, whom Terry has invited to help backstage on the twins' tour, bid farewell to their sideshow family (\"Say Goodbye to the Freak Show\").\nIt's time for the twins' first public performance, and Terry invites a group of reporters together before the show (\"Overnight Sensation\"). Before their vaudeville debut, the twins argue about their different ways of expressing interest in men (\"Leave Me Alone\"). Onstage they sing \"We Share Everything\" in a production number featuring them as queens of ancient Egypt.\nAfter the twins' performing triumph, Terry and Buddy shower them with kisses. Hostile reporters ask tough questions about the girls' love life (\"The Interview\"). Terry and Buddy deny any romantic inclinations, leaving the twins to wonder if they will ever find romantic fulfillment (\"Who Will Love Me as I Am?\").\n\nThe second act opens with the Hilton Sisters at the height of their success - a Follies-style production number (\"Rare Songbirds on Display\"). Daisy's dream of stardom has come true but Violet seems no closer to her dream of finding a husband.\nAt a fancy New Year's Eve party, Buddy tries to cheer up Violet and ends up proposing marriage (\"New Year's Day\"). Afterwards, Terry imagines what it would be like to be alone with Daisy (\"Private Conversation\").\nIn an onstage number (\"One Plus One Equals Three\"), Buddy, Violet and Daisy issue an upbeat invitation to their wedding. But backstage both Daisy and Buddy separately express doubts as to how the arrangement will work. Jake overhears Buddy and, in an effort to save Violet from seemingly imminent heartbreak, confesses that he has loved her for years (\"You Should Be Loved\").\nThe night before Violet and Buddy's wedding as the grand finale of the Texas Centennial, Daisy is feeling left out. To appease her, Terry suggests going where they could be more-or-less alone together (\"Tunnel of Love\").\nThe big day arrives. Hawkers sell tickets and souvenirs (\"Beautiful Day for a Wedding\"). But in …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331103-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "nominated"
+    recipient: "Emily Padgett"
+    recipient_type: "person"
+    person_id: "30760"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "nominated"
+    recipient: "Erin Davie"
+    recipient_type: "person"
+    person_id: "31372"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Erin Davie"
+    recipient_type: "person"
+    person_id: "31372"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Ryan Silverman"
+    recipient_type: "person"
+    person_id: "97562"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2015
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Side Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2015
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bill Condon"
+    recipient_type: "person"
+    person_id: "11082"
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
+  - id: "playbill-331103-2015-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2015
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Side Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Side Show"
+    production_ids:
+      - "bway-331103"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/side-show-st-james-theatre-vault-0000014077"
 source_material:
   work: null
   author: null
@@ -761,7 +881,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -778,6 +897,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Side Show
@@ -1020,7 +1142,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 8 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Best Female Dancer | Emily Padgett | nominated |
+| 2015 | Best Female Dancer | Erin Davie | nominated |
+| 2015 | Outstanding Actress in a Musical | Erin Davie | nominated |
+| 2015 | Outstanding Actor in a Musical | Ryan Silverman | nominated |
+| 2015 | Outstanding Revival of a Musical | Side Show | nominated |
+| 2015 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
+| 2015 | Outstanding Director of a Musical | Bill Condon | nominated |
+| 2015 | Outstanding Revival of a Musical | Side Show | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1045,10 +1180,10 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1308,6 +1308,81 @@ awards:
     note: "Produced by Jujamcyn Theaters, Scott Rudin/Paramount Pictures, The Viertel-Baruch-Frankel Group, Roger Berlind, Dodger Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-4706-1996-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1996
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "A Funny Thing Happened on the Way to the Forum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
+  - id: "playbill-4706-1996-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1996
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
+  - id: "playbill-4706-1996-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1996
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "A Funny Thing Happened on the Way to the Forum"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
+  - id: "playbill-4706-1996-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1996
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
+  - id: "playbill-4706-1996-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1996
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4706"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-st-james-theatre-vault-0000004175"
 source_material:
   work: null
   author: null
@@ -1334,6 +1409,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1603,16 +1681,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Musical) | Nathan Lane | won |
 | 1996 | Actor (Featured Role – Musical) | Lewis J. Stadlen | nominated |
 | 1996 | Director (Musical) | Jerry Zaks | nominated |
 | 1996 | Revival (Musical) | A Funny Thing Happened on the Way to the Forum | nominated |
+| 1996 | Outstanding Revival of a Musical | A Funny Thing Happened on the Way to the Forum | nominated |
+| 1996 | Outstanding Actor in a Musical | Nathan Lane | won |
+| 1996 | Distinguished Production of a Revival | A Funny Thing Happened on the Way to the Forum | nominated |
+| 1996 | Outstanding Director of a Musical | Jerry Zaks | won |
+| 1996 | Outstanding Actor in a Musical | Nathan Lane | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1637,3 +1720,4 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

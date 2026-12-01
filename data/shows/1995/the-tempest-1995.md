@@ -576,7 +576,67 @@ wikipedia:
   summary: "The Tempest is a play by William Shakespeare, probably written in 1610–1611, and thought to be one of the last plays he wrote alone. After the first scene, which takes place on a ship at sea during a storm, the rest of the play is set on a remote island, where Prospero, a magician, lives with his daughter Miranda and his two servants: Caliban, a savage monster figure, and Ariel, an airy spirit. The play contains music and songs that evoke the spirit of enchantment on the island. It explores many themes, including magic, betrayal, revenge, forgiveness, and family. In Act IV, a wedding masque serves as a play-within-a-play and contributes spectacle, allegory, and elevated language.\nAlthough The Tempest is listed in the First Folio as the first of Shakespeare's comedies, it deals with both tragic and comic themes. Modern criticism has created the category of late romance for this and other later plays by Shakespeare. The Tempest has been widely interpreted in later centuries. Its central character, Prospero, has been identified with Shakespeare, with Prospero's renunciation of magic signaling Shakespeare's farewell to the stage. The play has also been seen as an allegory of Europeans …"
   plot: "Twelve years before the action of the play, Prospero, formerly Duke of Milan and a gifted sorcerer, had been usurped by his treacherous brother Antonio with the aid of Alonso, King of Naples. Escaping by boat with his infant daughter Miranda, Prospero flees to a remote island where he has been living ever since.  There he used his magic to force the island's only inhabitant, Caliban, to protect him and Miranda. He also frees the spirit Ariel and binds him into servitude.\nWhen a ship carrying his brother Antonio passes nearby, Prospero conjures up a storm with help from Ariel and the ship is destroyed. Antonio is shipwrecked, along with Alonso, Ferdinand (Alonso's son and heir to the throne), Sebastian (Alonso's brother), Gonzalo (Prospero's trustworthy minister), Adrian, and other court members.\n\nProspero enacts a sophisticated plan to take revenge on his usurpers and regain his dukedom. Using magic, he separates the shipwreck survivors into groups on the island:\nFerdinand, who is rescued by Prospero and Miranda and given shelter. Prospero successfully manipulates the youth into a romance with Miranda.\nTrinculo, the king's jester, and Stephano, the king's drunken butler, who encounter Caliban. Recognizing his miserable state, the three stage an unsuccessful \"rebellion\" against Prospero. Their actions provide the comic relief of the play.\nAlonso, Sebastian, Antonio, Gonzalo, and two attendant lords (Adrian and Francisco). Antonio and Sebastian conspire to kill Alonso and Gonzalo so Sebastian can become King; Prospero and Ariel thwart the conspiracy. Later, Ariel takes the form of a harpy and chastises Antonio, Alonso, and Sebastian for their crimes against Prospero and each other.\nThe ship's captain and boatswain, along with the other surviving sailors, are placed into a magical sleep until the final act.\n\nProspero’s intention is that Miranda, now aged 15, should marry Ferdinand, and he instructs Ariel to bring some other spirits and produce a dramatised masque.\nAriel and other spirits, performing as the classical goddesses Juno, Ceres, and Iris, celebrate the betrothal while instructing the young couple on the value of chastity and marriage.\nThe masque is suddenly interrupted when Prospero realises he had forgotten the plot against his life. Once Ferdinand and Miranda are gone, Prospero orders Ariel to deal with the nobles' plot. Caliban, Trinculo, and Stephano are then chased off into the swamps by goblins in the shape of hounds.\n\nProspero vows that once he achieves his goals, he will set Ariel free, and abandon his magic, saying:\n\nAriel brings on Alonso, Antonio, and Sebastian. Prospero forgives all three. Prospero's former title, Duke of Milan, is restored. Ariel fetches the sailors from the ship, and then Caliban, Trinculo, and Stephano. Caliban, seemingly filled with regret, promises to be good. Stephano and Trinculo are ridiculed and sent away in shame by Prospero. Before the reunited group (all the noble characters with the addition of Miranda and Prospero) leave the island, Ariel is instructed to provide good weather to guide the king's ship back to the royal fleet and then to Naples, where Ferdinand and Miranda will be married. After this, Ariel is set free.\nIn an epilogue, Prospero requests that the audience set him free – with their applause."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324430-1996-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1996
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Patrick Stewart"
+    recipient_type: "person"
+    person_id: "100354"
+    productions:
+      - "The Tempest"
+    production_ids:
+      - "bway-324430"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
+  - id: "playbill-324430-1996-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1996
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Tempest"
+    production_ids:
+      - "bway-324430"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
+  - id: "playbill-324430-1996-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1996
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Tempest"
+    production_ids:
+      - "bway-324430"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
+  - id: "playbill-324430-1996-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1996
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Patrick Stewart"
+    recipient_type: "person"
+    person_id: "100354"
+    productions:
+      - "The Tempest"
+    production_ids:
+      - "bway-324430"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tempest-broadhurst-theatre-vault-0000002004"
 source_material:
   work: null
   author: null
@@ -586,7 +646,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -603,6 +662,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Tempest
@@ -820,7 +882,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Outstanding Actor in a Play | Patrick Stewart | nominated |
+| 1996 | Outstanding Director of a Play | George C. Wolfe | nominated |
+| 1996 | Outstanding Costume Design | Toni-Leslie James | nominated |
+| 1996 | Outstanding Actor in a Play | Patrick Stewart | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -850,10 +921,10 @@ In an epilogue, Prospero requests that the audience set him free – with their 
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tempest](https://en.wikipedia.org/wiki/The_Tempest) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

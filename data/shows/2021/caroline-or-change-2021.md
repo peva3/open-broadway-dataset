@@ -707,6 +707,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-333314-2022-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2022
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: "99520"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: "99520"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2022
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2022
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: "99520"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
+  - id: "playbill-333314-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: "99520"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-333314"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-changestudio-54-2021-2022"
 source_material:
   work: null
   author: null
@@ -733,6 +838,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -950,15 +1058,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Musical | Caroline, or Change | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Musical | Sharon D Clarke | nominated |
 | 2022 | Best Costume Design of a Musical | Fly Davis | nominated |
+| 2022 | Outstanding Revival of a Musical | Caroline, or Change | nominated |
+| 2022 | Outstanding Actress in a Musical | Sharon D Clarke | nominated |
+| 2022 | Distinguished Performance | Sharon D Clarke | nominated |
+| 2022 | Outstanding Revival of a Musical | Caroline, or Change | nominated |
+| 2022 | Outstanding Revival of a Broadway or Off-Broadway Musical | Caroline, or Change | nominated |
+| 2022 | Outstanding Actress in a Musical | Sharon D Clarke | nominated |
+| 2022 | Theatre World Award | Sharon D Clarke | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -986,3 +1101,4 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 - `wikipedia` — [Caroline, or Change](https://en.wikipedia.org/wiki/Caroline%2C_or_Change) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

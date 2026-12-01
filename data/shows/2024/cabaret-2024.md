@@ -1532,6 +1532,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2024
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2024
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Julia Cheng"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2024
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Nick Lidster"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-sound-design-of-a-musical-01"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2024
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Autograph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Rebecca Frecknall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-featured-performer-in-a-musical-00"
+    award: "Outstanding Featured Performer in a Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Musical"
+    result: "won"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-lead-performer-in-a-musical-00"
+    award: "Outstanding Lead Performer in a Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Musical"
+    result: "nominated"
+    recipient: "Gayle Rankin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Eddie Redmayne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Gayle Rankin"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Rebecca Frecknall"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Bebe Neuwirth"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
+  - id: "playbill-pb-cabaret-2024-04-07-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "pb-cabaret-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-broadway-august-wilson-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1557,6 +1767,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1848,9 +2061,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 4 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Musical | Cabaret at the Kit Kat Club | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Musical | Eddie Redmayne | nominated |
@@ -1861,8 +2074,22 @@ Tony Awards: 1 win, 8 nominations.
 | 2024 | Best Costume Design of a Musical | Tom Scutt | nominated |
 | 2024 | Best Lighting Design of a Musical | Isabella Byrd | nominated |
 | 2024 | Best Sound Design of a Musical | Nick Lidster for Autograph | nominated |
+| 2024 | Outstanding Ensemble in a Broadway Show | Cabaret | nominated |
+| 2024 | Outstanding Choreography in a Broadway Show | Julia Cheng | nominated |
+| 2024 | Outstanding Sound Design of a Musical | Nick Lidster | won |
+| 2024 | Outstanding Sound Design of a Musical | Autograph | won |
+| 2024 | Outstanding Direction of a Musical | Rebecca Frecknall | nominated |
+| 2024 | Outstanding Featured Performer in a Musical | Bebe Neuwirth | won |
+| 2024 | Outstanding Lead Performer in a Musical | Gayle Rankin | nominated |
+| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
+| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
+| 2024 | Distinguished Performance | Eddie Redmayne | nominated |
+| 2024 | Distinguished Performance | Gayle Rankin | nominated |
+| 2024 | Outstanding Direction of a Musical | Rebecca Frecknall | nominated |
+| 2024 | Outstanding Featured Performer in a Broadway Musical | Bebe Neuwirth | nominated |
+| 2024 | Outstanding Revival of a Musical | Cabaret | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1888,3 +2115,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

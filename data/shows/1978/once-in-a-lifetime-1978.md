@@ -435,7 +435,22 @@ wikipedia:
   summary: "Once in a Lifetime is a 1930 play by Moss Hart and George S. Kaufman, the first of eight on which they collaborated in the 1930s.\nHart wrote the original three-act play in 1929. When he shopped it around, producer Sam Harris arranged for Kaufman to work with Hart on several revisions and rewrites.\nHart was a 25-year-old unknown at the time. Kaufman was quite renowned, and it was his name on the marquee which drew in the audiences. At the end of the Broadway opening night, a resounding success which received numerous curtain calls, Kaufman stepped forward and gave a one-line curtain speech, \"I would like this audience to know that eighty percent of this play is Moss Hart.\""
   plot: "A satirical comedy, Once in a Lifetime focuses on the effect talking pictures have on the entertainment industry. When the New York City vaudevillean team of Jerry Hyland, May Daniels, and George Lewis find themselves in a faltering vaudeville act, they decide to head west and present themselves as elocution experts in the hope someone will hire them to train actors unaccustomed to speaking on screen. On the train they meet gossip columnist Helen Hobart, who introduces them to megalomaniac film mogul Herman Glogauer when they arrive in Hollywood.\nThe trio's misadventures include encounters with Lawrence Vail, a New York City playwright driven to distraction and eventually a sanatorium by studio bureaucracy and a lack of work to keep him busy; silent screen beauties Phyllis Fontaine and Florabel Leigh, whose voices sound like nails on a blackboard; two pages in 18th-century dress who periodically arrive carrying placards with announcements about Glogauer's latest doings; a ditzy receptionist who wears an evening gown to work; and aspiring actress (and proverbial dumb blonde) Susan Walker and her chaperoning stage mother.\nDimwitted George becomes a director who shoots the wrong script, forgets to turn on the soundstage lights, and audibly cracks nuts during filming, yet his movie is called a masterpiece and he is declared a genius by trend-conscious journalists who believe he is ahead of his time."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323597-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Max Wright"
+    recipient_type: "person"
+    person_id: "77444"
+    productions:
+      - "Once in a Lifetime"
+    production_ids:
+      - "bway-323597"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-in-a-lifetime-circle-in-the-square-theatre-vault-0000003284"
 source_material:
   work: null
   author: null
@@ -450,7 +465,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -464,6 +478,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Once in a Lifetime
@@ -625,7 +642,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1979 | Theatre World Award | Max Wright | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -644,7 +667,6 @@ Dimwitted George becomes a director who shoots the wrong script, forgets to turn
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -652,3 +674,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once in a Lifetime (play)](https://en.wikipedia.org/wiki/Once_in_a_Lifetime_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

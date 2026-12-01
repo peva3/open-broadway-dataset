@@ -304,6 +304,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-punch-2025-09-14-2026-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2026
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "James Graham"
+    recipient_type: "person"
+    person_id: "51575"
+    productions:
+      - "Punch"
+    production_ids:
+      - "pb-punch-2025-09-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/punch-broadway-samuel-j-friedman-theatre-2025"
+  - id: "playbill-pb-punch-2025-09-14-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Will Harrison"
+    recipient_type: "person"
+    person_id: "109976"
+    productions:
+      - "Punch"
+    production_ids:
+      - "pb-punch-2025-09-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/punch-broadway-samuel-j-friedman-theatre-2025"
+  - id: "playbill-pb-punch-2025-09-14-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Will Harrison"
+    recipient_type: "person"
+    person_id: "109976"
+    productions:
+      - "Punch"
+    production_ids:
+      - "pb-punch-2025-09-14"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/punch-broadway-samuel-j-friedman-theatre-2025"
 source_material:
   work: null
   author: null
@@ -330,6 +375,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -485,13 +533,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Performance by an Actor in a Leading Role in a Play | Will Harrison | nominated |
+| 2026 | Outstanding New Broadway Play | James Graham | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | Will Harrison | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Will Harrison | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -518,3 +569,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

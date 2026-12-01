@@ -1098,6 +1098,396 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332166-2019-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2019
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2019
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2019
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2019
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2019
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2019
+    category: "Outstanding Costume Design for a Musical"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2019
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2019
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Paul Huntley"
+    recipient_type: "person"
+    person_id: "87708"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2019
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Scott Sanders"
+    recipient_type: "person"
+    person_id: "99053"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sarah Stiles"
+    recipient_type: "person"
+    person_id: "98812"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2019
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Tootsie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-best-musical-00"
+    award: "Best Musical"
+    year: 2019
+    category: "Best Musical"
+    result: "won"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-best-musical-01"
+    award: "Best Musical"
+    year: 2019
+    category: "Best Musical"
+    result: "won"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Robert Horn"
+    recipient_type: "person"
+    person_id: "94262"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2019
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "David Yazbek"
+    recipient_type: "person"
+    person_id: "22440"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2019
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2019
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2019
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sarah Stiles"
+    recipient_type: "person"
+    person_id: "98812"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Reg Rogers"
+    recipient_type: "person"
+    person_id: "91966"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2019
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Tootsie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
+  - id: "playbill-332166-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Behlmann"
+    recipient_type: "person"
+    person_id: "56881"
+    productions:
+      - "Tootsie"
+    production_ids:
+      - "bway-332166"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tootsiemarquis-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1125,6 +1515,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1364,9 +1757,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 9 nominations.
+Awards: 10 wins, 27 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Musical | Tootsie | nominated |
 | 2019 | Best Book of a Musical | Tootsie | won |
@@ -1379,8 +1772,34 @@ Tony Awards: 2 wins, 9 nominations.
 | 2019 | Best Direction of a Musical | Scott Ellis | nominated |
 | 2019 | Best Choreography | Denis Jones | nominated |
 | 2019 | Best Orchestrations | Simon Hale | nominated |
+| 2019 | Outstanding Choreography in a Broadway Show | Denis Jones | nominated |
+| 2019 | Outstanding Actor in a Musical | Santino Fontana | won |
+| 2019 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 2019 | Outstanding Choreography | Denis Jones | nominated |
+| 2019 | Outstanding Music | David Yazbek | won |
+| 2019 | Outstanding Lyrics | David Yazbek | won |
+| 2019 | Outstanding Book of a Musical | Robert Horn | won |
+| 2019 | Outstanding Costume Design for a Musical | William Ivey Long | nominated |
+| 2019 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
+| 2019 | Outstanding Wig and Hair Design | Paul Huntley | nominated |
+| 2019 | Outstanding Musical | Scott Sanders | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Sarah Stiles | nominated |
+| 2019 | Distinguished Performance | Santino Fontana | nominated |
+| 2019 | Outstanding Production of a Musical | Tootsie | nominated |
+| 2019 | Best Musical | David Yazbek | won |
+| 2019 | Best Musical | Robert Horn | won |
+| 2019 | Outstanding Book of a Musical | Robert Horn | won |
+| 2019 | Outstanding New Score | David Yazbek | nominated |
+| 2019 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 2019 | Outstanding Choreographer | Denis Jones | nominated |
+| 2019 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2019 | Outstanding Actor in a Musical | Santino Fontana | won |
+| 2019 | Outstanding Featured Actress in a Musical | Sarah Stiles | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | Reg Rogers | nominated |
+| 2019 | Outstanding New Broadway Musical | Tootsie | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | John Behlmann | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1405,3 +1824,4 @@ Michael heads back home to tell Jeff about his day with Julie, which is interrup
 - `wikipedia` — [Tootsie (musical)](https://en.wikipedia.org/wiki/Tootsie_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

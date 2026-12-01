@@ -644,6 +644,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-4924-1985-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Leilani Jones"
+    recipient_type: "person"
+    person_id: "65866"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sharon Murray"
+    recipient_type: "person"
+    person_id: "99541"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1985
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Timothy Nolen"
+    recipient_type: "person"
+    person_id: "105086"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1985
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Larry Grossman"
+    recipient_type: "person"
+    person_id: "64709"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1985
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1985
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Clarke Dunham"
+    recipient_type: "person"
+    person_id: "18736"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1985
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bill Byers"
+    recipient_type: "person"
+    person_id: "11063"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1985
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Ellen Fitzhugh"
+    recipient_type: "person"
+    person_id: "29926"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
+  - id: "playbill-4924-1985-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1985
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Leilani Jones"
+    recipient_type: "person"
+    person_id: "65866"
+    productions:
+      - "Grind"
+    production_ids:
+      - "bway-4924"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grind-mark-hellinger-theatre-vault-0000005778"
 source_material:
   work: null
   author: null
@@ -671,6 +806,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -870,9 +1008,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 4 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actress (Featured Role – Musical) | Leilani Jones | won |
 | 1985 | Book (Musical) | Grind | nominated |
@@ -881,8 +1019,17 @@ Tony Awards: 2 wins, 5 nominations.
 | 1985 | Musical | Grind | nominated |
 | 1985 | Original Musical Score | Grind | nominated |
 | 1985 | Scenic Designer | Clarke Dunham | nominated |
+| 1985 | Outstanding Featured Actress in a Musical | Leilani Jones | won |
+| 1985 | Outstanding Featured Actress in a Musical | Sharon Murray | nominated |
+| 1985 | Outstanding Featured Actor in a Musical | Timothy Nolen | nominated |
+| 1985 | Outstanding Music | Larry Grossman | nominated |
+| 1985 | Outstanding Lighting Design | Ken Billington | nominated |
+| 1985 | Outstanding Set Design | Clarke Dunham | nominated |
+| 1985 | Outstanding Orchestrations | Bill Byers | nominated |
+| 1985 | Outstanding Lyrics | Ellen Fitzhugh | nominated |
+| 1985 | Theatre World Award | Leilani Jones | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -918,3 +1065,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grind (musical)](https://en.wikipedia.org/wiki/Grind_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

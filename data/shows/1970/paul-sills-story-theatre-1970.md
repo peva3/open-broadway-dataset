@@ -350,6 +350,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "playbill-8317-1971-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1971
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Paul Sand"
+    recipient_type: "person"
+    person_id: "87968"
+    productions:
+      - "Paul Sills' Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paul-sills-story-theatre-ambassador-theatre-vault-0000001007"
+  - id: "playbill-8317-1971-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1971
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Paul Sills"
+    recipient_type: "person"
+    person_id: "87989"
+    productions:
+      - "Paul Sills' Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paul-sills-story-theatre-ambassador-theatre-vault-0000001007"
+  - id: "playbill-8317-1971-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 1971
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Paul Sills' Story Theatre"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Paul Sills' Story Theatre"
+    production_ids:
+      - "bway-8317"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paul-sills-story-theatre-ambassador-theatre-vault-0000001007"
 source_material:
   work: null
   author: null
@@ -379,6 +424,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -528,16 +576,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 5 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actor (Featured Role – Play) | Paul Sand | won |
 | 1971 | Lighting Designer | R.H. Poindexter | won |
 | 1971 | Play | Story Theatre | nominated |
 | 1971 | Producer (Play) | Zev Bufman | nominated |
+| 1971 | Outstanding Performance | Paul Sand | won |
+| 1971 | Outstanding Director | Paul Sills | won |
+| 1971 | Special Achievement Award | Paul Sills' Story Theatre | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -563,3 +614,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Paul Sills' Story Theatre](https://en.wikipedia.org/wiki/Paul_Sills%27_Story_Theatre) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

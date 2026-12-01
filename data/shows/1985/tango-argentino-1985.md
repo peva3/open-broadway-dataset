@@ -473,6 +473,36 @@ awards:
     note: "Produced by Mel Howard and Donald K. Donald"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-7475-1986-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1986
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "Mel Howard"
+    recipient_type: "person"
+    person_id: "78011"
+    productions:
+      - "Tango Argentino"
+    production_ids:
+      - "bway-7475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/tango-argentino-mark-hellinger-theatre-vault-0000005777"
+  - id: "playbill-7475-1986-unique-theatrical-experience-01"
+    award: "Unique Theatrical Experience"
+    year: 1986
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "Donald K. Donald"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Tango Argentino"
+    production_ids:
+      - "bway-7475"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/tango-argentino-mark-hellinger-theatre-vault-0000005777"
 source_material:
   work: null
   author: null
@@ -502,6 +532,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -663,15 +696,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Choreographer | Tango Argentino | nominated |
 | 1986 | Director (Musical) | Claudio Segovia and Hector Orezzoli | nominated |
 | 1986 | Musical | Tango Argentino | nominated |
+| 1986 | Unique Theatrical Experience | Mel Howard | nominated |
+| 1986 | Unique Theatrical Experience | Donald K. Donald | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -696,3 +731,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Tango Argentino (musical)](https://en.wikipedia.org/wiki/Tango_Argentino_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

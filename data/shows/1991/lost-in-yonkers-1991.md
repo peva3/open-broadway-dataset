@@ -969,6 +969,141 @@ awards:
     note: "by Neil Simon. Produced by Emanuel Azenberg"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-323999-1991-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1991
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Lost in Yonkers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1991
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1991
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Irene Worth"
+    recipient_type: "person"
+    person_id: "48591"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1991
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Kevin Spacey"
+    recipient_type: "person"
+    person_id: "63721"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1991
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1991
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1991
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Lost in Yonkers"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1991
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
+  - id: "playbill-323999-1991-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1991
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "Lost in Yonkers"
+    production_ids:
+      - "bway-323999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lost-in-yonkers-richard-rodgers-theatre-vault-0000003082"
 source_material:
   work: null
   author: null
@@ -996,6 +1131,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1173,17 +1311,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 1 nomination.
+Awards: 12 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actress (Play) | Mercedes Ruehl | won |
 | 1991 | Actor (Featured Role – Play) | Kevin Spacey | won |
 | 1991 | Actress (Featured Role – Play) | Irene Worth | won |
 | 1991 | Director (Play) | Gene Saks | nominated |
 | 1991 | Play | Lost in Yonkers | won |
+| 1991 | Outstanding New Play | Lost in Yonkers | won |
+| 1991 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 1991 | Outstanding Featured Actress in a Play | Irene Worth | won |
+| 1991 | Outstanding Featured Actor in a Play | Kevin Spacey | won |
+| 1991 | Outstanding Actress in a Play | Mercedes Ruehl | won |
+| 1991 | Outstanding Director | Gene Saks | won |
+| 1991 | Outstanding New Broadway Play | Lost in Yonkers | won |
+| 1991 | Outstanding Actress in a Play | Mercedes Ruehl | won |
+| 1991 | Pulitzer Prize for Drama | Neil Simon | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1206,3 +1353,4 @@ Into their collective lives returns one of Eddie and Bella's other siblings, Lou
 - `wikipedia` — [Lost in Yonkers](https://en.wikipedia.org/wiki/Lost_in_Yonkers) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

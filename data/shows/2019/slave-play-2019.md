@@ -643,6 +643,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333212-2020-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2020
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Jeremy O. Harris"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/slave-playjohn-golden-theatre-2019-2020"
+  - id: "playbill-333212-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ato Blankson-Wood"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Slave Play"
+    production_ids:
+      - "bway-333212"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/slave-playjohn-golden-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -670,6 +700,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -840,9 +873,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 12 nominations.
+Awards: 0 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Play | Slave Play | nominated |
 | 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Slave Play | nominated |
@@ -856,8 +889,10 @@ Tony Awards: 0 wins, 12 nominations.
 | 2020 | Best Lighting Design of a Play | Jiyoun Chang | nominated |
 | 2020 | Best Sound Design of a Play | Lindsay Jones | nominated |
 | 2020 | Best Direction of a Play | Robert O'Hara | nominated |
+| 2020 | Outstanding Production of a Play | Jeremy O. Harris | nominated |
+| 2020 | Distinguished Performance | Ato Blankson-Wood | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -887,3 +922,4 @@ After Patricia and Teá read back to the group what they have said, Alana points
 - `wikipedia` — [Slave Play](https://en.wikipedia.org/wiki/Slave_Play) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

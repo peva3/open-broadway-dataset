@@ -584,6 +584,141 @@ awards:
     note: "by Tony Kushner. Produced by Jujamcyn Theaters, Mark Taper Forum/Gordon Davidson, Artistic Director with Margo Lion, Susan Quint Gallin, Jon B. Platt, The Baruch-Frankel-Viertel Group, and Frederick Zollo, in association with The New York Shakespeare Festival, Mordecai/Cole Productions and Herb Alpert"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-311784-1994-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1994
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1994
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-00"
+    award: "Outstanding Supporting Actor in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Play"
+    result: "nominated"
+    recipient: "Ron Leibman"
+    recipient_type: "person"
+    person_id: "95642"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-supporting-actress-in-a-play-00"
+    award: "Outstanding Supporting Actress in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actress in a Play"
+    result: "nominated"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1994
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Kathleen Chalfant"
+    recipient_type: "person"
+    person_id: "62449"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-supporting-actor-in-a-play-00"
+    award: "Outstanding Supporting Actor in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Play"
+    result: "won"
+    recipient: "Jeffrey Wright"
+    recipient_type: "person"
+    person_id: "54370"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-best-play-00"
+    award: "Best Play"
+    year: 1994
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1994
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
+  - id: "playbill-311784-1994-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1994
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Angels in America: Perestroika"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Angels in America: Perestroika"
+    production_ids:
+      - "bway-311784"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/angels-in-america-perestroika-walter-kerr-theatre-vault-0000010051"
 source_material:
   work: null
   author: null
@@ -607,6 +742,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -784,9 +922,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 3 nominations.
+Awards: 8 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actor (Play) | Stephen Spinella | won |
 | 1994 | Actor (Featured Role – Play) | Jeffrey Wright | won |
@@ -794,8 +932,17 @@ Tony Awards: 3 wins, 3 nominations.
 | 1994 | Director (Play) | George C. Wolfe | nominated |
 | 1994 | Lighting Designer | Jules Fisher | nominated |
 | 1994 | Play | Angels in America: Perestroika | won |
+| 1994 | Outstanding Play | Tony Kushner | won |
+| 1994 | Outstanding Actor in a Play | Stephen Spinella | won |
+| 1994 | Outstanding Supporting Actor in a Play | Ron Leibman | nominated |
+| 1994 | Outstanding Supporting Actress in a Play | Marcia Gay Harden | nominated |
+| 1994 | Outstanding Actress in a Play | Kathleen Chalfant | nominated |
+| 1994 | Outstanding Supporting Actor in a Play | Jeffrey Wright | won |
+| 1994 | Best Play | Tony Kushner | nominated |
+| 1994 | Outstanding Director of a Play | George C. Wolfe | won |
+| 1994 | Outstanding New Broadway Play | Angels in America: Perestroika | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -819,3 +966,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -394,7 +394,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324405-1994-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1994
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "JoAnne Akalaitis"
+    recipient_type: "person"
+    person_id: "55800"
+    productions:
+      - "In the Summer House"
+    production_ids:
+      - "bway-324405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
+  - id: "playbill-324405-1994-outstanding-supporting-actress-in-a-play-00"
+    award: "Outstanding Supporting Actress in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actress in a Play"
+    result: "nominated"
+    recipient: "Frances Conroy"
+    recipient_type: "person"
+    person_id: "34578"
+    productions:
+      - "In the Summer House"
+    production_ids:
+      - "bway-324405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
+  - id: "playbill-324405-1994-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1994
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "George Tsypin"
+    recipient_type: "person"
+    person_id: "39505"
+    productions:
+      - "In the Summer House"
+    production_ids:
+      - "bway-324405"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-the-summer-house-vivian-beaumont-theatre-vault-0000011245"
 source_material:
   work: null
   author: null
@@ -407,7 +452,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +463,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # In the Summer House
@@ -588,7 +635,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Outstanding Director of a Play | JoAnne Akalaitis | nominated |
+| 1994 | Outstanding Supporting Actress in a Play | Frances Conroy | nominated |
+| 1994 | Outstanding Set Design | George Tsypin | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -604,7 +659,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -612,3 +666,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

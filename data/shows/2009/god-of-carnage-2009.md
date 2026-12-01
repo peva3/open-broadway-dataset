@@ -699,6 +699,81 @@ awards:
     note: "Author: Yasmina Reza; Producers: Robert Fox, David Pugh & Dafydd Rogers, Stuart Thompson, Scott Rudin, Jon B. Platt, The Weinstein Company, The Shubert Organization"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324621-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
+  - id: "playbill-324621-2009-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2009
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "God of Carnage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
+  - id: "playbill-324621-2009-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2009
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "God of Carnage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
+  - id: "playbill-324621-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Marcia Gay Harden"
+    recipient_type: "person"
+    person_id: "72148"
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
+  - id: "playbill-324621-2009-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2009
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "God of Carnage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "God of Carnage"
+    production_ids:
+      - "bway-324621"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/god-of-carnage-bernard-b-jacobs-theatre-vault-0000010169"
 source_material:
   work: null
   author: null
@@ -726,6 +801,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -893,9 +971,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 3 nominations.
+Awards: 7 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Play) | Jeff Daniels | nominated |
 | 2009 | Actor (Play) | James Gandolfini | nominated |
@@ -903,8 +981,13 @@ Tony Awards: 3 wins, 3 nominations.
 | 2009 | Actress (Play) | Hope Davis | nominated |
 | 2009 | Director (Play) | Matthew Warchus | won |
 | 2009 | Play | God of Carnage | won |
+| 2009 | Outstanding Actress in a Play | Marcia Gay Harden | nominated |
+| 2009 | Distinguished Production of a Play | God of Carnage | won |
+| 2009 | Outstanding New Broadway Play | God of Carnage | won |
+| 2009 | Outstanding Actress in a Play | Marcia Gay Harden | won |
+| 2009 | Outstanding New Broadway Play | God of Carnage | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -926,3 +1009,4 @@ Before the play begins, two 11-year-old children, Ferdinand Reille and Bruno Val
 - `wikipedia` — [God of Carnage](https://en.wikipedia.org/wiki/God_of_Carnage) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

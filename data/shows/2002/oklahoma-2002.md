@@ -1297,6 +1297,306 @@ awards:
     note: "Producers: Cameron Mackintosh, The Royal National Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-6358-2002-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2002
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Oklahoma!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Patrick Wilson"
+    recipient_type: "person"
+    person_id: "87280"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Shuler Hensley"
+    recipient_type: "person"
+    person_id: "100002"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2002
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Justin Bohon"
+    recipient_type: "person"
+    person_id: "61558"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2002
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Justin Bohon"
+    recipient_type: "person"
+    person_id: "61558"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Shuler Hensley"
+    recipient_type: "person"
+    person_id: "100002"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2002
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "David Hersey"
+    recipient_type: "person"
+    person_id: "21841"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2002
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Oklahoma!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2002
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Anthony Ward"
+    recipient_type: "person"
+    person_id: "6278"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2002
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Josefina Gabrielle"
+    recipient_type: "person"
+    person_id: "59357"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
+  - id: "playbill-6358-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Justin Bohon"
+    recipient_type: "person"
+    person_id: "61558"
+    productions:
+      - "Oklahoma!"
+    production_ids:
+      - "bway-6358"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oklahoma-george-gershwin-theatre-vault-0000011022"
 source_material:
   work: null
   author: null
@@ -1323,6 +1623,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1638,9 +1941,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 9 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Musical) | Patrick Wilson | nominated |
 | 2002 | Actor (Featured Role – Musical) | Shuler Hensley | won |
@@ -1649,8 +1952,28 @@ Tony Awards: 1 win, 6 nominations.
 | 2002 | Director (Musical) | Trevor Nunn | nominated |
 | 2002 | Lighting Designer | David Hersey | nominated |
 | 2002 | Revival (Musical) | Oklahoma! | nominated |
+| 2002 | Outstanding Revival of a Musical | Oklahoma! | nominated |
+| 2002 | Outstanding Actor in a Musical | Patrick Wilson | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Shuler Hensley | won |
+| 2002 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
+| 2002 | Outstanding Director of a Musical | Trevor Nunn | nominated |
+| 2002 | Outstanding Choreography | Susan Stroman | won |
+| 2002 | Outstanding Set Design for a Musical | Anthony Ward | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Justin Bohon | nominated |
+| 2002 | Outstanding Lighting Design | David Hersey | nominated |
+| 2002 | Outstanding Choreography | Susan Stroman | won |
+| 2002 | Outstanding Director of a Musical | Trevor Nunn | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Justin Bohon | nominated |
+| 2002 | Outstanding Featured Actor in a Musical | Shuler Hensley | won |
+| 2002 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
+| 2002 | Outstanding Lighting Design | David Hersey | won |
+| 2002 | Outstanding Revival of a Musical | Oklahoma! | won |
+| 2002 | Outstanding Set Design | Anthony Ward | won |
+| 2002 | Outstanding Costume Design | Anthony Ward | nominated |
+| 2002 | Outstanding Actress in a Musical | Josefina Gabrielle | nominated |
+| 2002 | Theatre World Award | Justin Bohon | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1676,3 +1999,4 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 - `wikipedia` — [Oklahoma!](https://en.wikipedia.org/wiki/Oklahoma%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

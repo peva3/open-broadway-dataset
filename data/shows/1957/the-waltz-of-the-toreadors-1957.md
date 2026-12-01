@@ -282,6 +282,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-322935-1957-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1957
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Jean Anouilh"
+    recipient_type: "person"
+    person_id: "53414"
+    productions:
+      - "The Waltz of the Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-waltz-of-the-toreadors-coronet-theatre-vault-0000013468"
+  - id: "playbill-322935-1957-best-foreign-play-01"
+    award: "Best Foreign Play"
+    year: 1957
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Lucienne Hill"
+    recipient_type: "person"
+    person_id: "69810"
+    productions:
+      - "The Waltz of the Toreadors"
+    production_ids:
+      - "bway-322935"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-waltz-of-the-toreadors-coronet-theatre-vault-0000013468"
 source_material:
   work: null
   author: null
@@ -311,6 +341,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -442,17 +475,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actor (Play) | Ralph Richardson | nominated |
 | 1957 | Actress (Featured Role – Play) | Mildred Natwick | nominated |
 | 1957 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1957 | Play | The Waltz Of The Toreadors | nominated |
 | 1957 | Scenic Designer | Ben Edwards | nominated |
+| 1957 | Best Foreign Play | Jean Anouilh | won |
+| 1957 | Best Foreign Play | Lucienne Hill | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -478,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Waltz of the Toreadors](https://en.wikipedia.org/wiki/The_Waltz_of_the_Toreadors) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -480,7 +480,22 @@ wikipedia:
   summary: "Chu Chem is a musical with a book by Ted Allen, lyrics by Jim Haines and Jack Wohl, and music by Mitch Leigh."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4006-1989-special-award-00"
+    award: "Special Award"
+    year: 1989
+    category: "Special Award"
+    result: "won"
+    recipient: "The Jewish Repertory Theatre"
+    recipient_type: "person"
+    person_id: "pbp-thejewishrepertorytheatre"
+    productions:
+      - "Chu Chem"
+    production_ids:
+      - "bway-4006"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chu-chem-ritz-theatre-vault-0000010057"
 source_material:
   work: null
   author: null
@@ -492,7 +507,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -509,6 +523,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Chu Chem
@@ -704,7 +721,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Special Award | The Jewish Repertory Theatre | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -720,10 +743,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chu Chem](https://en.wikipedia.org/wiki/Chu_Chem) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

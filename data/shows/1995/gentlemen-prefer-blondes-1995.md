@@ -496,7 +496,22 @@ wikipedia:
   summary: "Gentlemen Prefer Blondes is a musical with a book by Joseph Fields and Anita Loos, lyrics by Leo Robin, and music by Jule Styne, based on the best-selling 1925 novel of the same name by Loos. The story involves an American woman's voyage to Paris to perform in a nightclub.\nThe musical opened on Broadway in 1949 (running for 740 performances and introducing Carol Channing), a London production was mounted in 1962, and there was a Broadway revival in 1995. It was made into a 1953 film of the same name, starring Jane Russell and Marilyn Monroe. The popular songs \"Bye Bye Baby\" and \"Diamonds Are a Girl's Best Friend\" were introduced in this musical. An adaptation called Lorelei (also starring Carol Channing) was performed on Broadway in 1974."
   plot: "Act I\nIn the 1920s, Lorelei Lee, a blonde from Little Rock, Arkansas, and her friend Dorothy Shaw board the ocean liner Ile de France, to embark for France (\"It's High Time\"). Lorelei and her boyfriend, Gus Esmond, are parting for a while (\"Bye, Bye Baby\"); Gus is going to Little Rock, and Dorothy is Lorelei's chaperone. On the ship, Lorelei has many admirers, including the rich Philadelphian Henry Spofford III, and an Englishman, Sir Francis (Piggy) Beekman. Lorelei is worried that Gus will find out about an old secret of hers and break off their engagement (\"I'm Just A Little Girl From Little Rock\"), and she is afraid to open a wire that she receives from him.\nMeanwhile, Dorothy flirts with a group of olympic sportsmen (\"I Love What I'm Doing (When I'm Doing It For Love)\"). Lorelei disapproves of this as the Olympians are poor; she is sure that Gus has broken up with her and tells Dorothy that they need to find some rich men. Lorelei chooses the zipper king, Josephus Gage. For Dorothy she chooses Henry Spofford. Lady Beekman is trying to sell her tiara to an American. Lorelei wishes to buy it, but does not have the money, so she decides to persuade Sir Francis to lend her the money (\"It's Delightful Down In Chile\").\nOn arrival in Paris, Dorothy and Henry are becoming attracted to each other (\"Sunshine\"). Two French detectives, Robert and Louie Lemanteur, are looking for Lorelei, trying to recover Lady Beekman's tiara. They don't speak much English, but they fall for the charms of the girls and offer to take them out. Josephus Gage arrives with Lorelei, wearing the first French dress to use a zipper. It is suggested that everyone have cocktails, to Mrs Spofford's delight, but Josephus does not drink, instead eating raw carrots (\"I'm a Tingle I'm Aglow\"). Henry, left alone with Dorothy, proposes marriage (\"You Say You Care\"), but she says that she is not good enough for him.\nGus arrives suddenly and discovers that Lorelei is dating Josephus. His father has always disapproved of Lorelei. Gus retaliates by dating Gloria Stark, a dancer, promising to make her a star.\n\nAct II\nEveryone is at a Paris club. Lady Beekman and the two detectives are still trying to recover her tiara. Sir Francis is there with two ladies. Lorelei and Dorothy are there with Josephus and Henry. Gus arrives and nearly comes to blows with Josephus. The floor show includes performances by Gloria (\"Mamie Is Mimi\") and Coquette. After Lorelei walks around the streets of Paris reflecting singing (\"Diamonds are a Girl's Best Friend\"). Gus tells Lorelei that he loves her so much that he would leave his father's business for her sake. She admits that she shot a man in Little Rock, but it was in self-defense (the man was attempting to rape her), so she was acquitted; they make up.\nThe Americans miss the United States (\"Homesick Blues\") and go home. Lorelei delays marrying Gus until his father accepts her. Mrs. Spofford gives Dorothy some advice (\"Keeping Cool with Coolidge\"). Gus's father, Mr. Esmond, arrives and finds that Lorelei is wearing a dress covered in his buttons and that she knows everything about his business (\"Button Up with Esmond\"). He is impressed and approves of the marriage."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4747-1995-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1995
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gentlemen Prefer Blondes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gentlemen Prefer Blondes"
+    production_ids:
+      - "bway-4747"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gentlemen-prefer-blondes-lyceum-theatre-vault-0000007103"
 source_material:
   work: null
   author: null
@@ -509,7 +524,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -523,6 +537,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Gentlemen Prefer Blondes
@@ -712,7 +729,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1995 | Outstanding Revival of a Musical | Gentlemen Prefer Blondes | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -736,7 +759,6 @@ The Americans miss the United States ("Homesick Blues") and go home. Lorelei del
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -744,3 +766,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Gentlemen Prefer Blondes (musical)](https://en.wikipedia.org/wiki/Gentlemen_Prefer_Blondes_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

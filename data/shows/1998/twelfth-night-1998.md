@@ -707,6 +707,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311662-1999-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1999
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-311662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
+  - id: "playbill-311662-1999-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1999
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-311662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
+  - id: "playbill-311662-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-311662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
+  - id: "playbill-311662-1999-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1999
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-311662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
+  - id: "playbill-311662-1999-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1999
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Twelfth Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-311662"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-vivian-beaumont-theatre-vault-0000011234"
 source_material:
   work: null
   author: null
@@ -733,6 +808,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -965,17 +1043,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Costume Designer | Catherine Zuber | nominated |
 | 1999 | Lighting Designer | Natasha Katz | nominated |
 | 1999 | Original Musical Score | Twelfth Night. | nominated |
 | 1999 | Revival (Play) | Twelfth Night. | nominated |
 | 1999 | Scenic Designer | Bob Crowley | nominated |
+| 1999 | Outstanding Music in a Play | Jeanine Tesori | won |
+| 1999 | Outstanding Set Design for a Play | Bob Crowley | nominated |
+| 1999 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 1999 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 1999 | Distinguished Production of a Revival | Twelfth Night | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1005,3 +1088,4 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

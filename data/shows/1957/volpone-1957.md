@@ -191,7 +191,22 @@ wikipedia:
   summary: "Volpone ([volˈpoːne], Italian for \"sly fox\") is a comedy play by English playwright Ben Jonson first produced in 1605–1606, drawing on elements of city comedy and beast fable. A merciless satire of greed and lust, it remains Jonson's most-performed play, and it is ranked among the finest Jacobean-era comedies."
   plot: "Volpone (The Fox) is a Venetian gentleman who pretends to be on his deathbed after a long illness in order to dupe Voltore (The Vulture), Corbaccio (The Raven) and Corvino (The Crow), three men who aspire to inherit his fortune. In their turns, each man arrives at Volpone's house bearing a luxurious gift, intent upon having his name inscribed to the will of Volpone, as his heir. Mosca (The Fly), Volpone's parasite servant, encourages each of the visitors to believe that he has been named heir to Volpone's fortune. Mosca even persuades Corbaccio to disinherit his own son in favour of Volpone.\nTo Volpone, Mosca mentions that Corvino has a beautiful wife, Celia. Disguised as Scoto the Mountebank, Volpone goes to see Celia. Corvino drives away \"Scoto\" (Volpone), who then becomes insistent that he must possess Celia as his own. Mosca deceives Corvino into believing that the moribund Volpone will be cured of his illness if he lies in bed beside a young woman. Believing that Volpone has been rendered impotent by his illness, Corvino offers his wife in order that, when he is revived, Volpone will recognise Corvino as his sole heir.\nJust before Corvino and Celia are due to arrive at Volpone's house, Corbaccio's son Bonario arrives to catch his father in the act of disinheriting him. Mosca guides Bonario to a sideroom, and Volpone and Celia are left alone. Upon failing to seduce Celia with fantastic promises of luxury and wealth, Volpone attempts to rape her. Bonario comes forward to rescue Celia. In the ensuing trial at court, the truth of the matter is well-buried by Voltore, using his prowess as a lawyer to convince the Avocatori, with false evidence given by Mosca, Volpone and the other dupes.\nThere are episodes involving the English travellers Sir and Lady Politic Would-Be and Peregrine. Sir Politic constantly talks of plots and his outlandish business plans, while Lady Would-Be annoys Volpone with her ceaseless talking. Mosca co-ordinates a mix-up between them which leaves Peregrine, a more sophisticated traveller, feeling offended. He humiliates Sir Politic by telling him he is to be arrested for sedition and making him hide inside a giant tortoise shell.\nVolpone insists on disguising himself and having it announced that he has died and willed his wealth to Mosca, which enrages the would-be heirs Voltore, Corbaccio and Corvino, and everyone returns to court to dispute the will of Volpone, who becomes entangled in the circumstances of the plots that he and Mosca devised. Despite Volpone's pleas, Mosca refuses to relinquish his new role as a rich man. Volpone reveals himself and his deceits in order to topple the rich Mosca. In the event, Voltore, Corbaccio, Corvino, Mosca and Volpone himself finally are punished."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323496-1957-vernon-rice-award-00"
+    award: "Vernon Rice Award"
+    year: 1957
+    category: "Vernon Rice Award"
+    result: "won"
+    recipient: "Arthur Malet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Volpone"
+    production_ids:
+      - "bway-323496"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/volpone-winter-garden-theatre-vault-0000011578"
 source_material:
   work: null
   author: null
@@ -207,7 +222,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -221,6 +235,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Volpone
@@ -351,7 +368,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Vernon Rice Award | Arthur Malet | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -373,7 +396,6 @@ Volpone insists on disguising himself and having it announced that he has died a
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -381,3 +403,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Volpone](https://en.wikipedia.org/wiki/Volpone) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

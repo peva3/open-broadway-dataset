@@ -342,6 +342,96 @@ awards:
     note: "Producers: 2ndStage, Carole Rothman, Casey Reitz, Christopher Burney"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332041-2018-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2018
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Tyree Henry"
+    recipient_type: "person"
+    person_id: "12966"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
+  - id: "playbill-332041-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Trip Cullman"
+    recipient_type: "person"
+    person_id: "106178"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
+  - id: "playbill-332041-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Second Stage Theater"
+    recipient_type: "person"
+    person_id: "99201"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
+  - id: "playbill-332041-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Chris Evans"
+    recipient_type: "person"
+    person_id: "17701"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
+  - id: "playbill-332041-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brian Tyree Henry"
+    recipient_type: "person"
+    person_id: "12966"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
+  - id: "playbill-332041-2018-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2018
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Second Stage Theater"
+    recipient_type: "person"
+    person_id: "99201"
+    productions:
+      - "Lobby Hero"
+    production_ids:
+      - "bway-332041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lobby-hero-helen-hayes-theater-2017-2018"
 source_material:
   work: null
   author: null
@@ -369,6 +459,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -521,15 +614,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Featured Role – Play) | Michael Cera | nominated |
 | 2018 | Actor (Featured Role – Play) | Brian Tyree Henry | nominated |
 | 2018 | Revival (Play) | Lobby Hero | nominated |
+| 2018 | Outstanding Featured Actor in a Play | Brian Tyree Henry | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Trip Cullman | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Second Stage Theater | nominated |
+| 2018 | Distinguished Performance | Chris Evans | nominated |
+| 2018 | Distinguished Performance | Brian Tyree Henry | nominated |
+| 2018 | Outstanding Revival of a Play | Second Stage Theater | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -551,3 +650,4 @@ The show follows a security guard in his late 20s, his strict supervisor, and an
 - `wikipedia` — [Lobby Hero](https://en.wikipedia.org/wiki/Lobby_Hero) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -738,6 +738,36 @@ awards:
     note: "Produced by Marvin A. Krauss and Irving Siders"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-4325-1988-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Herbert Lee Rawlings, Jr."
+    recipient_type: "person"
+    person_id: "pbp-herbertleerawlingsjr"
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4325"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-ambassador-theatre-vault-0000000983"
+  - id: "playbill-4325-1988-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1988
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Dreamgirls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dreamgirls"
+    production_ids:
+      - "bway-4325"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dreamgirls-ambassador-theatre-vault-0000000983"
 source_material:
   work: null
   author: null
@@ -765,6 +795,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -995,13 +1028,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Revival | Dreamgirls | nominated |
+| 1988 | Outstanding Featured Actor in a Musical | Herbert Lee Rawlings, Jr. | nominated |
+| 1988 | Outstanding Revival | Dreamgirls | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1026,3 +1061,4 @@ Strongly determined to make his Black singers household names, Curtis transforms
 - `wikipedia` — [Dreamgirls](https://en.wikipedia.org/wiki/Dreamgirls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

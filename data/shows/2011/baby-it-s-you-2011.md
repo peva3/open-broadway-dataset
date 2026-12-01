@@ -775,6 +775,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329921-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "Baby It's You!"
+    production_ids:
+      - "bway-329921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
+  - id: "playbill-329921-2011-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2011
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "Baby It's You!"
+    production_ids:
+      - "bway-329921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
+  - id: "playbill-329921-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Lizz Wolf"
+    recipient_type: "person"
+    person_id: "68170"
+    productions:
+      - "Baby It's You!"
+    production_ids:
+      - "bway-329921"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/baby-its-you-broadhurst-theatre-vault-0000013713"
 source_material:
   work: null
   author: null
@@ -801,6 +846,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1059,13 +1107,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Musical) | Beth Leavel | nominated |
+| 2011 | Outstanding Actress in a Musical | Beth Leavel | nominated |
+| 2011 | Outstanding Actress in a Musical | Beth Leavel | nominated |
+| 2011 | Outstanding Costume Design | Lizz Wolf | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1086,3 +1137,4 @@ Florence Greenberg is an average New Jersey housewife. A talent show is held at 
 - `wikipedia` — [Baby It's You!](https://en.wikipedia.org/wiki/Baby_It%27s_You%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

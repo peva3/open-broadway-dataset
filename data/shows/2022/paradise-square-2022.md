@@ -1061,6 +1061,411 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2022
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Paradise Square"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "A.J. Shively"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Sidney DuPont"
+    recipient_type: "person"
+    person_id: "pbp-sidneydupont"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Bill T. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-01"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Garrett Coleman"
+    recipient_type: "person"
+    person_id: "pbp-garrettcoleman"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-in-a-broadway-show-02"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Jason Oremus"
+    recipient_type: "person"
+    person_id: "pbp-jasonoremus"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2022
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Matthew B. Armentrout"
+    recipient_type: "person"
+    person_id: "pbp-matthewbarmentrout"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2022
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jason Howland"
+    recipient_type: "person"
+    person_id: "53134"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bill T. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Garrett Coleman"
+    recipient_type: "person"
+    person_id: "pbp-garrettcoleman"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jason Oremus"
+    recipient_type: "person"
+    person_id: "pbp-jasonoremus"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-03"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Gelan Lambert"
+    recipient_type: "person"
+    person_id: "37875"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-04"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Chloe Davis"
+    recipient_type: "person"
+    person_id: "pbp-chloedavis"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Joaquina Kalukango"
+    recipient_type: "person"
+    person_id: "56153"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Joaquina Kalukango"
+    recipient_type: "person"
+    person_id: "56153"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2022
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Moisés Kaufman"
+    recipient_type: "person"
+    person_id: "81481"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2022
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Jason Howland"
+    recipient_type: "person"
+    person_id: "53134"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2022
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Jason Howland"
+    recipient_type: "person"
+    person_id: "53134"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2022
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Nathan Tysen"
+    recipient_type: "person"
+    person_id: "83952"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-score-02"
+    award: "Outstanding Score"
+    year: 2022
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Masi Asare"
+    recipient_type: "person"
+    person_id: "pbp-masiasare"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Bill T. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Alex Sanchez"
+    recipient_type: "person"
+    person_id: "2543"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Garrett Coleman"
+    recipient_type: "person"
+    person_id: "pbp-garrettcoleman"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-choreography-03"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jason Oremus"
+    recipient_type: "person"
+    person_id: "pbp-jasonoremus"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "A.J. Shively"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Joaquina Kalukango"
+    recipient_type: "person"
+    person_id: "56153"
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
+  - id: "playbill-pb-paradisesquare-2022-03-20-2022-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2022
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Paradise Square"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Paradise Square"
+    production_ids:
+      - "pb-paradisesquare-2022-03-20"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/paradise-squareethel-barrymore-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -1086,6 +1491,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1336,9 +1744,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 9 nominations.
+Awards: 11 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Musical | Paradise Square | nominated |
 | 2022 | Best Book of a Musical | Paradise Square | nominated |
@@ -1350,8 +1758,35 @@ Tony Awards: 1 win, 9 nominations.
 | 2022 | Best Costume Design of a Musical | Toni-Leslie James | nominated |
 | 2022 | Best Lighting Design of a Musical | Donald Holder | nominated |
 | 2022 | Best Choreography | Bill T. Jones | nominated |
+| 2022 | Outstanding Ensemble in a Broadway Show | Paradise Square | nominated |
+| 2022 | Outstanding Male Dancer in a Broadway Show | A.J. Shively | nominated |
+| 2022 | Outstanding Male Dancer in a Broadway Show | Sidney DuPont | nominated |
+| 2022 | Outstanding Choreography in a Broadway Show | Bill T. Jones | won |
+| 2022 | Outstanding Choreography in a Broadway Show | Garrett Coleman | won |
+| 2022 | Outstanding Choreography in a Broadway Show | Jason Oremus | won |
+| 2022 | Outstanding Wig and Hair Design | Matthew B. Armentrout | nominated |
+| 2022 | Outstanding Music | Jason Howland | nominated |
+| 2022 | Outstanding Choreography | Bill T. Jones | won |
+| 2022 | Outstanding Choreography | Garrett Coleman | won |
+| 2022 | Outstanding Choreography | Jason Oremus | won |
+| 2022 | Outstanding Choreography | Gelan Lambert | won |
+| 2022 | Outstanding Choreography | Chloe Davis | won |
+| 2022 | Outstanding Actress in a Musical | Joaquina Kalukango | won |
+| 2022 | Distinguished Performance | Joaquina Kalukango | nominated |
+| 2022 | Outstanding Director of a Musical | Moisés Kaufman | nominated |
+| 2022 | Outstanding Orchestrations | Jason Howland | won |
+| 2022 | Outstanding Score | Jason Howland | nominated |
+| 2022 | Outstanding Score | Nathan Tysen | nominated |
+| 2022 | Outstanding Score | Masi Asare | nominated |
+| 2022 | Outstanding Choreography | Bill T. Jones | nominated |
+| 2022 | Outstanding Choreography | Alex Sanchez | nominated |
+| 2022 | Outstanding Choreography | Garrett Coleman | nominated |
+| 2022 | Outstanding Choreography | Jason Oremus | nominated |
+| 2022 | Outstanding Featured Actor in a Musical | A.J. Shively | nominated |
+| 2022 | Outstanding Actress in a Musical | Joaquina Kalukango | nominated |
+| 2022 | Outstanding New Broadway Musical | Paradise Square | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1377,3 +1812,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

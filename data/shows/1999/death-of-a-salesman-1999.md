@@ -722,6 +722,201 @@ awards:
     note: "Produced by David Richenthal, Jujamcyn Theaters, Allan S, Gordon, Fox Theatricals, Jerry Frankel, man Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-11497-1999-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1999
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Brian Dennehy"
+    recipient_type: "person"
+    person_id: "12837"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Howard Witt"
+    recipient_type: "person"
+    person_id: "47571"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Kevin Anderson"
+    recipient_type: "person"
+    person_id: "63581"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Robert Falls"
+    recipient_type: "person"
+    person_id: "94085"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1999
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Richard Woodbury"
+    recipient_type: "person"
+    person_id: "93270"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1999
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1999
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Kevin Anderson"
+    recipient_type: "person"
+    person_id: "63581"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Dennehy"
+    recipient_type: "person"
+    person_id: "12837"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1999
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1999
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
+  - id: "playbill-11497-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Robert Falls"
+    recipient_type: "person"
+    person_id: "94085"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11497"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-eugene-oneill-theatre-vault-0000004696"
 source_material:
   work: null
   author: null
@@ -749,6 +944,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -946,9 +1144,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 9 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Play) | Brian Dennehy | won |
 | 1999 | Actor (Featured Role – Play) | Kevin Anderson | nominated |
@@ -956,8 +1154,21 @@ Tony Awards: 4 wins, 2 nominations.
 | 1999 | Actress (Featured Role – Play) | Elizabeth Franz | won |
 | 1999 | Director (Play) | Robert Falls | won |
 | 1999 | Revival (Play) | Death of a Salesman | won |
+| 1999 | Outstanding Actress in a Play | Elizabeth Franz | nominated |
+| 1999 | Outstanding Actor in a Play | Brian Dennehy | won |
+| 1999 | Outstanding Featured Actor in a Play | Howard Witt | nominated |
+| 1999 | Outstanding Featured Actor in a Play | Kevin Anderson | won |
+| 1999 | Outstanding Director of a Play | Robert Falls | nominated |
+| 1999 | Outstanding Music in a Play | Richard Woodbury | nominated |
+| 1999 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 1999 | Distinguished Production of a Revival | Death of a Salesman | won |
+| 1999 | Outstanding Featured Actor in a Play | Kevin Anderson | won |
+| 1999 | Outstanding Actor in a Play | Brian Dennehy | nominated |
+| 1999 | Outstanding Revival of a Play | Death of a Salesman | nominated |
+| 1999 | Outstanding Actress in a Play | Elizabeth Franz | nominated |
+| 1999 | Outstanding Director of a Play | Robert Falls | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -979,3 +1190,4 @@ The play takes place in 1949. The setting is the Loman home in Brooklyn, located
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

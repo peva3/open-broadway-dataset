@@ -964,6 +964,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Kevin Csolak"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2025
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Lesli Margherita"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2025
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2025
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Joy Woods"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
+  - id: "playbill-pb-gypsy-2024-11-24-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "pb-gypsy-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-broadway-majestic-theatre-2024"
 source_material:
   work: null
   author: null
@@ -989,6 +1199,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1216,17 +1429,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 3 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Revival of a Musical | Gypsy | nominated |
 | 2025 | Best Performance by an Actress in a Leading Role in a Musical | Audra McDonald | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Danny Burstein | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Musical | Joy Woods | nominated |
 | 2025 | Best Choreography | Camille A. Brown | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Kevin Csolak | won |
+| 2025 | Outstanding Featured Performance in a Musical | Lesli Margherita | nominated |
+| 2025 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
+| 2025 | Outstanding Costume Design of a Musical | Toni-Leslie James | nominated |
+| 2025 | Outstanding Choreography | Camille A. Brown | nominated |
+| 2025 | Outstanding Direction of a Musical | George C. Wolfe | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Audra McDonald | won |
+| 2025 | Outstanding Revival of a Musical | Gypsy | won |
+| 2025 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2025 | Distinguished Performance | Joy Woods | nominated |
+| 2025 | Outstanding Direction of a Musical | George C. Wolfe | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Musical | Danny Burstein | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Audra McDonald | nominated |
+| 2025 | Outstanding Revival of a Musical | Gypsy | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1252,3 +1479,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -126,7 +126,22 @@ wikipedia:
   summary: "Mummenschanz is a Swiss mask theater troupe who perform in a surreal mask- and prop-oriented style. Founded in 1972 by Bernie Schürch (August 3, 1944), Andres Bossard (August 9, 1944 – March 25, 1992), and Italian-American Floriana Frassetto (December 9, 1950), the group became popular for its play with bizarre masks and forms, light and shadow, and their subtle choreography. The name Mummenschanz (Pronunciation: [ˈmʊmənˌʃanʦ] ) is German for \"mummery\", or a play involving mummers. Mummer is an Early Modern English term for a mime artist."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323617-1977-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1977
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "Mummenschanz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mummenschanz"
+    production_ids:
+      - "bway-323617"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mummenschanz-bijou-theatre-vault-0000001384"
 source_material:
   work: null
   author: null
@@ -143,7 +158,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -157,6 +171,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mummenschanz
@@ -268,7 +285,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Unique Theatrical Experience | Mummenschanz | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -287,7 +310,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -295,3 +317,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mummenschanz](https://en.wikipedia.org/wiki/Mummenschanz) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

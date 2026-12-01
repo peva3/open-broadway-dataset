@@ -694,6 +694,81 @@ awards:
     note: "Produced by Roger S. Berlind, Manheim Fox, Sondra Gilman, Burton L. Litwin, Louise Westergaard, Belwin Mills Publishing Corporation, and Norzar Productions, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-7262-1981-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1981
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregg Burge"
+    recipient_type: "person"
+    person_id: "41931"
+    productions:
+      - "Sophisticated Ladies"
+    production_ids:
+      - "bway-7262"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
+  - id: "playbill-7262-1981-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1981
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Donald McKayle"
+    recipient_type: "person"
+    person_id: "24327"
+    productions:
+      - "Sophisticated Ladies"
+    production_ids:
+      - "bway-7262"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
+  - id: "playbill-7262-1981-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1981
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Henry LeTang"
+    recipient_type: "person"
+    person_id: "46233"
+    productions:
+      - "Sophisticated Ladies"
+    production_ids:
+      - "bway-7262"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
+  - id: "playbill-7262-1981-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 1981
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Michael Smuin"
+    recipient_type: "person"
+    person_id: "79189"
+    productions:
+      - "Sophisticated Ladies"
+    production_ids:
+      - "bway-7262"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
+  - id: "playbill-7262-1981-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1981
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Phyllis Hyman"
+    recipient_type: "person"
+    person_id: "90057"
+    productions:
+      - "Sophisticated Ladies"
+    production_ids:
+      - "bway-7262"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sophisticated-ladies-lunt-fontanne-theatre-vault-0000005041"
 source_material:
   work: null
   author: null
@@ -721,6 +796,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -951,9 +1029,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 6 nominations.
+Awards: 6 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actor (Musical) | Gregory Hines | nominated |
 | 1981 | Actor (Featured Role – Musical) | Hinton Battle | won |
@@ -963,8 +1041,13 @@ Tony Awards: 2 wins, 6 nominations.
 | 1981 | Director (Musical) | Michael Smuin | nominated |
 | 1981 | Lighting Designer | Jennifer Tipton | nominated |
 | 1981 | Musical | Sophisticated Ladies | nominated |
+| 1981 | Outstanding Featured Actor in a Musical | Gregg Burge | nominated |
+| 1981 | Outstanding Choreography | Donald McKayle | won |
+| 1981 | Outstanding Choreography | Henry LeTang | won |
+| 1981 | Outstanding Choreography | Michael Smuin | won |
+| 1981 | Theatre World Award | Phyllis Hyman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -989,3 +1072,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sophisticated Ladies](https://en.wikipedia.org/wiki/Sophisticated_Ladies) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

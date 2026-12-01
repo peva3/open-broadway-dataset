@@ -694,6 +694,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-3957-1976-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1976
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jerry Orbach"
+    recipient_type: "person"
+    person_id: "55001"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-46th-street-theatre-vault-0000003096"
+  - id: "playbill-3957-1976-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1976
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Chicago"
+    production_ids:
+      - "bway-3957"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chicago-46th-street-theatre-vault-0000003096"
 source_material:
   work: null
   author: null
@@ -721,6 +751,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -928,9 +961,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 11 nominations.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Musical) | Jerry Orbach | nominated |
 | 1976 | Actress (Musical) | Chita Rivera | nominated |
@@ -943,8 +976,10 @@ Tony Awards: 0 wins, 11 nominations.
 | 1976 | Musical | Chicago | nominated |
 | 1976 | Original Musical Score | Chicago | nominated |
 | 1976 | Scenic Designer | Tony Walton | nominated |
+| 1976 | Outstanding Actor in a Musical | Jerry Orbach | nominated |
+| 1976 | Outstanding Lighting Design | Jules Fisher | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -974,3 +1009,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Chicago (musical)](https://en.wikipedia.org/wiki/Chicago_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

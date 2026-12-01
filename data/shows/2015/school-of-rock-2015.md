@@ -1167,6 +1167,501 @@ awards:
     note: "Music: Andrew Lloyd Webber Lyrics: Glenn Slater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331155-2016-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Alex Brightman"
+    recipient_type: "person"
+    person_id: "2461"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Alan H Green"
+    recipient_type: "person"
+    person_id: "1831"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jeremy Woodard"
+    recipient_type: "person"
+    person_id: "54764"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "John Hemphill"
+    recipient_type: "person"
+    person_id: "57693"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Tally Sessions"
+    recipient_type: "person"
+    person_id: "102967"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cassie Okenka"
+    recipient_type: "person"
+    person_id: "15276"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Ethan Khusidman"
+    recipient_type: "person"
+    person_id: "31916"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jared Parker"
+    recipient_type: "person"
+    person_id: "53069"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Emily Cramer"
+    recipient_type: "person"
+    person_id: "30682"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Luca Padovan"
+    recipient_type: "person"
+    person_id: "69732"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-09"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Natalie Charlé Ellis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-10"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Shahadi Wright Joseph"
+    recipient_type: "person"
+    person_id: "99457"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-11"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Corinne Wilson"
+    recipient_type: "person"
+    person_id: "19787"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-12"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jersey Sullivan"
+    recipient_type: "person"
+    person_id: "55060"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-13"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Ava Della Pietra"
+    recipient_type: "person"
+    person_id: "pbp-avadellapietra"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-14"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Taylor Caldwell"
+    recipient_type: "person"
+    person_id: "103132"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-15"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jonathan Wagner"
+    recipient_type: "person"
+    person_id: "59213"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-16"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jaygee Macapugay"
+    recipient_type: "person"
+    person_id: "53376"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-17"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Merritt David Janes"
+    recipient_type: "person"
+    person_id: "pbp-merrittdavidjanes"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-18"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Michael Hartney"
+    recipient_type: "person"
+    person_id: "78753"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-19"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Isabella Russo"
+    recipient_type: "person"
+    person_id: "48962"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-20"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Brandon Niederauer"
+    recipient_type: "person"
+    person_id: "pbp-brandonniederauer"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-21"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Dante Melucci"
+    recipient_type: "person"
+    person_id: "21222"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-22"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Bobbi MacKenzie"
+    recipient_type: "person"
+    person_id: "12200"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-23"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Carly Gendell"
+    recipient_type: "person"
+    person_id: "14575"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-ensemble-in-a-broadway-show-24"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Evie Dolan"
+    recipient_type: "person"
+    person_id: "33092"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2016
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "School of Rock – The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2016
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2016
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Glenn Slater"
+    recipient_type: "person"
+    person_id: "40998"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2016
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2016
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Mick Potter"
+    recipient_type: "person"
+    person_id: "79472"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "School of Rock – The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
+  - id: "playbill-331155-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Alex Brightman"
+    recipient_type: "person"
+    person_id: "2461"
+    productions:
+      - "School of Rock – The Musical"
+    production_ids:
+      - "bway-331155"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/school-of-rock-the-musical-winter-garden-theatre-vault-0000014098"
 source_material:
   work: null
   author: null
@@ -1194,6 +1689,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1521,16 +2019,49 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 37 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Musical) | Alex Brightman | nominated |
 | 2016 | Book (Musical) | Julian Fellowes | nominated |
 | 2016 | Musical | School of Rock - The Musical | nominated |
 | 2016 | Original Musical Score | School of Rock - The Musical | nominated |
+| 2016 | Outstanding Male Dancer in a Broadway Show | Alex Brightman | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Alan H Green | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jeremy Woodard | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | John Hemphill | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Tally Sessions | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Cassie Okenka | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Ethan Khusidman | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jared Parker | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Emily Cramer | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Luca Padovan | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Natalie Charlé Ellis | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Shahadi Wright Joseph | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Corinne Wilson | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jersey Sullivan | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Ava Della Pietra | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Taylor Caldwell | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jonathan Wagner | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jaygee Macapugay | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Merritt David Janes | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Michael Hartney | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Isabella Russo | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Brandon Niederauer | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Dante Melucci | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Bobbi MacKenzie | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Carly Gendell | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Evie Dolan | nominated |
+| 2016 | Outstanding Musical | School of Rock – The Musical | nominated |
+| 2016 | Outstanding Music | Andrew Lloyd Webber | nominated |
+| 2016 | Outstanding Lyrics | Glenn Slater | nominated |
+| 2016 | Outstanding Orchestrations | Andrew Lloyd Webber | nominated |
+| 2016 | Outstanding Sound Design of a Musical | Mick Potter | nominated |
+| 2016 | Distinguished Production of a Musical | School of Rock – The Musical | nominated |
+| 2016 | Outstanding Actor in a Musical | Alex Brightman | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1559,3 +2090,4 @@ Billy is reading a Vogue magazine disguised as Sports Illustrated on …
 - `wikipedia` — [School of Rock (musical)](https://en.wikipedia.org/wiki/School_of_Rock_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -528,6 +528,51 @@ awards:
     note: "Music by Judd Woldin, lyrics by Robert Brittan"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "playbill-6831-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ernestine Jackson"
+    recipient_type: "person"
+    person_id: "31617"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/raisin-46th-street-theatre-vault-0000003098"
+  - id: "playbill-6831-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ralph Carter"
+    recipient_type: "person"
+    person_id: "91026"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/raisin-46th-street-theatre-vault-0000003098"
+  - id: "playbill-6831-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joe Morton"
+    recipient_type: "person"
+    person_id: "56436"
+    productions:
+      - "Raisin"
+    production_ids:
+      - "bway-6831"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/raisin-46th-street-theatre-vault-0000003098"
 source_material:
   work: null
   author: null
@@ -557,6 +602,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,9 +762,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 7 nominations.
+Awards: 5 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actor (Musical) | Joe Morton | nominated |
 | 1974 | Actress (Musical) | Virginia Capers | won |
@@ -727,8 +775,11 @@ Tony Awards: 2 wins, 7 nominations.
 | 1974 | Director (Musical) | Donald McKayle | nominated |
 | 1974 | Musical | Raisin | won |
 | 1974 | Original Musical Score | Raisin | nominated |
+| 1974 | Theatre World Award | Ernestine Jackson | won |
+| 1974 | Theatre World Award | Ralph Carter | won |
+| 1974 | Theatre World Award | Joe Morton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -757,3 +808,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Raisin (musical)](https://en.wikipedia.org/wiki/Raisin_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

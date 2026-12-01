@@ -1681,6 +1681,216 @@ awards:
     note: "Music & Lyrics: Kristen Anderson-Lopez and Robert Lopez"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332027-2018-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2018
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jelani Alladin"
+    recipient_type: "person"
+    person_id: "54381"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 2018
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "Michael Curry"
+    recipient_type: "person"
+    person_id: "78568"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Disney Theatrical Productions"
+    recipient_type: "person"
+    person_id: "23644"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Kristen Anderson-Lopez"
+    recipient_type: "person"
+    person_id: "pbp-kristenandersonlopez"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Jennifer Lee"
+    recipient_type: "person"
+    person_id: "54560"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jelani Alladin"
+    recipient_type: "person"
+    person_id: "54381"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Patti Murin"
+    recipient_type: "person"
+    person_id: "87358"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2018
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Disney Theatrical Productions"
+    recipient_type: "person"
+    person_id: "23644"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2018
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Kristen Anderson-Lopez"
+    recipient_type: "person"
+    person_id: "pbp-kristenandersonlopez"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti Murin"
+    recipient_type: "person"
+    person_id: "87358"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
+  - id: "playbill-332027-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "Frozen"
+    production_ids:
+      - "bway-332027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/frozenst-james-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -1708,6 +1918,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2040,15 +2253,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Book (Musical) | Jennifer Lee | nominated |
 | 2018 | Musical | Frozen | nominated |
 | 2018 | Original Musical Score | Frozen | nominated |
+| 2018 | Outstanding Actor in a Musical | Jelani Alladin | nominated |
+| 2018 | Outstanding Puppet Design | Michael Curry | won |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Robert Lopez | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Disney Theatrical Productions | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Michael Grandage | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Kristen Anderson-Lopez | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jennifer Lee | nominated |
+| 2018 | Distinguished Performance | Jelani Alladin | nominated |
+| 2018 | Distinguished Performance | Patti Murin | nominated |
+| 2018 | Outstanding New Broadway Musical | Disney Theatrical Productions | nominated |
+| 2018 | Outstanding New Score | Robert Lopez | nominated |
+| 2018 | Outstanding New Score | Kristen Anderson-Lopez | nominated |
+| 2018 | Outstanding Actress in a Musical | Patti Murin | nominated |
+| 2018 | Outstanding Projection Design | Finn Ross | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2075,3 +2302,4 @@ Reaching the ice palace, Anna meets Elsa ("I Can't Lose You"), …
 - `wikipedia` — [Frozen (musical)](https://en.wikipedia.org/wiki/Frozen_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

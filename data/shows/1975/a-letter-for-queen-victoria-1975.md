@@ -260,7 +260,22 @@ wikipedia:
   summary: "A Letter for Queen Victoria is a theatrical work written and directed by Robert Wilson with music by Alan Lloyd. Wilson called it \"an opera in four acts\". Others, such as critic Clive Barnes and literary scholar Charles Bernstein, have called it a play, while admitting that its genre was virtually impossible to define. It premiered at the Festival dei Due Mondi in Spoleto, Italy on 15 June 1974."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2792-1975-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1975
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "A Letter for Queen Victoria"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Letter for Queen Victoria"
+    production_ids:
+      - "bway-2792"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-letter-for-queen-victoria-anta-playhouse-vault-0000005261"
 source_material:
   work: null
   author: null
@@ -275,7 +290,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +303,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Letter for Queen Victoria
@@ -428,7 +445,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Unique Theatrical Experience | A Letter for Queen Victoria | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -445,7 +468,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -453,3 +475,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Letter for Queen Victoria](https://en.wikipedia.org/wiki/A_Letter_for_Queen_Victoria) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

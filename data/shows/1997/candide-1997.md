@@ -980,6 +980,111 @@ awards:
     note: "Produced by Livent, , Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-3834-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jason Danieley"
+    recipient_type: "person"
+    person_id: "53113"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Clarke Dunham"
+    recipient_type: "person"
+    person_id: "18736"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Candide"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1997
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Candide"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
+  - id: "playbill-3834-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jason Danieley"
+    recipient_type: "person"
+    person_id: "53113"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3834"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-george-gershwin-theatre-vault-0000011029"
 source_material:
   work: null
   author: null
@@ -1003,6 +1108,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1273,16 +1381,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Musical) | Jim Dale | nominated |
 | 1997 | Actress (Featured Role – Musical) | Andrea Martin | nominated |
 | 1997 | Costume Designer | Judith Dolan | won |
 | 1997 | Revival (Musical) | Candide | nominated |
+| 1997 | Outstanding Actor in a Musical | Jason Danieley | nominated |
+| 1997 | Outstanding Set Design for a Musical | Clarke Dunham | nominated |
+| 1997 | Outstanding Featured Actress in a Musical | Andrea Martin | nominated |
+| 1997 | Outstanding Actor in a Musical | Jim Dale | nominated |
+| 1997 | Outstanding Revival of a Musical | Candide | nominated |
+| 1997 | Outstanding Revival of a Musical | Candide | nominated |
+| 1997 | Theatre World Award | Jason Danieley | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1305,3 +1420,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

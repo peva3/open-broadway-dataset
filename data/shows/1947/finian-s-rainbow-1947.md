@@ -1032,6 +1032,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1948/category/any/show/any/"
+  - id: "playbill-4520-1947-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1947
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Wayne"
+    recipient_type: "person"
+    person_id: "22407"
+    productions:
+      - "Finian's Rainbow"
+    production_ids:
+      - "bway-4520"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finians-rainbow-46th-street-theatre-vault-0000013170"
 source_material:
   work: null
   author: null
@@ -1059,6 +1074,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1338,15 +1356,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 4 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1947 | Actor (Featured Role – Musical) | David Wayne | won |
 | 1947 | Choreographer | Michael Kidd | won |
 | 1948 | Conductor and Musical Director | Max Meth | won |
+| 1947 | Theatre World Award | David Wayne | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1378,3 +1397,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finian's Rainbow](https://en.wikipedia.org/wiki/Finian%27s_Rainbow) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

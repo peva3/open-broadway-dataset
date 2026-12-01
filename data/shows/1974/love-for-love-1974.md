@@ -371,7 +371,22 @@ wikipedia:
   summary: "Love for Love is a Restoration comedy written by English playwright William Congreve. It premiered on 30 April 1695 at the  Lincoln's Inn Fields Theatre. Staged by Thomas Betterton's company, the original cast included Betterton as Valentine, William Smith as Scandal, John Bowman as Tattle, Thomas Doggett as Ben, Samuel Sandford as Foresight, William Bowen as Jeremy, John Freeman as Buckram, Anne Bracegirdle as Angelica, Elizabeth Bowman as Mrs Foresight, Elizabeth Barry as Mrs Frail, Elinor Leigh as Nurse and Abigail Lawson as Jenny."
   plot: "Valentine has fallen under the displeasure of his father by his extravagance, and is besieged by creditors. His father, Sir Sampson Legend, offers him £4,000, only enough to pay his debts, if he will sign a bond engaging to make over his right to his inheritance to his younger brother Ben. Valentine, to escape from his embarrassment, signs the bond. He is in love with Angelica, who possesses a fortune of her own, but so far she has not yielded to his suit.\nSir Sampson has arranged a match between Ben, who is at sea, and Miss Prue, an awkward country girl, the daughter of Foresight, a superstitious old fool who claims to be an astrologer. Valentine, realizing the ruin entailed by the signature of the bond, tries to move his father by submission, and fails; then pretends to be mad and unable to sign the final deed of conveyance to his brother.\nFinally Angelica intervenes. She induces Sir Sampson to propose marriage to her, pretends to accept, and gets possession of Valentine's bond. When Valentine, in despair at finding that Angelica is about to marry his father, declares himself ready to sign the conveyance, she reveals the plot, tears up the bond, and declares her love for Valentine."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323545-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Dukes"
+    recipient_type: "person"
+    person_id: "21685"
+    productions:
+      - "Love for Love"
+    production_ids:
+      - "bway-323545"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-for-love-helen-hayes-theatre-vault-0000004479"
 source_material:
   work: null
   author: null
@@ -384,7 +399,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -398,6 +412,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Love for Love
@@ -554,7 +571,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Featured Actor in a Play | David Dukes | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -572,7 +595,6 @@ Finally Angelica intervenes. She induces Sir Sampson to propose marriage to her,
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -580,3 +602,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Love for Love](https://en.wikipedia.org/wiki/Love_for_Love) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

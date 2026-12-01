@@ -492,6 +492,111 @@ awards:
     note: "by Michael Frayn. Produced by Michael Codron, Lee Dean, The Royal National Theatre, James M. Nederlander, Roger Berlind, Scott Rudin, Elizabeth I. McCann, Ray Larsen, Jon B. Platt, Byron Goldman, Scott Nederlander"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-11531-2000-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2000
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2000
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Michael Frayn"
+    recipient_type: "person"
+    person_id: "78673"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2000
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "Copenhagen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2000
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Copenhagen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 2000
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Michael Frayn"
+    recipient_type: "person"
+    person_id: "78673"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2000
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
+  - id: "playbill-11531-2000-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2000
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Copenhagen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Copenhagen"
+    production_ids:
+      - "bway-11531"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/copenhagen-royale-theatre-vault-0000010187"
 source_material:
   work: null
   author: null
@@ -520,6 +625,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -670,15 +778,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 9 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actress (Featured Role – Play) | Blair Brown | won |
 | 2000 | Director (Play) | Michael Blakemore | won |
 | 2000 | Play | Copenhagen | won |
+| 2000 | Outstanding Director of a Play | Michael Blakemore | won |
+| 2000 | Outstanding Play | Michael Frayn | won |
+| 2000 | Distinguished Production of a Play | Copenhagen | won |
+| 2000 | Outstanding New Broadway Play | Copenhagen | won |
+| 2000 | Best Foreign Play | Michael Frayn | won |
+| 2000 | Outstanding Director of a Play | Michael Blakemore | nominated |
+| 2000 | Outstanding New Broadway Play | Copenhagen | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -701,3 +816,4 @@ No plot summary recorded.
 - `wikipedia` — [Copenhagen (play)](https://en.wikipedia.org/wiki/Copenhagen_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

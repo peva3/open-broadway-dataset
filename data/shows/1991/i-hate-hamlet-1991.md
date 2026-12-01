@@ -302,6 +302,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-323974-1991-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1991
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Adams"
+    recipient_type: "person"
+    person_id: "52449"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
+  - id: "playbill-323974-1991-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1991
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Jane Adams"
+    recipient_type: "person"
+    person_id: "52449"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
+  - id: "playbill-323974-1991-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1991
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Nicol Williamson"
+    recipient_type: "person"
+    person_id: "84746"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
+  - id: "playbill-323974-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jane Adams"
+    recipient_type: "person"
+    person_id: "52449"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
+  - id: "playbill-323974-1991-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1991
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Adam Arkin"
+    recipient_type: "person"
+    person_id: "753"
+    productions:
+      - "I Hate Hamlet"
+    production_ids:
+      - "bway-323974"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-hate-hamlet-walter-kerr-theatre-vault-0000010055"
 source_material:
   work: null
   author: null
@@ -329,6 +404,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -480,13 +558,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Featured Role – Play) | Adam Arkin | nominated |
+| 1991 | Outstanding Featured Actress in a Play | Jane Adams | nominated |
+| 1991 | Outstanding Debut Performance | Jane Adams | won |
+| 1991 | Outstanding Actor in a Play | Nicol Williamson | nominated |
+| 1991 | Theatre World Award | Jane Adams | won |
+| 1991 | Theatre World Award | Adam Arkin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -509,3 +592,4 @@ Barrymore proves to be very convincing (challenging Andrew to a sword fight in t
 - `wikipedia` — [I Hate Hamlet](https://en.wikipedia.org/wiki/I_Hate_Hamlet) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

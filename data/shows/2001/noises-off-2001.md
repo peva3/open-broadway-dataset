@@ -666,6 +666,96 @@ awards:
     note: "Producers: Ambassador Theatre Group and Act Productions, Waxman Williams Entertainment, D. Harris/M. Swinsky, USA Ostar Theatricals and Nederlander Presentations, Inc., The Royal National Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311847-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Katie Finneran"
+    recipient_type: "person"
+    person_id: "62755"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
+  - id: "playbill-311847-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Noises Off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
+  - id: "playbill-311847-2002-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2002
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Noises Off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
+  - id: "playbill-311847-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Noises Off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
+  - id: "playbill-311847-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Katie Finneran"
+    recipient_type: "person"
+    person_id: "62755"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
+  - id: "playbill-311847-2002-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2002
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Jeremy Sams"
+    recipient_type: "person"
+    person_id: "54751"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-311847"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000007993"
 source_material:
   work: null
   author: null
@@ -693,6 +783,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -891,14 +984,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actress (Featured Role – Play) | Katie Finneran | won |
 | 2002 | Revival (Play) | Noises Off | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Katie Finneran | nominated |
+| 2002 | Outstanding Revival of a Play | Noises Off | nominated |
+| 2002 | Distinguished Production of a Revival | Noises Off | nominated |
+| 2002 | Outstanding Revival of a Play | Noises Off | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Katie Finneran | won |
+| 2002 | Outstanding Director of a Play | Jeremy Sams | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -925,3 +1024,4 @@ Much of the comedy emerges from the subtle variations in each version as charact
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

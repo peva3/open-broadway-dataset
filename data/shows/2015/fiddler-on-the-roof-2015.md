@@ -1182,6 +1182,246 @@ awards:
     note: "Producers: Jeffrey Richards, Jam Theatricals, Louise Gund, Jerry Frankel, Broadway Across America, Rebecca Gold, Stephanie P. McClelland, Barbara Freitag & Company/Catherine Schreiber & Company, Greenleaf Productions, Orin Wolf, Patty Baker, Caiola Productions, The Nederlander Organization, Gabrielle Palitz, Kit Seidel, TenTex Partners, Edward M. Kaufmann, Soffer/Namoff Entertainment, Healy Theat…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331136-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Hofesh Shechter"
+    recipient_type: "person"
+    person_id: "47109"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Stephen Carrasco"
+    recipient_type: "person"
+    person_id: "101219"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Jacob Guzman"
+    recipient_type: "person"
+    person_id: "50873"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Brandt Martinez"
+    recipient_type: "person"
+    person_id: "12681"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Marla Phelan"
+    recipient_type: "person"
+    person_id: "74867"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Sarah Parker"
+    recipient_type: "person"
+    person_id: "pbp-sarahparker"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Reed Luplau"
+    recipient_type: "person"
+    person_id: "91951"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-06"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Eric Bourne"
+    recipient_type: "person"
+    person_id: "31119"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-07"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Tess Primack"
+    recipient_type: "person"
+    person_id: "103599"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-ensemble-in-a-broadway-show-08"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Eric Chambliss"
+    recipient_type: "person"
+    person_id: "pbp-ericchambliss"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2016
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2016
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2016
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
+  - id: "playbill-331136-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-331136"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-broadway-theatre-vault-0000014089"
 source_material:
   work: null
   author: null
@@ -1209,6 +1449,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1484,15 +1727,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Musical) | Danny Burstein | nominated |
 | 2016 | Choreographer | Hofesh Shechter | nominated |
 | 2016 | Revival (Musical) | Fiddler on the Roof | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Hofesh Shechter | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Stephen Carrasco | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Jacob Guzman | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Brandt Martinez | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Marla Phelan | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Sarah Parker | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Reed Luplau | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Eric Bourne | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Tess Primack | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Eric Chambliss | nominated |
+| 2016 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
+| 2016 | Outstanding Actor in a Musical | Danny Burstein | won |
+| 2016 | Outstanding Director of a Musical | Bartlett Sher | won |
+| 2016 | Distinguished Revival of a Musical | Fiddler on the Roof | nominated |
+| 2016 | Outstanding Actor in a Musical | Danny Burstein | won |
+| 2016 | Outstanding Revival of a Musical | Fiddler on the Roof | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1518,3 +1777,4 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

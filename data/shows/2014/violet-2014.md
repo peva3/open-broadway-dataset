@@ -654,6 +654,126 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Sydney Beers, Amy Sherman-Palladino and Daniel Palladino, David Mirvish, Barry and Fran Weissler, Elizabeth Armstrong, Mary Jo and Ted Shen"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: "60359"
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Violet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2014
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Violet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Violet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: "60359"
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2014
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
+  - id: "playbill-330818-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Emerson Steele"
+    recipient_type: "person"
+    person_id: "30561"
+    productions:
+      - "Violet"
+    production_ids:
+      - "bway-330818"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/violet-american-airlines-theatre-vault-0000014045"
 source_material:
   work: null
   author: null
@@ -681,6 +801,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -900,16 +1023,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Sutton Foster | nominated |
 | 2014 | Actor (Featured Role – Musical) | Joshua Henry | nominated |
 | 2014 | Director (Musical) | Leigh Silverman | nominated |
 | 2014 | Revival (Musical) | Violet | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | Joshua Henry | nominated |
+| 2014 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2014 | Outstanding Revival of a Musical | Violet | nominated |
+| 2014 | Distinguished Revival of a Musical | Violet | nominated |
+| 2014 | Outstanding Revival of a Musical | Violet | nominated |
+| 2014 | Outstanding Featured Actor in a Musical | Joshua Henry | nominated |
+| 2014 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2014 | Theatre World Award | Emerson Steele | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -936,3 +1067,4 @@ The music hall singer, the landlady and the hooker cap the evening with a trio a
 - `wikipedia` — [Violet (musical)](https://en.wikipedia.org/wiki/Violet_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

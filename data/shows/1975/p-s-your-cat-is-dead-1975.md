@@ -209,7 +209,37 @@ wikipedia:
   summary: "P.S. Your Cat Is Dead is a novel by James Kirkwood Jr., originally published in 1972, adapted from his play. The book and play later were adapted to film in 2002."
   plot: "Abandoned by his girlfriend on New Year's Eve, and still unaware that his beloved cat Bobby Seale has died in an animal clinic, hopeless New York actor Jimmy Zoole is feeling depressed and unstable when he happens across a cat burglar named Vito in his apartment. Furious, he beats the stranger unconscious and ties him to his kitchen sink. Jimmy begins to torment his terrified captive; however, the unlikely pair soon establish a bond. Vito once had a wife whom he left when she refused to sleep with him after becoming a strict Catholic. Jimmy questions his own sexual orientation as his relationship with Vito takes on an erotic dimension, and they part amicably.Vito returns having decided to exact revenge on a rich dealer who promised yet never delivered a tombstone for his employee/Vito’s best friend, Jitters. In the end, Jimmy and Vito, now working as a team, sell a stash of the dealer’s stolen drugs and run away together."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323292-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tony Musante"
+    recipient_type: "person"
+    person_id: "105941"
+    productions:
+      - "P. S. Your Cat Is Dead!"
+    production_ids:
+      - "bway-323292"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/p-s-your-cat-is-dead-john-golden-theatre-vault-0000008415"
+  - id: "playbill-323292-1975-outstanding-new-play-american-00"
+    award: "Outstanding New Play (American)"
+    year: 1975
+    category: "Outstanding New Play (American)"
+    result: "nominated"
+    recipient: "P. S. Your Cat Is Dead!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "P. S. Your Cat Is Dead!"
+    production_ids:
+      - "bway-323292"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/p-s-your-cat-is-dead-john-golden-theatre-vault-0000008415"
 source_material:
   work: null
   author: null
@@ -222,7 +252,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -236,6 +265,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # P. S. Your Cat Is Dead!
@@ -363,7 +395,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Actor in a Play | Tony Musante | nominated |
+| 1975 | Outstanding New Play (American) | P. S. Your Cat Is Dead! | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -379,7 +418,6 @@ Abandoned by his girlfriend on New Year's Eve, and still unaware that his belove
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -387,3 +425,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [P.S. Your Cat Is Dead](https://en.wikipedia.org/wiki/P.S._Your_Cat_Is_Dead) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

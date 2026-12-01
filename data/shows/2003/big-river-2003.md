@@ -703,6 +703,81 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy, Deaf West Theatre, Ed Waterstreet, Bill O'Brien, Center Theatre Group/Mark Taper Forum"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3514-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jeff Calhoun"
+    recipient_type: "person"
+    person_id: "54150"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3514"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
+  - id: "playbill-3514-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael McElroy"
+    recipient_type: "person"
+    person_id: "78963"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3514"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
+  - id: "playbill-3514-2004-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2004
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tyrone Giordano"
+    recipient_type: "person"
+    person_id: "106366"
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3514"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
+  - id: "playbill-3514-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Big River"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3514"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
+  - id: "playbill-3514-2004-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2004
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Big River"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Big River"
+    production_ids:
+      - "bway-3514"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/big-river-american-airlines-theatre-vault-0000010384"
 source_material:
   work: null
   author: null
@@ -730,6 +805,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -972,14 +1050,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Musical) | Michael McElroy | nominated |
 | 2004 | Revival (Musical) | Big River | nominated |
+| 2004 | Outstanding Director of a Musical | Jeff Calhoun | nominated |
+| 2004 | Outstanding Actor in a Musical | Michael McElroy | nominated |
+| 2004 | Outstanding Actor in a Musical | Tyrone Giordano | nominated |
+| 2004 | Outstanding Revival of a Musical | Big River | nominated |
+| 2004 | Distinguished Revival of a Musical | Big River | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1007,3 +1090,4 @@ The King and Duke reappear to dragoon Huck into their next escapade. While Jim i
 - `wikipedia` — [Big River (musical)](https://en.wikipedia.org/wiki/Big_River_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

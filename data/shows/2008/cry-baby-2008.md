@@ -968,6 +968,96 @@ awards:
     note: "Music & Lyrics: David Javerbaum & Adam Schlesinger"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11418-2008-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2008
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
+  - id: "playbill-11418-2008-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2008
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Cry-Baby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
+  - id: "playbill-11418-2008-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2008
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Cry-Baby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
+  - id: "playbill-11418-2008-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Harriet Harris"
+    recipient_type: "person"
+    person_id: "43544"
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
+  - id: "playbill-11418-2008-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2008
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
+  - id: "playbill-11418-2008-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2008
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Alli Mauzey"
+    recipient_type: "person"
+    person_id: "3842"
+    productions:
+      - "Cry-Baby"
+    production_ids:
+      - "bway-11418"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cry-baby-marquis-theatre-vault-0000008179"
 source_material:
   work: null
   author: null
@@ -995,6 +1085,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1289,16 +1382,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Book (Musical) | Mark O'Donnell and Thomas Meehan | nominated |
 | 2008 | Choreographer | Rob Ashford | nominated |
 | 2008 | Musical | Cry-Baby | nominated |
 | 2008 | Original Musical Score | Cry-Baby | nominated |
+| 2008 | Outstanding Choreography | Rob Ashford | won |
+| 2008 | Distinguished Production of a Musical | Cry-Baby | nominated |
+| 2008 | Outstanding New Broadway Musical | Cry-Baby | nominated |
+| 2008 | Outstanding Featured Actress in a Musical | Harriet Harris | nominated |
+| 2008 | Outstanding Choreographer | Rob Ashford | won |
+| 2008 | Theatre World Award | Alli Mauzey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1331,3 +1430,4 @@ Lenora, not actually pregnant, arrives with his "baby", a teddy bear, and states
 - `wikipedia` — [Cry-Baby (musical)](https://en.wikipedia.org/wiki/Cry-Baby_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

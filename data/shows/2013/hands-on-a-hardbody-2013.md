@@ -658,6 +658,261 @@ awards:
     note: "Music: Trey Anastasio and Amanda Green Lyrics: Amanda Green"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330373-2013-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2013
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Hands on a Hardbody"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2013
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Steve Canyon Kennedy"
+    recipient_type: "person"
+    person_id: "101493"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Doug Wright"
+    recipient_type: "person"
+    person_id: "25624"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2013
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Trey Anastasio"
+    recipient_type: "person"
+    person_id: "106152"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2013
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Don Hart"
+    recipient_type: "person"
+    person_id: "pbp-donhart"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Keith Carradine"
+    recipient_type: "person"
+    person_id: "62967"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Keala Settle"
+    recipient_type: "person"
+    person_id: "62928"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2013
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2013
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Amanda Green"
+    recipient_type: "person"
+    person_id: "4179"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2013
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Trey Anastasio"
+    recipient_type: "person"
+    person_id: "106152"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2013
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Amanda Green"
+    recipient_type: "person"
+    person_id: "4179"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2013
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Amanda Green"
+    recipient_type: "person"
+    person_id: "4179"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2013
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Trey Anastasio"
+    recipient_type: "person"
+    person_id: "106152"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Keala Settle"
+    recipient_type: "person"
+    person_id: "62928"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2013
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Hands on a Hardbody"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
+  - id: "playbill-330373-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Keala Settle"
+    recipient_type: "person"
+    person_id: "62928"
+    productions:
+      - "Hands on a Hardbody"
+    production_ids:
+      - "bway-330373"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hands-on-a-hardbody-brooks-atkinson-theatre-vault-0000013986"
 source_material:
   work: null
   author: null
@@ -685,6 +940,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -904,15 +1162,32 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Featured Role – Musical) | Keith Carradine | nominated |
 | 2013 | Actress (Featured Role – Musical) | Keala Settle | nominated |
 | 2013 | Original Musical Score | Hands on a Hardbody | nominated |
+| 2013 | Outstanding Choreographer in a Broadway Show | Sergio Trujillo | nominated |
+| 2013 | Outstanding Musical | Hands on a Hardbody | nominated |
+| 2013 | Outstanding Sound Design of a Musical | Steve Canyon Kennedy | won |
+| 2013 | Outstanding Book of a Musical | Doug Wright | nominated |
+| 2013 | Outstanding Orchestrations | Trey Anastasio | nominated |
+| 2013 | Outstanding Orchestrations | Don Hart | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | Keith Carradine | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Keala Settle | nominated |
+| 2013 | Outstanding Choreography | Sergio Trujillo | nominated |
+| 2013 | Outstanding Music | Amanda Green | nominated |
+| 2013 | Outstanding Music | Trey Anastasio | nominated |
+| 2013 | Outstanding Lyrics | Amanda Green | nominated |
+| 2013 | Outstanding New Score | Amanda Green | nominated |
+| 2013 | Outstanding New Score | Trey Anastasio | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Keala Settle | nominated |
+| 2013 | Outstanding New Broadway Musical | Hands on a Hardbody | nominated |
+| 2013 | Theatre World Award | Keala Settle | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -934,3 +1209,4 @@ Ten contestants vie for a "hardbody" truck in Longview, Texas. The last contesta
 - `wikipedia` — [Hands on a Hardbody (musical)](https://en.wikipedia.org/wiki/Hands_on_a_Hardbody_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

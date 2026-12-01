@@ -2377,6 +2377,321 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael McGrath"
+    recipient_type: "person"
+    person_id: "78970"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christian Borle"
+    recipient_type: "person"
+    person_id: "17807"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2005
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Spamalot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Hank Azaria"
+    recipient_type: "person"
+    person_id: "43041"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2005
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2005
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Eric Idle"
+    recipient_type: "person"
+    person_id: "31168"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2005
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Eric Idle"
+    recipient_type: "person"
+    person_id: "31168"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tim Curry"
+    recipient_type: "person"
+    person_id: "104936"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2005
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Mike Nichols"
+    recipient_type: "person"
+    person_id: "79625"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Sara Ramirez"
+    recipient_type: "person"
+    person_id: "98657"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Spamalot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
+  - id: "playbill-7285-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Hank Azaria"
+    recipient_type: "person"
+    person_id: "43041"
+    productions:
+      - "Spamalot"
+    production_ids:
+      - "bway-7285"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/spamalot-shubert-theatre-vault-0000010462"
 source_material:
   work: null
   author: null
@@ -2401,6 +2716,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2747,9 +3065,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 11 nominations.
+Awards: 11 wins, 24 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Musical) | Hank Azaria | nominated |
 | 2005 | Actor (Musical) | Tim Curry | nominated |
@@ -2765,8 +3083,29 @@ Tony Awards: 3 wins, 11 nominations.
 | 2005 | Orchestrations | Larry Hochman | nominated |
 | 2005 | Original Musical Score | Monty Python’s Spamalot | nominated |
 | 2005 | Scenic Design (Musical) | Tim Hatley | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Michael McGrath | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Christian Borle | nominated |
+| 2005 | Outstanding Musical | Spamalot | won |
+| 2005 | Outstanding Actor in a Musical | Hank Azaria | nominated |
+| 2005 | Outstanding Director of a Musical | Mike Nichols | nominated |
+| 2005 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2005 | Outstanding Set Design for a Musical | Tim Hatley | nominated |
+| 2005 | Outstanding Book of a Musical | Eric Idle | nominated |
+| 2005 | Outstanding Orchestrations | Larry Hochman | nominated |
+| 2005 | Outstanding Costume Design | Tim Hatley | won |
+| 2005 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
+| 2005 | Outstanding Lyrics | Eric Idle | won |
+| 2005 | Outstanding Actor in a Musical | Tim Curry | nominated |
+| 2005 | Outstanding Lighting Design | Hugh Vanstone | nominated |
+| 2005 | Outstanding Costume Design | Tim Hatley | won |
+| 2005 | Outstanding Set Design | Tim Hatley | nominated |
+| 2005 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2005 | Outstanding Director of a Musical | Mike Nichols | won |
+| 2005 | Outstanding Featured Actress in a Musical | Sara Ramirez | won |
+| 2005 | Outstanding New Broadway Musical | Spamalot | won |
+| 2005 | Theatre World Award | Hank Azaria | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2790,3 +3129,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

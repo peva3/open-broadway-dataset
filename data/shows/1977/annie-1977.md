@@ -1189,6 +1189,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-3205-1977-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1977
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Dorothy Loudon"
+    recipient_type: "person"
+    person_id: "25242"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1977
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Martin Charnin"
+    recipient_type: "person"
+    person_id: "75230"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1977
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Charles Strouse"
+    recipient_type: "person"
+    person_id: "17016"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1977
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Reid Shelton"
+    recipient_type: "person"
+    person_id: "92080"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1977
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Martin Charnin"
+    recipient_type: "person"
+    person_id: "75230"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1977
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Peter Gennaro"
+    recipient_type: "person"
+    person_id: "89167"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1977
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-best-musical-00"
+    award: "Best Musical"
+    year: 1977
+    category: "Best Musical"
+    result: "won"
+    recipient: "Martin Charnin"
+    recipient_type: "person"
+    person_id: "75230"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-best-musical-01"
+    award: "Best Musical"
+    year: 1977
+    category: "Best Musical"
+    result: "won"
+    recipient: "Charles Strouse"
+    recipient_type: "person"
+    person_id: "17016"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-best-musical-02"
+    award: "Best Musical"
+    year: 1977
+    category: "Best Musical"
+    result: "won"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1977
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1977
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "David Mitchell"
+    recipient_type: "person"
+    person_id: "22071"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-special-award-00"
+    award: "Special Award"
+    year: 1977
+    category: "Special Award"
+    result: "won"
+    recipient: "Annie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1977
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Andrea McArdle"
+    recipient_type: "person"
+    person_id: "4595"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
+  - id: "playbill-3205-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Andrea McArdle"
+    recipient_type: "person"
+    person_id: "4595"
+    productions:
+      - "Annie"
+    production_ids:
+      - "bway-3205"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-alvin-theatre-vault-0000000878"
 source_material:
   work: null
   author: null
@@ -1216,6 +1471,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1508,9 +1766,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 3 nominations.
+Awards: 22 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Musical) | Reid Shelton | nominated |
 | 1977 | Actress (Musical) | Dorothy Loudon | won |
@@ -1522,8 +1780,25 @@ Tony Awards: 7 wins, 3 nominations.
 | 1977 | Musical | Annie | won |
 | 1977 | Original Musical Score | Annie | won |
 | 1977 | Scenic Designer | David Mitchell | won |
+| 1977 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1977 | Outstanding Featured Actress in a Musical | Dorothy Loudon | won |
+| 1977 | Outstanding Lyrics | Martin Charnin | won |
+| 1977 | Outstanding Music | Charles Strouse | nominated |
+| 1977 | Outstanding Actor in a Musical | Reid Shelton | nominated |
+| 1977 | Outstanding Director of a Musical | Martin Charnin | won |
+| 1977 | Outstanding Choreography | Peter Gennaro | won |
+| 1977 | Outstanding Book of a Musical | Thomas Meehan | won |
+| 1977 | Outstanding Musical | Annie | won |
+| 1977 | Best Musical | Martin Charnin | won |
+| 1977 | Best Musical | Charles Strouse | won |
+| 1977 | Best Musical | Thomas Meehan | won |
+| 1977 | Outstanding New Broadway Musical | Annie | won |
+| 1977 | Outstanding Set Design | David Mitchell | won |
+| 1977 | Special Award | Annie | won |
+| 1977 | Outstanding Debut Performance | Andrea McArdle | won |
+| 1977 | Theatre World Award | Andrea McArdle | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1557,3 +1832,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Annie (musical)](https://en.wikipedia.org/wiki/Annie_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

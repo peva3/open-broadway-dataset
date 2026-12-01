@@ -259,7 +259,22 @@ wikipedia:
   summary: "The Beggar's Opera is a ballad opera in three acts written in 1728 by the English poet and dramatist John Gay with music arranged by the German-born Baroque composer Johann Christoph Pepusch. It is one of the watershed plays in Augustan drama and is the only example of the once thriving genre of satirical ballad opera to remain popular today. Ballad operas were satiric musical plays that used some of the conventions of opera, but without recitative. The lyrics of the airs in the piece are set to popular broadside ballads, opera arias, church hymns, and folk tunes of the time.\nThe Beggar's Opera premiered at the Lincoln's Inn Fields Theatre on 29 January 1728 and ran for 62 consecutive performances, the second-longest run in theatre history up to that time (after 146 performances of Robert Cambert's Pomone in Paris in 1671). The work became Gay's greatest success and has been played ever since; it has been called \"the most popular play of the eighteenth century\". In 1920, The Beggar's Opera began a revival run of 1,463 performances at the Lyric Theatre in Hammersmith, London, which was one of the longest runs in history for any piece of musical theatre at that time.\nThe piece …"
   plot: "Peachum, a fence and thief-catcher, justifies his actions. Mrs Peachum, overhearing her husband's blacklisting of unproductive thieves, protests regarding one of them: Bob Booty (the nickname of Robert Walpole). The Peachums discover that Polly, their daughter, has secretly married Macheath, the famous highwayman, who is Peachum's principal client. Upset to learn they will no longer be able to use Polly in their business, Peachum and his wife ask how Polly will support such a husband \"in Gaming, Drinking and Whoring.\" Nevertheless, they conclude that the match may be more profitable to the Peachums if the husband can be killed for his money. They leave to carry out this errand. However, Polly has hidden Macheath.\n\nMacheath goes to a tavern where he is surrounded by women of dubious virtue who, despite their class, compete in displaying perfect drawing-room manners, although the subject of their conversation is their success in picking pockets and shoplifting. Macheath discovers, too late, that two of them (Jenny Diver, Suky Tawdry) have contracted with Peachum to capture him, and he becomes a prisoner in Newgate prison. The prison is run by Peachum's associate, the corrupt jailer Lockit. His daughter, Lucy Lockit, has the opportunity to scold Macheath for having agreed to marry her and then broken this promise. She tells him that to see him tortured would give her pleasure. Macheath pacifies her, but Polly arrives and claims him as her husband. Macheath tells Lucy that Polly is crazy. Lucy helps Macheath to escape by stealing her father's keys. Her father learns of Macheath's promise to marry her and worries that if Macheath is recaptured and hanged, his fortune might be subject to Peachum's claims. Lockit and Peachum discover Macheath's hiding place. They decide to split his fortune.\n\nMeanwhile, Polly visits Lucy to try to reach an agreement, but Lucy tries to poison her. Polly narrowly avoids the poisoned drink, and the two girls find out that Macheath has been recaptured owing to the inebriated Mrs Diana Trapes. They plead with their fathers for Macheath's life. However, Macheath now finds that four more pregnant women each claim him as their husband. He declares that he is ready to be hanged. The narrator (the Beggar), notes that although in a properly moral ending Macheath and the other villains would be hanged, the audience demands a happy ending, and so Macheath is reprieved, and all are invited to a dance of celebration, to celebrate his wedding to Polly."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2764-1972-most-promising-costume-design-00"
+    award: "Most Promising Costume Design"
+    year: 1972
+    category: "Most Promising Costume Design"
+    result: "won"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Beggar's Opera"
+    production_ids:
+      - "bway-2764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beggars-opera-billy-rose-theatre-vault-0000002735"
 source_material:
   work: null
   author: null
@@ -275,7 +290,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -289,6 +303,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Beggar's Opera
@@ -421,7 +438,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Most Promising Costume Design | Carrie F. Robbins | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -443,7 +466,6 @@ Meanwhile, Polly visits Lucy to try to reach an agreement, but Lucy tries to poi
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -451,3 +473,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beggar's Opera](https://en.wikipedia.org/wiki/The_Beggar%27s_Opera) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

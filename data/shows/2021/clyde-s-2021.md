@@ -369,6 +369,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2022
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-costume-design-for-a-play-00"
+    award: "Outstanding Costume Design for a Play"
+    year: 2022
+    category: "Outstanding Costume Design for a Play"
+    result: "won"
+    recipient: "Jennifer Moeller"
+    recipient_type: "person"
+    person_id: "54570"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-scenic-design-for-a-play-00"
+    award: "Outstanding Scenic Design for a Play"
+    year: 2022
+    category: "Outstanding Scenic Design for a Play"
+    result: "won"
+    recipient: "Takeshi Kata"
+    recipient_type: "person"
+    person_id: "102947"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2022
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2022
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Ron Cephas Jones"
+    recipient_type: "person"
+    person_id: "95605"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ron Cephas Jones"
+    recipient_type: "person"
+    person_id: "95605"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2022
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Clyde's"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2022
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Kate Whoriskey"
+    recipient_type: "person"
+    person_id: "62140"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Uzo Aduba"
+    recipient_type: "person"
+    person_id: "106481"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2022
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Uzo Aduba"
+    recipient_type: "person"
+    person_id: "106481"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2022
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Clyde's"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
+  - id: "playbill-pb-clydes-2021-11-07-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Clyde's"
+    production_ids:
+      - "pb-clydes-2021-11-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/clydeshelen-hayes-theater-2021-2022"
 source_material:
   work: null
   author: null
@@ -394,6 +574,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -544,17 +727,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 7 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Play | Clyde's | nominated |
 | 2022 | Best Performance by an Actor in a Featured Role in a Play | Ron Cephas Jones | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Uzo Aduba | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | nominated |
 | 2022 | Best Costume Design of a Play | Jennifer Moeller | nominated |
+| 2022 | Outstanding Lighting Design for a Play | Christopher Akerlind | won |
+| 2022 | Outstanding Costume Design for a Play | Jennifer Moeller | won |
+| 2022 | Outstanding Scenic Design for a Play | Takeshi Kata | won |
+| 2022 | Outstanding Featured Actress in a Play | Kara Young | nominated |
+| 2022 | Outstanding Featured Actor in a Play | Ron Cephas Jones | won |
+| 2022 | Distinguished Performance | Ron Cephas Jones | nominated |
+| 2022 | Outstanding Production of a Play | Clyde's | nominated |
+| 2022 | Outstanding Direction of a Play | Kate Whoriskey | won |
+| 2022 | Distinguished Performance | Uzo Aduba | nominated |
+| 2022 | Outstanding Featured Actress in a Play | Uzo Aduba | won |
+| 2022 | Outstanding New Broadway Play | Clyde's | nominated |
+| 2022 | Theatre World Award | Kara Young | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -580,3 +775,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

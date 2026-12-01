@@ -599,6 +599,111 @@ awards:
     note: "Author: Lucas Hnath Producers: Scott Rudin, Eli Bush, Barry Diller, Carole Shorenstein Hays, Universal Stage Productions, The John Gore Organization, James L. Nederlander, Ambassador Theatre Group, Len Blavatnik, Peter May, Seth A. Goldstein, Heni Koenigsberg, Stephanie P. McClelland, Jay Alix & Una Jackman, Al Nocciolino, True Love Productions, Diana DiMenna, JFL Theatricals, Barbara Freitag & P…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331687-2017-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2017
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2017
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2017
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "A Doll's House, Part 2"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2017
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "A Doll's House, Part 2"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2017
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
+  - id: "playbill-331687-2017-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2017
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "A Doll's House, Part 2"
+    production_ids:
+      - "bway-331687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-dolls-house-part-2-john-golden-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -626,6 +731,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -779,9 +887,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 1 win, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actor (Play) | Chris Cooper | nominated |
 | 2017 | Actress (Play) | Laurie Metcalf | won |
@@ -791,8 +899,15 @@ Tony Awards: 1 win, 7 nominations.
 | 2017 | Director (Play) | Sam Gold | nominated |
 | 2017 | Lighting Design (Play) | Jennifer Tipton | nominated |
 | 2017 | Play | A Doll's House, Part 2 | nominated |
+| 2017 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
+| 2017 | Outstanding Featured Actress in a Play | Jayne Houdyshell | nominated |
+| 2017 | Outstanding Play | A Doll's House, Part 2 | nominated |
+| 2017 | Distinguished Performance | Laurie Metcalf | nominated |
+| 2017 | Outstanding New Broadway Play | A Doll's House, Part 2 | nominated |
+| 2017 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
+| 2017 | Outstanding Featured Actress in a Play | Jayne Houdyshell | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -814,3 +929,4 @@ The play begins with a knock on the door — the same door that was slammed shut
 - `wikipedia` — [A Doll's House, Part 2](https://en.wikipedia.org/wiki/A_Doll%27s_House%2C_Part_2) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

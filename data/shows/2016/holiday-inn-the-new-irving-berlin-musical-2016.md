@@ -704,6 +704,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331407-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2017
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Darien Crago"
+    recipient_type: "person"
+    person_id: "21266"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Corbin Bleu"
+    recipient_type: "person"
+    person_id: "19721"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Lora Lee Gayer"
+    recipient_type: "person"
+    person_id: "68504"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Megan Sikora"
+    recipient_type: "person"
+    person_id: "77974"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2017
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2017
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Holiday Inn, The New Irving Berlin Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2017
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Denis Jones"
+    recipient_type: "person"
+    person_id: "22941"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
+  - id: "playbill-331407-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "Holiday Inn, The New Irving Berlin Musical"
+    production_ids:
+      - "bway-331407"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/holiday-inn-studio-54-2016-2017"
 source_material:
   work: null
   author: null
@@ -730,6 +865,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -974,13 +1112,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Choreographer | Denis Jones | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Denis Jones | nominated |
+| 2017 | Outstanding Ensemble in a Broadway Show | Darien Crago | nominated |
+| 2017 | Outstanding Male Dancer in a Broadway Show | Corbin Bleu | won |
+| 2017 | Outstanding Female Dancer in a Broadway Show | Lora Lee Gayer | nominated |
+| 2017 | Outstanding Female Dancer in a Broadway Show | Megan Sikora | won |
+| 2017 | Outstanding Choreography | Denis Jones | nominated |
+| 2017 | Outstanding New Broadway Musical | Holiday Inn, The New Irving Berlin Musical | nominated |
+| 2017 | Outstanding Choreographer | Denis Jones | nominated |
+| 2017 | Outstanding Orchestrations | Larry Blank | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1007,3 +1154,4 @@ By the Valentine's Day show, Jim loves Linda, and he writes a song about her for
 - `wikipedia` — [Holiday Inn (musical)](https://en.wikipedia.org/wiki/Holiday_Inn_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

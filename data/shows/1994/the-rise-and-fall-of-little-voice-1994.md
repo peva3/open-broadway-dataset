@@ -320,7 +320,22 @@ wikipedia:
   summary: "The Rise and Fall of Little Voice is a 1992 play written by English dramatist Jim Cartwright."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324020-1994-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1994
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Hynden Walch"
+    recipient_type: "person"
+    person_id: "47847"
+    productions:
+      - "The Rise and Fall of Little Voice"
+    production_ids:
+      - "bway-324020"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rise-and-fall-of-little-voice-neil-simon-theatre-vault-0000000856"
 source_material:
   work: null
   author: null
@@ -332,7 +347,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -349,6 +363,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Rise and Fall of Little Voice
@@ -510,7 +527,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1994 | Outstanding Debut Performance | Hynden Walch | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -526,10 +549,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rise and Fall of Little Voice](https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Little_Voice) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

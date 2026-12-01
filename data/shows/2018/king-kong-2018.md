@@ -1315,6 +1315,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332102-2019-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2019
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Mike Baerga"
+    recipient_type: "person"
+    person_id: "79565"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Peter England"
+    recipient_type: "person"
+    person_id: "89130"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 2019
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "Sonny Tilders"
+    recipient_type: "person"
+    person_id: "100573"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Marius de Vries"
+    recipient_type: "person"
+    person_id: "74295"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Jack Thorne"
+    recipient_type: "person"
+    person_id: "50705"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Eddie Perfect"
+    recipient_type: "person"
+    person_id: "26797"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2019
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peter Mumford"
+    recipient_type: "person"
+    person_id: "89348"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Peter England"
+    recipient_type: "person"
+    person_id: "89130"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2019
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2019
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Peter England"
+    recipient_type: "person"
+    person_id: "89130"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-special-achievement-award-01"
+    award: "Special Achievement Award"
+    year: 2019
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Sonny Tilders"
+    recipient_type: "person"
+    person_id: "100573"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
+  - id: "playbill-332102-2019-special-achievement-award-02"
+    award: "Special Achievement Award"
+    year: 2019
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Gavin Robins"
+    recipient_type: "person"
+    person_id: "37816"
+    productions:
+      - "King Kong"
+    production_ids:
+      - "bway-332102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-kongbroadway-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1341,6 +1521,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1632,15 +1815,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 8 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Scenic Design of a Musical | Peter England | nominated |
 | 2019 | Best Lighting Design of a Musical | Peter Mumford | nominated |
 | 2019 | Best Sound Design of a Musical | Peter Hylenski | nominated |
+| 2019 | Outstanding Ensemble in a Broadway Show | Mike Baerga | won |
+| 2019 | Outstanding Projection Design | Peter England | won |
+| 2019 | Outstanding Puppet Design | Sonny Tilders | won |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Marius de Vries | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Jack Thorne | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Eddie Perfect | nominated |
+| 2019 | Outstanding Lighting Design | Peter Mumford | nominated |
+| 2019 | Outstanding Projection Design | Peter England | won |
+| 2019 | Outstanding Sound Design | Peter Hylenski | won |
+| 2019 | Special Achievement Award | Peter England | won |
+| 2019 | Special Achievement Award | Sonny Tilders | won |
+| 2019 | Special Achievement Award | Gavin Robins | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1667,3 +1862,4 @@ Ann Darrow, a girl from the countryside, comes to New York City to seek out her 
 - `wikipedia` — [King Kong (2013 musical)](https://en.wikipedia.org/wiki/King_Kong_%282013_musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

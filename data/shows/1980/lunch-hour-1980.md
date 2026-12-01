@@ -178,7 +178,22 @@ wikipedia:
   summary: "Lunch Hour is a 1962 British romantic comedy drama film directed by James Hill and starring Shirley Anne Field, Robert Stephens and Kay Walsh. Written by John Mortimer based on his 1960 one-act play of the same name, it is about a man and a woman who attempt to conduct their affair during their lunch hour, but are continually interrupted."
   plot: "A recently graduated art school designer at a wallpaper manufacturing company catches the eye of a married middle manager. They begin a workplace affair during their lunchtime breaks but their attempts to find privacy are continually thwarted.\nThe man eventually locates a small hotel where he books a room for just one hour, but feels the need to invent a hugely complicated tale to tell the hotel manageress about a troubled marriage and a wife travelling down from Scarborough for a heart-to-heart.\nThe still-suspicious hotel manageress continually interrupts the couple and, as the man tells the same story to his would-be lover, she starts to believe the fantasy and sees herself as the stay-at-home wife, ironing the man's shirts, and she starts to have sympathy with the wife. The couple then argue over the woman's imagined life, and when their hour in the hotel ends, they depart separately to return to their work roles. There, the man appears sullen and unhappy, while the woman smiles quietly to herself as she works."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323744-1981-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1981
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "Lunch Hour"
+    production_ids:
+      - "bway-323744"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lunch-hour-ethel-barrymore-theatre-vault-0000004320"
 source_material:
   work: null
   author: null
@@ -191,7 +206,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -205,6 +219,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Lunch Hour
@@ -332,7 +349,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Outstanding Lighting Design | Jennifer Tipton | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -350,7 +373,6 @@ The still-suspicious hotel manageress continually interrupts the couple and, as 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -358,3 +380,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lunch Hour](https://en.wikipedia.org/wiki/Lunch_Hour) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

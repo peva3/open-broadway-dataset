@@ -1321,6 +1321,291 @@ awards:
     note: "Music: Mark Hollmann Lyrics: Mark Hollmann & Greg Kotis"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-7686-2001-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2001
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Jeff McCarthy"
+    recipient_type: "person"
+    person_id: "54203"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Spencer Kayden"
+    recipient_type: "person"
+    person_id: "100682"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2001
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "John Rando"
+    recipient_type: "person"
+    person_id: "58401"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "John Carrafa"
+    recipient_type: "person"
+    person_id: "57088"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2001
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Greg Kotis"
+    recipient_type: "person"
+    person_id: "41890"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2001
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Mark Hollmann"
+    recipient_type: "person"
+    person_id: "74665"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2001
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Greg Kotis"
+    recipient_type: "person"
+    person_id: "41890"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2001
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Mark Hollmann"
+    recipient_type: "person"
+    person_id: "74665"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2001-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2001
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2002
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2002
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2002
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Urinetown The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2002
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "John Rando"
+    recipient_type: "person"
+    person_id: "58401"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2002
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Spencer Kayden"
+    recipient_type: "person"
+    person_id: "100682"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2002
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "John Carrafa"
+    recipient_type: "person"
+    person_id: "57088"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "John Cullum"
+    recipient_type: "person"
+    person_id: "57195"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2002
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Hunter Foster"
+    recipient_type: "person"
+    person_id: "47803"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
+  - id: "playbill-7686-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Spencer Kayden"
+    recipient_type: "person"
+    person_id: "100682"
+    productions:
+      - "Urinetown The Musical"
+    production_ids:
+      - "bway-7686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/urinetown-the-musical-henry-millers-theatre-vault-0000013327"
 source_material:
   work: null
   author: null
@@ -1348,6 +1633,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1598,9 +1886,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 9 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Musical) | John Cullum | nominated |
 | 2002 | Actress (Musical) | Nancy Opel | nominated |
@@ -1612,8 +1900,27 @@ Tony Awards: 3 wins, 7 nominations.
 | 2002 | Musical | Urinetown The Musical | nominated |
 | 2002 | Orchestrations | Bruce Coughlin | nominated |
 | 2002 | Original Musical Score | Urinetown The Musical | won |
+| 2001 | Outstanding Musical | Urinetown The Musical | nominated |
+| 2001 | Outstanding Featured Actor in a Musical | Jeff McCarthy | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Spencer Kayden | nominated |
+| 2001 | Outstanding Director of a Musical | John Rando | nominated |
+| 2001 | Outstanding Choreography | John Carrafa | nominated |
+| 2001 | Outstanding Book of a Musical | Greg Kotis | nominated |
+| 2001 | Outstanding Music | Mark Hollmann | nominated |
+| 2001 | Outstanding Lyrics | Greg Kotis | nominated |
+| 2001 | Outstanding Lyrics | Mark Hollmann | nominated |
+| 2001 | Outstanding Orchestrations | Bruce Coughlin | nominated |
+| 2002 | Distinguished Production of a Musical | Urinetown The Musical | won |
+| 2002 | Outstanding New Broadway Musical | Urinetown The Musical | won |
+| 2002 | Outstanding New Broadway Musical | Urinetown The Musical | won |
+| 2002 | Outstanding Director of a Musical | John Rando | won |
+| 2002 | Outstanding Featured Actress in a Musical | Spencer Kayden | won |
+| 2002 | Outstanding Choreography | John Carrafa | nominated |
+| 2002 | Outstanding Actor in a Musical | John Cullum | nominated |
+| 2002 | Outstanding Actor in a Musical | Hunter Foster | nominated |
+| 2002 | Theatre World Award | Spencer Kayden | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1643,3 +1950,4 @@ Lockstock welcomes everyone back and tells the audience that the rebels, with th
 - `wikipedia` — [Urinetown](https://en.wikipedia.org/wiki/Urinetown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

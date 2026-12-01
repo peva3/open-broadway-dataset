@@ -988,6 +988,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-4530-1960-best-musical-00"
+    award: "Best Musical"
+    year: 1960
+    category: "Best Musical"
+    result: "won"
+    recipient: "George Abbott"
+    recipient_type: "person"
+    person_id: "38274"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-best-musical-01"
+    award: "Best Musical"
+    year: 1960
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerry Bock"
+    recipient_type: "person"
+    person_id: "54890"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-best-musical-02"
+    award: "Best Musical"
+    year: 1960
+    category: "Best Musical"
+    result: "won"
+    recipient: "Sheldon Harnick"
+    recipient_type: "person"
+    person_id: "99680"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-best-musical-03"
+    award: "Best Musical"
+    year: 1960
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerome Weidman"
+    recipient_type: "person"
+    person_id: "54860"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1960
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "George Abbott"
+    recipient_type: "person"
+    person_id: "38274"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1960
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Jerry Bock"
+    recipient_type: "person"
+    person_id: "54890"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-pulitzer-prize-for-drama-02"
+    award: "Pulitzer Prize for Drama"
+    year: 1960
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Sheldon Harnick"
+    recipient_type: "person"
+    person_id: "99680"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
+  - id: "playbill-4530-1960-pulitzer-prize-for-drama-03"
+    award: "Pulitzer Prize for Drama"
+    year: 1960
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Jerome Weidman"
+    recipient_type: "person"
+    person_id: "54860"
+    productions:
+      - "Fiorello!"
+    production_ids:
+      - "bway-4530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiorello-broadhurst-theatre-vault-0000002067"
 source_material:
   work: null
   author: null
@@ -1015,6 +1135,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1269,9 +1392,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 12 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actor (Featured Role – Musical) | Tom Bosley | won |
 | 1960 | Actor (Featured Role – Musical) | Howard Da Silva | nominated |
@@ -1281,8 +1404,16 @@ Tony Awards: 4 wins, 4 nominations.
 | 1960 | Musical | Fiorello! | won |
 | 1960 | Producer (Musical) | Robert E. Griffith and Harold S. Prince (Harold Prince) | won |
 | 1960 | Scenic Design (Musical) | William and Jean Eckart | nominated |
+| 1960 | Best Musical | George Abbott | won |
+| 1960 | Best Musical | Jerry Bock | won |
+| 1960 | Best Musical | Sheldon Harnick | won |
+| 1960 | Best Musical | Jerome Weidman | won |
+| 1960 | Pulitzer Prize for Drama | George Abbott | won |
+| 1960 | Pulitzer Prize for Drama | Jerry Bock | won |
+| 1960 | Pulitzer Prize for Drama | Sheldon Harnick | won |
+| 1960 | Pulitzer Prize for Drama | Jerome Weidman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1307,3 +1438,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiorello!](https://en.wikipedia.org/wiki/Fiorello%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

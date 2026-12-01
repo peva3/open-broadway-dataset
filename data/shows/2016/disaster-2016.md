@@ -573,6 +573,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Baylee Littrell"
+    recipient_type: "person"
+    person_id: "8703"
+    productions:
+      - "Disaster!"
+    production_ids:
+      - "bway-331410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149"
+  - id: "playbill-331410-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: "95350"
+    productions:
+      - "Disaster!"
+    production_ids:
+      - "bway-331410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/disaster-nederlander-theatre-vault-0000014149"
 source_material:
   work: null
   author: null
@@ -599,6 +629,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -823,13 +856,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Featured Role – Musical) | Jennifer Simard | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Baylee Littrell | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Roger Bart | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -850,3 +885,4 @@ Disaster! takes place in 1979 Manhattan during opening night of the Barracuda, t
 - `wikipedia` — [Disaster! (musical)](https://en.wikipedia.org/wiki/Disaster%21_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -231,7 +231,22 @@ wikipedia:
   summary: "Winterset is a play by Maxwell Anderson.\nA verse drama written largely in poetic form, the tragedy deals indirectly with the Sacco–Vanzetti case, in which two Italian immigrants with radical political beliefs were executed. Its plot follows Mio Romagna's quest to prove his father's innocence in the years after Bartolomeo Romagna is executed for a robbery and murder that he did not commit. Mio's quest is complicated by his love for Miriamne Esdras and the difficult ethical decisions that result from his connection with her family.\nA highly political play, with reflections on faith, truth, justice, love, and duty, it frequently alludes to William Shakespeare and Judaic philosophies.\nThe Broadway production, produced and directed by Guthrie McClintic, opened on September 25, 1935, at the Martin Beck Theatre, where it ran for 195 performances. The cast included Burgess Meredith, Margo, and Eduardo Ciannelli.\nIt won the first New York Drama Critics' Circle Award for Best Play (Best American Play).\nMeredith, Margo, and Ciannelli were joined by John Carradine, Stanley Ridges, and Mischa Auer in the film adaptation in 1936, directed by Alfred Santell.\nAnderson initially offered the play …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-317403-1936-best-american-play-00"
+    award: "Best American Play"
+    year: 1936
+    category: "Best American Play"
+    result: "won"
+    recipient: "Maxwell Anderson"
+    recipient_type: "person"
+    person_id: "77521"
+    productions:
+      - "Winterset"
+    production_ids:
+      - "bway-317403"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/winterset-martin-beck-theatre-vault-0000008343"
 source_material:
   work: null
   author: null
@@ -248,7 +263,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -262,6 +276,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Winterset
@@ -392,7 +409,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1936 | Best American Play | Maxwell Anderson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -411,7 +434,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -419,3 +441,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Winterset (play)](https://en.wikipedia.org/wiki/Winterset_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

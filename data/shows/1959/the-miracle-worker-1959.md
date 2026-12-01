@@ -472,6 +472,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-322993-1960-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1960
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "The Miracle Worker"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-miracle-worker-playhouse-theatre-vault-0000009347"
+  - id: "playbill-322993-1960-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1960
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Patty Duke"
+    recipient_type: "person"
+    person_id: "87387"
+    productions:
+      - "The Miracle Worker"
+    production_ids:
+      - "bway-322993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-miracle-worker-playhouse-theatre-vault-0000009347"
 source_material:
   work: null
   author: null
@@ -499,6 +529,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -660,9 +693,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 1 nomination.
+Awards: 7 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Play) | Anne Bancroft | won |
 | 1960 | Director (Play) | Arthur Penn | won |
@@ -670,8 +703,10 @@ Tony Awards: 5 wins, 1 nomination.
 | 1960 | Producer (Play) | Fred Coe | won |
 | 1960 | Scenic Design (Play) | George Jenkins | nominated |
 | 1960 | Stage Technician | John Walters, chief carpenter | won |
+| 1960 | Outstanding Play | The Miracle Worker | won |
+| 1960 | Theatre World Award | Patty Duke | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -696,3 +731,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Miracle Worker (play)](https://en.wikipedia.org/wiki/The_Miracle_Worker_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

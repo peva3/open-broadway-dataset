@@ -372,6 +372,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1951/category/any/show/any/"
+  - id: "playbill-322794-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Eli Wallach"
+    recipient_type: "person"
+    person_id: "29303"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rose-tattoo-martin-beck-theatre-vault-0000008282"
+  - id: "playbill-322794-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Maureen Stapleton"
+    recipient_type: "person"
+    person_id: "77092"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-322794"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rose-tattoo-martin-beck-theatre-vault-0000008282"
 source_material:
   work: null
   author: null
@@ -401,6 +431,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -544,17 +577,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 7 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1951 | Actor (Featured Role – Play) | Eli Wallach | won |
 | 1951 | Actress (Featured Role – Play) | Maureen Stapleton | won |
 | 1951 | Play | The Rose Tattoo | won |
 | 1951 | Producer (Play) | Cheryl Crawford | won |
 | 1951 | Scenic Designer | Boris Aronson | won |
+| 1951 | Theatre World Award | Eli Wallach | won |
+| 1951 | Theatre World Award | Maureen Stapleton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -580,3 +615,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

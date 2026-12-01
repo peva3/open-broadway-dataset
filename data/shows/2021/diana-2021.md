@@ -758,7 +758,52 @@ wikipedia:
   summary: "Diana is a musical with music and lyrics by David Bryan and Joe DiPietro, and a book by DiPietro, based on the life of Diana, Princess of Wales. A filmed performance was released on Netflix on 1 October 2021, to negative reviews."
   plot: "In 1980, 19 year old Lady Diana Spencer attends a party thrown by Prince Charles at Buckingham Palace and meets Camilla Parker Bowles, Charles' mistress (\"Underestimated\"). Meanwhile, Queen Elizabeth II is looking for Charles to get married, and he brings up Diana as a possibility, although he has recently broken off a relationship with her older sister Sarah. The Queen encourages Charles to begin the courting process, as she believes Diana would be perfect for what the staff calls (\"The Worst Job in England\").\nCharles sends Diana a necklace and invites her to a performance by cellist Mstislav Rostropovich. There, she meets Camilla again and starts to become a lot more suspicious of her and her relationship with Charles. While the performance is going on, she imagines a more punk-rock version of the concert, more in line with her interests (\"This Is How Your People Dance\"). After the performance, as Camilla watches Charles and Diana leave, Camilla ponders that Diana is the people's idea of a princess. (\"That Is How Your People Danced\")\nThe press takes note of Diana's growing relationship with Charles and starts hounding her (\"Snap, Click\"). Charles is still unsure about marrying Diana, but the Queen tells him that he can keep his close relationship with Camilla while marrying Diana. Charles proposes to her, but tells Camilla he will break it off if that's what she wants. Camilla tells Charles to go ahead with the wedding, and he assures her he will be there for her. A nervous Diana moves in to Buckingham Palace (\"Whatever Love Means Anyway\"). Soon after, despite some reservations from Diana, she and Charles get married (\"I Will\"). Camilla's husband Andrew, having affairs of his own, assures Camilla that they will make their own complicated marriage work (\"I Will (Tag)\").\nDiana's first public appearance happens in Wales, and even though the townsfolk are skeptical at first, they, as well as the whole country, become enamored with Diana. Charles starts to become jealous of Diana's newfound fame (\"The World Fell in Love\"). Camilla tells Charles that Andrew has cut off all his other relations, hoping to reignite their own marriage, and Camilla breaks up the affair, saying she would be the most hated woman in England if she was found out. (\"You Do Your Duty\") Diana tells Charles that she is pregnant (\"A Baby, Charles)\" and soon after their son William is born. Diana walks in on Charles talking sweetly on the phone to Camilla, who he hasn't talked to in months. Camilla says that Andrew is being stationed more and more overseas. Diana is very hurt by Charles' lack of affection towards her and becomes depressed, even after having their second child, Harry. This culminates in her smashing a window with her hand (\"Simply Breathe\").\nSarah convinces Diana to fight back and do more with her power, so she decides to become more and more involved with charity, leading to even more popularity, especially after a surprise performance at the Royal Ballet Christmas Gala (\"She Moves in the Most Modern Ways\"). Charles is enraged at this and reminds Diana that her only achievement is marrying him (\"The Rage\"). Diana realises this might be the end of any hope of love in her marriage (\"As I Love You\"). Charles visits Camilla late at night and she says she still loves him and would like to continue their affair (\"I Miss You Most on Sundays\"). Diana decides to use the press and newfound popularity to get back at Charles and fight back against the norms of British society. Despite Charles' attempt to fight back, she succeeds and becomes more popular (\"A Pretty, Pretty Girl\").\n\nBarbara Cartland, novelist and Diana's step-grandmother, introduces the audience to James Hewitt, a war hero who has recently come home. He and Diana begin their own affair (\"Here Comes James Hewitt\"). Barbara notes that the two affairs between Diana and James as well as Charles and Camilla are filled with more love and happiness than Charles and Diana's marriage (\"Him and Her …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332211-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jeanna de Waal"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Diana"
+    production_ids:
+      - "bway-332211"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
+  - id: "playbill-332211-2022-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2022
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "Diana"
+    production_ids:
+      - "bway-332211"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
+  - id: "playbill-332211-2022-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2022
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Paul Huntley"
+    recipient_type: "person"
+    person_id: "87708"
+    productions:
+      - "Diana"
+    production_ids:
+      - "bway-332211"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dianalongacre-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -769,7 +814,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -786,6 +830,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Diana
@@ -1016,7 +1063,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding Actress in a Musical | Jeanna de Waal | nominated |
+| 2022 | Outstanding Lighting Design for a Musical | Natasha Katz | nominated |
+| 2022 | Outstanding Wig and Hair Design | Paul Huntley | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1037,10 +1092,10 @@ Barbara Cartland, novelist and Diana's step-grandmother, introduces the audience
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Diana (musical)](https://en.wikipedia.org/wiki/Diana_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

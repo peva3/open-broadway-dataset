@@ -646,6 +646,141 @@ awards:
     note: "Produced by Kim Poster, PW Productions, Adam Epstein, SFX Theatrical Group, Center Theatre Group/ Ahmanson Theatre, Back Row Productions, Old Ivy Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-311571-2000-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2000
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Amadeus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2000
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "William Dudley"
+    recipient_type: "person"
+    person_id: "110522"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2000
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2000
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Cindy Katz"
+    recipient_type: "person"
+    person_id: "18264"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2000
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Dudley"
+    recipient_type: "person"
+    person_id: "110522"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "David Suchet"
+    recipient_type: "person"
+    person_id: "22325"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Sheen"
+    recipient_type: "person"
+    person_id: "79170"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
+  - id: "playbill-311571-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Amadeus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311571"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-music-box-theatre-vault-0000002575"
 source_material:
   work: null
   author: null
@@ -673,6 +808,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -869,14 +1007,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Play) | David Suchet | nominated |
 | 2000 | Revival (Play) | Amadeus | nominated |
+| 2000 | Distinguished Production of a Revival | Amadeus | nominated |
+| 2000 | Outstanding Set Design | William Dudley | nominated |
+| 2000 | Outstanding Lighting Design | Paule Constable | nominated |
+| 2000 | Outstanding Featured Actress in a Play | Cindy Katz | nominated |
+| 2000 | Outstanding Director of a Play | Peter Hall | nominated |
+| 2000 | Outstanding Costume Design | William Dudley | nominated |
+| 2000 | Outstanding Actor in a Play | David Suchet | nominated |
+| 2000 | Outstanding Actor in a Play | Michael Sheen | nominated |
+| 2000 | Outstanding Revival of a Play | Amadeus | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -903,3 +1050,4 @@ Salieri recounts how for the next thirty years, he was honored as the "greatest"
 - `wikipedia` — [Amadeus (play)](https://en.wikipedia.org/wiki/Amadeus_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

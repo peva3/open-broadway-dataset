@@ -294,7 +294,7 @@ def _front_matter(
         "awards": [
             {
                 "id": award.id,
-                "award": "tony",
+                "award": award.award,
                 "year": award.year,
                 "category": award.category,
                 "result": award.result,
@@ -304,7 +304,7 @@ def _front_matter(
                 "productions": list(award.productions),
                 "production_ids": [_public_id(pid) for pid in award.production_ids],
                 "note": award.note,
-                "source": "tonyawards",
+                "source": award.source,
                 "url": award.url,
             }
             for award in awards
@@ -432,8 +432,8 @@ def _sources(
         fields = sources.setdefault(box_office.source, [])
         if "box_office" not in fields:
             fields.append("box_office")
-    if awards:
-        sources["tonyawards"] = ["awards"]
+    for source in {award.source for award in awards}:
+        sources.setdefault(source, ["awards"])
     return [{"id": key, "fields": value} for key, value in sources.items()]
 
 
@@ -631,7 +631,7 @@ def _box_office_section(box_office: BoxOffice | None) -> list[str]:
 def _awards_section(awards: list[Award]) -> list[str]:
     lines = ["## Awards", ""]
     if not awards:
-        lines.append("No Tony Award nominations or wins recorded for this production.")
+        lines.append("No award nominations or wins recorded for this production.")
         lines.append("")
         return lines
     wins = sum(1 for award in awards if award.result == "won")
@@ -641,20 +641,20 @@ def _awards_section(awards: list[Award]) -> list[str]:
     summary.append(f"{nominations} nomination{'s' if nominations != 1 else ''}")
     if honours:
         summary.append(f"{honours} honorary award{'s' if honours != 1 else ''}")
-    lines.append("Tony Awards: " + ", ".join(summary) + ".")
+    only_tony = all(award.award == "tony" for award in awards)
+    lines.append(("Tony Awards: " if only_tony else "Awards: ") + ", ".join(summary) + ".")
     lines.append("")
     lines.extend(
-        ["| Year | Category | Recipient | Result |", "| --- | --- | --- | --- |"]
+        ["| Year | Award | Recipient | Result |", "| --- | --- | --- | --- |"]
     )
     for award in awards:
+        label = award.category if award.award == "tony" else award.award
         lines.append(
-            f"| {award.year} | {_cell(award.category)} | {_cell(award.recipient)} | "
+            f"| {award.year} | {_cell(label)} | {_cell(award.recipient)} | "
             f"{award.result} |"
         )
     lines.append("")
-    lines.append(
-        "Only Tony Awards are imported so far; other awards are not yet covered."
-    )
+    lines.append("Award data comes from the Tony Awards site and Playbill production pages.")
     lines.append("")
     return lines
 
@@ -714,10 +714,16 @@ def _sources_section(
                 f"- `{box_office.source}` — weekly Broadway box-office reports."
             )
     if awards:
-        lines.append(
-            "- `tonyawards` — [American Theatre Wing Tony Awards]"
-            "(https://www.tonyawards.com/nominees/): nominations and wins by ceremony year."
-        )
+        if any(award.source == "tonyawards" for award in awards):
+            lines.append(
+                "- `tonyawards` — [American Theatre Wing Tony Awards]"
+                "(https://www.tonyawards.com/nominees/): nominations and wins by ceremony year."
+            )
+        if any(award.source == "playbill" for award in awards):
+            lines.append(
+                "- `playbill` — [Playbill production records](https://playbill.com/): "
+                "awards from Drama Desk, Pulitzer, Theatre World and other bodies."
+            )
     lines.append("")
     return lines
 

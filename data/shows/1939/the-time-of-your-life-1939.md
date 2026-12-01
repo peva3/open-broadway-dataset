@@ -351,7 +351,37 @@ wikipedia:
   summary: "The Time of Your Life is a 1939 five-act play by American playwright William Saroyan. The play is the first drama to win both the Pulitzer Prize for Drama and the New York Drama Critics Circle Award. The play opened on Broadway in 1939."
   plot: "The play is set in  Nick's Pacific Street Saloon, Restaurant and Entertainment Palace, a run-down dive bar in San Francisco. Much of the action of the play centers around Joe, a young loafer with money who encourages each of the bar's patrons in their eccentricities. Joe helps out a would-be dancer, Harry, and sets up his flunky, Tom, with a prostitute, Kitty Duval. The bar is frequented by a number of colorful characters, including a frenetic young man in love, an old man who looks like Kit Carson, and a wealthy society couple.\nNick's saloon is based on the café operated by Izzy Gomez in San Francisco, which Saroyan frequented."
   awards_text: "Awards\n1940 New York Drama Critics' Circle Award for Best American Play\n1940 Pulitzer Prize for Drama"
-awards: []
+awards:
+  - id: "playbill-320561-1940-best-american-play-00"
+    award: "Best American Play"
+    year: 1940
+    category: "Best American Play"
+    result: "won"
+    recipient: "William Saroyan"
+    recipient_type: "person"
+    person_id: "111452"
+    productions:
+      - "The Time of Your Life"
+    production_ids:
+      - "bway-320561"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-time-of-your-life-booth-theatre-vault-0000001794"
+  - id: "playbill-320561-1940-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1940
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "William Saroyan"
+    recipient_type: "person"
+    person_id: "111452"
+    productions:
+      - "The Time of Your Life"
+    production_ids:
+      - "bway-320561"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-time-of-your-life-booth-theatre-vault-0000001794"
 source_material:
   work: null
   author: null
@@ -368,7 +398,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -382,6 +411,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Time of Your Life
@@ -516,7 +548,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1940 | Best American Play | William Saroyan | won |
+| 1940 | Pulitzer Prize for Drama | William Saroyan | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -536,7 +575,6 @@ Nick's saloon is based on the café operated by Izzy Gomez in San Francisco, whi
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -544,3 +582,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Time of Your Life](https://en.wikipedia.org/wiki/The_Time_of_Your_Life) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -476,13 +476,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actor (Play) | Laurence Olivier | nominated |
 | 1958 | Actor (Featured Role – Play) | George Relph | nominated |
 | 1958 | Actress (Featured Role – Play) | Brenda de Banzie | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

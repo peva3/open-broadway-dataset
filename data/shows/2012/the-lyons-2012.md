@@ -358,6 +358,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330270-2012-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2012
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
+  - id: "playbill-330270-2012-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2012
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "The Lyons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
+  - id: "playbill-330270-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Lyons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
+  - id: "playbill-330270-2012-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2012
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Lyons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
+  - id: "playbill-330270-2012-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2012
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Linda Lavin"
+    recipient_type: "person"
+    person_id: "67778"
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
+  - id: "playbill-330270-2012-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2012
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Mark Brokaw"
+    recipient_type: "person"
+    person_id: "74594"
+    productions:
+      - "The Lyons"
+    production_ids:
+      - "bway-330270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lyons-cort-theatre-vault-0000013876"
 source_material:
   work: null
   author: null
@@ -385,6 +475,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -542,13 +635,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Play) | Linda Lavin | nominated |
+| 2012 | Outstanding Actress in a Play | Linda Lavin | nominated |
+| 2012 | Outstanding Play | The Lyons | nominated |
+| 2012 | Distinguished Production of a Play | The Lyons | nominated |
+| 2012 | Outstanding New Broadway Play | The Lyons | nominated |
+| 2012 | Outstanding Actress in a Play | Linda Lavin | nominated |
+| 2012 | Outstanding Director of a Play | Mark Brokaw | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -570,3 +669,4 @@ Ben Lyons is in a hospital where he is dying from cancer. His family gathers aro
 - `wikipedia` — [The Lyons](https://en.wikipedia.org/wiki/The_Lyons) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

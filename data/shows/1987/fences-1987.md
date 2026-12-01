@@ -703,6 +703,201 @@ awards:
     note: "by August Wilson. Produced by Carole Shorenstein Hays and The Yale Repertory Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-323913-1987-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1987
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "James Earl Jones"
+    recipient_type: "person"
+    person_id: "51464"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1987
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Courtney B. Vance"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1987
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Frankie Faison"
+    recipient_type: "person"
+    person_id: "pbp-frankiefaison"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1987
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Mary Alice"
+    recipient_type: "person"
+    person_id: "75512"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1987
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1987
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Fences"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-best-play-00"
+    award: "Best Play"
+    year: 1987
+    category: "Best Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1987
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "James Earl Jones"
+    recipient_type: "person"
+    person_id: "51464"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1987
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Fences"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1987
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1987
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
+  - id: "playbill-323913-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Courtney B. Vance"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fences"
+    production_ids:
+      - "bway-323913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fences-46th-street-theatre-vault-0000003088"
 source_material:
   work: null
   author: null
@@ -730,6 +925,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -891,9 +1089,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 15 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Play) | James Earl Jones | won |
 | 1987 | Actor (Featured Role – Play) | Frankie R. Faison | nominated |
@@ -901,8 +1099,21 @@ Tony Awards: 4 wins, 2 nominations.
 | 1987 | Actress (Featured Role – Play) | Mary Alice | won |
 | 1987 | Director (Play) | Lloyd Richards | won |
 | 1987 | Play | Fences | won |
+| 1987 | Outstanding Actor in a Play | James Earl Jones | won |
+| 1987 | Outstanding Play | August Wilson | won |
+| 1987 | Theatre World Award | Courtney B. Vance | won |
+| 1987 | Outstanding Featured Actor in a Play | Frankie Faison | nominated |
+| 1987 | Outstanding Featured Actress in a Play | Mary Alice | won |
+| 1987 | Outstanding Director of a Play | Lloyd Richards | nominated |
+| 1987 | Outstanding New Play | Fences | won |
+| 1987 | Best Play | August Wilson | won |
+| 1987 | Outstanding Actor in a Play | James Earl Jones | won |
+| 1987 | Outstanding New Broadway Play | Fences | won |
+| 1987 | John Gassner Award | August Wilson | won |
+| 1987 | Pulitzer Prize for Drama | August Wilson | won |
+| 1987 | Theatre World Award | Courtney B. Vance | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -929,3 +1140,4 @@ Seven years later, Troy has died. Cory comes home for a visit from the military 
 - `wikipedia` — [Fences (play)](https://en.wikipedia.org/wiki/Fences_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

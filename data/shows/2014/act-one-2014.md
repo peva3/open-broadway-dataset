@@ -637,6 +637,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330795-2014-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2014
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
+  - id: "playbill-330795-2014-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2014
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
+  - id: "playbill-330795-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tony Shalhoub"
+    recipient_type: "person"
+    person_id: "105966"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
+  - id: "playbill-330795-2014-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2014
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Act One"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
+  - id: "playbill-330795-2014-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2014
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Act One"
+    production_ids:
+      - "bway-330795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/act-one-vivian-beaumont-theater-vault-0000014027"
 source_material:
   work: null
   author: null
@@ -665,6 +740,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -863,17 +941,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 2 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Tony Shalhoub | nominated |
 | 2014 | Costume Design (Play) | Jane Greenwood | nominated |
 | 2014 | Play | Act One | nominated |
 | 2014 | Scenic Design (Play) | Beowulf Boritt | won |
 | 2014 | Sound Design (Play) | Dan Moses Schreier | nominated |
+| 2014 | Outstanding Sound Design of a Play | Dan Moses Schreier | nominated |
+| 2014 | Outstanding Set Design | Beowulf Boritt | nominated |
+| 2014 | Outstanding Actor in a Play | Tony Shalhoub | nominated |
+| 2014 | Outstanding New Broadway Play | Act One | nominated |
+| 2014 | Outstanding Featured Actress in a Play | Andrea Martin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -896,3 +979,4 @@ No plot summary recorded.
 - `wikipedia` — [Act One (play)](https://en.wikipedia.org/wiki/Act_One_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

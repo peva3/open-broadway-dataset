@@ -300,7 +300,52 @@ wikipedia:
   summary: "Liza's at the Palace.... was a concert presented by Liza Minnelli at the Palace Theatre on Broadway from December 3, 2008, through January 4, 2009. It was produced by John Scher and Metropolitan Talent Presents.\nIt was directed and choreographed by Ron Lewis, with vocal arrangements by Kay Thompson and Billy Stritch. Minnelli performed with four dancer-singers: Cortes Alexander, Jim Caruso, Tiger Martina, and Johnny Rodgers. The concert contained songs written by Kander and Ebb, among others.\nThe first act included a revised version of a vaudeville tribute her mother once performed at the Palace. The second act included a \"re-creation of [Kay] Thompson's celebrated nightclub act with the four Williams brothers\"."
   plot: null
   awards_text: "Minnelli won the 2009 Independent Theatre Reviewers Association Award for Best Female Theatrical Performance and a Drama Desk Award \"Special Award\" for a \"beloved American musical theater icon, for her enduring career of sustained excellence, and her glorious performance in Liza's at The Palace.\" The show also won the Tony Award for Best Special Theatrical Event.\nThe production was nominated for the Drama Desk Award for Outstanding Musical and the Drama League Award for Distinguished Production of a Musical."
-awards: []
+awards:
+  - id: "playbill-311748-2009-special-award-00"
+    award: "Special Award"
+    year: 2009
+    category: "Special Award"
+    result: "won"
+    recipient: "Liza Minnelli"
+    recipient_type: "person"
+    person_id: "68158"
+    productions:
+      - "Liza's at the Palace...."
+    production_ids:
+      - "bway-311748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
+  - id: "playbill-311748-2009-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2009
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Liza's at the Palace...."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Liza's at the Palace...."
+    production_ids:
+      - "bway-311748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
+  - id: "playbill-311748-2009-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2009
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Liza's at the Palace...."
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Liza's at the Palace...."
+    production_ids:
+      - "bway-311748"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lizas-at-the-palace-palace-theatre-vault-0000009138"
 source_material:
   work: null
   author: null
@@ -314,7 +359,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -331,6 +375,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Liza's at The Palace...!
@@ -483,7 +530,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Special Award | Liza Minnelli | won |
+| 2009 | Outstanding Musical | Liza's at the Palace.... | nominated |
+| 2009 | Distinguished Production of a Musical | Liza's at the Palace.... | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -500,7 +555,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -509,3 +563,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Liza's at The Palace....](https://en.wikipedia.org/wiki/Liza%27s_at_The_Palace....) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

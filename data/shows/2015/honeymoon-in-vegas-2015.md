@@ -782,7 +782,157 @@ wikipedia:
   summary: "Honeymoon in Vegas is a musical with a book by Andrew Bergman and music and lyrics by Jason Robert Brown. The musical is based on the 1992 movie of the same name which Bergman also wrote and directed. The musical had its world premiere at the Paper Mill Playhouse and premiered on Broadway in January 2015."
   plot: "Jack Singer and his girlfriend of five years, Betsy Nolan, are in love (\"I Love Betsy\"). But when he tries to buy her an engagement ring, he suffers a panic attack as he remembers his mother's dying wish from ten years earlier—that he never marry, because no woman could love him as she did (\"Never Get Married\"). Betsy tells Jack that she can't wait indefinitely for him to deal with his issues (\"Anywhere But Here\"). He proposes that they elope to Las Vegas, and she accepts. They check into the Milano hotel (\"When You Say Vegas\"), and Betsy immediately catches the attention of Tommy Korman, a wealthy gambler; she bears an uncanny resemblance to his late wife Donna, an avid sunbather who died of skin cancer (\"Out of the Sun\"). He decides to steal Betsy from Jack (\"The Invitation/Forever Starts Tonight\"). Tommy invites Jack to a private poker game, so Betsy shops for a wedding dress (\"Betsy's Getting Married/The Game\"). Tommy beats Jack's straight flush with a royal flush, leaving Jack owing Tommy $58,000. Tommy proposes that Jack can be spared physical violence if he agrees to let Betsy spend the rest of the weekend with Tommy (\"Come to an Agreement\"). Betsy is incensed, but agrees to meet Tommy. Tommy charms Betsy with recollections of Donna and with his pride in their son who now has a wife and baby. Tommy shocks Jack by informing Betsy that he wants to spend their weekend together in Hawaii; Betsy is so angry at Jack that she agrees to leave with Tommy. Jack decides he must take action (\"Do Something\"), but is too late to stop them from boarding a plane; he buys a ticket to follow them.\n\nThe travelers arrive in Hawaii (\"Hawaii/Waiting for You\"). Jack is approached by Teihutu and Mahi, who offer to guide him (\"Every Day Is Happy in Hawaii\") but are secretly employed by Tommy to distract him; Mahi attempts to seduce Jack (\"Friki-Friki\"), but fails. Betsy gets along well with Tommy and his son's family, unaware that they are hired actors. She shares a tender moment with Tommy as they sing an old standard together (\"You Made the Wait Worthwhile\"). Betsy refrains from being intimate with him, but Tommy confides in his henchman Johnny Sandwich that he still thinks his plan will be successful (\"A Little Luck\"). Meanwhile, Mahi is moved by Jack's plight and takes him to a sacred grove where a mother's curse can be broken (\"The Garden of Disappointed Mothers\"). Jack confronts his mother (\"Isn't That Enough?\"), who relents and agrees to let him and Betsy be happy—but only if Jack proves himself as a man. Tommy plies Betsy with drinks and tells her that Jack only owed him $800; she is so outraged (and drunk) that she kisses Tommy and demands that he immediately marry her in Las Vegas. Mahi informs Jack that Tommy and Betsy are leaving Hawaii, but he is unable to catch them. No reasonable travel options are available (\"Airport Song\"), but Jack manages to join a troupe of Elvis impersonators making a \"pilgrimage\" to Las Vegas. However, when the plane approaches Las Vegas, he learns that he must skydive into the city (\"Higher Love\"). He panics, but ultimately makes the jump, thus proving himself (\"Elvii In Flight\"). Betsy, having sobered up, rethinks her decision (\"I've Been Thinking\"), and finally rejects Tommy after Johnny accidentally confirms the true amount of Jack's debt. Jack parachutes into Betsy's arms and they marry on the spot (\"Honeymoon in Vegas (Finale)\")"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330261-2015-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2015
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Drew Levy"
+    recipient_type: "person"
+    person_id: "25825"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-sound-design-of-a-musical-01"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2015
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Don Sebesky"
+    recipient_type: "person"
+    person_id: "24103"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-orchestrations-02"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Blank"
+    recipient_type: "person"
+    person_id: "64649"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-orchestrations-03"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Charlie Rosen"
+    recipient_type: "person"
+    person_id: "17233"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2015
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2015
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Nancy Opel"
+    recipient_type: "person"
+    person_id: "83558"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
+  - id: "playbill-330261-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Honeymoon in Vegas"
+    production_ids:
+      - "bway-330261"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/honeymoon-in-vegas-nederlander-theatre-vault-0000014071"
 source_material:
   work: null
   author: null
@@ -793,7 +943,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -810,6 +959,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Honeymoon in Vegas
@@ -1046,7 +1198,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 10 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Outstanding Sound Design of a Musical | Drew Levy | nominated |
+| 2015 | Outstanding Sound Design of a Musical | Scott Lehrer | nominated |
+| 2015 | Outstanding Orchestrations | Jason Robert Brown | nominated |
+| 2015 | Outstanding Orchestrations | Don Sebesky | nominated |
+| 2015 | Outstanding Orchestrations | Larry Blank | nominated |
+| 2015 | Outstanding Orchestrations | Charlie Rosen | nominated |
+| 2015 | Outstanding Lyrics | Jason Robert Brown | nominated |
+| 2015 | Outstanding Music | Jason Robert Brown | nominated |
+| 2015 | Outstanding Featured Actress in a Musical | Nancy Opel | nominated |
+| 2015 | Distinguished Performance | Rob McClure | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1063,10 +1230,10 @@ The travelers arrive in Hawaii ("Hawaii/Waiting for You"). Jack is approached by
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Honeymoon in Vegas (musical)](https://en.wikipedia.org/wiki/Honeymoon_in_Vegas_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

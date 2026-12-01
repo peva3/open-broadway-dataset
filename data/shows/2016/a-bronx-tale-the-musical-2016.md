@@ -1126,7 +1126,127 @@ wikipedia:
   summary: "A Bronx Tale is a musical based on the play by the same name with a book by Chazz Palminteri, music by Alan Menken, and lyrics by Glenn Slater. After a ten-year development process, the original one-man show was adapted into a new musical and premiered at the Paper Mill Playhouse, in Millburn, New Jersey on February 4, 2016. It opened on Broadway December 1 later that year.\nThe original Broadway production was co-directed by Robert De Niro, who had directed the original film, and Jerry Zaks, who had directed the one-man show on Broadway in 2007. The show also features choreography by Sergio Trujillo. Tommy Mottola serves as the production's leading producer."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331547-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2017
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Gilbert L. Bailey II"
+    recipient_type: "person"
+    person_id: "40484"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2017
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Nick Cordero"
+    recipient_type: "person"
+    person_id: "84656"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2017
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Bronx Tale The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Chazz Palminteri"
+    recipient_type: "person"
+    person_id: "17454"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Glenn Slater"
+    recipient_type: "person"
+    person_id: "40998"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
+  - id: "playbill-331547-2017-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2017
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Nick Cordero"
+    recipient_type: "person"
+    person_id: "84656"
+    productions:
+      - "A Bronx Tale The Musical"
+    production_ids:
+      - "bway-331547"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-bronx-tale-the-musical-longacre-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -1138,7 +1258,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1155,6 +1274,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Bronx Tale: The Musical
@@ -1431,7 +1553,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 8 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | nominated |
+| 2017 | Outstanding Ensemble in a Broadway Show | Gilbert L. Bailey II | nominated |
+| 2017 | Outstanding Actor in a Musical | Nick Cordero | nominated |
+| 2017 | Outstanding New Broadway Musical | A Bronx Tale The Musical | nominated |
+| 2017 | Outstanding Book of a Musical | Chazz Palminteri | nominated |
+| 2017 | Outstanding New Score | Glenn Slater | nominated |
+| 2017 | Outstanding New Score | Alan Menken | nominated |
+| 2017 | Outstanding Actor in a Musical | Nick Cordero | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1447,10 +1582,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Bronx Tale (musical)](https://en.wikipedia.org/wiki/A_Bronx_Tale_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

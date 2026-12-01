@@ -254,6 +254,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-323370-1978-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1978
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Morgan Freeman"
+    recipient_type: "person"
+    person_id: "81792"
+    productions:
+      - "The Mighty Gents"
+    production_ids:
+      - "bway-323370"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mighty-gents-ambassador-theatre-vault-0000000994"
+  - id: "playbill-323370-1978-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1978
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Gilbert V. Hemsley, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Mighty Gents"
+    production_ids:
+      - "bway-323370"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mighty-gents-ambassador-theatre-vault-0000000994"
 source_material:
   work: null
   author: null
@@ -280,6 +310,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -420,14 +453,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Featured Role – Play) | Morgan Freeman | nominated |
 | 1978 | Actress (Featured Role – Play) | Starletta DuPois | nominated |
+| 1978 | Outstanding Featured Actor in a Play | Morgan Freeman | won |
+| 1978 | Outstanding Lighting Design | Gilbert V. Hemsley, Jr. | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -451,3 +486,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Mighty Gents](https://en.wikipedia.org/wiki/The_Mighty_Gents) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

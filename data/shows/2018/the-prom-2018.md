@@ -1056,6 +1056,246 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332114-2019-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2019
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Mary Antonini"
+    recipient_type: "person"
+    person_id: "75561"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Angie Schworer"
+    recipient_type: "person"
+    person_id: "5039"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2019
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2019
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2019
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Bill Damaschke"
+    recipient_type: "person"
+    person_id: "11095"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2019
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Leavel"
+    recipient_type: "person"
+    person_id: "10312"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2019
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brooks Ashmanskas"
+    recipient_type: "person"
+    person_id: "13086"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2019
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Matthew Sklar"
+    recipient_type: "person"
+    person_id: "76775"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2019
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Chad Beguelin"
+    recipient_type: "person"
+    person_id: "15762"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
+  - id: "playbill-332114-2019-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2019
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Bill Damaschke"
+    recipient_type: "person"
+    person_id: "11095"
+    productions:
+      - "The Prom"
+    production_ids:
+      - "bway-332114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-promlongacre-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1083,6 +1323,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1330,9 +1573,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 1 win, 22 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Musical | The Prom | nominated |
 | 2019 | Best Book of a Musical | The Prom | nominated |
@@ -1341,8 +1584,24 @@ Tony Awards: 0 wins, 7 nominations.
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Caitlin Kinnunen | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Musical | Beth Leavel | nominated |
 | 2019 | Best Direction of a Musical | Casey Nicholaw | nominated |
+| 2019 | Outstanding Ensemble in a Broadway Show | Mary Antonini | nominated |
+| 2019 | Outstanding Female Dancer in a Broadway Show | Angie Schworer | nominated |
+| 2019 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
+| 2019 | Outstanding Book of a Musical | Chad Beguelin | nominated |
+| 2019 | Outstanding Book of a Musical | Bob Martin | nominated |
+| 2019 | Outstanding Lyrics | Chad Beguelin | nominated |
+| 2019 | Outstanding Actress in a Musical | Beth Leavel | nominated |
+| 2019 | Outstanding Actor in a Musical | Brooks Ashmanskas | nominated |
+| 2019 | Outstanding Musical | Bill Damaschke | won |
+| 2019 | Distinguished Performance | Beth Leavel | nominated |
+| 2019 | Distinguished Performance | Brooks Ashmanskas | nominated |
+| 2019 | Outstanding Actress in a Musical | Beth Leavel | nominated |
+| 2019 | Outstanding Actor in a Musical | Brooks Ashmanskas | nominated |
+| 2019 | Outstanding New Score | Matthew Sklar | nominated |
+| 2019 | Outstanding New Score | Chad Beguelin | nominated |
+| 2019 | Outstanding New Broadway Musical | Bill Damaschke | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1370,3 +1629,4 @@ Following the fake prom, the media frenzy around the whole event increases. The 
 - `wikipedia` — [The Prom (musical)](https://en.wikipedia.org/wiki/The_Prom_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

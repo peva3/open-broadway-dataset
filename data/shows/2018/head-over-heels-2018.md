@@ -792,7 +792,142 @@ wikipedia:
   summary: "Head Over Heels is a jukebox musical comedy with music and lyrics from the catalog of The Go-Go's and its lead singer and most successful solo artist, Belinda Carlisle. Jeff Whitty conceived the show and wrote the original book, which was then adapted by James Magruder after Whitty left the show due to conflict with incoming director Michael Mayer. The plot of the show is adapted from The Countess of Pembroke's Arcadia written by Sir Philip Sidney in the 16th century. Head Over Heels opened at the Oregon Shakespeare Festival in June 2015, running for five months in their outdoor theater. Three years later, after Whitty's departure, Head Over Heels opened on Broadway on July 26, 2018, at the Hudson Theatre; its final Broadway performance was January 6, 2019. Licensing rights for future productions were acquired by Broadway Licensing in 2018. A cast album was released on October 12, 2018."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332129-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "James Magruder"
+    recipient_type: "person"
+    person_id: "51855"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Jeff Whitty"
+    recipient_type: "person"
+    person_id: "54242"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Bonnie Milligan"
+    recipient_type: "person"
+    person_id: "12437"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2019
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Christine Russell"
+    recipient_type: "person"
+    person_id: "17972"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "James Magruder"
+    recipient_type: "person"
+    person_id: "51855"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jeff Whitty"
+    recipient_type: "person"
+    person_id: "54242"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2019
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Arianne Phillips"
+    recipient_type: "person"
+    person_id: "6527"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Bonnie Milligan"
+    recipient_type: "person"
+    person_id: "12437"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
+  - id: "playbill-332129-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Bonnie Milligan"
+    recipient_type: "person"
+    person_id: "12437"
+    productions:
+      - "Head Over Heels"
+    production_ids:
+      - "bway-332129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/head-over-heelshudson-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -804,7 +939,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -821,6 +955,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Head Over Heels
@@ -1037,7 +1174,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 8 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | James Magruder | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Jeff Whitty | nominated |
+| 2019 | Distinguished Performance | Bonnie Milligan | nominated |
+| 2019 | Outstanding New Broadway Musical | Christine Russell | nominated |
+| 2019 | Outstanding Book of a Musical | James Magruder | nominated |
+| 2019 | Outstanding Book of a Musical | Jeff Whitty | nominated |
+| 2019 | Outstanding Costume Design | Arianne Phillips | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Bonnie Milligan | nominated |
+| 2019 | Outstanding Debut Performance | Bonnie Milligan | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1053,10 +1204,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Head over Heels (musical)](https://en.wikipedia.org/wiki/Head_over_Heels_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

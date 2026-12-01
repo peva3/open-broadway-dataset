@@ -346,7 +346,22 @@ wikipedia:
   summary: "Men in White is a 1933 play written by American playwright Sidney Kingsley. \nIt was produced by the Group Theatre, Sidney Harmon and James Ramsey Ullman,\ndirected by Lee Strasberg with scenic design created by Mordecai Gorelik. It ran for \n351 performances from September 26, 1933 to July 28, 1934 at the Broadhurst Theatre. The play won the 1934 Pulitzer Prize for Drama.\nIt was included in Burns Mantle's The Best Plays of 1933–1934."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-315871-1934-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1934
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Sidney Kingsley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Men in White"
+    production_ids:
+      - "bway-315871"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/men-in-white-broadhurst-theatre-vault-0000002135"
 source_material:
   work: null
   author: null
@@ -363,7 +378,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -377,6 +391,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Men in White
@@ -522,7 +539,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1934 | Pulitzer Prize for Drama | Sidney Kingsley | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -541,7 +564,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -549,3 +571,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Men in White (play)](https://en.wikipedia.org/wiki/Men_in_White_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

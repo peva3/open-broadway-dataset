@@ -1726,6 +1726,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-4488-1965-best-musical-00"
+    award: "Best Musical"
+    year: 1965
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerry Bock"
+    recipient_type: "person"
+    person_id: "54890"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
+  - id: "playbill-4488-1965-best-musical-01"
+    award: "Best Musical"
+    year: 1965
+    category: "Best Musical"
+    result: "won"
+    recipient: "Sheldon Harnick"
+    recipient_type: "person"
+    person_id: "99680"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
+  - id: "playbill-4488-1965-best-musical-02"
+    award: "Best Musical"
+    year: 1965
+    category: "Best Musical"
+    result: "won"
+    recipient: "Joseph Stein"
+    recipient_type: "person"
+    person_id: "60043"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
+  - id: "playbill-4488-1965-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1965
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Zero Mostel"
+    recipient_type: "person"
+    person_id: "112582"
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-imperial-theatre-vault-0000006051"
 source_material:
   work: null
   author: null
@@ -1753,6 +1813,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2113,9 +2176,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 9 wins, 1 nomination.
+Awards: 13 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Musical) | Zero Mostel | won |
 | 1965 | Actress (Featured Role – Musical) | Maria Karnilova | won |
@@ -2127,8 +2190,12 @@ Tony Awards: 9 wins, 1 nomination.
 | 1965 | Original Musical Score | Jerry Bock and Sheldon Harnick | won |
 | 1965 | Producer (Musical) | Harold Prince | won |
 | 1965 | Scenic Designer | Boris Aronson | nominated |
+| 1965 | Best Musical | Jerry Bock | won |
+| 1965 | Best Musical | Sheldon Harnick | won |
+| 1965 | Best Musical | Joseph Stein | won |
+| 1965 | Outstanding Performance | Zero Mostel | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2157,3 +2224,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

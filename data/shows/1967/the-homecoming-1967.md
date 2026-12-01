@@ -366,6 +366,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1967/category/any/show/any/"
+  - id: "playbill-11534-1967-best-play-00"
+    award: "Best Play"
+    year: 1967
+    category: "Best Play"
+    result: "won"
+    recipient: "Harold Pinter"
+    recipient_type: "person"
+    person_id: "43398"
+    productions:
+      - "The Homecoming"
+    production_ids:
+      - "bway-11534"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-homecoming-music-box-theatre-vault-0000002616"
 source_material:
   work: null
   author: null
@@ -392,6 +407,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -544,9 +562,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 5 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1967 | Actor (Play) | Paul Rogers | won |
 | 1967 | Actress (Play) | Vivien Merchant | nominated |
@@ -554,8 +572,9 @@ Tony Awards: 4 wins, 2 nominations.
 | 1967 | Director (Play) | Peter Hall | won |
 | 1967 | Play | The Homecoming | won |
 | 1967 | Scenic Designer | John Bury | nominated |
+| 1967 | Best Play | Harold Pinter | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -580,3 +599,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

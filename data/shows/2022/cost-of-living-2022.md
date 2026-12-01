@@ -319,6 +319,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2023
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Martyna Majok"
+    recipient_type: "person"
+    person_id: "pbp-martynamajok"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2023
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Jo Bonney"
+    recipient_type: "person"
+    person_id: "pbp-jobonney"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Katy Sullivan"
+    recipient_type: "person"
+    person_id: "pbp-katysullivan"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "David Zayas"
+    recipient_type: "person"
+    person_id: "22450"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
+  - id: "playbill-pb-costofliving-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "David Zayas"
+    recipient_type: "person"
+    person_id: "22450"
+    productions:
+      - "Cost of Living"
+    production_ids:
+      - "pb-costofliving-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cost-of-living-broadway-samuel-j-friedman-theatre-2022"
 source_material:
   work: null
   author: null
@@ -344,6 +434,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -491,17 +584,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Play | Cost of Living | nominated |
 | 2023 | Best Performance by an Actor in a Featured Role in a Play | David Zayas | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Katy Sullivan | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | nominated |
 | 2023 | Best Direction of a Play | Jo Bonney | nominated |
+| 2023 | Outstanding Featured Performance in a Play | Kara Young | nominated |
+| 2023 | Outstanding Production of a Play | Martyna Majok | nominated |
+| 2023 | Outstanding Direction of a Play | Jo Bonney | nominated |
+| 2023 | Distinguished Performance | Katy Sullivan | nominated |
+| 2023 | Distinguished Performance | David Zayas | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Play | David Zayas | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -527,3 +626,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -312,6 +312,21 @@ awards:
     note: "by Joanna Glass. Produced by Alexander H. Cohen and Hildy Parks"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-323824-1984-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1984
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Donald Moffat"
+    recipient_type: "person"
+    person_id: "24336"
+    productions:
+      - "Play Memory"
+    production_ids:
+      - "bway-323824"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/play-memory-longacre-theatre-vault-0000006878"
 source_material:
   work: null
   author: null
@@ -335,6 +350,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -487,14 +505,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actress (Featured Role – Play) | Jo Henderson | nominated |
 | 1984 | Play | Play Memory | nominated |
+| 1984 | Outstanding Actor in a Play | Donald Moffat | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -518,3 +537,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

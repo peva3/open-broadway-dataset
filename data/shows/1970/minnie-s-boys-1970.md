@@ -619,7 +619,52 @@ wikipedia:
   summary: "Minnie's Boys is a musical with a book by Arthur Marx (Groucho Marx's son) and Robert Fisher, music by Larry Grossman, and lyrics by Hal Hackady.\nIt provides a behind-the-scenes look at the early days of the Marx Brothers and their relationship with their mother Minnie Marx, the driving force behind their ultimate success."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-6026-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Lewis J. Stadlen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Minnie's Boys"
+    production_ids:
+      - "bway-6026"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
+  - id: "playbill-6026-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Lewis J. Stadlen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Minnie's Boys"
+    production_ids:
+      - "bway-6026"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
+  - id: "playbill-6026-1970-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1970
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lewis J. Stadlen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Minnie's Boys"
+    production_ids:
+      - "bway-6026"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/minnies-boys-imperial-theatre-vault-0000006048"
 source_material:
   work: null
   author: null
@@ -634,7 +679,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -648,6 +692,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Minnie's Boys
@@ -861,7 +908,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1970 | Outstanding Performance | Lewis J. Stadlen | won |
+| 1970 | Outstanding Performance | Lewis J. Stadlen | won |
+| 1970 | Theatre World Award | Lewis J. Stadlen | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -879,7 +934,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -887,3 +941,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Minnie's Boys](https://en.wikipedia.org/wiki/Minnie%27s_Boys) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

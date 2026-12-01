@@ -1002,6 +1002,21 @@ awards:
     note: "Book and lyrics by Betty Comden and Adolph Green, music by Jule Styne. Produced by The Theatre Guild"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-3465-1957-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1957
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sydney Chaplin"
+    recipient_type: "person"
+    person_id: "102528"
+    productions:
+      - "Bells Are Ringing"
+    production_ids:
+      - "bway-3465"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bells-are-ringing-shubert-theatre-vault-0000010496"
 source_material:
   work: null
   author: null
@@ -1029,6 +1044,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1294,16 +1312,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 3 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actress (Musical) | Judy Holliday | won |
 | 1957 | Actor (Featured Role – Musical) | Sydney Chaplin | won |
 | 1957 | Choreographer | Jerome Robbins and Bob Fosse | nominated |
 | 1957 | Musical | Bells Are Ringing | nominated |
+| 1957 | Theatre World Award | Sydney Chaplin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1335,3 +1354,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bells Are Ringing (musical)](https://en.wikipedia.org/wiki/Bells_Are_Ringing_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

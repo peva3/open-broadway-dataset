@@ -610,6 +610,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-puppet-design-00"
+    award: "Outstanding Puppet Design"
+    year: 2022
+    category: "Outstanding Puppet Design"
+    result: "won"
+    recipient: "James Ortiz"
+    recipient_type: "person"
+    person_id: "pbp-jamesortiz"
+    productions:
+      - "The Skin of Our Teeth"
+    production_ids:
+      - "pb-theskinofourteeth-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
+  - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Gabby Beans"
+    recipient_type: "person"
+    person_id: "pbp-gabbybeans"
+    productions:
+      - "The Skin of Our Teeth"
+    production_ids:
+      - "pb-theskinofourteeth-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
+  - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Skin of Our Teeth"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Skin of Our Teeth"
+    production_ids:
+      - "pb-theskinofourteeth-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
+  - id: "playbill-pb-theskinofourteeth-2022-04-03-2022-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2022
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Adam Rigg"
+    recipient_type: "person"
+    person_id: "pbp-adamrigg"
+    productions:
+      - "The Skin of Our Teeth"
+    production_ids:
+      - "pb-theskinofourteeth-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-skin-of-our-teethvivian-beaumont-theater-2021-2022"
 source_material:
   work: null
   author: null
@@ -635,6 +695,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -830,9 +893,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Performance by an Actress in a Leading Role in a Play | Gabby Beans | nominated |
 | 2022 | Best Scenic Design of a Play | Adam Rigg | nominated |
@@ -840,8 +903,12 @@ Tony Awards: 1 win, 5 nominations.
 | 2022 | Best Lighting Design of a Play | Yi Zhao | nominated |
 | 2022 | Best Sound Design of a Play | Palmer Hefferan | nominated |
 | 2022 | Best Direction of a Play | Lileana Blain-Cruz | nominated |
+| 2022 | Outstanding Puppet Design | James Ortiz | won |
+| 2022 | Distinguished Performance | Gabby Beans | nominated |
+| 2022 | Outstanding Revival of a Play | The Skin of Our Teeth | nominated |
+| 2022 | Outstanding Scenic Design | Adam Rigg | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -867,3 +934,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

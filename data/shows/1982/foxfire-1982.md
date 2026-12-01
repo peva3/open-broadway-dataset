@@ -280,6 +280,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-8454-1983-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1983
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jessica Tandy"
+    recipient_type: "person"
+    person_id: "55206"
+    productions:
+      - "Foxfire"
+    production_ids:
+      - "bway-8454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/foxfire-ethel-barrymore-theatre-vault-0000004317"
+  - id: "playbill-8454-1983-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1983
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Foxfire"
+    production_ids:
+      - "bway-8454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/foxfire-ethel-barrymore-theatre-vault-0000004317"
+  - id: "playbill-8454-1983-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1983
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Keith Carradine"
+    recipient_type: "person"
+    person_id: "62967"
+    productions:
+      - "Foxfire"
+    production_ids:
+      - "bway-8454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/foxfire-ethel-barrymore-theatre-vault-0000004317"
+  - id: "playbill-8454-1983-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1983
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jessica Tandy"
+    recipient_type: "person"
+    person_id: "55206"
+    productions:
+      - "Foxfire"
+    production_ids:
+      - "bway-8454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/foxfire-ethel-barrymore-theatre-vault-0000004317"
 source_material:
   work: null
   author: null
@@ -302,6 +362,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -449,15 +512,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 4 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actress (Play) | Jessica Tandy | won |
 | 1983 | Lighting Designer | Ken Billington | nominated |
 | 1983 | Scenic Designer | David Mitchell | nominated |
+| 1983 | Outstanding Actress in a Play | Jessica Tandy | won |
+| 1983 | Outstanding Lighting Design | Ken Billington | nominated |
+| 1983 | Outstanding Debut Performance | Keith Carradine | won |
+| 1983 | Outstanding Actress in a Play | Jessica Tandy | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -480,3 +547,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -384,6 +384,111 @@ awards:
     note: "Music and lyrics by Gene Curty, Nitra Scharfman, and Chuck Strand"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-5579-1975-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1975
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Lieutenant"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1975
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Eddie Mekka"
+    recipient_type: "person"
+    person_id: "26785"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-music-and-lyrics-00"
+    award: "Outstanding Music and Lyrics"
+    year: 1975
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Chuck Strand"
+    recipient_type: "person"
+    person_id: "18231"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-music-and-lyrics-01"
+    award: "Outstanding Music and Lyrics"
+    year: 1975
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Gene Curty"
+    recipient_type: "person"
+    person_id: "37921"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-music-and-lyrics-02"
+    award: "Outstanding Music and Lyrics"
+    year: 1975
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Nitra Scharfman"
+    recipient_type: "person"
+    person_id: "pbp-nitrascharfman"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1975
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Dennis Dennehy"
+    recipient_type: "person"
+    person_id: "23027"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
+  - id: "playbill-5579-1975-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1975
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "William Martin"
+    recipient_type: "person"
+    person_id: "111129"
+    productions:
+      - "The Lieutenant"
+    production_ids:
+      - "bway-5579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-lyceum-theatre-vault-0000013410"
 source_material:
   work: null
   author: null
@@ -409,6 +514,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -548,16 +656,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Musical) | Eddie Mekka | nominated |
 | 1975 | Book (Musical) | The Lieutenant | nominated |
 | 1975 | Musical | The Lieutenant | nominated |
 | 1975 | Original Musical Score | The Lieutenant | nominated |
+| 1975 | Outstanding Musical | The Lieutenant | nominated |
+| 1975 | Outstanding Actor in a Musical | Eddie Mekka | nominated |
+| 1975 | Outstanding Music and Lyrics | Chuck Strand | nominated |
+| 1975 | Outstanding Music and Lyrics | Gene Curty | nominated |
+| 1975 | Outstanding Music and Lyrics | Nitra Scharfman | nominated |
+| 1975 | Outstanding Choreography | Dennis Dennehy | nominated |
+| 1975 | Outstanding Director of a Musical | William Martin | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -582,3 +697,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

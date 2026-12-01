@@ -206,7 +206,412 @@ wikipedia:
   summary: "The Coast of Utopia is a 2002 trilogy of plays: Voyage, Shipwreck, and Salvage, written by Tom Stoppard with focus on the philosophical debates in pre-revolution Russia between 1833 and 1866. Having won the 2007 Tony Award for Best Play, it ended up becoming the most Tony-winning play of all time in this ceremony, a record it holds to this day. The title comes from a chapter in Avrahm Yarmolinsky's book Road to Revolution: A Century of Russian Radicalism (1959).\nThe trilogy, nine hours in total, premiered with Voyage on 22 June 2002 at the National Theatre's Olivier auditorium in repertory, directed by Trevor Nunn. The openings of Shipwreck and Salvage followed on 8 July, and 19 July, completing its run on 23 November 2002. In 2006, directed by Jack O'Brien, the plays debuted on Broadway at the Vivian Beaumont Theater at Lincoln Center, New York City, where it closed on 13 May 2007 after a combined total of 124 performances.\nThe trilogy has also been performed in Russia; it opened at Moscow's Russian Academic Youth Theatre in October 2007, directed by Alexey Borodin.\nThe trilogy received its Japanese premiere at Theater Cocoon, Bunkamura in Tokyo on 12 September 2009 and completed …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329656-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2007
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-set-design-for-a-play-01"
+    award: "Outstanding Set Design for a Play"
+    year: 2007
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2007
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Martha Plimpton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2007
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2007
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2007
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-01"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2007
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-for-a-play-02"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2007
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2007
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Mark Bennett"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2007
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mark Bennett"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2007
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "The Coast of Utopia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-best-play-00"
+    award: "Best Play"
+    year: 2007
+    category: "Best Play"
+    result: "won"
+    recipient: "Tom Stoppard"
+    recipient_type: "person"
+    person_id: "105628"
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2007
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 2007
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2007
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2007
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 2007
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-lighting-design-02"
+    award: "Outstanding Lighting Design"
+    year: 2007
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2007
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jennifer Ehle"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2007
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Martha Plimpton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
+  - id: "playbill-329656-2007-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2007
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Coast of Utopia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Coast of Utopia"
+    production_ids:
+      - "bway-329656"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-vivian-beaumont-theatre-vault-0000013764"
 source_material:
   work: null
   author: null
@@ -224,7 +629,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -241,6 +645,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Coast of Utopia
@@ -337,7 +744,39 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 21 wins, 6 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2007 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
+| 2007 | Outstanding Set Design for a Play | Scott Pask | won |
+| 2007 | Outstanding Set Design for a Play | Bob Crowley | won |
+| 2007 | Outstanding Director of a Play | Jack O'Brien | won |
+| 2007 | Outstanding Featured Actress in a Play | Martha Plimpton | won |
+| 2007 | Outstanding Featured Actor in a Play | Billy Crudup | nominated |
+| 2007 | Outstanding Play | Tom Stoppard | won |
+| 2007 | Outstanding Costume Design | Catherine Zuber | won |
+| 2007 | Outstanding Lighting Design for a Play | Brian MacDevitt | won |
+| 2007 | Outstanding Lighting Design for a Play | Kenneth Posner | won |
+| 2007 | Outstanding Lighting Design for a Play | Natasha Katz | won |
+| 2007 | Outstanding Music in a Play | Mark Bennett | won |
+| 2007 | Outstanding Sound Design | Mark Bennett | nominated |
+| 2007 | Distinguished Production of a Play | The Coast of Utopia | won |
+| 2007 | Best Play | Tom Stoppard | won |
+| 2007 | Outstanding Director of a Play | Jack O'Brien | won |
+| 2007 | Outstanding Set Design | Scott Pask | won |
+| 2007 | Outstanding Set Design | Bob Crowley | won |
+| 2007 | Outstanding Costume Design | Catherine Zuber | won |
+| 2007 | Outstanding Lighting Design | Brian MacDevitt | won |
+| 2007 | Outstanding Lighting Design | Kenneth Posner | won |
+| 2007 | Outstanding Lighting Design | Natasha Katz | won |
+| 2007 | Outstanding Actor in a Play | Brían F. O'Byrne | nominated |
+| 2007 | Outstanding Actress in a Play | Jennifer Ehle | nominated |
+| 2007 | Outstanding Featured Actor in a Play | Billy Crudup | nominated |
+| 2007 | Outstanding Featured Actress in a Play | Martha Plimpton | won |
+| 2007 | Outstanding New Broadway Play | The Coast of Utopia | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -357,7 +796,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-cast`, `no-understudies`
 
@@ -366,3 +804,4 @@ Flags: `no-cast`, `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Coast of Utopia](https://en.wikipedia.org/wiki/The_Coast_of_Utopia) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

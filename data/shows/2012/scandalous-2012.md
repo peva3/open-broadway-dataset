@@ -662,6 +662,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330424-2013-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2013
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "Scandalous: The Life and Trials of Aimee Semple McPherson"
+    production_ids:
+      - "bway-330424"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/scandalous-the-life-and-trials-of-aimee-semple-mcpherson-neil-simon-theatre-vault-0000013969"
 source_material:
   work: null
   author: null
@@ -689,6 +704,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -914,13 +932,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Musical) | Carolee Carmello | nominated |
+| 2013 | Outstanding Actress in a Musical | Carolee Carmello | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -942,3 +961,4 @@ No plot summary recorded.
 - `wikipedia` — [Scandalous: The Life and Trials of Aimee Semple McPherson](https://en.wikipedia.org/wiki/Scandalous%3A_The_Life_and_Trials_of_Aimee_Semple_McPherson) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

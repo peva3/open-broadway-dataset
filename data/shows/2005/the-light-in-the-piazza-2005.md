@@ -1105,6 +1105,381 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-5589-2005-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2005
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Light in the Piazza"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2005
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2005
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Adam Guettel"
+    recipient_type: "person"
+    person_id: "784"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-orchestrations-02"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Ted Sperling"
+    recipient_type: "person"
+    person_id: "103286"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2005
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Adam Guettel"
+    recipient_type: "person"
+    person_id: "784"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sarah Uriarte Berry"
+    recipient_type: "person"
+    person_id: "98820"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2005
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Light in the Piazza"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2005
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Light in the Piazza"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2005
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sarah Uriarte Berry"
+    recipient_type: "person"
+    person_id: "98820"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Mark Harelik"
+    recipient_type: "person"
+    person_id: "74653"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Berresse"
+    recipient_type: "person"
+    person_id: "78466"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Victoria Clark"
+    recipient_type: "person"
+    person_id: "107276"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
+  - id: "playbill-5589-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Christopher Akerlind"
+    recipient_type: "person"
+    person_id: "18002"
+    productions:
+      - "The Light in the Piazza"
+    production_ids:
+      - "bway-5589"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-light-in-the-piazza-vivian-beaumont-theatre-vault-0000011218"
 source_material:
   work: null
   author: null
@@ -1132,6 +1507,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1386,9 +1764,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 5 nominations.
+Awards: 15 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Musical) | Victoria Clark | won |
 | 2005 | Actor (Featured Role – Musical) | Matthew Morrison | nominated |
@@ -1401,8 +1779,33 @@ Tony Awards: 6 wins, 5 nominations.
 | 2005 | Orchestrations | Ted Sperling, Adam Guettel and Bruce Coughlin | won |
 | 2005 | Original Musical Score | The Light in the Piazza | won |
 | 2005 | Scenic Design (Musical) | Michael Yeargan | won |
+| 2005 | Outstanding Musical | The Light in the Piazza | nominated |
+| 2005 | Outstanding Actress in a Musical | Victoria Clark | won |
+| 2005 | Outstanding Director of a Musical | Bartlett Sher | nominated |
+| 2005 | Outstanding Set Design for a Musical | Michael Yeargan | won |
+| 2005 | Outstanding Sound Design | Acme Sound Partners | nominated |
+| 2005 | Outstanding Orchestrations | Adam Guettel | won |
+| 2005 | Outstanding Orchestrations | Bruce Coughlin | won |
+| 2005 | Outstanding Orchestrations | Ted Sperling | won |
+| 2005 | Outstanding Actor in a Musical | Matthew Morrison | nominated |
+| 2005 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 2005 | Outstanding Music | Adam Guettel | won |
+| 2005 | Outstanding Lighting Design | Christopher Akerlind | won |
+| 2005 | Outstanding Featured Actress in a Musical | Sarah Uriarte Berry | nominated |
+| 2005 | Distinguished Production of a Musical | The Light in the Piazza | nominated |
+| 2005 | Outstanding New Broadway Musical | The Light in the Piazza | nominated |
+| 2005 | Outstanding Set Design | Michael Yeargan | nominated |
+| 2005 | Outstanding Director of a Musical | Bartlett Sher | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Kelli O'Hara | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Sarah Uriarte Berry | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Matthew Morrison | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Mark Harelik | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Michael Berresse | nominated |
+| 2005 | Outstanding Actress in a Musical | Victoria Clark | won |
+| 2005 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 2005 | Outstanding Lighting Design | Christopher Akerlind | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1432,3 +1835,4 @@ No matter what Margaret tries, her daughter refuses to give her an inch, culmina
 - `wikipedia` — [The Light in the Piazza (musical)](https://en.wikipedia.org/wiki/The_Light_in_the_Piazza_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

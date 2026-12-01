@@ -429,6 +429,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-323879-1986-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1986
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Lily Tomlin"
+    recipient_type: "person"
+    person_id: "67671"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1986
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Otts Munderloh"
+    recipient_type: "person"
+    person_id: "86389"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1986
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "Lily Tomlin"
+    recipient_type: "person"
+    person_id: "67671"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-unique-theatrical-experience-01"
+    award: "Unique Theatrical Experience"
+    year: 1986
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "Jane Wagner"
+    recipient_type: "person"
+    person_id: "52792"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-special-citation-00"
+    award: "Special Citation"
+    year: 1986
+    category: "Special Citation"
+    result: "won"
+    recipient: "Lily Tomlin"
+    recipient_type: "person"
+    person_id: "67671"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-special-citation-01"
+    award: "Special Citation"
+    year: 1986
+    category: "Special Citation"
+    result: "won"
+    recipient: "Jane Wagner"
+    recipient_type: "person"
+    person_id: "52792"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
+  - id: "playbill-323879-1986-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1986
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Lily Tomlin"
+    recipient_type: "person"
+    person_id: "67671"
+    productions:
+      - "The Search for Signs of Intelligent Life in the Universe"
+    production_ids:
+      - "bway-323879"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-search-for-signs-of-intelligent-life-in-the-universe-plymouth-theatre-vault-0000009565"
 source_material:
   work: null
   author: null
@@ -459,6 +564,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -596,13 +704,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 8 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actress (Play) | Lily Tomlin | won |
+| 1986 | Outstanding Actress in a Play | Lily Tomlin | won |
+| 1986 | Outstanding Music in a Play | Otts Munderloh | won |
+| 1986 | Unique Theatrical Experience | Lily Tomlin | won |
+| 1986 | Unique Theatrical Experience | Jane Wagner | won |
+| 1986 | Special Citation | Lily Tomlin | won |
+| 1986 | Special Citation | Jane Wagner | won |
+| 1986 | Outstanding Actress in a Play | Lily Tomlin | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -628,3 +743,4 @@ Flags: `no-understudies`
 - `wikipedia` — [The Search for Signs of Intelligent Life in the Universe](https://en.wikipedia.org/wiki/The_Search_for_Signs_of_Intelligent_Life_in_the_Universe) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

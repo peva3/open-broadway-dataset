@@ -262,7 +262,37 @@ wikipedia:
   summary: "The Night of the Iguana is a stage play written by American author Tennessee Williams. It is based on his 1948 short story. In 1959, Williams staged it as a one-act play, and over the next two years he developed it into a full-length play, producing two different versions in 1959 and 1960, and then arriving at the three-act version that premiered on Broadway in 1961. Two film adaptations have been made: The Oscar-winning 1964 film directed by John Huston and starring Richard Burton, Ava Gardner, and Deborah Kerr, and a 2000 Croatian production."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323579-1977-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1977
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Dorothy McGuire"
+    recipient_type: "person"
+    person_id: "25281"
+    productions:
+      - "The Night of the Iguana"
+    production_ids:
+      - "bway-323579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-night-of-the-iguana-circle-in-the-square-theatre-vault-0000013059"
+  - id: "playbill-323579-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Richard Chamberlain"
+    recipient_type: "person"
+    person_id: "92591"
+    productions:
+      - "The Night of the Iguana"
+    production_ids:
+      - "bway-323579"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-night-of-the-iguana-circle-in-the-square-theatre-vault-0000013059"
 source_material:
   work: null
   author: null
@@ -276,7 +306,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -290,6 +319,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Night of the Iguana
@@ -428,7 +460,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1977 | Outstanding Actress in a Play | Dorothy McGuire | nominated |
+| 1977 | Outstanding Actor in a Play | Richard Chamberlain | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -445,7 +484,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -453,3 +491,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night of the Iguana](https://en.wikipedia.org/wiki/The_Night_of_the_Iguana) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

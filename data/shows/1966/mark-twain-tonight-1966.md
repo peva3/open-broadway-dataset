@@ -107,6 +107,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "playbill-321552-1966-special-citation-00"
+    award: "Special Citation"
+    year: 1966
+    category: "Special Citation"
+    result: "won"
+    recipient: "Hal Holbrook"
+    recipient_type: "person"
+    person_id: "42902"
+    productions:
+      - "Mark Twain Tonight!"
+    production_ids:
+      - "bway-321552"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mark-twain-tonight-longacre-theatre-vault-0000006920"
 source_material:
   work: null
   author: null
@@ -137,6 +152,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -236,13 +254,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Actor (Play) | Hal Holbrook | won |
+| 1966 | Special Citation | Hal Holbrook | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -269,3 +288,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mark Twain Tonight!](https://en.wikipedia.org/wiki/Mark_Twain_Tonight%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

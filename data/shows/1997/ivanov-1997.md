@@ -496,6 +496,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-324458-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
+  - id: "playbill-324458-1998-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1998
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
+  - id: "playbill-324458-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
+  - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1998
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Max Wright"
+    recipient_type: "person"
+    person_id: "77444"
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
+  - id: "playbill-324458-1998-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1998
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Alfred Molina"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
+  - id: "playbill-324458-1998-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1998
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Anton Chekhov"
+    recipient_type: "person"
+    person_id: "pbp-antonchekhov"
+    productions:
+      - "Ivanov"
+    production_ids:
+      - "bway-324458"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ivanov-vivian-beaumont-theatre-vault-0000011236"
 source_material:
   work: null
   author: null
@@ -519,6 +609,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -709,13 +802,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Play) | Max Wright | nominated |
+| 1998 | Outstanding Costume Design | Catherine Zuber | nominated |
+| 1998 | Outstanding Set Design for a Play | John Lee Beatty | nominated |
+| 1998 | Outstanding Featured Actress in a Play | Marian Seldes | nominated |
+| 1998 | Outstanding Featured Actor in a Play | Max Wright | nominated |
+| 1998 | Outstanding Featured Actor in a Play | Alfred Molina | won |
+| 1998 | Outstanding Revival of a Play | Anton Chekhov | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -738,3 +837,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

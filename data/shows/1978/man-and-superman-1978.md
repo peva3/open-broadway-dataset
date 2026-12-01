@@ -299,6 +299,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-323599-1979-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1979
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Laurie Kennedy"
+    recipient_type: "person"
+    person_id: "65193"
+    productions:
+      - "Man and Superman"
+    production_ids:
+      - "bway-323599"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
+  - id: "playbill-323599-1979-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1979
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Nicholas Woodeson"
+    recipient_type: "person"
+    person_id: "84628"
+    productions:
+      - "Man and Superman"
+    production_ids:
+      - "bway-323599"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
+  - id: "playbill-323599-1979-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Stephen Porter"
+    recipient_type: "person"
+    person_id: "101373"
+    productions:
+      - "Man and Superman"
+    production_ids:
+      - "bway-323599"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
+  - id: "playbill-323599-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Laurie Kennedy"
+    recipient_type: "person"
+    person_id: "65193"
+    productions:
+      - "Man and Superman"
+    production_ids:
+      - "bway-323599"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/man-and-superman-circle-in-the-square-theatre-vault-0000003282"
 source_material:
   work: null
   author: null
@@ -326,6 +386,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -470,13 +533,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actress (Featured Role – Play) | Laurie Kennedy | nominated |
+| 1979 | Outstanding Featured Actress in a Play | Laurie Kennedy | nominated |
+| 1979 | Outstanding Featured Actor in a Play | Nicholas Woodeson | nominated |
+| 1979 | Outstanding Director of a Play | Stephen Porter | nominated |
+| 1979 | Theatre World Award | Laurie Kennedy | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -501,3 +568,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Man and Superman](https://en.wikipedia.org/wiki/Man_and_Superman) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

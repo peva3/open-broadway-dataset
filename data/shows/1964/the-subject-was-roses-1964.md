@@ -279,6 +279,51 @@ awards:
     note: "by Frank Gilroy. Produced by Edgar Lansbury"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-323109-1965-best-play-00"
+    award: "Best Play"
+    year: 1965
+    category: "Best Play"
+    result: "won"
+    recipient: "Frank D. Gilroy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-subject-was-roses-royale-theatre-vault-0000010230"
+  - id: "playbill-323109-1964-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1964
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Frank D. Gilroy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-subject-was-roses-royale-theatre-vault-0000010230"
+  - id: "playbill-323109-1965-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1965
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Frank D. Gilroy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Subject Was Roses"
+    production_ids:
+      - "bway-323109"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-subject-was-roses-royale-theatre-vault-0000010230"
 source_material:
   work: null
   author: null
@@ -306,6 +351,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -435,17 +483,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 5 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Featured Role – Play) | Jack Albertson | won |
 | 1965 | Actor (Featured Role – Play) | Martin Sheen | nominated |
 | 1965 | Author (Play) | Frank Gilroy | nominated |
 | 1965 | Director (Play) | Ulu Grosbard | nominated |
 | 1965 | Play | The Subject Was Roses | won |
+| 1965 | Best Play | Frank D. Gilroy | won |
+| 1964 | John Gassner Award | Frank D. Gilroy | won |
+| 1965 | Pulitzer Prize for Drama | Frank D. Gilroy | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -470,3 +521,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Subject Was Roses](https://en.wikipedia.org/wiki/The_Subject_Was_Roses) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

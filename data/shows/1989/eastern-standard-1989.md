@@ -276,6 +276,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-323928-1989-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1989
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Peter Frechette"
+    recipient_type: "person"
+    person_id: "89157"
+    productions:
+      - "Eastern Standard"
+    production_ids:
+      - "bway-323928"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
+  - id: "playbill-323928-1989-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1989
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Peter Frechette"
+    recipient_type: "person"
+    person_id: "89157"
+    productions:
+      - "Eastern Standard"
+    production_ids:
+      - "bway-323928"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
+  - id: "playbill-323928-1989-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1989
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Dylan Baker"
+    recipient_type: "person"
+    person_id: "25998"
+    productions:
+      - "Eastern Standard"
+    production_ids:
+      - "bway-323928"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
+  - id: "playbill-323928-1989-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1989
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Frechette"
+    recipient_type: "person"
+    person_id: "89157"
+    productions:
+      - "Eastern Standard"
+    production_ids:
+      - "bway-323928"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eastern-standard-john-golden-theatre-vault-0000008392"
 source_material:
   work: null
   author: null
@@ -303,6 +363,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -449,13 +512,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 4 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Featured Role – Play) | Peter Frechette | nominated |
+| 1989 | Outstanding Featured Actor in a Play | Peter Frechette | won |
+| 1989 | Outstanding Debut Performance | Peter Frechette | won |
+| 1989 | Theatre World Award | Dylan Baker | won |
+| 1989 | Theatre World Award | Peter Frechette | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -478,3 +545,4 @@ In the second act, six months have elapsed, and the sextet are spending the week
 - `wikipedia` — [Eastern Standard](https://en.wikipedia.org/wiki/Eastern_Standard) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

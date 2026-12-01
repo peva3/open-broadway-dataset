@@ -539,6 +539,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332063-2018-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2018
+    category: "Outstanding Costume Design of a Play"
+    result: "won"
+    recipient: "Jonathan Fensom"
+    recipient_type: "person"
+    person_id: "59128"
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2018
+    category: "Outstanding Lighting Design for a Play"
+    result: "nominated"
+    recipient: "Paul Russell"
+    recipient_type: "person"
+    person_id: "87959"
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2018
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Campbell Young Associates"
+    recipient_type: "person"
+    person_id: "14111"
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2018
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Claire van Kampen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-new-broadway-play-01"
+    award: "Outstanding New Broadway Play"
+    year: 2018
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Sonia Friedman Productions"
+    recipient_type: "person"
+    person_id: "100523"
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2018
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Russell"
+    recipient_type: "person"
+    person_id: "87959"
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
+  - id: "playbill-332063-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Claire van Kampen"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Farinelli and the King"
+    production_ids:
+      - "bway-332063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/farinelli-and-the-king-belasco-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -565,6 +670,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -744,17 +852,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Play) | Mark Rylance | nominated |
 | 2018 | Costume Design (Play) | Jonathan Fensom | nominated |
 | 2018 | Lighting Design (Play) | Paul Russell | nominated |
 | 2018 | Play | Farinelli and the King | nominated |
 | 2018 | Scenic Design (Play) | Jonathan Fensom | nominated |
+| 2018 | Outstanding Costume Design of a Play | Jonathan Fensom | won |
+| 2018 | Outstanding Lighting Design for a Play | Paul Russell | nominated |
+| 2018 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
+| 2018 | Outstanding New Broadway Play | Claire van Kampen | nominated |
+| 2018 | Outstanding New Broadway Play | Sonia Friedman Productions | nominated |
+| 2018 | Outstanding Lighting Design | Paul Russell | nominated |
+| 2018 | Outstanding Orchestrations | Claire van Kampen | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -781,3 +896,4 @@ Rich, who has appeared from time to time commenting on developments in the theat
 - `wikipedia` — [Farinelli and the King](https://en.wikipedia.org/wiki/Farinelli_and_the_King) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

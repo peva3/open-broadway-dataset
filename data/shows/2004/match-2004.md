@@ -328,6 +328,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11488-2004-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2004
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Match"
+    production_ids:
+      - "bway-11488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
+  - id: "playbill-11488-2004-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2004
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Match"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Match"
+    production_ids:
+      - "bway-11488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
+  - id: "playbill-11488-2004-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2004
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Match"
+    production_ids:
+      - "bway-11488"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/match-plymouth-theatre-vault-0000009545"
 source_material:
   work: null
   author: null
@@ -355,6 +400,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -523,13 +571,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Play) | Frank Langella | nominated |
+| 2004 | Outstanding Actor in a Play | Frank Langella | nominated |
+| 2004 | Outstanding New Broadway Play | Match | nominated |
+| 2004 | Outstanding Actor in a Play | Frank Langella | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -551,3 +602,4 @@ Tobi is an aging dancer, choreographer and teacher who enjoys knitting. His quie
 - `wikipedia` — [Match (play)](https://en.wikipedia.org/wiki/Match_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

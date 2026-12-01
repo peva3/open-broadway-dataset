@@ -2124,6 +2124,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-5951-1987-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1987
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Martin Johns"
+    recipient_type: "person"
+    person_id: "75286"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1987
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Curtis"
+    recipient_type: "person"
+    person_id: "5232"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Douglas Furber"
+    recipient_type: "person"
+    person_id: "25665"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Noel Gay"
+    recipient_type: "person"
+    person_id: "85093"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-music-02"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-music-03"
+    award: "Outstanding Music"
+    year: 1987
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Fry"
+    recipient_type: "person"
+    person_id: "101268"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1987
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Chris Walker"
+    recipient_type: "person"
+    person_id: "17780"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1987
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Me and My Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1987
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Lindsay"
+    recipient_type: "person"
+    person_id: "94427"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Lindsay"
+    recipient_type: "person"
+    person_id: "94427"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1987
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1987
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Tim Jerome"
+    recipient_type: "person"
+    person_id: "pbp-timjerome"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1987
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Jane Summerhays"
+    recipient_type: "person"
+    person_id: "52771"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1987
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1987
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Douglas Furber"
+    recipient_type: "person"
+    person_id: "25665"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 1987
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "L. Arthur Rose"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 1987
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Mike Ockrent"
+    recipient_type: "person"
+    person_id: "79629"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-outstanding-book-of-a-musical-03"
+    award: "Outstanding Book of a Musical"
+    year: 1987
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Stephen Fry"
+    recipient_type: "person"
+    person_id: "101268"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-best-musical-00"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Douglas Furber"
+    recipient_type: "person"
+    person_id: "25665"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-best-musical-01"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "L. Arthur Rose"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-best-musical-02"
+    award: "Best Musical"
+    year: 1987
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Noel Gay"
+    recipient_type: "person"
+    person_id: "85093"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
+  - id: "playbill-5951-1987-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1987
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Lindsay"
+    recipient_type: "person"
+    person_id: "94427"
+    productions:
+      - "Me and My Girl"
+    production_ids:
+      - "bway-5951"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/me-and-my-girl-marquis-theatre-vault-0000008199"
 source_material:
   work: null
   author: null
@@ -2151,6 +2481,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2457,9 +2790,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 10 nominations.
+Awards: 16 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Actor (Musical) | Robert Lindsay | won |
 | 1987 | Actress (Musical) | Maryann Plunkett | won |
@@ -2474,8 +2807,30 @@ Tony Awards: 3 wins, 10 nominations.
 | 1987 | Musical | Me and My Girl | nominated |
 | 1987 | Original Musical Score | Me and My Girl | nominated |
 | 1987 | Scenic Designer | Martin Johns | nominated |
+| 1987 | Outstanding Set Design | Martin Johns | nominated |
+| 1987 | Outstanding Costume Design | Ann Curtis | nominated |
+| 1987 | Outstanding Music | Douglas Furber | won |
+| 1987 | Outstanding Music | Noel Gay | won |
+| 1987 | Outstanding Music | Mike Ockrent | won |
+| 1987 | Outstanding Music | Stephen Fry | won |
+| 1987 | Outstanding Orchestrations | Chris Walker | nominated |
+| 1987 | Outstanding Musical | Me and My Girl | nominated |
+| 1987 | Outstanding Actor in a Musical | Robert Lindsay | won |
+| 1987 | Theatre World Award | Robert Lindsay | won |
+| 1987 | Outstanding Actress in a Musical | Maryann Plunkett | nominated |
+| 1987 | Outstanding Featured Actor in a Musical | Tim Jerome | nominated |
+| 1987 | Outstanding Featured Actress in a Musical | Jane Summerhays | won |
+| 1987 | Outstanding Director of a Musical | Mike Ockrent | won |
+| 1987 | Outstanding Book of a Musical | Douglas Furber | won |
+| 1987 | Outstanding Book of a Musical | L. Arthur Rose | won |
+| 1987 | Outstanding Book of a Musical | Mike Ockrent | won |
+| 1987 | Outstanding Book of a Musical | Stephen Fry | won |
+| 1987 | Best Musical | Douglas Furber | nominated |
+| 1987 | Best Musical | L. Arthur Rose | nominated |
+| 1987 | Best Musical | Noel Gay | nominated |
+| 1987 | Theatre World Award | Robert Lindsay | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2505,3 +2860,4 @@ Bill constantly bemoans his separation from Sally.  Preparing another party for 
 - `wikipedia` — [Me and My Girl](https://en.wikipedia.org/wiki/Me_and_My_Girl) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

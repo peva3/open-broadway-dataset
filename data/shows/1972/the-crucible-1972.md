@@ -358,7 +358,22 @@ wikipedia:
   summary: "The Crucible is a 1953 play by the American playwright Arthur Miller. It is a dramatized and partially fictionalized story of the Salem witch trials that took place in the Province of Massachusetts Bay from 1692 to 1693. Miller wrote the play as an allegory for McCarthyism, when the United States government persecuted people accused of being communists. Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended.\nThe play was first performed at the Martin Beck Theatre on Broadway on January 22, 1953, starring E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that this production was too stylized and cold, and the reviews for it were largely hostile (although The New York Times noted \"a powerful play [in a] driving performance\"). The production won the 1953 Tony Award for Best Play. A year later, a new production succeeded and the play became a classic. It is regarded as a central work in the canon of American drama."
   plot: "In Salem, Province of Massachusetts Bay, Puritan colonists lead an isolated theocracy in constant conflict with Native Americans. The story begins with Betty Parris lying motionless in an attic. The previous evening, her father Samuel Parris witnessed her, some other girls, and his slave Tituba dancing in the forest while naked. The village becomes rife with rumors of witchcraft. Parris is concerned that the event will cause him to be removed from his position as the town's preacher. He questions his niece and adopted daughter Abigail Williams. Abigail denies that her and the girls were engaged in witchcraft. Afterwards, Thomas Putnam and his wife Ann arrive. At the Putnams' urging, Parris reluctantly reveals that he has invited John Hale to investigate. Betty attempts to jump out of the window, and Abigail coerces the others to \"stick to their story\" of merely dancing in the woods. They comply out of fear of being labelled witches, despite trying to conjure a curse against Elizabeth Proctor that night. Betty then passes out. \nJohn Proctor, Elizabeth's husband, arrives and sends the other girls out and confronts Abigail, who denies allegations of witchcraft. It is revealed that Abigail once worked as a servant for the Proctors, and that she and John had an affair, for which she was fired. Abigail still harbors feelings for John and believes they are reciprocated, but John denies this. Abigail angrily mocks John for denying his true feelings for her. Meanwhile, Betty bolts upright and begins screaming. Parris runs back into the bedroom and various villagers arrive. Abigail, standing quietly in a corner, witnesses them bickering over witchcraft, Betty's health, and Parris' pay as minister.\nJohn Hale arrives and questions Parris, Abigail and Tituba over the girls' activities in the woods. Abigail claims Tituba forced her to drink blood; Tituba instead states that Abigail begged her to conjure a deadly curse. Parris threatens to whip Tituba to death if she does not confess to witchcraft. Tituba breaks down and falsely claims that the Devil is bewitching her and others in town and accuses Sarah Osborne and Sarah Good of witchcraft. Mrs. Putnam identifies Osborne as her former midwife and asserts that she must have killed her children. Abigail decides to play along with Tituba in order to prevent others from discovering her affair with Proctor. She leaps up, begins contorting wildly, and names Osborne, Good, and Bridget Bishop as having been \"dancing with the devil\". Betty suddenly rises and begins mimicking Abigail's movements and words, and accuses George Jacobs. The three continue with their accusations as Hale orders the arrest of the named people and sends for judges to try them.\n\nJohn and Elizabeth are incredulous that nearly forty people have been arrested for witchcraft. John knows that these allegations are untrue, as Abigail told him such, but is unsure of how to confess without revealing their affair. Elizabeth is disconcerted to learn her husband was alone with Abigail, who she believes still lusts after him. Mary Warren, the Proctors' servant, arrives at the Proctors' home and gives Elizabeth a poppet that she made while serving as a court witness. She reveals that 39 of the accused have been arrested so far, and might be hanged. She also reveals that Goody Osborne will be hanged, but Sarah Good's life is safe, as she confessed that she made a compact with Lucifer to torment Christians. Angered that Mary is neglecting her duties, John threatens to beat her. Mary retorts that she is now an official in the court, and that she must appear there on a daily basis. It is revealed that Elizabeth was to be arrested until Mary spoke in her defense. Mary refuses to identify Elizabeth's accuser, but Elizabeth surmises accurately that it was Abigail. She implores John to tell the court that the witchcraft allegations are false. John is reluctant, fearing that doing so will require him to reveal his affair.\nHale arrives at the …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322129-1972-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1972
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Foxworth"
+    recipient_type: "person"
+    person_id: "94121"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-322129"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-vivian-beaumont-theatre-vault-0000011284"
 source_material:
   work: null
   author: null
@@ -372,7 +387,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -386,6 +400,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Crucible
@@ -527,7 +544,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1972 | Theatre World Award | Robert Foxworth | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -549,7 +572,6 @@ Hale arrives at the …
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -557,3 +579,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -677,6 +677,246 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331409-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2016
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Fitz Patton"
+    recipient_type: "person"
+    person_id: "33792"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2016
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Cassie Beck"
+    recipient_type: "person"
+    person_id: "15270"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-01"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-02"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Lauren Klein"
+    recipient_type: "person"
+    person_id: "65077"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-03"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Reed Birney"
+    recipient_type: "person"
+    person_id: "91940"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-04"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Arian Moayed"
+    recipient_type: "person"
+    person_id: "6520"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-ensemble-performance-05"
+    award: "Outstanding Ensemble Performance"
+    year: 2016
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Sarah Steele"
+    recipient_type: "person"
+    person_id: "98809"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2016
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Stephen Karam"
+    recipient_type: "person"
+    person_id: "101307"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2016
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "The Humans"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-best-play-00"
+    award: "Best Play"
+    year: 2016
+    category: "Best Play"
+    result: "won"
+    recipient: "Stephen Karam"
+    recipient_type: "person"
+    person_id: "101307"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2016
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Humans"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2016
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jayne Houdyshell"
+    recipient_type: "person"
+    person_id: "53388"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
+  - id: "playbill-331409-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Reed Birney"
+    recipient_type: "person"
+    person_id: "91940"
+    productions:
+      - "The Humans"
+    production_ids:
+      - "bway-331409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-humans-helen-hayes-theatre-vault-0000014154"
 source_material:
   work: null
   author: null
@@ -704,6 +944,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,9 +1119,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 16 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Featured Role – Play) | Reed Birney | won |
 | 2016 | Actress (Featured Role – Play) | Jayne Houdyshell | won |
@@ -886,8 +1129,24 @@ Tony Awards: 4 wins, 2 nominations.
 | 2016 | Lighting Design (Play) | Justin Townsend | nominated |
 | 2016 | Play | The Humans | won |
 | 2016 | Scenic Design (Play) | David Zinn | won |
+| 2016 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2016 | Outstanding Sound Design of a Play | Fitz Patton | won |
+| 2016 | Outstanding Lighting Design for a Play | Justin Townsend | won |
+| 2016 | Outstanding Ensemble Performance | Cassie Beck | won |
+| 2016 | Outstanding Ensemble Performance | Jayne Houdyshell | won |
+| 2016 | Outstanding Ensemble Performance | Lauren Klein | won |
+| 2016 | Outstanding Ensemble Performance | Reed Birney | won |
+| 2016 | Outstanding Ensemble Performance | Arian Moayed | won |
+| 2016 | Outstanding Ensemble Performance | Sarah Steele | won |
+| 2016 | Outstanding Play | Stephen Karam | won |
+| 2016 | Distinguished Production of a Play | The Humans | won |
+| 2016 | Best Play | Stephen Karam | won |
+| 2016 | Outstanding New Broadway Play | The Humans | won |
+| 2016 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 2016 | Outstanding Actress in a Play | Jayne Houdyshell | nominated |
+| 2016 | Outstanding Actor in a Play | Reed Birney | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -909,3 +1168,4 @@ No plot summary recorded.
 - `wikipedia` — [The Humans](https://en.wikipedia.org/wiki/The_Humans) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

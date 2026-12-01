@@ -806,6 +806,276 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-7400-1979-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1979
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Larry Fuller"
+    recipient_type: "person"
+    person_id: "64698"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1979
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Franne Lee"
+    recipient_type: "person"
+    person_id: "36234"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1979
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Ken Jennings"
+    recipient_type: "person"
+    person_id: "63174"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1979
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Merle Louise"
+    recipient_type: "person"
+    person_id: "78268"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1979
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1979
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1979
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1979
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1979
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1979
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1979
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Len Cariou"
+    recipient_type: "person"
+    person_id: "65919"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1979
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1979
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-best-musical-00"
+    award: "Best Musical"
+    year: 1979
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-best-musical-01"
+    award: "Best Musical"
+    year: 1979
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1979
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sarah Rice"
+    recipient_type: "person"
+    person_id: "98789"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
+  - id: "playbill-7400-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ken Jennings"
+    recipient_type: "person"
+    person_id: "63174"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7400"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-uris-theatre-vault-0000011061"
 source_material:
   work: null
   author: null
@@ -833,6 +1103,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1074,9 +1347,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 8 wins, 1 nomination.
+Awards: 22 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Musical) | Len Cariou | won |
 | 1979 | Actress (Musical) | Angela Lansbury | won |
@@ -1087,8 +1360,26 @@ Tony Awards: 8 wins, 1 nomination.
 | 1979 | Musical | Sweeney Todd | won |
 | 1979 | Original Musical Score | Sweeney Todd | won |
 | 1979 | Scenic Designer | Eugene Lee | won |
+| 1979 | Outstanding Choreography | Larry Fuller | nominated |
+| 1979 | Outstanding Costume Design | Franne Lee | nominated |
+| 1979 | Outstanding Featured Actor in a Musical | Ken Jennings | won |
+| 1979 | Outstanding Featured Actress in a Musical | Merle Louise | won |
+| 1979 | Outstanding Lighting Design | Ken Billington | nominated |
+| 1979 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1979 | Outstanding Music | Stephen Sondheim | won |
+| 1979 | Outstanding Set Design | Eugene Lee | nominated |
+| 1979 | Outstanding Book of a Musical | Hugh Wheeler | won |
+| 1979 | Outstanding Musical | Sweeney Todd | won |
+| 1979 | Outstanding Actor in a Musical | Len Cariou | won |
+| 1979 | Outstanding Actress in a Musical | Angela Lansbury | won |
+| 1979 | Outstanding Director of a Musical | Harold Prince | won |
+| 1979 | Best Musical | Stephen Sondheim | won |
+| 1979 | Best Musical | Hugh Wheeler | won |
+| 1979 | Outstanding New Broadway Musical | Sweeney Todd | won |
+| 1979 | Theatre World Award | Sarah Rice | won |
+| 1979 | Theatre World Award | Ken Jennings | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1113,3 +1404,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

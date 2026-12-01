@@ -858,6 +858,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "playbill-4091-1970-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1970
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1970
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "George Furth"
+    recipient_type: "person"
+    person_id: "38761"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1970
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1970
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1970
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-best-musical-00"
+    award: "Best Musical"
+    year: 1970
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-best-musical-01"
+    award: "Best Musical"
+    year: 1970
+    category: "Best Musical"
+    result: "won"
+    recipient: "George Furth"
+    recipient_type: "person"
+    person_id: "38761"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1970
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
+  - id: "playbill-4091-1970-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1970
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Susan Browning"
+    recipient_type: "person"
+    person_id: "102044"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-4091"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/company-alvin-theatre-vault-0000000885"
 source_material:
   work: null
   author: null
@@ -885,6 +1020,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1096,9 +1234,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 8 nominations.
+Awards: 16 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actor (Musical) | Larry Kert | nominated |
 | 1971 | Actress (Musical) | Susan Browning | nominated |
@@ -1115,8 +1253,17 @@ Tony Awards: 7 wins, 8 nominations.
 | 1971 | Original Musical Score | Stephen Sondheim | won |
 | 1971 | Producer (Musical) | Harold Prince | won |
 | 1971 | Scenic Designer | Boris Aronson | won |
+| 1970 | Outstanding Director | Harold Prince | won |
+| 1970 | Outstanding Book of a Musical | George Furth | won |
+| 1970 | Outstanding Music | Stephen Sondheim | won |
+| 1970 | Outstanding Set Design | Boris Aronson | won |
+| 1970 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1970 | Best Musical | Stephen Sondheim | won |
+| 1970 | Best Musical | George Furth | won |
+| 1970 | Outstanding Musical | Company | won |
+| 1970 | Theatre World Award | Susan Browning | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1141,3 +1288,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

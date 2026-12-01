@@ -167,7 +167,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-3376-1987-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 1987
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Barbara Cook"
+    recipient_type: "person"
+    person_id: "8186"
+    productions:
+      - "Barbara Cook: A Concert for the Theatre"
+    production_ids:
+      - "bway-3376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barbara-cook-a-concert-for-the-theatre-ambassador-theatre-vault-0000000984"
+  - id: "playbill-3376-1987-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1987
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Wally Harper"
+    recipient_type: "person"
+    person_id: "108876"
+    productions:
+      - "Barbara Cook: A Concert for the Theatre"
+    production_ids:
+      - "bway-3376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barbara-cook-a-concert-for-the-theatre-ambassador-theatre-vault-0000000984"
 source_material:
   work: null
   author: null
@@ -182,7 +212,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -194,6 +223,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Barbara Cook: A Concert for the Theatre
@@ -328,7 +360,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1987 | Outstanding Solo Performance | Barbara Cook | won |
+| 1987 | Outstanding Orchestrations | Wally Harper | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -345,7 +384,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -353,3 +391,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

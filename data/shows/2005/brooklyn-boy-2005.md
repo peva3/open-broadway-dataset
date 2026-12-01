@@ -373,7 +373,37 @@ wikipedia:
   summary: "Brooklyn Boy is a play by American playwright Donald Margulies. The play premiered in 2004 at South Coast Repertory and then on Broadway in 2005."
   plot: "Novelist Eric Weiss, critically celebrated but unsuccessful, \"arrives\" when his new, autobiographical novel becomes a best-seller.  An outsider all his life, he is suddenly on the inside of everything: town cars, television studios, the Sunday book review.  But as his career takes off, his personal life stutters.\nHis father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the river Styx, wondering when Eric will produce his first grandchild. His former friends and neighbors in Brooklyn celebrate his success while simultaneously being suspicious about his attitude toward them–in life and in his novel. And his success, rather than oiling the waters of his marriage, troubles them for him and his writer-wife."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11453-2005-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2005
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Adam Arkin"
+    recipient_type: "person"
+    person_id: "753"
+    productions:
+      - "Brooklyn Boy"
+    production_ids:
+      - "bway-11453"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brooklyn-boy-biltmore-theatre-vault-0000001521"
+  - id: "playbill-11453-2005-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2005
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Brooklyn Boy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brooklyn Boy"
+    production_ids:
+      - "bway-11453"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brooklyn-boy-biltmore-theatre-vault-0000001521"
 source_material:
   work: null
   author: null
@@ -384,7 +414,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -401,6 +430,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Brooklyn Boy
@@ -583,7 +615,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Outstanding Actor in a Play | Adam Arkin | nominated |
+| 2005 | Outstanding New Broadway Play | Brooklyn Boy | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -599,10 +638,10 @@ His father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the riv
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brooklyn Boy](https://en.wikipedia.org/wiki/Brooklyn_Boy) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

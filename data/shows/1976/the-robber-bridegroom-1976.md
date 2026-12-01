@@ -403,6 +403,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-6902-1977-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1977
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Barry Bostwick"
+    recipient_type: "person"
+    person_id: "8512"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Robber Bridegroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1977
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1977
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Gerald Freedman"
+    recipient_type: "person"
+    person_id: "39870"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1977
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Robert Waldman"
+    recipient_type: "person"
+    person_id: "94954"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1977
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Barbara Lang"
+    recipient_type: "person"
+    person_id: "8283"
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1977-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1977
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Douglas W. Schmidt"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1976-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1976
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "The Robber Bridegroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
+  - id: "playbill-6902-1976-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1976
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Robber Bridegroom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Robber Bridegroom"
+    production_ids:
+      - "bway-6902"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-robber-bridegroom-biltmore-theatre-vault-0000001546"
 source_material:
   work: null
   author: null
@@ -429,6 +579,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -600,15 +753,25 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actress (Featured Role – Musical) | Patti LuPone | nominated |
 | 1976 | Book (Musical) | The Robber Bridegroom | nominated |
 | 1977 | Actor (Musical) | Barry Bostwick | won |
+| 1977 | Outstanding Actor in a Musical | Barry Bostwick | nominated |
+| 1977 | Outstanding Musical | The Robber Bridegroom | nominated |
+| 1977 | Outstanding Choreography | Donald Saddler | nominated |
+| 1977 | Outstanding Director of a Musical | Gerald Freedman | nominated |
+| 1977 | Outstanding Music | Robert Waldman | nominated |
+| 1977 | Outstanding Lyrics | Alfred Uhry | nominated |
+| 1977 | Outstanding Featured Actress in a Musical | Barbara Lang | nominated |
+| 1977 | Outstanding Set Design | Douglas W. Schmidt | nominated |
+| 1976 | Unique Theatrical Experience | The Robber Bridegroom | nominated |
+| 1976 | Outstanding Musical | The Robber Bridegroom | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -638,3 +801,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Robber Bridegroom (musical)](https://en.wikipedia.org/wiki/The_Robber_Bridegroom_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

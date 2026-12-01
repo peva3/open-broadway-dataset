@@ -598,6 +598,51 @@ awards:
     note: "Author: Robert Askins Producers: Kevin McCollum, Broadway Global Ventures, CMC, Morris Berchard, Mariano V. Tolentino Jr., Stephanie Kramer, LAMS Productions, DeSimone/Winkler, Joan Raffe & Jhett Tolentino, Timothy Laczynski, Lily Fan, Ayal Miodovnik, Jam Theatricals, Ensemble Studio Theatre, MCC Theater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331133-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Steven Boyer"
+    recipient_type: "person"
+    person_id: "101630"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087"
+  - id: "playbill-331133-2015-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2015
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Hand to God"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087"
+  - id: "playbill-331133-2015-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2015
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Geneva Carr"
+    recipient_type: "person"
+    person_id: "38068"
+    productions:
+      - "Hand to God"
+    production_ids:
+      - "bway-331133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hand-to-god-booth-theatre-vault-0000014087"
 source_material:
   work: null
   author: null
@@ -625,6 +670,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -786,17 +834,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Play) | Steven Boyer | nominated |
 | 2015 | Actress (Play) | Geneva Carr | nominated |
 | 2015 | Actress (Featured Role – Play) | Sarah Stiles | nominated |
 | 2015 | Director (Play) | Moritz von Stuelpnagel | nominated |
 | 2015 | Play | Hand to God | nominated |
+| 2015 | Distinguished Performance | Steven Boyer | nominated |
+| 2015 | Distinguished Production of a Play | Hand to God | nominated |
+| 2015 | Theatre World Award | Geneva Carr | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -824,3 +875,4 @@ The rest of the group gathers in …
 - `wikipedia` — [Hand to God (play)](https://en.wikipedia.org/wiki/Hand_to_God_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

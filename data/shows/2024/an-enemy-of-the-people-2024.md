@@ -472,6 +472,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-adaptation-00"
+    award: "Outstanding Adaptation"
+    year: 2024
+    category: "Outstanding Adaptation"
+    result: "won"
+    recipient: "Amy Herzog"
+    recipient_type: "person"
+    person_id: "pbp-amyherzog"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "An Enemy of the People"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Sam Gold"
+    recipient_type: "person"
+    person_id: "98086"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Caleb Eberhardt"
+    recipient_type: "person"
+    person_id: "13992"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jeremy Strong"
+    recipient_type: "person"
+    person_id: "54758"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "An Enemy of the People"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Jeremy Strong"
+    recipient_type: "person"
+    person_id: "54758"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
+  - id: "playbill-pb-anenemyofthepeople-2024-03-03-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Michael Imperioli"
+    recipient_type: "person"
+    person_id: "pbp-michaelimperioli"
+    productions:
+      - "An Enemy of the People"
+    production_ids:
+      - "pb-anenemyofthepeople-2024-03-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-enemy-of-the-people-broadway-circle-in-the-square-theatre-2024"
 source_material:
   work: null
   author: null
@@ -498,6 +618,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -658,17 +781,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Play | An Enemy of the People | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Play | Jeremy Strong | won |
 | 2024 | Best Scenic Design of a Play | dots | nominated |
 | 2024 | Best Costume Design of a Play | David Zinn | nominated |
 | 2024 | Best Lighting Design of a Play | Isabella Byrd | nominated |
+| 2024 | Outstanding Adaptation | Amy Herzog | won |
+| 2024 | Outstanding Revival of a Play | An Enemy of the People | nominated |
+| 2024 | Outstanding Direction of a Play | Sam Gold | nominated |
+| 2024 | Distinguished Performance | Caleb Eberhardt | nominated |
+| 2024 | Distinguished Performance | Jeremy Strong | nominated |
+| 2024 | Outstanding Revival of a Play | An Enemy of the People | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Play | Jeremy Strong | nominated |
+| 2024 | Theatre World Award | Michael Imperioli | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -695,3 +826,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

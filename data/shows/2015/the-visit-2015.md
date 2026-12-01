@@ -659,6 +659,231 @@ awards:
     note: "Music: John Kander Lyrics: Fred Ebb"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331176-2015-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2015
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2015
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2015
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Fred Ebb"
+    recipient_type: "person"
+    person_id: "36386"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2015
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Roger Rees"
+    recipient_type: "person"
+    person_id: "95455"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2015
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2015
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Japhy Weideman"
+    recipient_type: "person"
+    person_id: "53051"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Chita Rivera"
+    recipient_type: "person"
+    person_id: "17643"
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
+  - id: "playbill-331176-2015-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2015
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "The Visit"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Visit"
+    production_ids:
+      - "bway-331176"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-visit-lyceum-theatre-vault-0000014100"
 source_material:
   work: null
   author: null
@@ -686,6 +911,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -909,17 +1137,32 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actress (Musical) | Chita Rivera | nominated |
 | 2015 | Book (Musical) | Terrence McNally | nominated |
 | 2015 | Lighting Design (Musical) | Japhy Weideman | nominated |
 | 2015 | Musical | The Visit | nominated |
 | 2015 | Original Musical Score | The Visit | nominated |
+| 2015 | Outstanding Set Design | Scott Pask | nominated |
+| 2015 | Outstanding Director of a Musical | John Doyle | nominated |
+| 2015 | Outstanding Music | John Kander | nominated |
+| 2015 | Outstanding Lyrics | Fred Ebb | nominated |
+| 2015 | Outstanding Book of a Musical | Terrence McNally | nominated |
+| 2015 | Outstanding Musical | The Visit | nominated |
+| 2015 | Outstanding Actress in a Musical | Chita Rivera | nominated |
+| 2015 | Distinguished Production of a Musical | The Visit | nominated |
+| 2015 | Distinguished Performance | Roger Rees | nominated |
+| 2015 | Distinguished Performance | Chita Rivera | won |
+| 2015 | Outstanding New Broadway Musical | The Visit | nominated |
+| 2015 | Outstanding Lighting Design | Japhy Weideman | nominated |
+| 2015 | Outstanding Actress in a Musical | Chita Rivera | nominated |
+| 2015 | Outstanding Book of a Musical | The Visit | nominated |
+| 2015 | Outstanding New Score | The Visit | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -943,3 +1186,4 @@ Claire reveals that it is she herself who destroyed Brachen's once booming econo
 - `wikipedia` — [The Visit (musical)](https://en.wikipedia.org/wiki/The_Visit_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

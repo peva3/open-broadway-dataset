@@ -397,6 +397,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-322985-1959-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1959
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rip Torn"
+    recipient_type: "person"
+    person_id: "93428"
+    productions:
+      - "Sweet Bird of Youth"
+    production_ids:
+      - "bway-322985"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-bird-of-youth-martin-beck-theatre-vault-0000008261"
 source_material:
   work: null
   author: null
@@ -424,6 +439,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -581,15 +599,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Play) | Geraldine Page | nominated |
 | 1960 | Actor (Featured Role – Play) | Rip Torn | nominated |
 | 1960 | Director (Play) | Elia Kazan | nominated |
+| 1959 | Theatre World Award | Rip Torn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -617,3 +636,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sweet Bird of Youth](https://en.wikipedia.org/wiki/Sweet_Bird_of_Youth) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

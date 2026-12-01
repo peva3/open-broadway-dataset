@@ -594,14 +594,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1964 | Actor (Play) | Alec Guinness | won |
 | 1964 | Actress (Featured Role – Play) | Kate Reid | nominated |
 | 1964 | Play | Dylan | nominated |
 | 1964 | Producer (Play) | George W. George and Frank Granat | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

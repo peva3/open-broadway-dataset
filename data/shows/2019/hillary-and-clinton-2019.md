@@ -313,6 +313,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332891-2019-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2019
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Hillary and Clinton"
+    production_ids:
+      - "bway-332891"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019"
+  - id: "playbill-332891-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Hillary and Clinton"
+    production_ids:
+      - "bway-332891"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hillary-and-clintonjohn-golden-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -340,6 +370,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -485,13 +518,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Laurie Metcalf | nominated |
+| 2019 | Outstanding Actress in a Play | Laurie Metcalf | nominated |
+| 2019 | Distinguished Performance | Laurie Metcalf | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -513,3 +548,4 @@ The play takes place in an alternate universe and centers on a woman named Hilla
 - `wikipedia` — [Hillary and Clinton](https://en.wikipedia.org/wiki/Hillary_and_Clinton) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

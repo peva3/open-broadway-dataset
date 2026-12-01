@@ -586,6 +586,126 @@ awards:
     note: "Produced by Lincoln Center Theater, André Bishop, Bernard Gersten, INTAR Hispanic Arts Center"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-4002-1996-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1996
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Chronicle of a Death Foretold"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1996
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Bob Telson"
+    recipient_type: "person"
+    person_id: "12165"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 1996
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Michael John LaChiusa"
+    recipient_type: "person"
+    person_id: "78818"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1996
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1996
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
+  - id: "playbill-4002-1996-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1996
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Chronicle of a Death Foretold"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chronicle of a Death Foretold"
+    production_ids:
+      - "bway-4002"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chronicle-of-a-death-foretold-plymouth-theatre-vault-0000009553"
 source_material:
   work: null
   author: null
@@ -613,6 +733,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -832,15 +955,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Book (Musical) | Graciela Daniele, Jim Lewis and Michael John LaChiusa | nominated |
 | 1996 | Choreographer | Graciela Daniele | nominated |
 | 1996 | Musical | Chronicle of a Death Foretold | nominated |
+| 1996 | Outstanding Musical | Chronicle of a Death Foretold | nominated |
+| 1996 | Outstanding Music | Bob Telson | nominated |
+| 1996 | Outstanding Music | Michael John LaChiusa | nominated |
+| 1996 | Outstanding Lighting Design | Jules Fisher | nominated |
+| 1996 | Outstanding Lighting Design | Beverly Emmons | nominated |
+| 1996 | Outstanding Director of a Musical | Graciela Daniele | nominated |
+| 1996 | Outstanding Choreography | Graciela Daniele | nominated |
+| 1996 | Distinguished Production of a Musical | Chronicle of a Death Foretold | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -862,3 +993,4 @@ In a small town in South America, Bayardo San Roman, a newly married man rejects
 - `wikipedia` — [Chronicle of a Death Foretold (musical)](https://en.wikipedia.org/wiki/Chronicle_of_a_Death_Foretold_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

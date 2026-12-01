@@ -528,6 +528,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330397-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2013
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Glen Kelly"
+    recipient_type: "person"
+    person_id: "40925"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2013
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Nance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2013
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2013
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2013
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Nance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Cady Huffman"
+    recipient_type: "person"
+    person_id: "13959"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2013
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jon Orsini"
+    recipient_type: "person"
+    person_id: "59052"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
+  - id: "playbill-330397-2013-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2013
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Jon Orsini"
+    recipient_type: "person"
+    person_id: "59052"
+    productions:
+      - "The Nance"
+    production_ids:
+      - "bway-330397"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-nance-lyceum-theatre-vault-0000013989"
 source_material:
   work: null
   author: null
@@ -554,6 +719,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -736,17 +904,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 8 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Play) | Nathan Lane | nominated |
 | 2013 | Costume Design (Play) | Ann Roth | won |
 | 2013 | Lighting Design (Play) | Japhy Weideman | nominated |
 | 2013 | Scenic Design (Play) | John Lee Beatty | won |
 | 2013 | Sound Design (Play) | Leon Rothenberg | won |
+| 2013 | Outstanding Actor in a Play | Nathan Lane | nominated |
+| 2013 | Outstanding Music in a Play | Glen Kelly | won |
+| 2013 | Distinguished Production of a Play | The Nance | nominated |
+| 2013 | Distinguished Performance | Nathan Lane | won |
+| 2013 | Outstanding Set Design | John Lee Beatty | nominated |
+| 2013 | Outstanding Director of a Play | Jack O'Brien | won |
+| 2013 | Outstanding New Broadway Play | The Nance | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Cady Huffman | nominated |
+| 2013 | Outstanding Featured Actor in a Play | Jon Orsini | nominated |
+| 2013 | Outstanding Actor in a Play | Nathan Lane | won |
+| 2013 | Dorothy Loudon Award for Excellence in the Theater | Jon Orsini | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -772,3 +951,4 @@ Finally, Chauncey appears on stage in …
 - `wikipedia` — [The Nance](https://en.wikipedia.org/wiki/The_Nance) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

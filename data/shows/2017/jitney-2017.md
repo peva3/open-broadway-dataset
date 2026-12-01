@@ -396,7 +396,292 @@ wikipedia:
   summary: "Jitney is a play by American playwright August Wilson. The eighth in his \"Pittsburgh Cycle\", this play is set in a worn-down illegal taxi operation station in Pittsburgh, Pennsylvania, in early autumn 1977. The play premiered in a Broadway theatre in 2017."
   plot: "Regular taxi cabs will not travel to the Pittsburgh Hill District of the 1970s, and so the residents turn to jitneys—unofficial, unlicensed taxi cabs—that operate in the community.  This play portrays the lives of the jitney drivers at the station owned by Jim Becker.\nWe are rapidly introduced to the drivers at the station: solid, easy-going Korean War veteran Doub,  gossipy hothead Turnbo, alcoholic Fielding, and Darnell (called Youngblood by the other drivers), an army veteran recently returned from Vietnam who is attempting to build a new life for his family. Flamboyant numbers runner Shealy is not a driver, but uses the station's phone as his base of operations. Conflict arises when Turnbo insinuates himself into Youngblood's love life, telling Youngblood's girlfriend Rena that he has been seen around town with her sister when he should have been at home with their young son. Despite his protestations of innocence, she accuses Youngblood, who has been acting secretively and has taken money needed for groceries to pay a vague \"debt\", of cheating on her, which he has done in the past. Youngblood attacks Turnbo for causing trouble and Turnbo pulls a gun on him, threatening to shoot him, but station boss Becker intervenes and defuses the situation.\nBecker's son, Clarence (nicknamed Booster) is released early from prison after serving 20 years for the murder of his college girlfriend, a white woman who had falsely accused him of rape. Becker has not visited him in prison once during that span, furious that he made sacrifices to provide for Booster's future only for him to throw it away on needless revenge. Booster comes to the station anxious to reconcile with his father, but Becker refuses to listen to him, furiously blaming him for his mother's death; she died of grief after Booster was sentenced to death. Angry recriminations are thrown on either side and Becker disowns his son. When Booster returns later to apologize, Becker pointedly ignores him.\nNews arrives that the building housing the station is to be condemned and torn down by the city. The drivers contemplate renting new space elsewhere, or disbanding the jitney company, but later that evening Becker encourages them to resolve to fight the eviction. Youngblood admits to Rena that his secretive behavior has been because he has been saving up to buy a house as a surprise for her; her sister was helping him look at houses. Rena admonishes him for buying a house without consulting her, but acknowledges his intentions, and they reconcile.\nTragedy strikes unexpectedly when Becker, who has taken a second job at the steel mill where he used to work before retiring, is killed in an industrial accident. Booster breaks down in agony on hearing his father is dead, but at the end of the play appears ready to take his place as the head of the jitney station."
   awards_text: "Awards\n2001: Lucille Lortel Award, Outstanding Scenic Design, David Gallo\n2000: Drama Desk Award\nOutstanding Scenic Design of a Play, David Gallo\nSpecial Award, Outstanding Ensemble Performance\n1999–2000: OBIE Award\nPerformance, Ensemble\nDirection, Marion McClinton\n2000–2001: Outer Critics Circle Award, Outstanding Off-Broadway Play\n2000: Drama Critics' Circle Award, Best Play, August Wilson\n2000: Henry Hewes Design Award, Scenic Design, David Gallo\n2002: Laurence Olivier Award for Best New Play"
-awards: []
+awards:
+  - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Manhattan Theatre Club"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2017
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "John Douglas Thompson"
+    recipient_type: "person"
+    person_id: "57299"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2017
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2017
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Bill Sims, Jr."
+    recipient_type: "person"
+    person_id: "pbp-billsimsjr"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2017
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2017
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Jitney"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "John Douglas Thompson"
+    recipient_type: "person"
+    person_id: "57299"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-00"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Anthony Chisholm"
+    recipient_type: "person"
+    person_id: "6146"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-01"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "André Holland"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-02"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "John Douglas Thompson"
+    recipient_type: "person"
+    person_id: "57299"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-03"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Ray Anthony Thomas"
+    recipient_type: "person"
+    person_id: "91462"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-04"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Keith Randolph Smith"
+    recipient_type: "person"
+    person_id: "63014"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-05"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Michael Potts"
+    recipient_type: "person"
+    person_id: "79073"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-06"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-07"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Brandon J. Dirden"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-08"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Carra Patterson"
+    recipient_type: "person"
+    person_id: "15079"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-special-citation-09"
+    award: "Special Citation"
+    year: 2017
+    category: "Special Citation"
+    result: "won"
+    recipient: "Harvy Blanks"
+    recipient_type: "person"
+    person_id: "44610"
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331693-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Jitney"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jitney"
+    production_ids:
+      - "bway-331693"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jitney-samuel-j-friedman-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -407,7 +692,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -424,6 +708,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jitney
@@ -598,7 +885,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 15 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Revival of a Play | Manhattan Theatre Club | won |
+| 2017 | Outstanding Actor in a Play | John Douglas Thompson | nominated |
+| 2017 | Outstanding Director of a Play | Ruben Santiago-Hudson | won |
+| 2017 | Outstanding Music in a Play | Bill Sims, Jr. | won |
+| 2017 | Outstanding Set Design for a Play | David Gallo | nominated |
+| 2017 | Outstanding Costume Design of a Play | Toni-Leslie James | nominated |
+| 2017 | Outstanding Revival of a Play | Jitney | won |
+| 2017 | Distinguished Performance | John Douglas Thompson | nominated |
+| 2017 | Special Citation | Anthony Chisholm | won |
+| 2017 | Special Citation | André Holland | won |
+| 2017 | Special Citation | John Douglas Thompson | won |
+| 2017 | Special Citation | Ray Anthony Thomas | won |
+| 2017 | Special Citation | Keith Randolph Smith | won |
+| 2017 | Special Citation | Michael Potts | won |
+| 2017 | Special Citation | Ruben Santiago-Hudson | won |
+| 2017 | Special Citation | Brandon J. Dirden | won |
+| 2017 | Special Citation | Carra Patterson | won |
+| 2017 | Special Citation | Harvy Blanks | won |
+| 2017 | Outstanding Revival of a Play | Jitney | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -617,10 +928,10 @@ Tragedy strikes unexpectedly when Becker, who has taken a second job at the stee
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jitney (play)](https://en.wikipedia.org/wiki/Jitney_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

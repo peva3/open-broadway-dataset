@@ -614,6 +614,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311734-2009-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2009
+    category: "Outstanding Lighting Design for a Play"
+    result: "nominated"
+    recipient: "Hugh Vanstone"
+    recipient_type: "person"
+    person_id: "47745"
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Janet McTeer"
+    recipient_type: "person"
+    person_id: "52913"
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Mary Stuart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2009
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Mary Stuart"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Janet McTeer"
+    recipient_type: "person"
+    person_id: "52913"
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2009
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Harriet Walter"
+    recipient_type: "person"
+    person_id: "43602"
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
+  - id: "playbill-311734-2009-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2009
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "John Benjamin Hickey"
+    recipient_type: "person"
+    person_id: "56887"
+    productions:
+      - "Mary Stuart"
+    production_ids:
+      - "bway-311734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-stuart-broadhurst-theatre-vault-0000001988"
 source_material:
   work: null
   author: null
@@ -638,6 +743,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -819,9 +927,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 6 nominations.
+Awards: 2 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actress (Play) | Janet McTeer | nominated |
 | 2009 | Actress (Play) | Harriet Walter | nominated |
@@ -830,8 +938,15 @@ Tony Awards: 1 win, 6 nominations.
 | 2009 | Lighting Design (Play) | Hugh Vanstone | nominated |
 | 2009 | Revival (Play) | Mary Stuart | nominated |
 | 2009 | Sound Design (Play) | Paul Arditti | nominated |
+| 2009 | Outstanding Lighting Design for a Play | Hugh Vanstone | nominated |
+| 2009 | Outstanding Actress in a Play | Janet McTeer | won |
+| 2009 | Outstanding Revival of a Play | Mary Stuart | nominated |
+| 2009 | Distinguished Revival of a Play | Mary Stuart | nominated |
+| 2009 | Outstanding Actress in a Play | Janet McTeer | nominated |
+| 2009 | Outstanding Actress in a Play | Harriet Walter | nominated |
+| 2009 | Outstanding Featured Actor in a Play | John Benjamin Hickey | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -855,3 +970,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

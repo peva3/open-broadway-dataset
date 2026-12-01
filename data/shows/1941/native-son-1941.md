@@ -292,7 +292,37 @@ wikipedia:
   summary: "Native Son is a 1941 Broadway drama written by Paul Green and Richard Wright based on Wright's novel Native Son. It was produced by Orson Welles and John Houseman, with Bern Bernard as associate producer, and directed by Welles with scenic design by John Morcom. It ran for 114 performances from March 24, 1941 to June 28, 1941 at the St. James Theatre.\nThis is the last time Welles and Houseman, co-founders of the Mercury Theatre, ever worked together."
   plot: "In Chicago's South Side during the 1930's, 20-year-old Bigger Thomas struggles to realize his dreams in a world that has shut him out. After taking a job in a wealthy white man's house, Bigger unwittingly unleashes a series of events that violently seal his fate."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320665-1941-best-american-play-00"
+    award: "Best American Play"
+    year: 1941
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Paul Green"
+    recipient_type: "person"
+    person_id: "87647"
+    productions:
+      - "Native Son"
+    production_ids:
+      - "bway-320665"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/native-son-st-james-theatre-vault-0000004235"
+  - id: "playbill-320665-1941-best-american-play-01"
+    award: "Best American Play"
+    year: 1941
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Richard Wright"
+    recipient_type: "person"
+    person_id: "93274"
+    productions:
+      - "Native Son"
+    production_ids:
+      - "bway-320665"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/native-son-st-james-theatre-vault-0000004235"
 source_material:
   work: null
   author: null
@@ -309,7 +339,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -323,6 +352,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Native Son
@@ -448,7 +480,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1941 | Best American Play | Paul Green | nominated |
+| 1941 | Best American Play | Richard Wright | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -467,7 +506,6 @@ In Chicago's South Side during the 1930's, 20-year-old Bigger Thomas struggles t
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -475,3 +513,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Native Son (play)](https://en.wikipedia.org/wiki/Native_Son_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

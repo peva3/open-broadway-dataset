@@ -240,7 +240,22 @@ wikipedia:
   summary: "High Tor is a 1936 play by Maxwell Anderson. It received the New York Drama Critics' Circle Award for Best Play of the 1936–37 season. Twenty years after the original production, Anderson adapted it into a television musical with Arthur Schwartz."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-315990-1937-best-american-play-00"
+    award: "Best American Play"
+    year: 1937
+    category: "Best American Play"
+    result: "won"
+    recipient: "Maxwell Anderson"
+    recipient_type: "person"
+    person_id: "77521"
+    productions:
+      - "High Tor"
+    production_ids:
+      - "bway-315990"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/high-tor-martin-beck-theatre-vault-0000008336"
 source_material:
   work: null
   author: null
@@ -257,7 +272,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -271,6 +285,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # High Tor
@@ -394,7 +411,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1937 | Best American Play | Maxwell Anderson | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -413,7 +436,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -421,3 +443,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [High Tor (play)](https://en.wikipedia.org/wiki/High_Tor_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

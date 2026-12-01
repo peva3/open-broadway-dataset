@@ -1150,6 +1150,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "playbill-7785-1958-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1958
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carol Lawrence"
+    recipient_type: "person"
+    person_id: "14759"
+    productions:
+      - "West Side Story"
+    production_ids:
+      - "bway-7785"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/west-side-story-winter-garden-theatre-vault-0000012293"
 source_material:
   work: null
   author: null
@@ -1177,6 +1192,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1471,9 +1489,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actress (Featured Role – Musical) | Carol Lawrence | nominated |
 | 1958 | Choreographer | Jerome Robbins | won |
@@ -1482,8 +1500,9 @@ Tony Awards: 2 wins, 5 nominations.
 | 1958 | Musical | West Side Story | nominated |
 | 1958 | Scenic Designer | Oliver Smith | won |
 | 1958 | Scenic Designer | Oliver Smith | nominated |
+| 1958 | Theatre World Award | Carol Lawrence | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1514,3 +1533,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [West Side Story](https://en.wikipedia.org/wiki/West_Side_Story) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

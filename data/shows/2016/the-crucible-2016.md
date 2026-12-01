@@ -616,6 +616,111 @@ awards:
     note: "Producers: Scott Rudin, Eli Bush, Roger Berlind, William Berlind, Len Blavatnik, Roy Furman, Peter May, Jay Alix & Una Jackman, Scott M. Delman, Heni Koenigsberg, Daryl Roth, Jane Bergère, Sonia Friedman Productions, Ruth Hendel, JFL Theatricals, Stacey Mindich, Jon B. Platt, Megan Savage, Spring Sirkin, Tulchin Bartner Productions, Joey Parnes, Sue Wagner, John Johnson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331368-2016-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2016
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Camp"
+    recipient_type: "person"
+    person_id: "11069"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2016
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Philip Glass"
+    recipient_type: "person"
+    person_id: "89724"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2016
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Crucible"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Ben Whishaw"
+    recipient_type: "person"
+    person_id: "9338"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2016
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jim Norton"
+    recipient_type: "person"
+    person_id: "55529"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2016
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Crucible"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
+  - id: "playbill-331368-2016-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2016
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ben Whishaw"
+    recipient_type: "person"
+    person_id: "9338"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-331368"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-walter-kerr-theatre-vault-0000014141"
 source_material:
   work: null
   author: null
@@ -643,6 +748,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -826,16 +934,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Play) | Sophie Okonedo | nominated |
 | 2016 | Actor (Featured Role – Play) | Bill Camp | nominated |
 | 2016 | Lighting Design (Play) | Jan Versweyveld | nominated |
 | 2016 | Revival (Play) | Arthur Miller's The Crucible | nominated |
+| 2016 | Outstanding Featured Actor in a Play | Bill Camp | nominated |
+| 2016 | Outstanding Music in a Play | Philip Glass | won |
+| 2016 | Distinguished Revival of a Play | The Crucible | nominated |
+| 2016 | Outstanding Actor in a Play | Ben Whishaw | nominated |
+| 2016 | Outstanding Featured Actor in a Play | Jim Norton | nominated |
+| 2016 | Outstanding Revival of a Play | The Crucible | nominated |
+| 2016 | Theatre World Award | Ben Whishaw | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -862,3 +977,4 @@ Hale arrives at the …
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

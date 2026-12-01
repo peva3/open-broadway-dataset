@@ -215,6 +215,21 @@ awards:
     note: "by William Gibson. Produced by Fred Coe"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1958/category/any/show/any/"
+  - id: "playbill-322955-1958-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1958
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anne Bancroft"
+    recipient_type: "person"
+    person_id: "5773"
+    productions:
+      - "Two for the Seesaw"
+    production_ids:
+      - "bway-322955"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-for-the-seesaw-booth-theatre-vault-0000001730"
 source_material:
   work: null
   author: null
@@ -244,6 +259,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -366,15 +384,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1958 | Actress (Featured Role – Play) | Anne Bancroft | won |
 | 1958 | Director [Play or Musical] | Arthur Penn | nominated |
 | 1958 | Play | Two For The Seesaw | nominated |
+| 1958 | Theatre World Award | Anne Bancroft | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -404,3 +423,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two for the Seesaw (play)](https://en.wikipedia.org/wiki/Two_for_the_Seesaw_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

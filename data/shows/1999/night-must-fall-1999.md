@@ -380,7 +380,52 @@ wikipedia:
   summary: "Night Must Fall is a play, a psychological thriller, by Emlyn Williams, first performed in 1935. There have been four filmed adaptations: Night Must Fall (1937); a 1954 adaptation on the television anthology series Ponds Theater starring Terry Kilburn, Una O'Connor, and Evelyn Varden; a 1957 British television version; and Night Must Fall (1964)."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311876-1999-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1999
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "James Noone"
+    recipient_type: "person"
+    person_id: "51977"
+    productions:
+      - "Night Must Fall"
+    production_ids:
+      - "bway-311876"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
+  - id: "playbill-311876-1999-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1999
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "James Noone"
+    recipient_type: "person"
+    person_id: "51977"
+    productions:
+      - "Night Must Fall"
+    production_ids:
+      - "bway-311876"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
+  - id: "playbill-311876-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Night Must Fall"
+    production_ids:
+      - "bway-311876"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/night-must-fall-lyceum-theatre-vault-0000007097"
 source_material:
   work: null
   author: null
@@ -392,7 +437,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -409,6 +453,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Night Must Fall
@@ -579,7 +626,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Outstanding Set Design for a Play | James Noone | nominated |
+| 1999 | Outstanding Set Design | James Noone | nominated |
+| 1999 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -595,10 +650,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Night Must Fall](https://en.wikipedia.org/wiki/Night_Must_Fall) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

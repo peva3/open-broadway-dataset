@@ -143,7 +143,22 @@ wikipedia:
   summary: "The Beautiful People is a play by William Saroyan. It is set in San Francisco, California."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320669-1941-best-american-play-00"
+    award: "Best American Play"
+    year: 1941
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "William Saroyan"
+    recipient_type: "person"
+    person_id: "111452"
+    productions:
+      - "The Beautiful People"
+    production_ids:
+      - "bway-320669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beautiful-people-lyceum-theatre-vault-0000007210"
 source_material:
   work: null
   author: null
@@ -161,7 +176,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -175,6 +189,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Beautiful People
@@ -276,7 +293,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1941 | Best American Play | William Saroyan | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -296,7 +319,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -304,3 +326,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Beautiful People (play)](https://en.wikipedia.org/wiki/The_Beautiful_People_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

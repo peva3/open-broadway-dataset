@@ -788,6 +788,276 @@ awards:
     note: "Producers: Tom Viertel, Steven Baruch, Marc Routh, Richard Frankel, Ambassador Theatre Goup, Adam Kenwright, Tulchin/Bartner/Bagert"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-9655-2006-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2006
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2006
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Sarah Travis"
+    recipient_type: "person"
+    person_id: "98816"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2006
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2006
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2006
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Alexander Gemignani"
+    recipient_type: "person"
+    person_id: "2622"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2006
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Richard G. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2006
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2004-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2004
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Elaine Paige"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2006
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-special-citation-00"
+    award: "Special Citation"
+    year: 2006
+    category: "Special Citation"
+    result: "won"
+    recipient: "Sarah Travis"
+    recipient_type: "person"
+    person_id: "98816"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-special-citation-01"
+    award: "Special Citation"
+    year: 2006
+    category: "Special Citation"
+    result: "won"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2006
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "John Doyle"
+    recipient_type: "person"
+    person_id: "57301"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2006
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2006
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2006
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard G. Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
+  - id: "playbill-9655-2006-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2006
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-9655"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-eugene-oneill-theatre-vault-0000004688"
 source_material:
   work: null
   author: null
@@ -816,6 +1086,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1022,17 +1295,35 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 11 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actress (Musical) | Patti LuPone | nominated |
 | 2006 | Actor (Featured Role – Musical) | Manoel Felciano | nominated |
 | 2006 | Director (Musical) | John Doyle | won |
 | 2006 | Orchestrations | Sarah Travis | won |
 | 2006 | Revival (Musical) | Sweeney Todd | nominated |
+| 2006 | Outstanding Sound Design | Dan Moses Schreier | nominated |
+| 2006 | Outstanding Orchestrations | Sarah Travis | won |
+| 2006 | Outstanding Director of a Musical | John Doyle | won |
+| 2006 | Outstanding Revival of a Musical | Sweeney Todd | won |
+| 2006 | Outstanding Actress in a Musical | Patti LuPone | nominated |
+| 2006 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
+| 2006 | Outstanding Featured Actor in a Musical | Alexander Gemignani | nominated |
+| 2006 | Outstanding Lighting Design | Richard G. Jones | won |
+| 2006 | Outstanding Set Design for a Musical | John Doyle | nominated |
+| 2004 | Outstanding Actress in a Musical | Elaine Paige | nominated |
+| 2006 | Distinguished Revival of a Musical | Sweeney Todd | won |
+| 2006 | Special Citation | Sarah Travis | won |
+| 2006 | Special Citation | John Doyle | won |
+| 2006 | Outstanding Director of a Musical | John Doyle | won |
+| 2006 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
+| 2006 | Outstanding Actress in a Musical | Patti LuPone | nominated |
+| 2006 | Outstanding Lighting Design | Richard G. Jones | nominated |
+| 2006 | Outstanding Revival of a Musical | Sweeney Todd | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1055,3 +1346,4 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

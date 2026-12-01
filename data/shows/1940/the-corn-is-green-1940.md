@@ -358,7 +358,22 @@ wikipedia:
   summary: "The Corn Is Green is a 1938 semi-autobiographical play by Welsh dramatist and actor Emlyn Williams. The play premiered in London at the Duchess Theatre in September 1938; with Sybil Thorndike as Miss Moffat and Williams himself portraying Morgan Evans, the West End production ran in all for 600 performances. The original Broadway production starred Ethel Barrymore and premiered at the National Theatre in November 1940, running for 477 performances."
   plot: "L.C. Moffat is a strong-willed English school teacher working in a poverty-stricken coal mining village in late 19th century Wales. She struggles to win the local Welsh miners over to her English ways. She takes in Morgan Evans, an illiterate but promising teenager, to prepare him for higher schooling, but finds she must help him deal with the long-term consequences of an impulsive choice he had made earlier."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322611-1941-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1941
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Emlyn Williams"
+    recipient_type: "person"
+    person_id: "30817"
+    productions:
+      - "The Corn Is Green"
+    production_ids:
+      - "bway-322611"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-corn-is-green-national-theatre-vault-0000002845"
 source_material:
   work: null
   author: null
@@ -374,7 +389,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -388,6 +402,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Corn Is Green
@@ -531,7 +548,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1941 | Best Foreign Play | Emlyn Williams | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -549,7 +572,6 @@ L.C. Moffat is a strong-willed English school teacher working in a poverty-stric
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -557,3 +579,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Corn Is Green](https://en.wikipedia.org/wiki/The_Corn_Is_Green) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

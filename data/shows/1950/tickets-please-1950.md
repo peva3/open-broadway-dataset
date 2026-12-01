@@ -390,7 +390,22 @@ wikipedia:
   summary: "Tickets, Please! is a musical revue.  It contains sketches by Sketches by Harry Herrmann, Edmund Rice, Jack Roche and Ted Luce, with music and lyrics by Lyn Duddy, Joan Edwards, Mel Tolkin, Lucille Kallen and Clay Warnick.  Incidental music is by Phil Ingalls and Harold Hastings.\nIt first played on Broadway at the Coronet Theatre from April 27, 1950 to November 4, 1950.  It then moved to the Mark Hellinger Theatre for a further three weeks, closing on November 27, 1950, for a total of 245 performances.  The production was directed by Mervyn Nelson and choreographed by Joan Mann.  It starred Grace Hartman and Paul Hartman and featured Jack Albertson, Roger Price and Tommy Wonder.\t It is also notable as the first Broadway credit of Larry Kert and Hal Prince (assistant stage manager).  Time magazine wrote that the piece \"is that always attractive idea, an intimate revue. Its stars are those always entertaining zanies, the Hartmans, who are in excellent form. The pity is that the rest of the show constitutes a sort of conspiracy against them.\""
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2540-1950-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1950
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Roger Price"
+    recipient_type: "person"
+    person_id: "95448"
+    productions:
+      - "Tickets, Please!"
+    production_ids:
+      - "bway-2540"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tickets-please-coronet-theatre-vault-0000004773"
 source_material:
   work: null
   author: null
@@ -405,7 +420,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +433,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Tickets, Please!
@@ -579,7 +596,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1950 | Theatre World Award | Roger Price | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -597,7 +620,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -605,3 +627,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Tickets, Please!](https://en.wikipedia.org/wiki/Tickets%2C_Please%21) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

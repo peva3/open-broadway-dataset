@@ -419,7 +419,247 @@ wikipedia:
   summary: "The Little Foxes is a 1939 play by Lillian Hellman, considered a classic of 20th century drama. Its title comes from Chapter 2, Verse 15, of the Song of Solomon in the King James version of the Bible, which reads, \"Take us the foxes, the little foxes, that spoil the vines: for our vines have tender grapes.\"  Set in a small town in Alabama in 1900, it focuses on the struggle for control of a family business. Tallulah Bankhead starred in the original production as Regina Hubbard Giddens."
   plot: "The play's focus is Southerner Regina Hubbard Giddens, who struggles for wealth and freedom within the confines of an early 20th-century society where fathers considered only sons as their legal heirs. As a result of this practice, while her two avaricious brothers have wielded the family inheritance into two independently substantial fortunes, she has had to rely upon her manipulation of her cautious, timid, browbeaten husband, Horace.  He is no businessman, just her financial support; although he is pliable enough for her ambition, that ambition has driven him into becoming merely the tool of her insatiable greed.\nHer brother Oscar married Birdie, his much-maligned alcoholic wife, solely to acquire her family's plantation and cotton fields. Oscar now wants to join forces with his brother, Benjamin, to construct a cotton mill. They need an additional $75,000 and approach Regina, asking her to invest in the project. Oscar initially proposes marriage between his son Leo and Regina's daughter Alexandra—first cousins—as a means of getting Horace's money, but Horace and Alexandra are repulsed by the suggestion, as is Birdie. Horace refuses when Regina asks him outright for the money, so Leo, a bank teller, is pressured into stealing Horace's railroad bonds from the bank's safe deposit box.\nHorace, after discovering this, tells Regina he is going to change his will in favor of their daughter, and also claim he gave Leo the bonds as a loan, thereby cutting Regina out of the deal completely. When he has a heart attack during this chat, she makes no effort to help him. He dies within hours, without anyone knowing his plan and before changing his will. This leaves Regina free to blackmail her brothers by threatening to report Leo's theft unless they give her 75% ownership in the cotton mill. (It is, in Regina's mind, a fair exchange for the stolen bonds.) The price Regina ultimately pays for her evil deeds is the loss of her daughter's love and respect. Regina's actions cause Alexandra to finally understand the importance of not idly watching people do evil. She tells Regina she will not watch her be \"one who eats the earth,\" and abandons her. Having let her husband die, alienated her brothers, and driven away her only child, Regina is left wealthy but completely alone."
   awards_text: "Tallulah Bankhead won Variety magazine's citation as best actress of the 1938–39 Broadway season."
-awards: []
+awards:
+  - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2017
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2017
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Tom Watson"
+    recipient_type: "person"
+    person_id: "105667"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2017
+    category: "Outstanding Lighting Design for a Play"
+    result: "nominated"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2017
+    category: "Outstanding Costume Design of a Play"
+    result: "won"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2017
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2017
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Manhattan Theatre Club"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Little Foxes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2017
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Little Foxes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2017
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Cynthia Nixon"
+    recipient_type: "person"
+    person_id: "20224"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2017
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Richard Thomas"
+    recipient_type: "person"
+    person_id: "93194"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2017
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2017
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
+  - id: "playbill-331695-2017-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2017
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "The Little Foxes"
+    production_ids:
+      - "bway-331695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-foxes-samuel-j-friedman-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -429,7 +669,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -446,6 +685,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Little Foxes
@@ -622,7 +864,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 5 wins, 11 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Featured Actress in a Play | Cynthia Nixon | won |
+| 2017 | Outstanding Wig and Hair Design | Tom Watson | nominated |
+| 2017 | Outstanding Lighting Design for a Play | Justin Townsend | nominated |
+| 2017 | Outstanding Costume Design of a Play | Jane Greenwood | won |
+| 2017 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2017 | Outstanding Actress in a Play | Laura Linney | won |
+| 2017 | Outstanding Revival of a Play | Manhattan Theatre Club | nominated |
+| 2017 | Distinguished Performance | Cynthia Nixon | nominated |
+| 2017 | Distinguished Performance | Laura Linney | nominated |
+| 2017 | Outstanding Revival of a Play | The Little Foxes | nominated |
+| 2017 | Outstanding Revival of a Play | The Little Foxes | nominated |
+| 2017 | Outstanding Featured Actress in a Play | Cynthia Nixon | won |
+| 2017 | Outstanding Featured Actor in a Play | Richard Thomas | nominated |
+| 2017 | Outstanding Actress in a Play | Laura Linney | won |
+| 2017 | Outstanding Set Design | Scott Pask | nominated |
+| 2017 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -638,10 +901,10 @@ Horace, after discovering this, tells Regina he is going to change his will in f
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Little Foxes](https://en.wikipedia.org/wiki/The_Little_Foxes) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

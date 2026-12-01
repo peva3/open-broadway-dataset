@@ -779,6 +779,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-00"
+    award: "Outstanding Featured Performer in a Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Musical"
+    result: "nominated"
+    recipient: "Dorian Harewood"
+    recipient_type: "person"
+    person_id: "24599"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-featured-performer-in-a-musical-00"
+    award: "Outstanding Featured Performer in a Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Musical"
+    result: "nominated"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Bekah Brunstetter"
+    recipient_type: "person"
+    person_id: "pbp-bekahbrunstetter"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Ingrid Michaelson"
+    recipient_type: "person"
+    person_id: "pbp-ingridmichaelson"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Dorian Harewood"
+    recipient_type: "person"
+    person_id: "24599"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
+  - id: "playbill-pb-thenotebook-2024-02-11-2024-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "The Notebook"
+    production_ids:
+      - "pb-thenotebook-2024-02-11"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-notebook-broadway-gerald-schoenfeld-theatre-2024"
 source_material:
   work: null
   author: null
@@ -804,6 +909,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1001,15 +1109,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Book of a Musical | The Notebook | nominated |
 | 2024 | Best Performance by an Actor in a Leading Role in a Musical | Dorian Harewood | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Musical | Maryann Plunkett | nominated |
+| 2024 | Outstanding Featured Performer in a Musical | Dorian Harewood | nominated |
+| 2024 | Outstanding Featured Performer in a Musical | Maryann Plunkett | nominated |
+| 2024 | Outstanding Production of a Musical | Bekah Brunstetter | nominated |
+| 2024 | Outstanding Production of a Musical | Ingrid Michaelson | nominated |
+| 2024 | Distinguished Performance | Dorian Harewood | nominated |
+| 2024 | Distinguished Performance | Maryann Plunkett | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Musical | Maryann Plunkett | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1035,3 +1150,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

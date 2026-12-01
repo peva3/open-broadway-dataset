@@ -715,6 +715,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2026
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Jim Barne"
+    recipient_type: "person"
+    person_id: "pbp-jimbarne"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2026
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Kit Buchan"
+    recipient_type: "person"
+    person_id: "pbp-kitbuchan"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2026
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Sam Tutty"
+    recipient_type: "person"
+    person_id: "pbp-samtutty"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2026
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Two Strangers (Carry a Cake Across New York)"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Jim Barne"
+    recipient_type: "person"
+    person_id: "pbp-jimbarne"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Kit Buchan"
+    recipient_type: "person"
+    person_id: "pbp-kitbuchan"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Christiani Pitts"
+    recipient_type: "person"
+    person_id: "17844"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2026
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Jim Barne"
+    recipient_type: "person"
+    person_id: "pbp-jimbarne"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2026
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Kit Buchan"
+    recipient_type: "person"
+    person_id: "pbp-kitbuchan"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2026
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jim Barne"
+    recipient_type: "person"
+    person_id: "pbp-jimbarne"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2026
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Kit Buchan"
+    recipient_type: "person"
+    person_id: "pbp-kitbuchan"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Sam Tutty"
+    recipient_type: "person"
+    person_id: "pbp-samtutty"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2026
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Two Strangers (Carry a Cake Across New York)"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
+  - id: "playbill-pb-twostrangerscarryacakeacrossnewyork-2025-11-02-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Sam Tutty"
+    recipient_type: "person"
+    person_id: "pbp-samtutty"
+    productions:
+      - "Two Strangers (Carry a Cake Across New York)"
+    production_ids:
+      - "pb-twostrangerscarryacakeacrossnewyork-2025-11-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-strangers-carry-a-cake-across-new-york-broadway-longacre-theatre-2025"
 source_material:
   work: null
   author: null
@@ -740,6 +950,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -900,9 +1113,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 0 wins, 8 nominations.
+Awards: 3 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Musical | Two Strangers (Carry a Cake Across New York) | nominated |
 | 2026 | Best Book of a Musical | Two Strangers (Carry a Cake Across New York) | nominated |
@@ -912,8 +1125,22 @@ Tony Awards: 0 wins, 8 nominations.
 | 2026 | Best Scenic Design of a Musical | Soutra Gilmour | nominated |
 | 2026 | Best Direction of a Musical | Tim Jackson | nominated |
 | 2026 | Best Orchestrations | Lux Pyramid | nominated |
+| 2026 | Outstanding Lyrics | Jim Barne | won |
+| 2026 | Outstanding Lyrics | Kit Buchan | won |
+| 2026 | Outstanding Lead Performance in a Musical | Sam Tutty | nominated |
+| 2026 | Outstanding Musical | Two Strangers (Carry a Cake Across New York) | nominated |
+| 2026 | Outstanding Production of a Musical | Jim Barne | nominated |
+| 2026 | Outstanding Production of a Musical | Kit Buchan | nominated |
+| 2026 | Distinguished Performance | Christiani Pitts | nominated |
+| 2026 | Outstanding Score | Jim Barne | nominated |
+| 2026 | Outstanding Score | Kit Buchan | nominated |
+| 2026 | Outstanding Book of a Musical | Jim Barne | nominated |
+| 2026 | Outstanding Book of a Musical | Kit Buchan | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Musical | Sam Tutty | nominated |
+| 2026 | Outstanding New Broadway Musical | Two Strangers (Carry a Cake Across New York) | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Sam Tutty | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -939,3 +1166,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

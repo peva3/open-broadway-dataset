@@ -370,6 +370,141 @@ awards:
     note: "by August Wilson. Produced by Yale Repertory Theatre, Stan Wojewodski, Jr., Center Theatre Group/Ahmanson Theatre, Gordon Davidson, Jujamcyn Theaters, Benjamin Mordecai, Huntington Theatre Company, Seattle Repertory Theatre, and Old Globe Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-323993-1992-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1992
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-best-american-play-00"
+    award: "Best American Play"
+    year: 1992
+    category: "Best American Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1992
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Cynthia Martells"
+    recipient_type: "person"
+    person_id: "20219"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1992
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Roscoe Lee Browne"
+    recipient_type: "person"
+    person_id: "96034"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1992
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1992
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Two Trains Running"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
+  - id: "playbill-323993-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Al White"
+    recipient_type: "person"
+    person_id: "1706"
+    productions:
+      - "Two Trains Running"
+    production_ids:
+      - "bway-323993"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-trains-running-walter-kerr-theatre-vault-0000010053"
 source_material:
   work: null
   author: null
@@ -397,6 +532,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -546,16 +684,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 7 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Featured Role – Play) | Larry Fishburne | won |
 | 1992 | Actor (Featured Role – Play) | Roscoe Lee Browne | nominated |
 | 1992 | Actress (Featured Role – Play) | Cynthia Martells | nominated |
 | 1992 | Play | Two Trains Running | nominated |
+| 1992 | Outstanding Featured Actor in a Play | Laurence Fishburne | won |
+| 1992 | Best American Play | August Wilson | won |
+| 1992 | Outstanding Debut Performance | Cynthia Martells | won |
+| 1992 | Outstanding Debut Performance | Laurence Fishburne | won |
+| 1992 | Outstanding Actor in a Play | Roscoe Lee Browne | nominated |
+| 1992 | Outstanding Director | Lloyd Richards | nominated |
+| 1992 | Outstanding New Broadway Play | Two Trains Running | nominated |
+| 1992 | Theatre World Award | Laurence Fishburne | won |
+| 1992 | Theatre World Award | Al White | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -577,3 +724,4 @@ In 1969 amidst the civil rights movement, Memphis Lee's restaurant is set to be 
 - `wikipedia` — [Two Trains Running](https://en.wikipedia.org/wiki/Two_Trains_Running) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

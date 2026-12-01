@@ -292,7 +292,22 @@ wikipedia:
   summary: "The Patriots is a play written in a prologue and three acts by Sidney Kingsley in 1943. It won the New York Drama Critics' Circle award for Best Play, and ran for 173 performances."
   plot: "Thomas Jefferson has just returned from France, hoping to relax with his daughters at Monticello. George Washington however, has a favor to ask of him. Hit by tough political opposition, specifically afraid of rising monarch strength, he urges Jefferson to become his Secretary of State. Jefferson accepts, albeit grudgingly. Not long after, he is battling his archrival, Alexander Hamilton, a Federalist just before his election in 1800."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320760-1943-best-american-play-00"
+    award: "Best American Play"
+    year: 1943
+    category: "Best American Play"
+    result: "won"
+    recipient: "Sidney Kingsley"
+    recipient_type: "person"
+    person_id: "100116"
+    productions:
+      - "The Patriots"
+    production_ids:
+      - "bway-320760"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-patriots-national-theatre-vault-0000002842"
 source_material:
   work: null
   author: null
@@ -309,7 +324,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -323,6 +337,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Patriots
@@ -448,7 +465,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1943 | Best American Play | Sidney Kingsley | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -467,7 +490,6 @@ Thomas Jefferson has just returned from France, hoping to relax with his daughte
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -475,3 +497,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Patriots (play)](https://en.wikipedia.org/wiki/The_Patriots_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

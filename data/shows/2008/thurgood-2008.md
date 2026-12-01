@@ -347,6 +347,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11389-2008-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2008
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Thurgood"
+    production_ids:
+      - "bway-11389"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
+  - id: "playbill-11389-2008-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2008
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Thurgood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Thurgood"
+    production_ids:
+      - "bway-11389"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
+  - id: "playbill-11389-2008-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2008
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Laurence Fishburne"
+    recipient_type: "person"
+    person_id: "65116"
+    productions:
+      - "Thurgood"
+    production_ids:
+      - "bway-11389"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thurgood-booth-theatre-vault-0000001655"
 source_material:
   work: null
   author: null
@@ -376,6 +421,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -529,13 +577,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Play) | Laurence Fishburne | nominated |
+| 2008 | Outstanding Solo Performance | Laurence Fishburne | won |
+| 2008 | Distinguished Production of a Play | Thurgood | nominated |
+| 2008 | Outstanding Solo Performance | Laurence Fishburne | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -560,3 +611,4 @@ Flags: `no-understudies`
 - `wikipedia` — [Thurgood (play)](https://en.wikipedia.org/wiki/Thurgood_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

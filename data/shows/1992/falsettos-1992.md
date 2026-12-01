@@ -852,6 +852,51 @@ awards:
     note: "Music and lyrics by William Finn"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-4449-1992-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Barbara Walsh"
+    recipient_type: "person"
+    person_id: "8411"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-4449"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390"
+  - id: "playbill-4449-1992-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1992
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Falsettos"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-4449"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390"
+  - id: "playbill-4449-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jonathan C. Kaplan"
+    recipient_type: "person"
+    person_id: "pbp-jonathanckaplan"
+    productions:
+      - "Falsettos"
+    production_ids:
+      - "bway-4449"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/falsettos-john-golden-theatre-vault-0000008390"
 source_material:
   work: null
   author: null
@@ -879,6 +924,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1086,9 +1134,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Musical) | Michael Rupert | nominated |
 | 1992 | Actor (Featured Role – Musical) | Jonathan Kaplan | nominated |
@@ -1097,8 +1145,11 @@ Tony Awards: 2 wins, 5 nominations.
 | 1992 | Director (Musical) | James Lapine | nominated |
 | 1992 | Musical | Falsettos | nominated |
 | 1992 | Original Musical Score | Falsettos | won |
+| 1992 | Outstanding Featured Actress in a Musical | Barbara Walsh | nominated |
+| 1992 | Outstanding Revival | Falsettos | nominated |
+| 1992 | Theatre World Award | Jonathan C. Kaplan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1124,3 +1175,4 @@ It is 1981, two years later. Two new characters are introduced: Marvin's lesbian
 - `wikipedia` — [Falsettos](https://en.wikipedia.org/wiki/Falsettos) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

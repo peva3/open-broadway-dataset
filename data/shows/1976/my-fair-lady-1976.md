@@ -814,6 +814,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-6143-1976-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1976
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Ian Richardson"
+    recipient_type: "person"
+    person_id: "47953"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
+  - id: "playbill-6143-1976-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1976
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "My Fair Lady"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
+  - id: "playbill-6143-1976-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "George Rose"
+    recipient_type: "person"
+    person_id: "39328"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
+  - id: "playbill-6143-1976-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1976
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Adler"
+    recipient_type: "person"
+    person_id: "54877"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
+  - id: "playbill-6143-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Christine Andreas"
+    recipient_type: "person"
+    person_id: "17886"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-st-james-theatre-vault-0000004192"
 source_material:
   work: null
   author: null
@@ -840,6 +915,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1081,14 +1159,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 4 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Musical) | George Rose | won |
 | 1976 | Actor (Musical) | Ian Richardson | nominated |
+| 1976 | Outstanding Actor in a Musical | Ian Richardson | won |
+| 1976 | Outstanding Revival | My Fair Lady | nominated |
+| 1976 | Outstanding Featured Actor in a Musical | George Rose | won |
+| 1976 | Outstanding Director of a Musical | Jerry Adler | nominated |
+| 1976 | Theatre World Award | Christine Andreas | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1122,3 +1205,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

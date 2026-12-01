@@ -267,7 +267,37 @@ wikipedia:
   summary: "Juno and the Paycock is a play by Seán O'Casey. Highly regarded and often performed in Ireland, it was first staged at the Abbey Theatre in Dublin in 1924. It is set in the working-class tenements of Dublin in the early 1920s, during the Irish Civil War period. The word paycock is a colloquial Irish pronunciation of \"peacock\", which is what Juno accuses her husband of being.\nIt is the second of his \"Dublin Trilogy\" – the other two plays being The Shadow of a Gunman (1923) and The Plough and the Stars (1926)."
   plot: "Juno and the Paycock takes place in the tenements of Dublin in 1922, just after the outbreak of the Irish Civil War, and revolves around the misfortunes of the dysfunctional Boyle family. The father, \"Captain\" Jack (so called because of his propensity for telling greatly exaggerated stories of his short career as a merchant seaman), is a loafer who claims to be unable to work because of pains in his legs, which mysteriously appear whenever someone mentions work. Despite his family's poverty, Jack spends  all his time and money at the pub with Joxer Daly, his ne'er-do-well \"butty,\" instead of looking for a job. The mother, Juno (so called because all of the important events in her life took place in June), is the only member of the family currently working, as daughter Mary is on strike and son Johnny is disabled, having lost his arm in the War of Independence. Mary feels guilty about dumping her boyfriend and fellow striker, Jerry Devine, who feels more strongly for her than she does for him. Meanwhile, Johnny agonises over his betrayal of his friend Robbie Tancred, a neighbour and former comrade in the IRA, who was subsequently murdered by Free State supporters; Johnny is terrified that the IRA will execute him as punishment for being an informant. Near the end of the act, one of Jack's relatives dies, and a schoolteacher, Charles Bentham, brings news that the Boyles have come into a large inheritance; Bentham notes aloud that the will names \"John Boyle, [my] first cousin, of Dublin\" as one of the beneficiaries. Overjoyed with the news, Jack vows to Juno to end his friendship with Joxer and change his ways.\n\nA mere two days after receiving Mr Bentham's news, Jack has already begun flaunting his newfound wealth by purchasing a new suit, new furniture, a gramophone, and other luxuries on credit, in anticipation of receiving the inheritance. The Boyles throw a party and invite Bentham, who is courting Mary. Joxer is present, Jack having already forgotten his vow to break off contact with him, and Mrs Maisie Madigan, a neighbour to whom Jack owes money, shows up after having been invited in Act I.  During the party, Robbie Tancred's funeral procession passes the tenement, but the Boyles and their guests halt their carousing only when Tancred's grieving mother stops at their door. Juno goes out to offer support to Mrs Tancred, who delivers a monologue mourning the loss of her son and praying for an end to the war, but Jack selfishly ignores her suffering.\n\nTwo months later, Bentham abruptly ceases all contact with the family and abandons Mary, who, it is revealed, is secretly carrying his child out of wedlock. While Jack is sleeping, Juno takes Mary to the doctor. Soon after they leave, Needle Nugent, the local tailor, storms into the flat and repossesses Jack's suit. Then Mrs Madigan arrives, demanding repayment of the loan she gave Jack; when he refuses to pay, she takes the gramophone as recompense. Joxer (who was present for both incidents, and did nothing to help) needles Jack about rumours that the inheritance is not forthcoming; this soon devolves into an argument during which Joxer openly mocks Jack's fortune as fraudulent. While Johnny upbraids his father for embarrassing the family, Juno returns alone and delivers the news of Mary's pregnancy. As Juno pleads with Jack to use the leftover money from the inheritance to move the family to a different city, he angrily reveals that they will receive nothing due to an error Bentham made while drafting the will (he failed to include the beneficiaries' names, referring to Jack only as \"[my] first cousin\"). As a result, numerous relations are claiming the inheritance, which is rapidly being eaten up by legal costs; to make matters worse, Bentham has apparently fled the country out of shame. Johnny berates his father for his shortsightedness and avarice. Unable to cope with the stress of the situation, Jack disowns Mary and retreats to the pub to drink with Joxer. Johnny …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324364-1989-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1989
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Juno and the Paycock"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Juno and the Paycock"
+    production_ids:
+      - "bway-324364"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juno-and-the-paycock-john-golden-theatre-vault-0000008394"
+  - id: "playbill-324364-1989-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1989
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Juno and the Paycock"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Juno and the Paycock"
+    production_ids:
+      - "bway-324364"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/juno-and-the-paycock-john-golden-theatre-vault-0000008394"
 source_material:
   work: null
   author: null
@@ -280,7 +310,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -297,6 +326,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Juno and the Paycock
@@ -451,7 +483,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1989 | Outstanding Actor in a Play | Juno and the Paycock | nominated |
+| 1989 | Outstanding Revival | Juno and the Paycock | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -471,7 +510,6 @@ Two months later, Bentham abruptly ceases all contact with the family and abando
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -480,3 +518,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Juno and the Paycock](https://en.wikipedia.org/wiki/Juno_and_the_Paycock) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

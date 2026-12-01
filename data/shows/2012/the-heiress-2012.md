@@ -445,6 +445,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330222-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Judith Ivey"
+    recipient_type: "person"
+    person_id: "60704"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-330222"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-walter-kerr-theatre-vault-0000013956"
 source_material:
   work: null
   author: null
@@ -472,6 +487,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,14 +654,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Featured Role – Play) | Judith Ivey | nominated |
 | 2013 | Costume Design (Play) | Albert Wolsky | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Judith Ivey | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -673,3 +692,4 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

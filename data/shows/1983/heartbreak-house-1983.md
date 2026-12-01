@@ -296,6 +296,66 @@ awards:
     note: "Produced by Circle in the Square"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-312474-1984-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1984
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Heartbreak House"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
+  - id: "playbill-312474-1984-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1984
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
+  - id: "playbill-312474-1984-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1984
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Rex Harrison"
+    recipient_type: "person"
+    person_id: "92321"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
+  - id: "playbill-312474-1984-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1984
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Amy Irving"
+    recipient_type: "person"
+    person_id: "4378"
+    productions:
+      - "Heartbreak House"
+    production_ids:
+      - "bway-312474"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/heartbreak-house-circle-in-the-square-theatre-vault-0000003266"
 source_material:
   work: null
   author: null
@@ -324,6 +384,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -452,9 +515,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Play) | Rex Harrison | nominated |
 | 1984 | Actress (Play) | Rosemary Harris | nominated |
@@ -462,8 +525,12 @@ Tony Awards: 0 wins, 6 nominations.
 | 1984 | Actress (Featured Role – Play) | Dana Ivey | nominated |
 | 1984 | Costume Designer | Jane Greenwood | nominated |
 | 1984 | Revival | Heartbreak House | nominated |
+| 1984 | Outstanding Revival | Heartbreak House | nominated |
+| 1984 | Outstanding Actress in a Play | Rosemary Harris | nominated |
+| 1984 | Outstanding Actor in a Play | Rex Harrison | nominated |
+| 1984 | Outstanding Featured Actress in a Play | Amy Irving | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -492,3 +559,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Heartbreak House](https://en.wikipedia.org/wiki/Heartbreak_House) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

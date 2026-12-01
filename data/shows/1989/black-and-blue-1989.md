@@ -1068,6 +1068,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-2944-1989-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1989
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Black and Blue"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
+  - id: "playbill-2944-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Neil Peter Jampolis"
+    recipient_type: "person"
+    person_id: "84161"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
+  - id: "playbill-2944-1989-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jane Reisman"
+    recipient_type: "person"
+    person_id: "52726"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
+  - id: "playbill-2944-1989-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1989
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Ruth Brown"
+    recipient_type: "person"
+    person_id: "97074"
+    productions:
+      - "Black and Blue"
+    production_ids:
+      - "bway-2944"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/black-and-blue-minskoff-theatre-vault-0000002338"
 source_material:
   work: null
   author: null
@@ -1095,6 +1155,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1331,9 +1394,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 4 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Musical) | Ruth Brown | won |
 | 1989 | Actress (Musical) | Linda Hopkins | nominated |
@@ -1345,8 +1408,12 @@ Tony Awards: 3 wins, 7 nominations.
 | 1989 | Lighting Designer | Neil Peter Jampolis and Jane Reisman | nominated |
 | 1989 | Musical | Black and Blue | nominated |
 | 1989 | Scenic Designer | Claudio Segovio and Hector Orezzoli | nominated |
+| 1989 | Outstanding Musical | Black and Blue | nominated |
+| 1989 | Outstanding Lighting Design | Neil Peter Jampolis | nominated |
+| 1989 | Outstanding Lighting Design | Jane Reisman | nominated |
+| 1989 | Outstanding Actress in a Musical | Ruth Brown | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1368,3 +1435,4 @@ No plot summary recorded.
 - `wikipedia` — [Black and Blue (musical)](https://en.wikipedia.org/wiki/Black_and_Blue_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

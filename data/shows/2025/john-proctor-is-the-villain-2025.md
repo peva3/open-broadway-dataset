@@ -610,6 +610,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2025
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Kimberly Belflower"
+    recipient_type: "person"
+    person_id: "pbp-kimberlybelflower"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2025
+    category: "Outstanding Featured Performance in a Play"
+    result: "won"
+    recipient: "Amalia Yoo"
+    recipient_type: "person"
+    person_id: "pbp-amaliayoo"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Danya Taymor"
+    recipient_type: "person"
+    person_id: "pbp-danyataymor"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2025
+    category: "Outstanding Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Kimberly Belflower"
+    recipient_type: "person"
+    person_id: "pbp-kimberlybelflower"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Danya Taymor"
+    recipient_type: "person"
+    person_id: "pbp-danyataymor"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2025
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Kimberly Belflower"
+    recipient_type: "person"
+    person_id: "pbp-kimberlybelflower"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
+  - id: "playbill-pb-johnproctoristhevillain-2025-03-23-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Danya Taymor"
+    recipient_type: "person"
+    person_id: "pbp-danyataymor"
+    productions:
+      - "John Proctor is the Villain"
+    production_ids:
+      - "pb-johnproctoristhevillain-2025-03-23"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/john-proctor-is-the-villain-broadway-booth-theatre-2025"
 source_material:
   work: null
   author: null
@@ -636,6 +756,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -789,9 +912,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 4 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Play | John Proctor is the Villain | nominated |
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | Sadie Sink | nominated |
@@ -800,8 +923,16 @@ Tony Awards: 0 wins, 7 nominations.
 | 2025 | Best Lighting Design of a Play | Natasha Katz and Hannah Wasileski | nominated |
 | 2025 | Best Sound Design of a Play | Palmer Hefferan | nominated |
 | 2025 | Best Direction of a Play | Danya Taymor | nominated |
+| 2025 | Outstanding Play | Kimberly Belflower | nominated |
+| 2025 | Outstanding Featured Performance in a Play | Amalia Yoo | won |
+| 2025 | Outstanding Direction of a Play | Danya Taymor | won |
+| 2025 | Outstanding Lighting Design of a Play | Natasha Katz | nominated |
+| 2025 | Outstanding Production of a Play | Kimberly Belflower | nominated |
+| 2025 | Outstanding Direction of a Play | Danya Taymor | nominated |
+| 2025 | Outstanding New Broadway Play | Kimberly Belflower | won |
+| 2025 | Outstanding Direction of a Play | Danya Taymor | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -828,3 +959,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

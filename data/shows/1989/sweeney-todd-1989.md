@@ -678,6 +678,111 @@ awards:
     note: "Produced by Circle in the Square Theatre, Theodore Mann, and Paul Libin"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-7408-1989-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1989
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Fowler"
+    recipient_type: "person"
+    person_id: "10295"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1989-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1989
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1989-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1989
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Sweeney Todd"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mary Jo Dondlinger"
+    recipient_type: "person"
+    person_id: "75923"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1989-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1989
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "James Morgan"
+    recipient_type: "person"
+    person_id: "51938"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1990-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1990
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Beth Fowler"
+    recipient_type: "person"
+    person_id: "10295"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
+  - id: "playbill-7408-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Bob Gunton"
+    recipient_type: "person"
+    person_id: "12012"
+    productions:
+      - "Sweeney Todd"
+    production_ids:
+      - "bway-7408"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweeney-todd-circle-in-the-square-theatre-vault-0000003250"
 source_material:
   work: null
   author: null
@@ -704,6 +809,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -909,16 +1017,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Musical) | Bob Gunton | nominated |
 | 1990 | Actress (Musical) | Beth Fowler | nominated |
 | 1990 | Director (Musical) | Susan H. Schulman | nominated |
 | 1990 | Revival | Sweeney Todd | nominated |
+| 1989 | Outstanding Actress in a Musical | Beth Fowler | nominated |
+| 1989 | Outstanding Actor in a Musical | Bob Gunton | nominated |
+| 1989 | Outstanding Revival | Sweeney Todd | nominated |
+| 1989 | Outstanding Lighting Design | Mary Jo Dondlinger | nominated |
+| 1989 | Outstanding Set Design | James Morgan | nominated |
+| 1990 | Outstanding Actress in a Musical | Beth Fowler | nominated |
+| 1990 | Outstanding Actor in a Musical | Bob Gunton | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -939,3 +1054,4 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 - `wikipedia` — [Sweeney Todd: The Demon Barber of Fleet Street](https://en.wikipedia.org/wiki/Sweeney_Todd%3A_The_Demon_Barber_of_Fleet_Street) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

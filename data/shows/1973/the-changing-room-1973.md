@@ -395,6 +395,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-323263-1973-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1973
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "David Jenkins"
+    recipient_type: "person"
+    person_id: "21887"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
+  - id: "playbill-323263-1973-most-promising-performer-00"
+    award: "Most Promising Performer"
+    year: 1973
+    category: "Most Promising Performer"
+    result: "won"
+    recipient: "Tom Atkins"
+    recipient_type: "person"
+    person_id: "105280"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
+  - id: "playbill-323263-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
+  - id: "playbill-323263-1973-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1973
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Rudman"
+    recipient_type: "person"
+    person_id: "79134"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
+  - id: "playbill-323263-1973-best-play-00"
+    award: "Best Play"
+    year: 1973
+    category: "Best Play"
+    result: "won"
+    recipient: "David Storey"
+    recipient_type: "person"
+    person_id: "22323"
+    productions:
+      - "The Changing Room"
+    production_ids:
+      - "bway-323263"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-changing-room-morosco-theatre-vault-0000002397"
 source_material:
   work: null
   author: null
@@ -421,6 +496,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -571,16 +649,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 6 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actor (Featured Role – Play) | John Lithgow | won |
 | 1973 | Director (Play) | Michael Rudman | nominated |
 | 1973 | Play | The Changing Room | nominated |
 | 1973 | Scenic Designer | David Jenkins | nominated |
+| 1973 | Outstanding Set Design | David Jenkins | won |
+| 1973 | Most Promising Performer | Tom Atkins | won |
+| 1973 | Outstanding Performance | John Lithgow | won |
+| 1973 | Outstanding Director | Michael Rudman | won |
+| 1973 | Best Play | David Storey | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -604,3 +687,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Changing Room](https://en.wikipedia.org/wiki/The_Changing_Room) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

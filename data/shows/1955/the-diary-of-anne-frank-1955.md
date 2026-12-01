@@ -350,6 +350,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-11345-1956-best-american-play-00"
+    award: "Best American Play"
+    year: 1956
+    category: "Best American Play"
+    result: "won"
+    recipient: "Albert Hackett"
+    recipient_type: "person"
+    person_id: "2097"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
+  - id: "playbill-11345-1956-best-american-play-01"
+    award: "Best American Play"
+    year: 1956
+    category: "Best American Play"
+    result: "won"
+    recipient: "Frances Goodrich"
+    recipient_type: "person"
+    person_id: "34643"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
+  - id: "playbill-11345-1956-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1956
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "The Diary of Anne Frank"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
+  - id: "playbill-11345-1956-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1956
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Albert Hackett"
+    recipient_type: "person"
+    person_id: "2097"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
+  - id: "playbill-11345-1956-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1956
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Frances Goodrich"
+    recipient_type: "person"
+    person_id: "34643"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
+  - id: "playbill-11345-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Susan Strasberg"
+    recipient_type: "person"
+    person_id: "102200"
+    productions:
+      - "The Diary of Anne Frank"
+    production_ids:
+      - "bway-11345"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-diary-of-anne-frank-cort-theatre-vault-0000003548"
 source_material:
   work: null
   author: null
@@ -380,6 +470,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -522,9 +615,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 8 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actress (Play) | Susan Strasberg | nominated |
 | 1956 | Costume Designer | Helene Pons | nominated |
@@ -532,8 +625,14 @@ Tony Awards: 2 wins, 4 nominations.
 | 1956 | Play | The Diary of Anne Frank | won |
 | 1956 | Producer (Play) | Kermit Bloomgarden | won |
 | 1956 | Scenic Designer | Boris Aronson | nominated |
+| 1956 | Best American Play | Albert Hackett | won |
+| 1956 | Best American Play | Frances Goodrich | won |
+| 1956 | Outstanding Play | The Diary of Anne Frank | won |
+| 1956 | Pulitzer Prize for Drama | Albert Hackett | won |
+| 1956 | Pulitzer Prize for Drama | Frances Goodrich | won |
+| 1956 | Theatre World Award | Susan Strasberg | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -560,3 +659,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Diary of Anne Frank (play)](https://en.wikipedia.org/wiki/The_Diary_of_Anne_Frank_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

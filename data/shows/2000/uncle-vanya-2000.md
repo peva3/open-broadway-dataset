@@ -480,6 +480,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-311581-2000-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2000
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2000
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2000
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Derek Jacobi"
+    recipient_type: "person"
+    person_id: "23121"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Anton Chekhov"
+    recipient_type: "person"
+    person_id: "pbp-antonchekhov"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2000
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Uncle Vanya"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2000
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Derek Jacobi"
+    recipient_type: "person"
+    person_id: "23121"
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
+  - id: "playbill-311581-2000-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2000
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Uncle Vanya"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Uncle Vanya"
+    production_ids:
+      - "bway-311581"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/uncle-vanya-brooks-atkinson-theatre-vault-0000007995"
 source_material:
   work: null
   author: null
@@ -507,6 +642,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -698,14 +836,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actress (Featured Role – Play) | Amy Ryan | nominated |
 | 2000 | Scenic Designer | Tony Walton | nominated |
+| 2000 | Outstanding Set Design for a Play | Tony Walton | nominated |
+| 2000 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
+| 2000 | Outstanding Director of a Play | Michael Mayer | nominated |
+| 2000 | Outstanding Actor in a Play | Derek Jacobi | nominated |
+| 2000 | Outstanding Revival of a Play | Anton Chekhov | nominated |
+| 2000 | Distinguished Production of a Revival | Uncle Vanya | nominated |
+| 2000 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2000 | Outstanding Actor in a Play | Derek Jacobi | won |
+| 2000 | Outstanding Revival of a Play | Uncle Vanya | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -736,3 +883,4 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

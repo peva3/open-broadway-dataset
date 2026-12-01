@@ -1111,6 +1111,246 @@ awards:
     note: "Producers: Hal Luftig, Scott Sanders Productions, Roy Furman, Yasuhiro Kawana, Allan S. Gordon/Adam S. Gordon, James L. Nederlander, Terry Allen Kramer, Gutterman Fuld Chernoff/Pittsburgh CLO, Thousand Stars Productions, Adam Blanshay, Adam Zotovich, Robert Ahrens, Stephanie P. McClelland, Carole L. Haber, Richardo Hornos, Carol Fineman, Brian Smith, Warren & Jâlé Trepp"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329799-2012-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Elena Roger"
+    recipient_type: "person"
+    person_id: "29255"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ashley Amber"
+    recipient_type: "person"
+    person_id: "7463"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Bahiyah Hibah"
+    recipient_type: "person"
+    person_id: "8076"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ricky Martin"
+    recipient_type: "person"
+    person_id: "93380"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2012
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2012
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2012
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Ricky Martin"
+    recipient_type: "person"
+    person_id: "93380"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2012
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2012
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2012
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Evita"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2012
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Grandage"
+    recipient_type: "person"
+    person_id: "78724"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2012
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2012
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Neil Austin"
+    recipient_type: "person"
+    person_id: "84098"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
+  - id: "playbill-329799-2012-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2012
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Christopher Oram"
+    recipient_type: "person"
+    person_id: "18129"
+    productions:
+      - "Evita"
+    production_ids:
+      - "bway-329799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/evita-marquis-theatre-vault-0000013852"
 source_material:
   work: null
   author: null
@@ -1137,6 +1377,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1396,15 +1639,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Featured Role – Musical) | Michael Cerveris | nominated |
 | 2012 | Choreographer | Rob Ashford | nominated |
 | 2012 | Revival (Musical) | Evita | nominated |
+| 2012 | Outstanding Choreographer in a Broadway Show | Rob Ashford | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Elena Roger | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Ashley Amber | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Bahiyah Hibah | nominated |
+| 2012 | Outstanding Male Dancer in a Broadway Show | Ricky Martin | nominated |
+| 2012 | Outstanding Lighting Design | Neil Austin | nominated |
+| 2012 | Outstanding Featured Actor in a Musical | Michael Cerveris | nominated |
+| 2012 | Outstanding Revival of a Musical | Evita | nominated |
+| 2012 | Outstanding Actor in a Musical | Ricky Martin | nominated |
+| 2012 | Outstanding Choreography | Rob Ashford | nominated |
+| 2012 | Distinguished Revival of a Musical | Evita | nominated |
+| 2012 | Outstanding Revival of a Musical | Evita | nominated |
+| 2012 | Outstanding Director of a Musical | Michael Grandage | nominated |
+| 2012 | Outstanding Choreographer | Rob Ashford | nominated |
+| 2012 | Outstanding Lighting Design | Neil Austin | nominated |
+| 2012 | Outstanding Set Design | Christopher Oram | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1434,3 +1693,4 @@ Eva appears at a church to take the sacrament in front of her adoring supporters
 - `wikipedia` — [Evita (musical)](https://en.wikipedia.org/wiki/Evita_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -557,7 +557,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actress (Featured Role – Musical) | Evalyn Baron | nominated |
 | 1985 | Actress (Featured Role – Musical) | Lenka Peterson | nominated |
@@ -566,7 +566,7 @@ Tony Awards: 0 wins, 6 nominations.
 | 1985 | Musical | Quilters | nominated |
 | 1985 | Original Musical Score | Quilters | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

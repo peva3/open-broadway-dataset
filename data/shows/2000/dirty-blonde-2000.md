@@ -605,6 +605,81 @@ awards:
     note: "by Claudia Shear. Produced by The Shubert Organization, Chase Mishkin, Ostar Enterprises, ABC, Inc., New York Theatre Workshop"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-4246-2000-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2000
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: "21954"
+    productions:
+      - "Dirty Blonde"
+    production_ids:
+      - "bway-4246"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
+  - id: "playbill-4246-2000-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2000
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Kevin Chamberlin"
+    recipient_type: "person"
+    person_id: "63612"
+    productions:
+      - "Dirty Blonde"
+    production_ids:
+      - "bway-4246"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
+  - id: "playbill-4246-2000-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2000
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Claudia Shear"
+    recipient_type: "person"
+    person_id: "18861"
+    productions:
+      - "Dirty Blonde"
+    production_ids:
+      - "bway-4246"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
+  - id: "playbill-4246-2000-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2000
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Claudia Shear"
+    recipient_type: "person"
+    person_id: "18861"
+    productions:
+      - "Dirty Blonde"
+    production_ids:
+      - "bway-4246"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
+  - id: "playbill-4246-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Claudia Shear"
+    recipient_type: "person"
+    person_id: "18861"
+    productions:
+      - "Dirty Blonde"
+    production_ids:
+      - "bway-4246"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dirty-blonde-helen-hayes-theatre-vault-0000006707"
 source_material:
   work: null
   author: null
@@ -632,6 +707,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -820,17 +898,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actress (Play) | Claudia Shear | nominated |
 | 2000 | Actor (Featured Role – Play) | Kevin Chamberlin | nominated |
 | 2000 | Actor (Featured Role – Play) | Bob Stillman | nominated |
 | 2000 | Director (Play) | James Lapine | nominated |
 | 2000 | Play | Dirty Blonde | nominated |
+| 2000 | Outstanding Lighting Design | David Lander | nominated |
+| 2000 | Outstanding Actor in a Play | Kevin Chamberlin | nominated |
+| 2000 | Outstanding Actress in a Play | Claudia Shear | nominated |
+| 2000 | Outstanding Play | Claudia Shear | nominated |
+| 2000 | Theatre World Award | Claudia Shear | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -852,3 +935,4 @@ No plot summary recorded.
 - `wikipedia` — [Dirty Blonde (play)](https://en.wikipedia.org/wiki/Dirty_Blonde_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

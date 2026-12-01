@@ -1521,6 +1521,411 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331572-2017-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "John Bolton"
+    recipient_type: "person"
+    person_id: "56925"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2017
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2017
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Aaron Rhyne"
+    recipient_type: "person"
+    person_id: "497"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2017
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: "67727"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2017
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Stephen Flaherty"
+    recipient_type: "person"
+    person_id: "101263"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mary Beth Peil"
+    recipient_type: "person"
+    person_id: "75598"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christy Altomare"
+    recipient_type: "person"
+    person_id: "18184"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Stage Entertainment"
+    recipient_type: "person"
+    person_id: "pbp-stageentertainment"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Anastasia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Caroline O'Connor"
+    recipient_type: "person"
+    person_id: "14943"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2017
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Anastasia"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mary Beth Peil"
+    recipient_type: "person"
+    person_id: "75598"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Caroline O'Connor"
+    recipient_type: "person"
+    person_id: "14943"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2017
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Bolton"
+    recipient_type: "person"
+    person_id: "56925"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christy Altomare"
+    recipient_type: "person"
+    person_id: "18184"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2017
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "Aaron Rhyne"
+    recipient_type: "person"
+    person_id: "497"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2017
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2017
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: "67727"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2017
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Alexander Dodge"
+    recipient_type: "person"
+    person_id: "2608"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2017
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Darko Tresnjak"
+    recipient_type: "person"
+    person_id: "21283"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Lynn Ahrens"
+    recipient_type: "person"
+    person_id: "70400"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2017
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Stephen Flaherty"
+    recipient_type: "person"
+    person_id: "101263"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
+  - id: "playbill-331572-2017-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2017
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Christy Altomare"
+    recipient_type: "person"
+    person_id: "18184"
+    productions:
+      - "Anastasia"
+    production_ids:
+      - "bway-331572"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anastasiabroadhurst-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -1548,6 +1953,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1847,14 +2255,41 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 3 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Featured Role – Musical) | Mary Beth Peil | nominated |
 | 2017 | Costume Design (Musical) | Linda Cho | nominated |
+| 2017 | Outstanding Male Dancer in a Broadway Show | John Bolton | nominated |
+| 2017 | Outstanding Sound Design of a Musical | Peter Hylenski | nominated |
+| 2017 | Outstanding Projection Design | Aaron Rhyne | won |
+| 2017 | Outstanding Costume Design of a Musical | Linda Cho | nominated |
+| 2017 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2017 | Outstanding Book of a Musical | Terrence McNally | nominated |
+| 2017 | Outstanding Music | Stephen Flaherty | nominated |
+| 2017 | Outstanding Featured Actress in a Musical | Mary Beth Peil | nominated |
+| 2017 | Outstanding Actress in a Musical | Christy Altomare | nominated |
+| 2017 | Outstanding Musical | Stage Entertainment | nominated |
+| 2017 | Outstanding Musical | Anastasia | nominated |
+| 2017 | Distinguished Performance | Caroline O'Connor | nominated |
+| 2017 | Outstanding New Broadway Musical | Anastasia | nominated |
+| 2017 | Outstanding Featured Actress in a Musical | Mary Beth Peil | nominated |
+| 2017 | Outstanding Featured Actress in a Musical | Caroline O'Connor | nominated |
+| 2017 | Outstanding Featured Actor in a Musical | John Bolton | nominated |
+| 2017 | Outstanding Actress in a Musical | Christy Altomare | nominated |
+| 2017 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2017 | Outstanding Projection Design | Aaron Rhyne | won |
+| 2017 | Outstanding Lighting Design | Donald Holder | nominated |
+| 2017 | Outstanding Costume Design | Linda Cho | nominated |
+| 2017 | Outstanding Set Design | Alexander Dodge | nominated |
+| 2017 | Outstanding Director of a Musical | Darko Tresnjak | nominated |
+| 2017 | Outstanding New Score | Lynn Ahrens | nominated |
+| 2017 | Outstanding New Score | Stephen Flaherty | nominated |
+| 2017 | Outstanding Book of a Musical | Terrence McNally | nominated |
+| 2017 | Outstanding Debut Performance | Christy Altomare | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1883,3 +2318,4 @@ At the train station, Count Ipolitov recognizes Anya as Anastasia and kisses her
 - `wikipedia` — [Anastasia (musical)](https://en.wikipedia.org/wiki/Anastasia_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

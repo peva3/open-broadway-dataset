@@ -850,7 +850,22 @@ wikipedia:
   summary: "Call Me Mister is a 1946 revue with sketches by Arnold Auerbach and words and music by Harold Rome. The title refers to troops who are happily returning to civilian life and no longer want to be addressed by their military ranks.\nThe Broadway production, directed by Robert H. Gordon, opened on April 18, 1946 at the National Theatre. It transferred twice, to the Majestic and the Plymouth, before completing its run of 734 performances. The cast included Betty Garrett, George S. Irving, Maria Karnilova, Harry Clark, Jules Munshin, and Lawrence Winters. A cast recording was released by Decca Records.\nIn 1951, 20th Century Fox released a Lloyd Bacon-directed film version with a storyline corresponding with current events. Only three songs from the Broadway production were retained. Set in Japan during the period between World War II and the Korean War, it starred Betty Grable as American USO entertainer Kay Hudson, who crosses paths with former husband Shep Dooley (Dan Dailey), who is determined to win her back despite the presence of her current beau Capt. Johnny Comstock (Dale Robertson). In this musical, director Lloyd Bacon and dance director Busby Berkeley worked together the …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-3793-1946-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1946
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bill Callahan"
+    recipient_type: "person"
+    person_id: "11066"
+    productions:
+      - "Call Me Mister"
+    production_ids:
+      - "bway-3793"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/call-me-mister-national-theatre-vault-0000002823"
 source_material:
   work: null
   author: null
@@ -867,7 +882,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -881,6 +895,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Call Me Mister
@@ -1112,7 +1129,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1946 | Theatre World Award | Bill Callahan | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1131,7 +1154,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -1139,3 +1161,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Call Me Mister](https://en.wikipedia.org/wiki/Call_Me_Mister) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

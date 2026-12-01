@@ -889,6 +889,36 @@ awards:
     note: "Book, music, and lyrics by Frank Loesser. Produced by Kermit Bloomgarden and Lynn Loesser"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-6084-1957-best-musical-00"
+    award: "Best Musical"
+    year: 1957
+    category: "Best Musical"
+    result: "won"
+    recipient: "Frank Loesser"
+    recipient_type: "person"
+    person_id: "35685"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-imperial-theatre-vault-0000006057"
+  - id: "playbill-6084-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Susan Johnson"
+    recipient_type: "person"
+    person_id: "102114"
+    productions:
+      - "The Most Happy Fella"
+    production_ids:
+      - "bway-6084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-most-happy-fella-imperial-theatre-vault-0000006057"
 source_material:
   work: null
   author: null
@@ -916,6 +946,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1144,9 +1177,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actor (Musical) | Robert Weede | nominated |
 | 1957 | Actress (Featured Role – Musical) | Jo Sullivan | nominated |
@@ -1154,8 +1187,10 @@ Tony Awards: 0 wins, 6 nominations.
 | 1957 | Conductor and Musical Director | Herbert Greene | nominated |
 | 1957 | Director [Play or Musical] | Joseph Anthony | nominated |
 | 1957 | Musical | The Most Happy Fella | nominated |
+| 1957 | Best Musical | Frank Loesser | won |
+| 1956 | Theatre World Award | Susan Johnson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1189,3 +1224,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Most Happy Fella](https://en.wikipedia.org/wiki/The_Most_Happy_Fella) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

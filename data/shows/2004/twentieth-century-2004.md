@@ -456,6 +456,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11493-2004-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2004
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Twentieth Century"
+    production_ids:
+      - "bway-11493"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twentieth-century-american-airlines-theatre-vault-0000010382"
+  - id: "playbill-11493-2004-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2004
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Twentieth Century"
+    production_ids:
+      - "bway-11493"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twentieth-century-american-airlines-theatre-vault-0000010382"
+  - id: "playbill-11493-2004-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2004
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Julie Halston"
+    recipient_type: "person"
+    person_id: "61182"
+    productions:
+      - "Twentieth Century"
+    production_ids:
+      - "bway-11493"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twentieth-century-american-airlines-theatre-vault-0000010382"
 source_material:
   work: null
   author: null
@@ -483,6 +528,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -672,13 +720,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Play) | Tom Aldredge | nominated |
+| 2004 | Outstanding Set Design for a Play | John Lee Beatty | won |
+| 2004 | Outstanding Set Design | John Lee Beatty | nominated |
+| 2004 | Outstanding Featured Actress in a Play | Julie Halston | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -700,3 +751,4 @@ The Hecht-MacArthur comedy is set in the observation car of the 20th Century Lim
 - `wikipedia` — [Twentieth Century (play)](https://en.wikipedia.org/wiki/Twentieth_Century_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -642,6 +642,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-4919-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Constance Hoffman"
+    recipient_type: "person"
+    person_id: "19564"
+    productions:
+      - "The Green Bird"
+    production_ids:
+      - "bway-4919"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477"
+  - id: "playbill-4919-2000-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2000
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Green Bird"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Green Bird"
+    production_ids:
+      - "bway-4919"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477"
+  - id: "playbill-4919-2000-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2000
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Donald Holder"
+    recipient_type: "person"
+    person_id: "24273"
+    productions:
+      - "The Green Bird"
+    production_ids:
+      - "bway-4919"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-green-bird-cort-theatre-vault-0000003477"
 source_material:
   work: null
   author: null
@@ -668,6 +713,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -900,14 +948,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Featured Role – Play) | Derek Smith | nominated |
 | 2000 | Costume Designer | Constance Hoffman | nominated |
+| 2000 | Outstanding Costume Design | Constance Hoffman | won |
+| 2000 | Outstanding New Broadway Play | The Green Bird | nominated |
+| 2000 | Outstanding Lighting Design | Donald Holder | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -937,3 +988,4 @@ Renzo finds the singing …
 - `wikipedia` — [The Green Bird](https://en.wikipedia.org/wiki/The_Green_Bird) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

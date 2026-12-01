@@ -875,6 +875,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-311787-1994-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1994
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1994
+    category: "Outstanding Special Effects"
+    result: "won"
+    recipient: "Gregory Meeh"
+    recipient_type: "person"
+    person_id: "41991"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1994
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Rick Fisher"
+    recipient_type: "person"
+    person_id: "93320"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1994
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Ian MacNeil"
+    recipient_type: "person"
+    person_id: "47936"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1994
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Stephen Warbeck"
+    recipient_type: "person"
+    person_id: "101431"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-supporting-actor-in-a-play-00"
+    award: "Outstanding Supporting Actor in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Play"
+    result: "nominated"
+    recipient: "Marcus D'Amico"
+    recipient_type: "person"
+    person_id: "72222"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-supporting-actress-in-a-play-00"
+    award: "Outstanding Supporting Actress in a Play"
+    year: 1994
+    category: "Outstanding Supporting Actress in a Play"
+    result: "won"
+    recipient: "Jane Adams"
+    recipient_type: "person"
+    person_id: "52449"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1994
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "An Inspector Calls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1994
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "An Inspector Calls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marcus D'Amico"
+    recipient_type: "person"
+    person_id: "72222"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
+  - id: "playbill-311787-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Aden Gillett"
+    recipient_type: "person"
+    person_id: "1086"
+    productions:
+      - "An Inspector Calls"
+    production_ids:
+      - "bway-311787"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-inspector-calls-royale-theatre-vault-0000010194"
 source_material:
   work: null
   author: null
@@ -901,6 +1066,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1123,17 +1291,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 1 nomination.
+Awards: 14 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actress (Featured Role – Play) | Jane Adams | won |
 | 1994 | Director (Play) | Stephen Daldry | won |
 | 1994 | Lighting Designer | Rick Fisher | won |
 | 1994 | Revival (Play) | An Inspector Calls | won |
 | 1994 | Scenic Designer | Ian MacNeil | nominated |
+| 1994 | Outstanding Director of a Play | Stephen Daldry | won |
+| 1994 | Outstanding Special Effects | Gregory Meeh | won |
+| 1994 | Outstanding Lighting Design | Rick Fisher | won |
+| 1994 | Outstanding Set Design | Ian MacNeil | won |
+| 1994 | Outstanding Music in a Play | Stephen Warbeck | won |
+| 1994 | Outstanding Supporting Actor in a Play | Marcus D'Amico | nominated |
+| 1994 | Outstanding Supporting Actress in a Play | Jane Adams | won |
+| 1994 | Outstanding Revival of a Play | An Inspector Calls | won |
+| 1994 | Outstanding Revival of a Play | An Inspector Calls | won |
+| 1994 | Theatre World Award | Marcus D'Amico | won |
+| 1994 | Theatre World Award | Aden Gillett | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1163,3 +1342,4 @@ Eric enters, and after brief questioning from Goole, breaks down and admits resp
 - `wikipedia` — [An Inspector Calls](https://en.wikipedia.org/wiki/An_Inspector_Calls) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

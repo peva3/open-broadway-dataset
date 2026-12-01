@@ -405,6 +405,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-323564-1976-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1976
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Ellis Rabb"
+    recipient_type: "person"
+    person_id: "30110"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
+  - id: "playbill-323564-1976-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1976
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
+  - id: "playbill-323564-1976-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1976
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "The Royal Family"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
+  - id: "playbill-323564-1976-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1976
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
+  - id: "playbill-323564-1976-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1976
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Eva Le Gallienne"
+    recipient_type: "person"
+    person_id: "32623"
+    productions:
+      - "The Royal Family"
+    production_ids:
+      - "bway-323564"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-royal-family-helen-hayes-theatre-vault-0000004474"
 source_material:
   work: null
   author: null
@@ -432,6 +507,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -589,15 +667,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 5 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actress (Play) | Rosemary Harris | nominated |
 | 1976 | Costume Designer | Ann Roth | nominated |
 | 1976 | Director (Play) | Ellis Rabb | won |
+| 1976 | Outstanding Director of a Play | Ellis Rabb | won |
+| 1976 | Outstanding Actress in a Play | Rosemary Harris | won |
+| 1976 | Outstanding Revival | The Royal Family | won |
+| 1976 | Outstanding Costume Design | Ann Roth | nominated |
+| 1976 | Outstanding Performance | Eva Le Gallienne | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -622,3 +705,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Royal Family (play)](https://en.wikipedia.org/wiki/The_Royal_Family_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

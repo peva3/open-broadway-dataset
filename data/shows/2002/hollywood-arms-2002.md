@@ -647,11 +647,11 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 1 win, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actress (Featured Role – Play) | Michele Pawk | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

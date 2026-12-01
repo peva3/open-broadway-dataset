@@ -1447,6 +1447,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-6138-1956-best-musical-00"
+    award: "Best Musical"
+    year: 1956
+    category: "Best Musical"
+    result: "won"
+    recipient: "Alan Jay Lerner"
+    recipient_type: "person"
+    person_id: "1849"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
+  - id: "playbill-6138-1956-best-musical-01"
+    award: "Best Musical"
+    year: 1956
+    category: "Best Musical"
+    result: "won"
+    recipient: "Frederick Loewe"
+    recipient_type: "person"
+    person_id: "36975"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
+  - id: "playbill-6138-1962-special-award-00"
+    award: "Special Award"
+    year: 1962
+    category: "Special Award"
+    result: "won"
+    recipient: "Margaret Moser"
+    recipient_type: "person"
+    person_id: "72585"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
+  - id: "playbill-6138-1957-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1957
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "My Fair Lady"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
+  - id: "playbill-6138-1956-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1956
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "My Fair Lady"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
+  - id: "playbill-6138-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Michael King"
+    recipient_type: "person"
+    person_id: "58158"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-6138"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-lady-mark-hellinger-theatre-vault-0000005810"
 source_material:
   work: null
   author: null
@@ -1474,6 +1564,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1802,9 +1895,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 6 nominations.
+Awards: 13 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actor (Musical) | Rex Harrison | won |
 | 1957 | Actress (Musical) | Julie Andrews | nominated |
@@ -1819,8 +1912,14 @@ Tony Awards: 7 wins, 6 nominations.
 | 1957 | Producer (Musical) | Herman Levin | won |
 | 1957 | Scenic Designer | Oliver Smith | won |
 | 1957 | Scenic Designer | Oliver Smith | nominated |
+| 1956 | Best Musical | Alan Jay Lerner | won |
+| 1956 | Best Musical | Frederick Loewe | won |
+| 1962 | Special Award | Margaret Moser | won |
+| 1957 | Outstanding Musical | My Fair Lady | won |
+| 1956 | Outstanding Musical | My Fair Lady | won |
+| 1956 | Theatre World Award | John Michael King | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1855,3 +1954,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

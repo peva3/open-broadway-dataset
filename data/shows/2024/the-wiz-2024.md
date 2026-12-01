@@ -862,7 +862,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Phillip Johnson Richardson"
+    recipient_type: "person"
+    person_id: "pbp-phillipjohnsonrichardson"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2024
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Avery Wilson"
+    recipient_type: "person"
+    person_id: "pbp-averywilson"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Wiz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Nichelle Lewis"
+    recipient_type: "person"
+    person_id: "pbp-nichellelewis"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Phillip Johnson Richardson"
+    recipient_type: "person"
+    person_id: "pbp-phillipjohnsonrichardson"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
+  - id: "playbill-pb-thewiz-2024-03-31-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Nichelle Lewis"
+    recipient_type: "person"
+    person_id: "pbp-nichellelewis"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "pb-thewiz-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-broadway-marquis-theatre-2024"
 source_material:
   work: null
   author: null
@@ -876,7 +966,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -888,6 +977,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Wiz
@@ -1116,7 +1208,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2024 | Outstanding Dancer in a Broadway Show | Phillip Johnson Richardson | nominated |
+| 2024 | Outstanding Dancer in a Broadway Show | Avery Wilson | nominated |
+| 2024 | Outstanding Revival of a Musical | The Wiz | nominated |
+| 2024 | Distinguished Performance | Nichelle Lewis | nominated |
+| 2024 | Theatre World Award | Phillip Johnson Richardson | won |
+| 2024 | Theatre World Award | Nichelle Lewis | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1132,7 +1235,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -1142,3 +1244,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

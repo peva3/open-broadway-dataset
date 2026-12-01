@@ -852,7 +852,37 @@ wikipedia:
   summary: "Inside U.S.A. or Inside USA may refer to:\n\nInside U.S.A. (book), a 1947 book by John Gunther\nInside U.S.A. (musical), a 1948–1949 Broadway musical revue loosely based on the book\nInside U.S.A. with Chevrolet, a 1949–1950 American television program\nInside USA, a 2008 Al-Jazeera documentary series by filmmaker Avi Lewis\nInside USA, a version of the British reality show Inside"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5218-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Estelle Loring"
+    recipient_type: "person"
+    person_id: "31785"
+    productions:
+      - "Inside U.S.A."
+    production_ids:
+      - "bway-5218"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inside-usa-new-century-theatre-vault-0000006185"
+  - id: "playbill-5218-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Valerie Bettis"
+    recipient_type: "person"
+    person_id: "106579"
+    productions:
+      - "Inside U.S.A."
+    production_ids:
+      - "bway-5218"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inside-usa-new-century-theatre-vault-0000006185"
 source_material:
   work: null
   author: null
@@ -867,7 +897,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -881,6 +910,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Inside U.S.A.
@@ -1124,7 +1156,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Theatre World Award | Estelle Loring | won |
+| 1948 | Theatre World Award | Valerie Bettis | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1142,7 +1181,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -1150,3 +1188,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Inside U.S.A.](https://en.wikipedia.org/wiki/Inside_U.S.A.) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

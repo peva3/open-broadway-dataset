@@ -652,6 +652,51 @@ awards:
     note: "by Tug Yourgrau. Produced by Steppenwolf Theatre Co., Randall Arney, Stephen Eich, Albert Poland, Susan Liederman, Bette Cerf Hill, and Maurice Rosenfield"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-7245-1993-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1993
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "The Song of Jacob Zulu"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-song-of-jacob-zulu-plymouth-theatre-vault-0000009557"
+  - id: "playbill-7245-1993-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1993
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Song of Jacob Zulu"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-song-of-jacob-zulu-plymouth-theatre-vault-0000009557"
+  - id: "playbill-7245-1993-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1993
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "K. Todd Freeman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Song of Jacob Zulu"
+    production_ids:
+      - "bway-7245"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-song-of-jacob-zulu-plymouth-theatre-vault-0000009557"
 source_material:
   work: null
   author: null
@@ -680,6 +725,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,9 +924,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Play) | K. Todd Freeman | nominated |
 | 1993 | Actor (Featured Role – Play) | Zakes Mokae | nominated |
@@ -886,8 +934,11 @@ Tony Awards: 0 wins, 6 nominations.
 | 1993 | Director (Play) | Eric Simonson | nominated |
 | 1993 | Original Musical Score | The Song of Jacob Zulu | nominated |
 | 1993 | Play | The Song of Jacob Zulu | nominated |
+| 1993 | Outstanding Music in a Play | The Song of Jacob Zulu | won |
+| 1993 | Outstanding New Broadway Play | The Song of Jacob Zulu | nominated |
+| 1993 | Outstanding Actor in a Play | K. Todd Freeman | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -910,3 +961,4 @@ No plot summary recorded.
 - `wikipedia` — [The Song of Jacob Zulu](https://en.wikipedia.org/wiki/The_Song_of_Jacob_Zulu) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

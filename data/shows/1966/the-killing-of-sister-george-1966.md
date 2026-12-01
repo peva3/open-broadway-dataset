@@ -338,13 +338,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1967 | Actress (Play) | Beryl Reid | won |
 | 1967 | Actress (Play) | Eileen Atkins | nominated |
 | 1967 | Play | The Killing of Sister George | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

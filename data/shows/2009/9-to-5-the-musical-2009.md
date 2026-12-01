@@ -978,6 +978,336 @@ awards:
     note: "Music & Lyrics: Dolly Parton"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311664-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Megan Hilty"
+    recipient_type: "person"
+    person_id: "77961"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2009
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "9 to 5"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2009
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2009
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "John Shivers"
+    recipient_type: "person"
+    person_id: "58553"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2009
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Patricia Resnick"
+    recipient_type: "person"
+    person_id: "87097"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2009
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2009
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2009
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-lighting-design-for-a-musical-01"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2009
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2009
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Dolly Parton"
+    recipient_type: "person"
+    person_id: "23771"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2009
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Dolly Parton"
+    recipient_type: "person"
+    person_id: "23771"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Alex Lacamoire"
+    recipient_type: "person"
+    person_id: "2509"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Stephen Oremus"
+    recipient_type: "person"
+    person_id: "101358"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-orchestrations-02"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2009
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "9 to 5"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2009
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kathy Fitzgerald"
+    recipient_type: "person"
+    person_id: "62717"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Megan Hilty"
+    recipient_type: "person"
+    person_id: "77961"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
+  - id: "playbill-311664-2009-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2009
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "9 to 5"
+    production_ids:
+      - "bway-311664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/9-to-5-marquis-theatre-vault-0000008177"
 source_material:
   work: null
   author: null
@@ -1004,6 +1334,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1259,16 +1592,38 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 25 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actress (Musical) | Allison Janney | nominated |
 | 2009 | Actor (Featured Role – Musical) | Marc Kudisch | nominated |
 | 2009 | Choreographer | Andy Blankenbuehler | nominated |
 | 2009 | Original Musical Score | 9 to 5: The Musical | nominated |
+| 2009 | Outstanding Actress in a Musical | Megan Hilty | nominated |
+| 2009 | Outstanding Musical | 9 to 5 | nominated |
+| 2009 | Outstanding Actress in a Musical | Allison Janney | won |
+| 2009 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
+| 2009 | Outstanding Choreography | Andy Blankenbuehler | nominated |
+| 2009 | Outstanding Set Design for a Musical | Scott Pask | nominated |
+| 2009 | Outstanding Sound Design | John Shivers | nominated |
+| 2009 | Outstanding Actress in a Musical | Stephanie J. Block | nominated |
+| 2009 | Outstanding Book of a Musical | Patricia Resnick | nominated |
+| 2009 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2009 | Outstanding Director of a Musical | Joe Mantello | nominated |
+| 2009 | Outstanding Lighting Design for a Musical | Jules Fisher | nominated |
+| 2009 | Outstanding Lighting Design for a Musical | Kenneth Posner | nominated |
+| 2009 | Outstanding Lyrics | Dolly Parton | nominated |
+| 2009 | Outstanding Music | Dolly Parton | nominated |
+| 2009 | Outstanding Orchestrations | Alex Lacamoire | nominated |
+| 2009 | Outstanding Orchestrations | Stephen Oremus | nominated |
+| 2009 | Outstanding Orchestrations | Bruce Coughlin | nominated |
+| 2009 | Distinguished Production of a Musical | 9 to 5 | nominated |
+| 2009 | Outstanding Featured Actress in a Musical | Kathy Fitzgerald | nominated |
+| 2009 | Outstanding Actress in a Musical | Megan Hilty | nominated |
+| 2009 | Outstanding Choreography | Andy Blankenbuehler | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1295,3 +1650,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [9 to 5 (musical)](https://en.wikipedia.org/wiki/9_to_5_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

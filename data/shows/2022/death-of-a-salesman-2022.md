@@ -476,6 +476,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Miranda Cromwell"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2023
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2023
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Wendell Pierce"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
+  - id: "playbill-pb-deathofasalesman-2022-09-18-2023-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Sharon D Clarke"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2022-09-18"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-hudson-theatre"
 source_material:
   work: null
   author: null
@@ -501,6 +606,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -667,14 +775,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Wendell Pierce | nominated |
 | 2023 | Best Lighting Design of a Play | Jen Schriever | nominated |
+| 2023 | Outstanding Direction of a Musical | Miranda Cromwell | nominated |
+| 2023 | Outstanding Lead Performance in a Play | Sharon D Clarke | nominated |
+| 2023 | Outstanding Lead Performance in a Play | Wendell Pierce | nominated |
+| 2023 | Outstanding Revival of a Play | Death of a Salesman | nominated |
+| 2023 | Distinguished Performance | Sharon D Clarke | nominated |
+| 2023 | Outstanding Revival of a Play | Death of a Salesman | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Play | Sharon D Clarke | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -700,3 +815,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

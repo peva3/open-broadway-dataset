@@ -1134,6 +1134,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324664-2010-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Marcia Milgrom Dodge"
+    recipient_type: "person"
+    person_id: "72177"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Savannah Wise"
+    recipient_type: "person"
+    person_id: "98883"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Bobby Steggert"
+    recipient_type: "person"
+    person_id: "12340"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2010
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christiane Noll"
+    recipient_type: "person"
+    person_id: "17843"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2010
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Marcia Milgrom Dodge"
+    recipient_type: "person"
+    person_id: "72177"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2010
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Marcia Milgrom Dodge"
+    recipient_type: "person"
+    person_id: "72177"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2010
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Bobby Steggert"
+    recipient_type: "person"
+    person_id: "12340"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
+  - id: "playbill-324664-2010-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2010
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephanie Umoh"
+    recipient_type: "person"
+    person_id: "101179"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-324664"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-neil-simon-theatre-vault-0000000843"
 source_material:
   work: null
   author: null
@@ -1160,6 +1340,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1436,9 +1619,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Musical) | Christiane Noll | nominated |
 | 2010 | Actor (Featured Role – Musical) | Bobby Steggert | nominated |
@@ -1446,8 +1629,20 @@ Tony Awards: 0 wins, 6 nominations.
 | 2010 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2010 | Revival (Musical) | Ragtime | nominated |
 | 2010 | Scenic Design (Musical) | Derek McLane | nominated |
+| 2010 | Outstanding Choreographer in a Broadway Show | Marcia Milgrom Dodge | nominated |
+| 2010 | Outstanding Female Dancer in a Broadway Show | Savannah Wise | nominated |
+| 2010 | Outstanding Revival of a Musical | Ragtime | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
+| 2010 | Outstanding Sound Design of a Musical | Acme Sound Partners | won |
+| 2010 | Outstanding Actress in a Musical | Christiane Noll | nominated |
+| 2010 | Outstanding Set Design | Derek McLane | nominated |
+| 2010 | Outstanding Choreography | Marcia Milgrom Dodge | nominated |
+| 2010 | Outstanding Director of a Musical | Marcia Milgrom Dodge | nominated |
+| 2010 | Distinguished Revival of a Musical | Ragtime | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Bobby Steggert | nominated |
+| 2010 | Theatre World Award | Stephanie Umoh | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1472,3 +1667,4 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -526,6 +526,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-324058-1996-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1996
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Scott Bradley"
+    recipient_type: "person"
+    person_id: "98937"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1996
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1996
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1996
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1996
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1996
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1996
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-best-play-00"
+    award: "Best Play"
+    year: 1996
+    category: "Best Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-special-award-00"
+    award: "Special Award"
+    year: 1996
+    category: "Special Award"
+    result: "won"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1996
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Seven Guitars"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1996
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
+  - id: "playbill-324058-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "Seven Guitars"
+    production_ids:
+      - "bway-324058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seven-guitars-walter-kerr-theatre-vault-0000010048"
 source_material:
   work: null
   author: null
@@ -553,6 +733,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -722,9 +905,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 8 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Featured Role – Play) | Ruben Santiago-Hudson | won |
 | 1996 | Actor (Featured Role – Play) | Roger Robinson | nominated |
@@ -734,8 +917,20 @@ Tony Awards: 1 win, 7 nominations.
 | 1996 | Lighting Designer | Christopher Akerlind | nominated |
 | 1996 | Play | Seven Guitars | nominated |
 | 1996 | Scenic Designer | Scott Bradley | nominated |
+| 1996 | Outstanding Set Design for a Play | Scott Bradley | won |
+| 1996 | Outstanding Director of a Play | Lloyd Richards | nominated |
+| 1996 | Outstanding Play | Seven Guitars | nominated |
+| 1996 | Outstanding Featured Actor in a Play | Ruben Santiago-Hudson | nominated |
+| 1996 | Outstanding Featured Actress in a Play | Viola Davis | nominated |
+| 1996 | Distinguished Production of a Play | Seven Guitars | won |
+| 1996 | Outstanding New Broadway Play | Seven Guitars | won |
+| 1996 | Best Play | August Wilson | won |
+| 1996 | Special Award | Seven Guitars | won |
+| 1996 | Outstanding New Broadway Play | Seven Guitars | nominated |
+| 1996 | Outstanding Director of a Play | Lloyd Richards | won |
+| 1996 | Theatre World Award | Viola Davis | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -765,3 +960,4 @@ Hedley delivers a long monologue about his father, recounting how he once beat H
 - `wikipedia` — [Seven Guitars](https://en.wikipedia.org/wiki/Seven_Guitars) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

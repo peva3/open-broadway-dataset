@@ -270,7 +270,37 @@ wikipedia:
   summary: "You Can't Take It with You is a comedic play in three acts by George S. Kaufman and Moss Hart.  The original production of the play premiered at the Chestnut Street Opera House in Philadelphia, on November 30, 1936. The production then transferred to Broadway's Booth Theatre on December 14, 1936, where it played for 838 performances.\nThe play won the 1937 Pulitzer Prize for Drama, and was adapted for the screen as You Can't Take It with You in 1938, which won the Academy Award for Best Picture and Best Director.\nThe play is popular among theater programs of high school institutions, and has been one of the 10 most-produced school plays every year since amateur rights became available in 1939."
   plot: "The story takes place entirely in the home of the Sycamores, a slightly odd New York City family. \nGrandpa Vanderhof, the family patriarch, is a whimsical old man who keeps pet snakes and hasn’t worked a day in thirty-five years. His daughter, Penny, is a writer of racy melodrama plays. Penny’s husband, Paul Sycamore, manufactures fireworks in the basement with the help of his assistant, Mr. De Pinna, who used to be the family's iceman. Paul and Penny have two daughters: Essie, a candy maker who dreams of being a ballerina, even though she is a terrible dancer, and Alice, an office worker who is relatively “normal” compared to the rest of the family. Also living in the house are Essie’s husband Ed Carmichael, the family’s maid Rheba, and her boyfriend Donald, who works as the family’s handyman.\nEssie tells Grandpa that some letters have arrived for him from the United States Government, but that she misplaced them. Shortly afterwards, Alice comes home and announces that she has fallen in love with Tony Kirby, vice-president of Kirby & Co. and the son of her boss. Alice tells her family that Tony will be coming over shortly to take her on a date and goes upstairs to change clothes.\nThe doorbell rings. Penny answers the door and greets the visitor, thinking he must be Tony. The man at the door clarifies that his name is Wilbur C. Henderson, and he is investigating Grandpa for his evasion of income tax for the last twenty-four years. Grandpa refuses to pay, stating he never believed in it, and that the government would not know what to do with the money if he did pay it, angering Henderson. Henderson spots Grandpa's pet snakes and flees the house in fear, but not before promising Grandpa that he will be hearing from the United States government.\nThe real Tony Kirby arrives, and Alice is nervous that her family will scare him away. As they attempt to leave for their date, Mr. Boris Kolenkhov, Essie's eccentric Russian ballet instructor, arrives and complains to the family about the Revolution. During this discussion, Alice and Tony make their escape. The rest of the family sit down for dinner.\nLater that night, Tony and Alice return to the Sycamore house. They are deeply in love, but Tony’s attempts to propose are repeatedly interrupted by the various members of the family. Finally, Tony and Alice become engaged to marry.\n\nSeveral days later, Alice has invited Tony and his parents over for dinner the next evening. Alice implores her family to act as normal as possible to make a good impression. \nPenny has brought actress Gay Wellington over to read over her latest play, but Gay becomes very drunk and passes out on the living room couch. Essie asks Ed to help deliver her candies around the neighborhood, but he is reluctant as he believes he was followed the last time. Mr. De Pinna comes up from the cellar carrying a painting that Penny had started of him as a discus thrower. He asks Penny to finish it and she agrees. She puts on her painting smock and Mr. De Pinna puts on a toga costume. Mr. Kolenkhov arrives and begins Essie's ballet lesson. Ed provides accompanying music on the xylophone. Rheba runs in and out of the kitchen cleaning.\nIn the midst of the chaos, Tony, having forgotten for which night the dinner was planned, appears in the doorway with Mr. and Mrs. Kirby. Alice is incredibly embarrassed. Penny tells Alice not to worry, and insists that the Kirbys stay for dinner. Grandpa tries to keep the party under control for the sake of his granddaughter. Mr. Kirby, a straitlaced businessman, is unamused by Paul’s childish interests. Mrs. Kirby mentions her passion for spiritualism, which Penny derides. During a discussion of hobbies, Mr. Kolenkhov brings up that the Romans' hobby was wrestling, and demonstrates by throwing Mr. Kirby to the floor, angering him.\nTo break the tension, Penny suggests they play a free association game and instructs everyone to write down \"the first thing that pops into their heads\" after she says …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320505-1937-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1937
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "George S. Kaufman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "You Can't Take It With You"
+    production_ids:
+      - "bway-320505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/you-cant-take-it-with-you-booth-theatre-vault-0000001799"
+  - id: "playbill-320505-1937-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1937
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Moss Hart"
+    recipient_type: "person"
+    person_id: "81986"
+    productions:
+      - "You Can't Take It With You"
+    production_ids:
+      - "bway-320505"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/you-cant-take-it-with-you-booth-theatre-vault-0000001799"
 source_material:
   work: null
   author: null
@@ -286,7 +316,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -300,6 +329,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # You Can't Take It With You
@@ -434,7 +466,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1937 | Pulitzer Prize for Drama | George S. Kaufman | won |
+| 1937 | Pulitzer Prize for Drama | Moss Hart | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -462,7 +501,6 @@ To break the tension, Penny suggests they play a free association game and instr
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -470,3 +508,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [You Can't Take It with You (play)](https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

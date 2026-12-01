@@ -411,6 +411,36 @@ awards:
     note: "by Sam Shepard. Produced by Frederick Zollo, Nicholas Paleologos, Jane Harmon, Nina Kenneally, Gary Sinise, Edwin Schloss, Liz Oliver"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-324057-1996-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1996
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "James Gammon"
+    recipient_type: "person"
+    person_id: "51545"
+    productions:
+      - "Buried Child"
+    production_ids:
+      - "bway-324057"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buried-child-brooks-atkinson-theatre-vault-0000008003"
+  - id: "playbill-324057-1996-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1996
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Buried Child"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Buried Child"
+    production_ids:
+      - "bway-324057"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/buried-child-brooks-atkinson-theatre-vault-0000008003"
 source_material:
   work: null
   author: null
@@ -438,6 +468,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -597,17 +630,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Featured Role – Play) | James Gammon | nominated |
 | 1996 | Actress (Featured Role – Play) | Lois Smith | nominated |
 | 1996 | Costume Designer | Allison Reeds | nominated |
 | 1996 | Director (Play) | Gary Sinise | nominated |
 | 1996 | Play | Buried Child | nominated |
+| 1996 | Outstanding Featured Actor in a Play | James Gammon | nominated |
+| 1996 | Distinguished Production of a Revival | Buried Child | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -636,3 +671,4 @@ Soon after, Vince returns drunk and hurls beer bottles at the house. He then cli
 - `wikipedia` — [Buried Child](https://en.wikipedia.org/wiki/Buried_Child) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

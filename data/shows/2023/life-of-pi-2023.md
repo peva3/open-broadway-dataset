@@ -666,6 +666,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2023
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Hiran Abeysekera"
+    recipient_type: "person"
+    person_id: "pbp-hiranabeysekera"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2023
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Max Webster"
+    recipient_type: "person"
+    person_id: "pbp-maxwebster"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2023
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "Tim Hatley"
+    recipient_type: "person"
+    person_id: "104950"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2023
+    category: "Outstanding Projection and Video Design"
+    result: "won"
+    recipient: "Andrzej Goulding"
+    recipient_type: "person"
+    person_id: "4830"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-puppetry-00"
+    award: "Outstanding Puppetry"
+    year: 2023
+    category: "Outstanding Puppetry"
+    result: "won"
+    recipient: "Nick Barnes"
+    recipient_type: "person"
+    person_id: "pbp-nickbarnes"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-puppetry-01"
+    award: "Outstanding Puppetry"
+    year: 2023
+    category: "Outstanding Puppetry"
+    result: "won"
+    recipient: "Finn Caldwell"
+    recipient_type: "person"
+    person_id: "33770"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2023
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Lolita Chakrabarti"
+    recipient_type: "person"
+    person_id: "pbp-lolitachakrabarti"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Hiran Abeysekera"
+    recipient_type: "person"
+    person_id: "pbp-hiranabeysekera"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Hiran Abeysekera"
+    recipient_type: "person"
+    person_id: "pbp-hiranabeysekera"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2023
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Max Webster"
+    recipient_type: "person"
+    person_id: "pbp-maxwebster"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2023
+    category: "Outstanding Projection and Video Design"
+    result: "won"
+    recipient: "Andrzej Goulding"
+    recipient_type: "person"
+    person_id: "4830"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2023
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Tim Lutkin"
+    recipient_type: "person"
+    person_id: "104965"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2023
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Life of Pi"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
+  - id: "playbill-pb-lifeofpi-2023-03-12-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Hiran Abeysekera"
+    recipient_type: "person"
+    person_id: "pbp-hiranabeysekera"
+    productions:
+      - "Life of Pi"
+    production_ids:
+      - "pb-lifeofpi-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/life-of-pi-broadway-gerald-schoenfeld-theatre-2023"
 source_material:
   work: null
   author: null
@@ -691,6 +901,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -879,17 +1092,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 11 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Scenic Design of a Play | Tim Hatley & Andrzej Goulding | won |
 | 2023 | Best Costume Design of a Play | Tim Hatley, Nick Barnes & Finn Caldwell | nominated |
 | 2023 | Best Lighting Design of a Play | Tim Lutkin | won |
 | 2023 | Best Sound Design of a Play | Carolyn Downing | won |
 | 2023 | Best Direction of a Play | Max Webster | nominated |
+| 2023 | Outstanding Lead Performance in a Play | Hiran Abeysekera | nominated |
+| 2023 | Outstanding Direction of a Play | Max Webster | won |
+| 2023 | Outstanding Scenic Design of a Play | Tim Hatley | won |
+| 2023 | Outstanding Projection and Video Design | Andrzej Goulding | won |
+| 2023 | Outstanding Puppetry | Nick Barnes | won |
+| 2023 | Outstanding Puppetry | Finn Caldwell | won |
+| 2023 | Outstanding Production of a Play | Lolita Chakrabarti | nominated |
+| 2023 | Distinguished Performance | Hiran Abeysekera | nominated |
+| 2023 | Outstanding Lead Performer in a Broadway Play | Hiran Abeysekera | nominated |
+| 2023 | Outstanding Director of a Play | Max Webster | nominated |
+| 2023 | Outstanding Projection and Video Design | Andrzej Goulding | won |
+| 2023 | Outstanding Lighting Design | Tim Lutkin | won |
+| 2023 | Outstanding New Broadway Play | Life of Pi | nominated |
+| 2023 | Outstanding Debut Performance | Hiran Abeysekera | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -915,3 +1142,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

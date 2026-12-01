@@ -800,6 +800,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3310-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Marc Kudisch"
+    recipient_type: "person"
+    person_id: "72019"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2004
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Assassins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2004
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2004
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2004
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Assassins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 2004
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2004
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Assassins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
+  - id: "playbill-3310-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Alexander Gemignani"
+    recipient_type: "person"
+    person_id: "2622"
+    productions:
+      - "Assassins"
+    production_ids:
+      - "bway-3310"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/assassins-studio-54-vault-0000004927"
 source_material:
   work: null
   author: null
@@ -827,6 +1037,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1074,9 +1287,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 2 nominations.
+Awards: 15 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actor (Featured Role – Musical) | Michael Cerveris | won |
 | 2004 | Actor (Featured Role – Musical) | Denis O'Hare | nominated |
@@ -1085,8 +1298,22 @@ Tony Awards: 5 wins, 2 nominations.
 | 2004 | Orchestrations | Michael Starobin | won |
 | 2004 | Revival (Musical) | Assassins | won |
 | 2004 | Scenic Designer | Robert Brill | nominated |
+| 2004 | Outstanding Featured Actor in a Musical | Marc Kudisch | nominated |
+| 2004 | Outstanding Orchestrations | Michael Starobin | won |
+| 2004 | Outstanding Revival of a Musical | Assassins | won |
+| 2004 | Outstanding Sound Design | Dan Moses Schreier | won |
+| 2004 | Outstanding Director of a Musical | Joe Mantello | nominated |
+| 2004 | Outstanding Lighting Design | Jules Fisher | won |
+| 2004 | Outstanding Lighting Design | Peggy Eisenhauer | won |
+| 2004 | Outstanding Set Design for a Musical | Robert Brill | nominated |
+| 2004 | Distinguished Revival of a Musical | Assassins | won |
+| 2004 | Outstanding Featured Actor in a Musical | Michael Cerveris | won |
+| 2004 | Outstanding Lighting Design | Jules Fisher | won |
+| 2004 | Outstanding Lighting Design | Peggy Eisenhauer | won |
+| 2004 | Outstanding Revival of a Musical | Assassins | nominated |
+| 2004 | Theatre World Award | Alexander Gemignani | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1114,3 +1341,4 @@ Fromme and Moore meet on a park bench and share a joint. …
 - `wikipedia` — [Assassins (musical)](https://en.wikipedia.org/wiki/Assassins_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

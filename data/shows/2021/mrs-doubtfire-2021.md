@@ -863,6 +863,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-332845-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2022
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "David Brian Brown"
+    recipient_type: "person"
+    person_id: "21564"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2022
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Mrs. Doubtfire"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2022
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Mrs. Doubtfire"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2022
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Karey Kirkpatrick"
+    recipient_type: "person"
+    person_id: "61857"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "John O'Farrell"
+    recipient_type: "person"
+    person_id: "58252"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2022
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Wayne Kirkpatrick"
+    recipient_type: "person"
+    person_id: "109605"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2022
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Karey Kirkpatrick"
+    recipient_type: "person"
+    person_id: "61857"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
+  - id: "playbill-332845-2022-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2022
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Mrs. Doubtfire"
+    production_ids:
+      - "bway-332845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mrs-doubtfirestephen-sondheim-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -891,6 +1071,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1130,13 +1313,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Performance by an Actor in a Leading Role in a Musical | Rob McClure | nominated |
+| 2022 | Outstanding Actor in a Musical | Rob McClure | nominated |
+| 2022 | Outstanding Wig and Hair Design | David Brian Brown | won |
+| 2022 | Distinguished Performance | Rob McClure | nominated |
+| 2022 | Outstanding Production of a Musical | Mrs. Doubtfire | nominated |
+| 2022 | Outstanding New Broadway Musical | Mrs. Doubtfire | nominated |
+| 2022 | Outstanding Actor in a Musical | Rob McClure | nominated |
+| 2022 | Outstanding Director of a Musical | Jerry Zaks | nominated |
+| 2022 | Outstanding Book of a Musical | Karey Kirkpatrick | nominated |
+| 2022 | Outstanding Book of a Musical | John O'Farrell | nominated |
+| 2022 | Outstanding Score | Wayne Kirkpatrick | nominated |
+| 2022 | Outstanding Score | Karey Kirkpatrick | nominated |
+| 2022 | Outstanding Costume Design | Catherine Zuber | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1159,3 +1354,4 @@ No plot summary recorded.
 - `wikipedia` — [Mrs. Doubtfire (musical)](https://en.wikipedia.org/wiki/Mrs._Doubtfire_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

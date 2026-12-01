@@ -475,6 +475,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329878-2011-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2011
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Cricket S. Myers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-sound-design-of-a-play-01"
+    award: "Outstanding Sound Design of a Play"
+    year: 2011
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Acme Sound Partners"
+    recipient_type: "person"
+    person_id: "444"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2011
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: "21954"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2011
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Kathryn Bostic"
+    recipient_type: "person"
+    person_id: "62585"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Moisés Kaufman"
+    recipient_type: "person"
+    person_id: "81481"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2011
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Rajiv Joseph"
+    recipient_type: "person"
+    person_id: "90985"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2011
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Bengal Tiger at the Baghdad Zoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2011
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Bengal Tiger at the Baghdad Zoo"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2011
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "David Lander"
+    recipient_type: "person"
+    person_id: "21954"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
+  - id: "playbill-329878-2011-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2011
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Arian Moayed"
+    recipient_type: "person"
+    person_id: "6520"
+    productions:
+      - "Bengal Tiger at the Baghdad Zoo"
+    production_ids:
+      - "bway-329878"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bengal-tiger-at-the-baghdad-zoo-richard-rodgers-theatre-vault-0000013714"
 source_material:
   work: null
   author: null
@@ -502,6 +682,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -681,15 +864,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 4 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Featured Role – Play) | Arian Moayed | nominated |
 | 2011 | Lighting Design (Play) | David Lander | nominated |
 | 2011 | Sound Design (Play) | Acme Sound Partners and Cricket S. Myers | nominated |
+| 2011 | Outstanding Sound Design of a Play | Cricket S. Myers | won |
+| 2011 | Outstanding Sound Design of a Play | Acme Sound Partners | won |
+| 2011 | Outstanding Lighting Design | David Lander | won |
+| 2011 | Outstanding Set Design | Derek McLane | nominated |
+| 2011 | Outstanding Music in a Play | Kathryn Bostic | nominated |
+| 2011 | Outstanding Director of a Play | Moisés Kaufman | nominated |
+| 2011 | Outstanding Play | Rajiv Joseph | nominated |
+| 2011 | Distinguished Production of a Play | Bengal Tiger at the Baghdad Zoo | nominated |
+| 2011 | Outstanding New Broadway Play | Bengal Tiger at the Baghdad Zoo | nominated |
+| 2011 | Outstanding Lighting Design | David Lander | nominated |
+| 2011 | Outstanding Set Design | Derek McLane | nominated |
+| 2011 | Theatre World Award | Arian Moayed | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -715,3 +910,4 @@ The rest of the play goes on with the ghosts of the dead characters haunting and
 - `wikipedia` — [Bengal Tiger at the Baghdad Zoo](https://en.wikipedia.org/wiki/Bengal_Tiger_at_the_Baghdad_Zoo) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

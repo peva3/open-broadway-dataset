@@ -748,6 +748,246 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11450-2005-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2005
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Adriane Lenox"
+    recipient_type: "person"
+    person_id: "1188"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2005
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2005
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2005
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "John Patrick Shanley"
+    recipient_type: "person"
+    person_id: "58311"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2005
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Doubt"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2005
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "Doubt"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-best-play-00"
+    award: "Best Play"
+    year: 2005
+    category: "Best Play"
+    result: "won"
+    recipient: "John Patrick Shanley"
+    recipient_type: "person"
+    person_id: "58311"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Heather Goldenhersh"
+    recipient_type: "person"
+    person_id: "44857"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2005
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Doubt"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2005
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Brían F. O'Byrne"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2005
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Adriane Lenox"
+    recipient_type: "person"
+    person_id: "1188"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2005
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2005
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "John Patrick Shanley"
+    recipient_type: "person"
+    person_id: "58311"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
+  - id: "playbill-11450-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Heather Goldenhersh"
+    recipient_type: "person"
+    person_id: "44857"
+    productions:
+      - "Doubt"
+    production_ids:
+      - "bway-11450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/doubt-walter-kerr-theatre-vault-0000010037"
 source_material:
   work: null
   author: null
@@ -775,6 +1015,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -952,9 +1195,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 18 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Play) | Brí­an F. O'Byrne | nominated |
 | 2005 | Actress (Play) | Cherry Jones | won |
@@ -964,8 +1207,24 @@ Tony Awards: 4 wins, 4 nominations.
 | 2005 | Lighting Design (Play) | Pat Collins | nominated |
 | 2005 | Play | Doubt | won |
 | 2005 | Scenic Design (Play) | John Lee Beatty | nominated |
+| 2005 | Outstanding Director of a Play | Doug Hughes | won |
+| 2005 | Outstanding Featured Actress in a Play | Adriane Lenox | won |
+| 2005 | Outstanding Actor in a Play | Brían F. O'Byrne | won |
+| 2005 | Outstanding Actress in a Play | Cherry Jones | won |
+| 2005 | Outstanding Play | John Patrick Shanley | won |
+| 2005 | Outstanding New Broadway Play | Doubt | won |
+| 2005 | Distinguished Production of a Play | Doubt | won |
+| 2005 | Best Play | John Patrick Shanley | won |
+| 2005 | Outstanding Featured Actress in a Play | Heather Goldenhersh | nominated |
+| 2005 | Outstanding New Broadway Play | Doubt | won |
+| 2005 | Outstanding Actor in a Play | Brían F. O'Byrne | won |
+| 2005 | Outstanding Actress in a Play | Cherry Jones | won |
+| 2005 | Outstanding Featured Actress in a Play | Adriane Lenox | nominated |
+| 2005 | Outstanding Director of a Play | Doug Hughes | won |
+| 2005 | Pulitzer Prize for Drama | John Patrick Shanley | won |
+| 2005 | Theatre World Award | Heather Goldenhersh | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -991,3 +1250,4 @@ After hearing the news, Aloysius reveals to Sister James that the decisive phone
 - `wikipedia` — [Doubt: A Parable](https://en.wikipedia.org/wiki/Doubt%3A_A_Parable) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

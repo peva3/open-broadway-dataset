@@ -384,6 +384,126 @@ awards:
     note: "by August Wilson. Produced by Elliot Martin, Vy Higginsen, Ken Wydro, and Yale Repertory Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-323915-1988-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1988
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Joe Turner's Come and Gone"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1988
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Lloyd Richards"
+    recipient_type: "person"
+    person_id: "68260"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1988
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kimberleigh Aarn"
+    recipient_type: "person"
+    person_id: "63837"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1988
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kimberly Scott"
+    recipient_type: "person"
+    person_id: "63861"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1988
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Scott Bradley"
+    recipient_type: "person"
+    person_id: "98937"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1988
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Delroy Lindo"
+    recipient_type: "person"
+    person_id: "22906"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1988
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Ed Hall"
+    recipient_type: "person"
+    person_id: "pbp-edhall"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
+  - id: "playbill-323915-1988-best-play-00"
+    award: "Best Play"
+    year: 1988
+    category: "Best Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Joe Turner's Come and Gone"
+    production_ids:
+      - "bway-323915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/joe-turners-come-and-gone-ethel-barrymore-theatre-vault-0000004312"
 source_material:
   work: null
   author: null
@@ -411,6 +531,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -558,9 +681,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 2 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Featured Role – Play) | Delroy Lindo | nominated |
 | 1988 | Actress (Featured Role – Play) | L. Scott Caldwell | won |
@@ -568,8 +691,16 @@ Tony Awards: 1 win, 5 nominations.
 | 1988 | Actress (Featured Role – Play) | Kimberly Scott | nominated |
 | 1988 | Director (Play) | Lloyd Richards | nominated |
 | 1988 | Play | Joe Turner's Come and Gone | nominated |
+| 1988 | Outstanding New Play | Joe Turner's Come and Gone | nominated |
+| 1988 | Outstanding Director of a Play | Lloyd Richards | nominated |
+| 1988 | Outstanding Featured Actress in a Play | Kimberleigh Aarn | nominated |
+| 1988 | Outstanding Featured Actress in a Play | Kimberly Scott | nominated |
+| 1988 | Outstanding Set Design | Scott Bradley | nominated |
+| 1988 | Outstanding Actor in a Play | Delroy Lindo | nominated |
+| 1988 | Outstanding Featured Actor in a Play | Ed Hall | nominated |
+| 1988 | Best Play | August Wilson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -594,3 +725,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Joe Turner's Come and Gone](https://en.wikipedia.org/wiki/Joe_Turner%27s_Come_and_Gone) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

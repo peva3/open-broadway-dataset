@@ -788,6 +788,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-5089-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Melissa Errico"
+    recipient_type: "person"
+    person_id: "78097"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1998
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "High Society"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Anna Kendrick"
+    recipient_type: "person"
+    person_id: "5588"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1998
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "High Society"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1998
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "High Society"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Melissa Errico"
+    recipient_type: "person"
+    person_id: "78097"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
+  - id: "playbill-5089-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anna Kendrick"
+    recipient_type: "person"
+    person_id: "5588"
+    productions:
+      - "High Society"
+    production_ids:
+      - "bway-5089"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/high-society-st-james-theatre-vault-0000004173"
 source_material:
   work: null
   author: null
@@ -815,6 +950,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1079,14 +1217,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Featured Role – Musical) | John McMartin | nominated |
 | 1998 | Actress (Featured Role – Musical) | Anna Kendrick | nominated |
+| 1998 | Outstanding Actress in a Musical | Melissa Errico | nominated |
+| 1998 | Outstanding Musical | High Society | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Anna Kendrick | nominated |
+| 1998 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
+| 1998 | Distinguished Production of a Musical | High Society | nominated |
+| 1998 | Outstanding New Broadway Musical | High Society | nominated |
+| 1998 | Outstanding Actress in a Musical | Melissa Errico | nominated |
+| 1998 | Outstanding Featured Actor in a Musical | John McMartin | nominated |
+| 1998 | Theatre World Award | Anna Kendrick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1112,3 +1259,4 @@ In the morning, Tracy realizes that she was in the pool with Mike and, her memor
 - `wikipedia` — [High Society (musical)](https://en.wikipedia.org/wiki/High_Society_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

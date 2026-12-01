@@ -972,6 +972,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "playbill-3248-1970-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1970
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Ron Field"
+    recipient_type: "person"
+    person_id: "95623"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
+  - id: "playbill-3248-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Lauren Bacall"
+    recipient_type: "person"
+    person_id: "65059"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
+  - id: "playbill-3248-1970-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1970
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Ron Field"
+    recipient_type: "person"
+    person_id: "95623"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
+  - id: "playbill-3248-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Bonnie Franklin"
+    recipient_type: "person"
+    person_id: "12413"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
+  - id: "playbill-3248-1970-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1970
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bonnie Franklin"
+    recipient_type: "person"
+    person_id: "12413"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
+  - id: "playbill-3248-1970-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1970
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Len Cariou"
+    recipient_type: "person"
+    person_id: "65919"
+    productions:
+      - "Applause"
+    production_ids:
+      - "bway-3248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/applause-palace-theatre-vault-0000009177"
 source_material:
   work: null
   author: null
@@ -999,6 +1089,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1245,9 +1338,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 7 nominations.
+Awards: 10 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1970 | Actor (Musical) | Len Cariou | nominated |
 | 1970 | Actress (Musical) | Lauren Bacall | won |
@@ -1260,8 +1353,14 @@ Tony Awards: 4 wins, 7 nominations.
 | 1970 | Lighting Designer | Tharon Musser | nominated |
 | 1970 | Musical | Applause | won |
 | 1970 | Scenic Designer | Robert Randolph | nominated |
+| 1970 | Outstanding Director | Ron Field | won |
+| 1970 | Outstanding Performance | Lauren Bacall | won |
+| 1970 | Outstanding Choreography | Ron Field | won |
+| 1970 | Outstanding Performance | Bonnie Franklin | won |
+| 1970 | Theatre World Award | Bonnie Franklin | won |
+| 1970 | Theatre World Award | Len Cariou | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1291,3 +1390,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Applause (musical)](https://en.wikipedia.org/wiki/Applause_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

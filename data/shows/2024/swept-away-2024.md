@@ -591,6 +591,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-douglas-and-ethel-watt-critics-choice-award-00"
+    award: "Douglas and Ethel Watt Critics' Choice Award"
+    year: 2025
+    category: "Douglas and Ethel Watt Critics' Choice Award"
+    result: "won"
+    recipient: "David Neumann"
+    recipient_type: "person"
+    person_id: "22098"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2025
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Rachel Hauck"
+    recipient_type: "person"
+    person_id: "90844"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2025
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Rachel Hauck"
+    recipient_type: "person"
+    person_id: "90844"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2025
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
+  - id: "playbill-pb-sweptaway-2024-11-03-2025-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2025
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "John Shivers"
+    recipient_type: "person"
+    person_id: "58553"
+    productions:
+      - "Swept Away"
+    production_ids:
+      - "pb-sweptaway-2024-11-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/swept-away-broadway-longacre-theatre-2024"
 source_material:
   work: null
   author: null
@@ -616,6 +706,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -803,13 +896,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Scenic Design of a Musical | Rachel Hauck | nominated |
+| 2025 | Douglas and Ethel Watt Critics' Choice Award | David Neumann | won |
+| 2025 | Outstanding Scenic Design of a Musical | Rachel Hauck | nominated |
+| 2025 | Outstanding Lighting Design of a Musical | Kevin Adams | nominated |
+| 2025 | Outstanding Scenic Design | Rachel Hauck | nominated |
+| 2025 | Outstanding Lighting Design | Kevin Adams | nominated |
+| 2025 | Outstanding Sound Design | John Shivers | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -835,3 +934,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

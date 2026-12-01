@@ -599,7 +599,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Musical) | Raul Julia | nominated |
 | 1977 | Actress (Featured Role – Musical) | Ellen Green | nominated |
@@ -607,7 +607,7 @@ Tony Awards: 0 wins, 5 nominations.
 | 1977 | Lighting Designer | Pat Collins | nominated |
 | 1977 | Revival | Threepenny Opera | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

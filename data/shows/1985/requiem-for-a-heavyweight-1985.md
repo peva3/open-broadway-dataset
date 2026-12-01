@@ -389,6 +389,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-323843-1985-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1985
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Marjorie Kellogg"
+    recipient_type: "person"
+    person_id: "74422"
+    productions:
+      - "Requiem for a Heavyweight"
+    production_ids:
+      - "bway-323843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
+  - id: "playbill-323843-1985-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1985
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "John Lithgow"
+    recipient_type: "person"
+    person_id: "57989"
+    productions:
+      - "Requiem for a Heavyweight"
+    production_ids:
+      - "bway-323843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
+  - id: "playbill-323843-1985-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1985
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ron Wallace"
+    recipient_type: "person"
+    person_id: "95705"
+    productions:
+      - "Requiem for a Heavyweight"
+    production_ids:
+      - "bway-323843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
+  - id: "playbill-323843-1985-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1985
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Proval"
+    recipient_type: "person"
+    person_id: "22162"
+    productions:
+      - "Requiem for a Heavyweight"
+    production_ids:
+      - "bway-323843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/requiem-for-a-heavyweight-martin-beck-theatre-vault-0000008221"
 source_material:
   work: null
   author: null
@@ -415,6 +475,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -584,13 +647,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Play) | John Lithgow | nominated |
+| 1985 | Outstanding Set Design | Marjorie Kellogg | nominated |
+| 1985 | Outstanding Actor in a Play | John Lithgow | won |
+| 1985 | Outstanding Lighting Design | Ron Wallace | nominated |
+| 1985 | Outstanding Featured Actor in a Play | David Proval | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -617,3 +684,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Requiem for a Heavyweight](https://en.wikipedia.org/wiki/Requiem_for_a_Heavyweight) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

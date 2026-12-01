@@ -468,6 +468,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11378-2007-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2007
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Gregory Clarke"
+    recipient_type: "person"
+    person_id: "41954"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2007
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Journey's End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2007
+    category: "Distinguished Revival of a Play"
+    result: "won"
+    recipient: "Journey's End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-special-citation-00"
+    award: "Special Citation"
+    year: 2007
+    category: "Special Citation"
+    result: "won"
+    recipient: "Journey's End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2007
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Journey's End"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2007
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "David Grindley"
+    recipient_type: "person"
+    person_id: "21797"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
+  - id: "playbill-11378-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stark Sands"
+    recipient_type: "person"
+    person_id: "100994"
+    productions:
+      - "Journey's End"
+    production_ids:
+      - "bway-11378"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/journeys-end-belasco-theatre-vault-0000010751"
 source_material:
   work: null
   author: null
@@ -495,6 +630,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -663,9 +801,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 9 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Boyd Gaines | nominated |
 | 2007 | Actor (Featured Role – Play) | Stark Sands | nominated |
@@ -673,8 +811,17 @@ Tony Awards: 1 win, 5 nominations.
 | 2007 | Lighting Design (Play) | Jason Taylor | nominated |
 | 2007 | Revival (Play) | Journey's End | won |
 | 2007 | Scenic Design (Play) | Jonathan Fensom | nominated |
+| 2007 | Outstanding Sound Design | Gregory Clarke | won |
+| 2007 | Outstanding Featured Actor in a Play | Boyd Gaines | won |
+| 2007 | Outstanding Revival of a Play | Journey's End | won |
+| 2007 | Distinguished Revival of a Play | Journey's End | won |
+| 2007 | Special Citation | Journey's End | won |
+| 2007 | Outstanding Revival of a Play | Journey's End | won |
+| 2007 | Outstanding Featured Actor in a Play | Boyd Gaines | won |
+| 2007 | Outstanding Director of a Play | David Grindley | nominated |
+| 2007 | Theatre World Award | Stark Sands | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -711,3 +858,4 @@ Tuesday, 19 March 1918: afternoon. In a meeting with the Sergeant Major it is an
 - `wikipedia` — [Journey's End](https://en.wikipedia.org/wiki/Journey%27s_End) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

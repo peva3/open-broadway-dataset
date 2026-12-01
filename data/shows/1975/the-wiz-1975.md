@@ -990,6 +990,156 @@ awards:
     note: "Music and lyrics by Charlie Smalls"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-7892-1975-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1975
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Geoffrey Holder"
+    recipient_type: "person"
+    person_id: "38199"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1975
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Wiz"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1975
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Geoffrey Holder"
+    recipient_type: "person"
+    person_id: "38199"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1975
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "George Faison"
+    recipient_type: "person"
+    person_id: "38704"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-music-and-lyrics-00"
+    award: "Outstanding Music and Lyrics"
+    year: 1975
+    category: "Outstanding Music and Lyrics"
+    result: "won"
+    recipient: "Charlie Smalls"
+    recipient_type: "person"
+    person_id: "17239"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1975
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tom H. John"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1975
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Stephanie Mills"
+    recipient_type: "person"
+    person_id: "101157"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Ted Ross"
+    recipient_type: "person"
+    person_id: "103269"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Hinton Battle"
+    recipient_type: "person"
+    person_id: "47080"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
+  - id: "playbill-7892-1975-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Mabel King"
+    recipient_type: "person"
+    person_id: "71030"
+    productions:
+      - "The Wiz"
+    production_ids:
+      - "bway-7892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-wiz-majestic-theatre-vault-0000007830"
 source_material:
   work: null
   author: null
@@ -1017,6 +1167,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1290,9 +1443,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 1 nomination.
+Awards: 12 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Musical) | Ted Ross | won |
 | 1975 | Actress (Featured Role – Musical) | Dee Dee Bridgewater | won |
@@ -1302,8 +1455,18 @@ Tony Awards: 7 wins, 1 nomination.
 | 1975 | Director (Musical) | Geoffrey Holder | won |
 | 1975 | Musical | The Wiz | won |
 | 1975 | Original Musical Score | The Wiz | won |
+| 1975 | Outstanding Costume Design | Geoffrey Holder | won |
+| 1975 | Outstanding Musical | The Wiz | won |
+| 1975 | Outstanding Director of a Musical | Geoffrey Holder | nominated |
+| 1975 | Outstanding Choreography | George Faison | won |
+| 1975 | Outstanding Music and Lyrics | Charlie Smalls | won |
+| 1975 | Outstanding Set Design | Tom H. John | nominated |
+| 1975 | Outstanding Actress in a Musical | Stephanie Mills | nominated |
+| 1975 | Outstanding Featured Actor in a Musical | Ted Ross | won |
+| 1975 | Outstanding Featured Actor in a Musical | Hinton Battle | nominated |
+| 1975 | Outstanding Featured Actress in a Musical | Mabel King | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1334,3 +1497,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Wiz](https://en.wikipedia.org/wiki/The_Wiz) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

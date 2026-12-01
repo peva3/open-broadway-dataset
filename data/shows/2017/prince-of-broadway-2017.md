@@ -508,7 +508,112 @@ wikipedia:
   summary: "Prince of Broadway is a musical revue showcasing the producing career of Harold Prince. Prince himself directed the production, his final Broadway credit.\nThe show features a book by two-time Tony Award nominee David Thompson and is co-directed and choreographed by five-time Tony winner Susan Stroman. Jason Robert Brown is the musical's arranger, musical director, and orchestrator.\nThe musical premiered in October 2015 in Japan and made its Broadway debut on August 3, 2017 at the Manhattan Theatre Club's Samuel J. Friedman Theatre."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331751-2018-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2018
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2018
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Manhattan Theatre Club"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-331751-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Emily Skinner"
+    recipient_type: "person"
+    person_id: "30782"
+    productions:
+      - "Prince of Broadway"
+    production_ids:
+      - "bway-331751"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prince-of-broadway-samuel-j-friedman-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -519,7 +624,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -536,6 +640,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Prince of Broadway
@@ -743,7 +850,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 6 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2018 | Outstanding Male Dancer in a Broadway Show | Tony Yazbeck | won |
+| 2018 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
+| 2018 | Outstanding Set Design for a Musical | Beowulf Boritt | nominated |
+| 2018 | Outstanding New Broadway Musical | Manhattan Theatre Club | nominated |
+| 2018 | Outstanding Orchestrations | Jason Robert Brown | nominated |
+| 2018 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Emily Skinner | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -758,10 +877,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Prince of Broadway](https://en.wikipedia.org/wiki/Prince_of_Broadway) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

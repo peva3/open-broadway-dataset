@@ -544,6 +544,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311872-1999-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1999
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Iceman Cometh"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Howard Davies"
+    recipient_type: "person"
+    person_id: "47389"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Paul Giamatti"
+    recipient_type: "person"
+    person_id: "87638"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1999
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The Iceman Cometh"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Howard Davies"
+    recipient_type: "person"
+    person_id: "47389"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Emerson"
+    recipient_type: "person"
+    person_id: "78635"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tim Pigott-Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Mark Henderson"
+    recipient_type: "person"
+    person_id: "74662"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1999
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Iceman Cometh"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Kevin Spacey"
+    recipient_type: "person"
+    person_id: "63721"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1999
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1999
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
+  - id: "playbill-311872-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Clarke Peters"
+    recipient_type: "person"
+    person_id: "18739"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-311872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-brooks-atkinson-theatre-vault-0000007997"
 source_material:
   work: null
   author: null
@@ -571,6 +766,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -752,17 +950,30 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 5 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Play) | Kevin Spacey | nominated |
 | 1999 | Director (Play) | Howard Davies | nominated |
 | 1999 | Lighting Designer | Mark Henderson | nominated |
 | 1999 | Revival (Play) | The Iceman Cometh | nominated |
 | 1999 | Scenic Designer | Bob Crowley | nominated |
+| 1999 | Outstanding Revival of a Play | The Iceman Cometh | won |
+| 1999 | Outstanding Director of a Play | Howard Davies | nominated |
+| 1999 | Outstanding Featured Actor in a Play | Paul Giamatti | nominated |
+| 1999 | Distinguished Production of a Revival | The Iceman Cometh | nominated |
+| 1999 | Outstanding Director of a Play | Howard Davies | won |
+| 1999 | Outstanding Featured Actor in a Play | Michael Emerson | nominated |
+| 1999 | Outstanding Featured Actor in a Play | Tim Pigott-Smith | nominated |
+| 1999 | Outstanding Lighting Design | Mark Henderson | nominated |
+| 1999 | Outstanding Revival of a Play | The Iceman Cometh | won |
+| 1999 | Outstanding Actor in a Play | Kevin Spacey | won |
+| 1999 | Outstanding Costume Design | Bob Crowley | nominated |
+| 1999 | Outstanding Set Design | Bob Crowley | nominated |
+| 1999 | Theatre World Award | Clarke Peters | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -787,3 +998,4 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1205,6 +1205,396 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2025
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2025
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: "54604"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Marco Pennette"
+    recipient_type: "person"
+    person_id: "72207"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2025
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2025
+    category: "Outstanding Wig and Hair"
+    result: "won"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Marco Pennette"
+    recipient_type: "person"
+    person_id: "72207"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Julia Mattison"
+    recipient_type: "person"
+    person_id: "60989"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Noel Carey"
+    recipient_type: "person"
+    person_id: "pbp-noelcarey"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: "54604"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Megan Hilty"
+    recipient_type: "person"
+    person_id: "77961"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2025
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2025
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Justin Townsend"
+    recipient_type: "person"
+    person_id: "61605"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2025
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2025
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Julia Mattison"
+    recipient_type: "person"
+    person_id: "60989"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Noel Carey"
+    recipient_type: "person"
+    person_id: "pbp-noelcarey"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Marco Pennette"
+    recipient_type: "person"
+    person_id: "72207"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Christopher Sieber"
+    recipient_type: "person"
+    person_id: "18151"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: "54604"
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
+  - id: "playbill-pb-deathbecomesher-2024-10-27-2025-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2025
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Death Becomes Her"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death Becomes Her"
+    production_ids:
+      - "pb-deathbecomesher-2024-10-27"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-becomes-her-broadway-lunt-fontanne-theatre-2024"
 source_material:
   work: null
   author: null
@@ -1230,6 +1620,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1455,9 +1848,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 9 nominations.
+Awards: 2 wins, 34 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Musical | Death Becomes Her | nominated |
 | 2025 | Best Book of a Musical | Death Becomes Her | nominated |
@@ -1469,8 +1862,34 @@ Tony Awards: 1 win, 9 nominations.
 | 2025 | Best Lighting Design of a Musical | Justin Townsend | nominated |
 | 2025 | Best Direction of a Musical | Christopher Gattelli | nominated |
 | 2025 | Best Choreography | Christopher Gattelli | nominated |
+| 2025 | Outstanding Ensemble in a Broadway Show | Death Becomes Her | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | nominated |
+| 2025 | Outstanding Musical | Death Becomes Her | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Jennifer Simard | nominated |
+| 2025 | Outstanding Book of a Musical | Marco Pennette | nominated |
+| 2025 | Outstanding Costume Design of a Musical | Paul Tazewell | nominated |
+| 2025 | Outstanding Wig and Hair | Charles G. LaPointe | won |
+| 2025 | Outstanding Production of a Musical | Marco Pennette | nominated |
+| 2025 | Outstanding Production of a Musical | Julia Mattison | nominated |
+| 2025 | Outstanding Production of a Musical | Noel Carey | nominated |
+| 2025 | Distinguished Performance | Jennifer Simard | nominated |
+| 2025 | Distinguished Performance | Megan Hilty | nominated |
+| 2025 | Outstanding Direction of a Musical | Christopher Gattelli | nominated |
+| 2025 | Outstanding Sound Design | Peter Hylenski | nominated |
+| 2025 | Outstanding Lighting Design | Justin Townsend | nominated |
+| 2025 | Outstanding Costume Design | Paul Tazewell | nominated |
+| 2025 | Outstanding Scenic Design | Derek McLane | nominated |
+| 2025 | Outstanding Choreography | Christopher Gattelli | nominated |
+| 2025 | Outstanding Direction of a Musical | Christopher Gattelli | nominated |
+| 2025 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2025 | Outstanding Score | Julia Mattison | nominated |
+| 2025 | Outstanding Score | Noel Carey | nominated |
+| 2025 | Outstanding Book of a Musical | Marco Pennette | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Musical | Christopher Sieber | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Jennifer Simard | nominated |
+| 2025 | Outstanding New Broadway Musical | Death Becomes Her | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1496,3 +1915,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

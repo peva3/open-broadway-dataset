@@ -509,6 +509,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-5158-1984-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1984
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Bonnie Koloc"
+    recipient_type: "person"
+    person_id: "12425"
+    productions:
+      - "The Human Comedy"
+    production_ids:
+      - "bway-5158"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
+  - id: "playbill-5158-1984-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1984
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Galt MacDermot"
+    recipient_type: "person"
+    person_id: "37568"
+    productions:
+      - "The Human Comedy"
+    production_ids:
+      - "bway-5158"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
+  - id: "playbill-5158-1984-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1984
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephen Geoffreys"
+    recipient_type: "person"
+    person_id: "101273"
+    productions:
+      - "The Human Comedy"
+    production_ids:
+      - "bway-5158"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
+  - id: "playbill-5158-1984-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1984
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bonnie Koloc"
+    recipient_type: "person"
+    person_id: "12425"
+    productions:
+      - "The Human Comedy"
+    production_ids:
+      - "bway-5158"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-human-comedy-royale-theatre-vault-0000010207"
 source_material:
   work: null
   author: null
@@ -537,6 +597,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -730,13 +793,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Featured Role – Musical) | Stephen Geoffreys | nominated |
+| 1984 | Outstanding Featured Actress in a Musical | Bonnie Koloc | nominated |
+| 1984 | Outstanding Music | Galt MacDermot | nominated |
+| 1984 | Theatre World Award | Stephen Geoffreys | won |
+| 1984 | Theatre World Award | Bonnie Koloc | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -762,3 +829,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Human Comedy (musical)](https://en.wikipedia.org/wiki/The_Human_Comedy_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

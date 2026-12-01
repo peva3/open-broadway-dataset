@@ -526,6 +526,156 @@ awards:
     note: "Produced by Michael Leavitt, Fox Theatricals, Jerry Frankel, Arthur Whitelaw, Gene Persson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-7962-1999-most-promising-female-performer-00"
+    award: "Most Promising Female Performer"
+    year: 1999
+    category: "Most Promising Female Performer"
+    result: "won"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1999
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1999
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "You're a Good Man, Charlie Brown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: "95350"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1999
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "You're a Good Man, Charlie Brown"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
+  - id: "playbill-7962-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Roger Bart"
+    recipient_type: "person"
+    person_id: "95350"
+    productions:
+      - "You're a Good Man, Charlie Brown"
+    production_ids:
+      - "bway-7962"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/youre-a-good-man-charlie-brown-ambassador-theatre-vault-0000000976"
 source_material:
   work: null
   author: null
@@ -553,6 +703,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -753,16 +906,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 8 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Featured Role – Musical) | Roger Bart | won |
 | 1999 | Actress (Featured Role – Musical) | Kristin Chenoweth | won |
 | 1999 | Director (Musical) | Michael Mayer | nominated |
 | 1999 | Revival (Musical) | You're a Good Man, Charlie Brown. | nominated |
+| 1999 | Most Promising Female Performer | Kristin Chenoweth | won |
+| 1999 | Outstanding Set Design for a Musical | David Gallo | nominated |
+| 1999 | Outstanding Revival of a Musical | You're a Good Man, Charlie Brown | won |
+| 1999 | Outstanding Director of a Musical | Michael Mayer | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Kristin Chenoweth | won |
+| 1999 | Outstanding Featured Actor in a Musical | Roger Bart | won |
+| 1999 | Outstanding Director of a Musical | Michael Mayer | nominated |
+| 1999 | Outstanding Revival of a Musical | You're a Good Man, Charlie Brown | won |
+| 1999 | Outstanding Featured Actress in a Musical | Kristin Chenoweth | won |
+| 1999 | Outstanding Featured Actor in a Musical | Roger Bart | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -794,3 +957,4 @@ The friends for Schroeder's Glee Club and sing "Home on the Range". Unfortunatel
 - `wikipedia` — [You're a Good Man, Charlie Brown](https://en.wikipedia.org/wiki/You%27re_a_Good_Man%2C_Charlie_Brown) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -178,7 +178,22 @@ wikipedia:
   summary: "Shadow and Substance is a four-act play written in 1937 by Paul Vincent Carroll. In 1938 it won the New York Drama Critics' Circle award for Best Foreign Play."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-315504-1938-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1938
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Paul Vincent Carroll"
+    recipient_type: "person"
+    person_id: "88066"
+    productions:
+      - "Shadow and Substance"
+    production_ids:
+      - "bway-315504"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/shadow-and-substance-john-golden-theatre-vault-0000008504"
 source_material:
   work: null
   author: null
@@ -195,7 +210,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -209,6 +223,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Shadow and Substance
@@ -323,7 +340,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1938 | Best Foreign Play | Paul Vincent Carroll | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -342,7 +365,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -350,3 +372,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Shadow and Substance](https://en.wikipedia.org/wiki/Shadow_and_Substance) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

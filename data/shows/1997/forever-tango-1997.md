@@ -714,6 +714,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-4618-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Miro Affonso"
+    recipient_type: "person"
+    person_id: "pbp-miroaffonso"
+    productions:
+      - "Forever Tango"
+    production_ids:
+      - "bway-4618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
+  - id: "playbill-4618-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Lisandro Adrover"
+    recipient_type: "person"
+    person_id: "68071"
+    productions:
+      - "Forever Tango"
+    production_ids:
+      - "bway-4618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
+  - id: "playbill-4618-1998-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1998
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Forever Tango"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Forever Tango"
+    production_ids:
+      - "bway-4618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
+  - id: "playbill-4618-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Forever Tango"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Forever Tango"
+    production_ids:
+      - "bway-4618"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/forever-tango-walter-kerr-theatre-vault-0000010046"
 source_material:
   work: null
   author: null
@@ -739,6 +799,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -917,13 +980,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Choreographer | Forever Tango Dancers | nominated |
+| 1998 | Outstanding Costume Design | Miro Affonso | nominated |
+| 1998 | Outstanding Orchestrations | Lisandro Adrover | nominated |
+| 1998 | Outstanding Musical | Forever Tango | nominated |
+| 1998 | Outstanding Choreography | Forever Tango | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -947,3 +1014,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

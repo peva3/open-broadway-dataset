@@ -328,7 +328,52 @@ wikipedia:
   summary: "Search and Destroy is a 1995 drama film based on a stage play by Howard Korder and directed by David Salle.  The film stars Griffin Dunne, repeating his role from the stage production, Rosanna Arquette, Illeana Douglas, Ethan Hawke, Dennis Hopper, John Turturro and Christopher Walken, and features Martin Scorsese as \"The Accountant.\" Salle was nominated for the Grand Special Prize at the Deauville American Film Festival."
   plot: "Middle-aged Martin Mirkhein (Griffin Dunne) is a complete failure. He has run a successful business into debt, his marriage is falling apart, and now he owes the IRS $147,956 in back taxes. Martin may not have much going for him but he has read \"Daniel Strong,\" a best-selling, self-help novel by the popular TV guru Dr. Waxling (Dennis Hopper). Now he wants to turn the novel into a major motion picture. To do that, Martin needs the rights and the revenue. Given his grating personality and terrible track record, it won't be easy to get hold of either. He sets out to meet with Dr. Waxling but ends up sleeping with Waxling's screenwriter-assistant Marie (Illeana Douglas) instead. Determined to make a movie, Martin and Marie move to New York. There, they get involved with wealthy Kim Ulander (Christopher Walken), an enigmatic businessman with quirky tendencies and a repressed desire to live dangerously. If they aren't careful, this daring duo may not come out of this deal alive."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323985-1992-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1992
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "David Chambers"
+    recipient_type: "person"
+    person_id: "21610"
+    productions:
+      - "Search and Destroy"
+    production_ids:
+      - "bway-323985"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/search-and-destroy-circle-in-the-square-theatre-vault-0000003244"
+  - id: "playbill-323985-1992-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1992
+    category: "Outstanding Debut Performance"
+    result: "nominated"
+    recipient: "Griffin Dunne"
+    recipient_type: "person"
+    person_id: "42117"
+    productions:
+      - "Search and Destroy"
+    production_ids:
+      - "bway-323985"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/search-and-destroy-circle-in-the-square-theatre-vault-0000003244"
+  - id: "playbill-323985-1992-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1992
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Griffin Dunne"
+    recipient_type: "person"
+    person_id: "42117"
+    productions:
+      - "Search and Destroy"
+    production_ids:
+      - "bway-323985"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/search-and-destroy-circle-in-the-square-theatre-vault-0000003244"
 source_material:
   work: null
   author: null
@@ -341,7 +386,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -358,6 +402,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Search and Destroy
@@ -507,7 +554,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Outstanding Director of a Play | David Chambers | nominated |
+| 1992 | Outstanding Debut Performance | Griffin Dunne | nominated |
+| 1992 | Theatre World Award | Griffin Dunne | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -523,7 +578,6 @@ Middle-aged Martin Mirkhein (Griffin Dunne) is a complete failure. He has run a 
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`
 
@@ -532,3 +586,4 @@ Flags: `no-understudies`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Search and Destroy (1995 film)](https://en.wikipedia.org/wiki/Search_and_Destroy_%281995_film%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

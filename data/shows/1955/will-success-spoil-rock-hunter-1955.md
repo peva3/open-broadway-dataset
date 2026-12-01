@@ -231,7 +231,22 @@ wikipedia:
   summary: "Will Success Spoil Rock Hunter? is an original stage comedy in three acts and four scenes by George Axelrod. After a try-out run at the Plymouth Theatre in Boston from September 26, 1955, it opened at the Belasco Theatre on Broadway on October 13, starring Jayne Mansfield, Walter Matthau and Orson Bean. Directed by the author and produced by Jule Styne, it closed on November 3, 1956, after 444 performances.\nThe play is a Faustian comedy about a fan magazine writer who sells his soul to the Devil (in the guise of a literary agent) to become a successful screenwriter. The character of Rita Marlowe (played by Jayne Mansfield) is a vapid blonde sex symbol, an exaggerated lampoon of Marilyn Monroe (who had starred the previous year in the film version of Axelrod's play The Seven Year Itch). The surname Marlowe is an homage to 16th century playwright Christopher Marlowe, who wrote the 1604 drama The Tragical History of Doctor Faustus, the plot that served as the inspiration for Axelrod's play.\nThe 1957 film Will Success Spoil Rock Hunter? utilized the title of the play and the character of Rita Marlowe (with Mansfield repeating her stage role) but little else. The story was changed to a …"
   plot: "Fan magazine writer George MacCauley visits Hollywood's reigning sex goddess Rita Marlowe in her swank New York hotel and confesses that this is only his second interview, the first having been titled 'Will Success Spoil Rock Hunter?' Arriving moments later is the hottest new playwright in town, Michael Freeman (author of 'No Hiding Place Down Here'), quickly followed by literary agent Irving 'Sneaky' LaSalle (inspired by real-life agent Irving 'Swifty' Lazar) and Hollywood mogul Harry Kaye, who is apoplectic about having paid $350,000 for the rights to Mike's play. LaSalle tries to convince the playwright to sign with his agency and write a second play, but Mike is reluctant to write what might be a flop. George, left alone with LaSalle, is persuaded to sign up instead. LaSalle's fee for each of his services is the usual ten per cent, but what George does not realise is that he'll be selling off pieces of his soul in ever-increasing increments. George's first wish is for a million dollars; he gets it. Then, when he fantasises about having a woman like Rita Marlowe love him, the suddenly love-struck Rita re-enters and Act One ends with George carrying her into the bedroom.\nIn Act Two, the scene shifts to the Hollywood office of Rita Marlowe Productions, where Mike flirts with Rita's pert secretary, Miss Logan. George has learned that Rita's not-yet-divorced husband, football star Bronk Brannigan, is none too happy about her new relationship. Worse, George has been engaged to write his first screenplay, an adaptation of Mike's psychological drama about a prostitute and a psychiatrist, and after four weeks he still has no idea how to go about it. With an all-important story conference due any minute, LaSalle increases his hold on George by giving him the requisite 'inspiration' to satisfy the increasingly impatient Harry.\nIn Act Three, a year has passed and George has won an Oscar. When Bronk shows up and begins to pummel George, LaSalle (exacting another ten per cent) enables George to get the better of Bronk; in fact, George tosses the astonished athlete through a window in a shower of broken glass. Soon afterwards, however, George decides he must get out of town before LaSalle takes complete control of him on reaching the full 100 per cent. His penultimate wish is to give Mike a ready-made Pulitzer Prize-winning play, but Mike suddenly realises that he could never pass off as his own a play he did not write. When LaSalle reappears, George selflessly releases Rita from his control and Mike convinces LaSalle to take him on as a client instead, even agreeing to start with the 90 per cent share already pledged. When LaSalle grabs the offer, Mike explains that it was a bad trade, because he's completely happy with his life and has no intention of selling off the remaining ten per cent. LaSalle petulantly grabs George's Oscar and departs. As the play ends, Mike and George are on their way back to New York, Mike not forgetting to grab his typewriter on the way out."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322911-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jayne Mansfield"
+    recipient_type: "person"
+    person_id: "53390"
+    productions:
+      - "Will Success Spoil Rock Hunter?"
+    production_ids:
+      - "bway-322911"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/will-success-spoil-rock-hunter-belasco-theatre-vault-0000010826"
 source_material:
   work: null
   author: null
@@ -247,7 +262,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -261,6 +275,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Will Success Spoil Rock Hunter
@@ -394,7 +411,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Theatre World Award | Jayne Mansfield | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -414,7 +437,6 @@ In Act Three, a year has passed and George has won an Oscar. When Bronk shows up
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -422,3 +444,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Will Success Spoil Rock Hunter? (play)](https://en.wikipedia.org/wiki/Will_Success_Spoil_Rock_Hunter%3F_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

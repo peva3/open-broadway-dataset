@@ -1459,6 +1459,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-5223-1988-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1988
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1988
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1988
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1988
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Straiges"
+    recipient_type: "person"
+    person_id: "105972"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Danielle Ferland"
+    recipient_type: "person"
+    person_id: "21117"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1988
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1988
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1988
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Hould-Ward"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1988
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1988
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Robert Westenberg"
+    recipient_type: "person"
+    person_id: "94987"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1988
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1988
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-best-musical-00"
+    award: "Best Musical"
+    year: 1988
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-best-musical-01"
+    award: "Best Musical"
+    year: 1988
+    category: "Best Musical"
+    result: "won"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1988
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
+  - id: "playbill-5223-1988-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1988
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Danielle Ferland"
+    recipient_type: "person"
+    person_id: "21117"
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "bway-5223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-martin-beck-theatre-vault-0000008219"
 source_material:
   work: null
   author: null
@@ -1486,6 +1741,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1757,9 +2015,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 7 nominations.
+Awards: 12 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actress (Musical) | Joanna Gleason | won |
 | 1988 | Actor (Featured Role – Musical) | Robert Westenberg | nominated |
@@ -1771,8 +2029,25 @@ Tony Awards: 3 wins, 7 nominations.
 | 1988 | Musical | Into the Woods | nominated |
 | 1988 | Original Musical Score | Into the Woods | won |
 | 1988 | Scenic Designer | Tony Straiges | nominated |
+| 1988 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
+| 1988 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1988 | Outstanding Music | Stephen Sondheim | nominated |
+| 1988 | Outstanding Set Design | Tony Straiges | nominated |
+| 1988 | Outstanding Featured Actress in a Musical | Danielle Ferland | nominated |
+| 1988 | Outstanding Lighting Design | Richard Nelson | nominated |
+| 1988 | Outstanding Orchestrations | Jonathan Tunick | nominated |
+| 1988 | Outstanding Costume Design | Ann Hould-Ward | nominated |
+| 1988 | Outstanding Featured Actress in a Musical | Joanna Gleason | won |
+| 1988 | Outstanding Musical | Into the Woods | won |
+| 1988 | Outstanding Featured Actor in a Musical | Robert Westenberg | won |
+| 1988 | Outstanding Director of a Musical | James Lapine | nominated |
+| 1988 | Outstanding Book of a Musical | James Lapine | won |
+| 1988 | Best Musical | Stephen Sondheim | won |
+| 1988 | Best Musical | James Lapine | won |
+| 1988 | Outstanding Actress in a Musical | Joanna Gleason | won |
+| 1988 | Theatre World Award | Danielle Ferland | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1798,3 +2073,4 @@ The Witch discovers the Prince's visits to Rapunzel and demands she stay shelter
 - `wikipedia` — [Into the Woods](https://en.wikipedia.org/wiki/Into_the_Woods) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

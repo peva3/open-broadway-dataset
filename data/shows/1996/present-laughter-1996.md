@@ -433,6 +433,141 @@ awards:
     note: "Produced by David Richenthal, Anita Waxman, Jujamcyn Theaters"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324448-1997-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1997
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1997
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Present Laughter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1997
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Present Laughter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
+  - id: "playbill-324448-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Allison Janney"
+    recipient_type: "person"
+    person_id: "3868"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324448"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-walter-kerr-theatre-vault-0000010047"
 source_material:
   work: null
   author: null
@@ -460,6 +595,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -626,13 +764,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Revival (Play) | Present Laughter | nominated |
+| 1997 | Outstanding Set Design for a Play | Derek McLane | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Allison Janney | nominated |
+| 1997 | Outstanding Costume Design | Ann Roth | nominated |
+| 1997 | Outstanding Actor in a Play | Frank Langella | nominated |
+| 1997 | Outstanding Revival of a Play | Present Laughter | nominated |
+| 1997 | Outstanding Actor in a Play | Frank Langella | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Allison Janney | won |
+| 1997 | Outstanding Revival of a Play | Present Laughter | nominated |
+| 1997 | Theatre World Award | Allison Janney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -654,3 +801,4 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

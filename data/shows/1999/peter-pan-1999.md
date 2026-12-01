@@ -635,6 +635,21 @@ awards:
     note: "Produced by McCoy Rigby Entertainment, The Nederlander Organization, La Mirada Theatre for the Performing Arts, Albert Nocciolino, Larry Payton, J. Lynn Singleton"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311732-1999-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1999
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Cathy Rigby"
+    recipient_type: "person"
+    person_id: "15527"
+    productions:
+      - "Peter Pan"
+    production_ids:
+      - "bway-311732"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/peter-pan-george-gershwin-theatre-vault-0000011026"
 source_material:
   work: null
   author: null
@@ -664,6 +679,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -876,13 +894,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Revival (Musical) | Peter Pan | nominated |
+| 1999 | Outstanding Actress in a Musical | Cathy Rigby | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -906,3 +925,4 @@ No plot summary recorded.
 - `wikipedia` — [Peter Pan](https://en.wikipedia.org/wiki/Peter_Pan) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

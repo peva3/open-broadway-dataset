@@ -615,7 +615,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311846-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jennifer Coolidge"
+    recipient_type: "person"
+    person_id: "54510"
+    productions:
+      - "The Women"
+    production_ids:
+      - "bway-311846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
+  - id: "playbill-311846-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Isaac Mizrahi"
+    recipient_type: "person"
+    person_id: "48860"
+    productions:
+      - "The Women"
+    production_ids:
+      - "bway-311846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
+  - id: "playbill-311846-2002-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2002
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "The Women"
+    production_ids:
+      - "bway-311846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
+  - id: "playbill-311846-2002-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2002
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Isaac Mizrahi"
+    recipient_type: "person"
+    person_id: "48860"
+    productions:
+      - "The Women"
+    production_ids:
+      - "bway-311846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-women-american-airlines-theatre-vault-0000010392"
 source_material:
   work: null
   author: null
@@ -628,7 +688,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -640,6 +699,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Women
@@ -843,7 +905,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Outstanding Featured Actress in a Play | Jennifer Coolidge | nominated |
+| 2002 | Outstanding Costume Design | Isaac Mizrahi | won |
+| 2002 | Outstanding Set Design for a Play | Derek McLane | nominated |
+| 2002 | Outstanding Costume Design | Isaac Mizrahi | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -859,7 +930,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -867,3 +937,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

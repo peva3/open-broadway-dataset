@@ -494,6 +494,186 @@ awards:
     note: "by Matthew Barber. Producers: Jeffrey Richards, Richard Gross/Ellen Berman/Les Goldman, Raymond J. & Pearl Berman Greenwald, Irving Welzer, Tonia Walker Davidson, Libby Adler Mages/Mari Glick, Howard R. Berlin, Jerry Frankel, Terry E. Schnuck, Frederic B. Vogel, Dori Berinstein/Barrie & Jim Loeks/Dramatic Forces"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-311610-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2003
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Jayne Atkinson"
+    recipient_type: "person"
+    person_id: "53380"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2003
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Enchanted April"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2003
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Straiges"
+    recipient_type: "person"
+    person_id: "105972"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2003
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Matthew Barber"
+    recipient_type: "person"
+    person_id: "76659"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2003
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Wilson"
+    recipient_type: "person"
+    person_id: "79298"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2003
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Enchanted April"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2003
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Daniel Gerroll"
+    recipient_type: "person"
+    person_id: "20931"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2003
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Cumpsty"
+    recipient_type: "person"
+    person_id: "78564"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2003
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Jayne Atkinson"
+    recipient_type: "person"
+    person_id: "53380"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2003
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Rui Rita"
+    recipient_type: "person"
+    person_id: "96857"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
+  - id: "playbill-311610-2003-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2003
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Enchanted April"
+    production_ids:
+      - "bway-311610"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/enchanted-april-belasco-theatre-vault-0000010756"
 source_material:
   work: null
   author: null
@@ -521,6 +701,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -699,14 +882,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actress (Play) | Jayne Atkinson | nominated |
 | 2003 | Play | Enchanted April | nominated |
+| 2003 | Outstanding Costume Design | Jess Goldstein | nominated |
+| 2003 | Outstanding Actress in a Play | Jayne Atkinson | nominated |
+| 2003 | Distinguished Production of a Play | Enchanted April | nominated |
+| 2003 | Outstanding Set Design | Tony Straiges | nominated |
+| 2003 | John Gassner Award | Matthew Barber | won |
+| 2003 | Outstanding Director of a Play | Michael Wilson | nominated |
+| 2003 | Outstanding New Broadway Play | Enchanted April | nominated |
+| 2003 | Outstanding Featured Actor in a Play | Daniel Gerroll | nominated |
+| 2003 | Outstanding Featured Actor in a Play | Michael Cumpsty | nominated |
+| 2003 | Outstanding Actress in a Play | Jayne Atkinson | won |
+| 2003 | Outstanding Lighting Design | Rui Rita | nominated |
+| 2003 | Outstanding Costume Design | Jess Goldstein | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -728,3 +923,4 @@ Feeling lost in the shadows of marriage and forgotten in the rush of 1920s post-
 - `wikipedia` — [Enchanted April (play)](https://en.wikipedia.org/wiki/Enchanted_April_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

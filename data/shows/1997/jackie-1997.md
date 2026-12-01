@@ -501,7 +501,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-312379-1998-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1998
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Jackie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jackie"
+    production_ids:
+      - "bway-312379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jackie-belasco-theatre-vault-0000010765"
+  - id: "playbill-312379-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Margaret Colin"
+    recipient_type: "person"
+    person_id: "72346"
+    productions:
+      - "Jackie"
+    production_ids:
+      - "bway-312379"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jackie-belasco-theatre-vault-0000010765"
 source_material:
   work: null
   author: null
@@ -514,7 +544,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -526,6 +555,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jackie
@@ -712,7 +744,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Outstanding New Broadway Play | Jackie | nominated |
+| 1998 | Theatre World Award | Margaret Colin | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -728,7 +767,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -736,3 +774,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

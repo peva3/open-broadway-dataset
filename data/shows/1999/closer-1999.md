@@ -382,6 +382,231 @@ awards:
     note: "by Patrick Marber. Produced by Robert Fox, Scott Rudin, Roger Berlind, Carole Shorenstein Hays, ABC Inc., The Shubert Organization, The Royal National Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311588-1999-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1999
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1999
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Anna Friel"
+    recipient_type: "person"
+    person_id: "5553"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Ciarán Hinds"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1999
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1999
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1999
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Closer"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1999
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Patrick Marber"
+    recipient_type: "person"
+    person_id: "87223"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-special-award-00"
+    award: "Special Award"
+    year: 1999
+    category: "Special Award"
+    result: "won"
+    recipient: "Anna Friel"
+    recipient_type: "person"
+    person_id: "5553"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-special-award-01"
+    award: "Special Award"
+    year: 1999
+    category: "Special Award"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-special-award-02"
+    award: "Special Award"
+    year: 1999
+    category: "Special Award"
+    result: "won"
+    recipient: "Ciarán Hinds"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-special-award-03"
+    award: "Special Award"
+    year: 1999
+    category: "Special Award"
+    result: "won"
+    recipient: "Rupert Graves"
+    recipient_type: "person"
+    person_id: "96876"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ciarán Hinds"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anna Friel"
+    recipient_type: "person"
+    person_id: "5553"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
+  - id: "playbill-311588-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rupert Graves"
+    recipient_type: "person"
+    person_id: "96876"
+    productions:
+      - "Closer"
+    production_ids:
+      - "bway-311588"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/closer-music-box-theatre-vault-0000002576"
 source_material:
   work: null
   author: null
@@ -409,6 +634,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -572,13 +800,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 9 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Play | Closer | nominated |
+| 1999 | Outstanding Featured Actress in a Play | Natasha Richardson | nominated |
+| 1999 | Outstanding Featured Actress in a Play | Anna Friel | won |
+| 1999 | Outstanding Featured Actor in a Play | Ciarán Hinds | nominated |
+| 1999 | Outstanding Director of a Play | Patrick Marber | nominated |
+| 1999 | Outstanding New Play | Patrick Marber | nominated |
+| 1999 | Best Foreign Play | Patrick Marber | won |
+| 1999 | Outstanding New Broadway Play | Closer | nominated |
+| 1999 | Outstanding Director of a Play | Patrick Marber | nominated |
+| 1999 | Special Award | Anna Friel | won |
+| 1999 | Special Award | Natasha Richardson | won |
+| 1999 | Special Award | Ciarán Hinds | won |
+| 1999 | Special Award | Rupert Graves | won |
+| 1999 | Theatre World Award | Ciarán Hinds | won |
+| 1999 | Theatre World Award | Anna Friel | won |
+| 1999 | Theatre World Award | Rupert Graves | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -607,3 +850,4 @@ Anna goes back to Larry. Distraught, Dan confronts Larry at his office and has t
 - `wikipedia` — [Closer (play)](https://en.wikipedia.org/wiki/Closer_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

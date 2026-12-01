@@ -370,7 +370,22 @@ wikipedia:
   summary: "The Cradle Will Rock is a 1937 play in music by Marc Blitzstein. Originally a part of the Federal Theatre Project, it was directed by Orson Welles and produced by John Houseman. Set in Steeltown, U.S.A., the Brechtian allegory of corruption and corporate greed includes a panoply of social figures. It follows the efforts of Larry Foreman to unionize the town's workers and combat the powerful industrialist Mr. Mister, who controls the town's factory, press, church, and social organization. The piece is almost entirely sung-through, giving it many operatic qualities, although Blitzstein included popular song styles of the time.\nThe WPA temporarily shut down the project a few days before it was to open on Broadway. To avoid government and union restrictions, the show was performed on June 16, 1937, with Blitzstein playing piano onstage and the cast members singing their parts from the audience.\nThe original cast consisted of John Adair, Guido Alexander, Marc Blitzstein, Peggy Coudray, Howard da Silva, George Fairchild, Robert Farnsworth, Edward Fuller, Will Geer, Maynard Holmes, Frank Marvel, Charles Niemeyer, Le Roi Operti, Jules Schmidt, George Smithfield, Olive Stanton, and Bert …"
   plot: "The story is set in Steeltown, U.S.A., on the evening of a union drive.\nMoll, a young prostitute, is arrested when she refuses a proposition from a corrupt policeman. She is soon joined at night court by members of the Liberty Committee, an anti-union group mistakenly charged with pro-union activities. While the committee members call out to be freed by their patron, industrialist Mr. Mister, a derelict named Harry Druggist befriends Moll and explains that he lost his business because of Mr. Mister.\n\nHarry relates how Mr. Mister came to dominate Steeltown: Years earlier, during World War I, Mr. Mister's wife pays the town priest, Reverend Salvation, to preach sermons supporting her husband's interests. Editor Daily, the head of the local newspaper, begins running articles attacking the steelworkers union and its leader, Larry Foreman, while also hiring the inept Junior Mister as a foreign correspondent. Gus Polack, a newly elected member of the union, is murdered in a car bombing that also kills his wife and unborn child, as well as Harry's son Stevie. Harry is pressured to keep quiet. He subsequently loses his business permit and falls into alcoholic despair.\nEventually, all of Steeltown's prominent citizens join the Liberty Committee, including Salvation, Daily, the painter Dauber, and the violinist Yasha. With their support, Mr. Mister's rule over the town seems unshakeable.\nLater that night, Larry is arrested and beaten for distributing leaflets. He urges the others to join him and rise against Mr. Mister, saying that, in time, \"the cradle will rock\".\nA flashback shows Mr. Mister persuading President Prexy of Steeltown University to threaten students with expulsion if they do not join the army. Dr. Specialist, the chairman of the Liberty Committee, is told to cover up the death of a steelworker by writing it off as a drunken accident. He does so even when the worker's sister, Ella Hammer, confronts him with the truth.\nLater that evening, Mr. Mister arrives and bails out the committee members. He offers to pay off Foreman, but he refuses. As the committee jeers him, Foreman defiantly declares that Mr. Mister's power over Steeltown will soon come to an end. The curtain falls."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4141-1948-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1948
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Edward Bryce"
+    recipient_type: "person"
+    person_id: "27730"
+    productions:
+      - "The Cradle Will Rock"
+    production_ids:
+      - "bway-4141"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cradle-will-rock-mansfield-theatre-vault-0000008089"
 source_material:
   work: null
   author: null
@@ -387,7 +402,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -401,6 +415,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Cradle Will Rock
@@ -538,7 +555,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1948 | Theatre World Award | Edward Bryce | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -564,7 +587,6 @@ Later that evening, Mr. Mister arrives and bails out the committee members. He o
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -572,3 +594,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cradle Will Rock](https://en.wikipedia.org/wiki/The_Cradle_Will_Rock) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

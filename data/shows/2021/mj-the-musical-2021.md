@@ -2250,7 +2250,367 @@ wikipedia:
   summary: "MJ the Musical is a jukebox musical based on the life of the American entertainer Michael Jackson, focusing on his preparations for the 1992 Dangerous World Tour. It features Jackson's music, a book by Lynn Nottage, and direction and choreography by Christopher Wheeldon.\nMJ the Musical was originally scheduled to premiere on Broadway, Manhattan, on August 13, 2020, but was postponed due to the COVID-19 pandemic in New York City. In November 2019, Ephraim Sykes was cast as Jackson, but in June 2021 it was announced that he had been replaced by Myles Frost. MJ began previews at the Neil Simon Theatre on December 6, 2021, and opened on February 1, 2022. It opened in the London West End on March 27, 2024 and closed on February 28, 2026.\nMJ the Musical received mixed reviews. It was nominated for 10 Tony Awards, including Best Musical, and won Best Actor in a Musical for Frost, Best Choreography, Best Lighting Design and Best Sound Design. The cast recording was nominated for the Grammy Award for Best Musical Theater Album. By March 2026, the Broadway production had grossed over $319 million and sold more than seven million tickets worldwide."
   plot: "In June 1992, the cast members are preparing for rehearsals for Jackson's upcoming Dangerous World Tour; the first show, in Munich, is in two days. Rob, their manager, tells them to get into their places and warm up. Jackson arrives and watches the process, which leads to the opening number (\"Beat It\").\nAs Jackson shares his newest ideas with Rob, Rachel arrives with her cameraman, Alejandro, in hopes of getting an interview with Jackson. He sits with Rachel and recounts some of the terrors he suffered as a child and some of the memorable times when Berry Gordy played his family's hits on his Motown label. Jackson also discusses his collaboration with Quincy Jones and recording his albums Off the Wall, Thriller and Bad with Jones.\nRob and Nick escort Jackson to the press conference at Radio City Music Hall, where he presents his tour and hopes to raise $100 million for the Heal the World Foundation by Christmas 1993 (\"Earth Song\" / \"They Don't Care About Us\").\n\nJackson proposes new ideas for the tour (\"Billie Jean\"/\"Smooth Criminal\"), which Rob and Dave tell him are impractical and that they cannot afford it. Jackson recounts the horrific accident in 1984 when a spark ignited his hair in the making of an advertisement for Pepsi. After listening to Rob's negative feedback, Jackson reminds him of something Quincy said to him, \"Keep the faith. Don't let nobody take you down\".\nAs the rehearsal continues, Jackson tells Rachel how the songs open up to him. During a break, a commotion breaks out. Rob tries to keep Rachel away from Jackson and doesn't want her near him, but Jackson manages to find her by disguising himself as a cleaner. He explains to her that the disguise is the only way he can be seen in public, which leads to him singing \"Human Nature\". After the rehearsal, Jackson explains to Rachel how emotional he feels about being loved by fans and about being teased in the newspapers. \nAs Rob comes to check up on him, Jackson recalls when he played at the Apollo Theater with the Jackson 5 and how he wasn't nervous. Rob tells Jackson that everything they created would be remembered for decades, but Jackson replies by asking: \"Is it perfect?\" (\"Man in the Mirror\"). Jackson appears on stage, prepared to start the first show of the Dangerous Tour (\"Jam (Reprise)\", \"Black or White\" / \"Wanna Be Startin' Somethin' (Reprise)\"."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333029-2022-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2022
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "MJ The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Myles Frost"
+    recipient_type: "person"
+    person_id: "pbp-mylesfrost"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2022
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-sound-design-for-a-musical-00"
+    award: "Outstanding Sound Design for a Musical"
+    year: 2022
+    category: "Outstanding Sound Design for a Musical"
+    result: "won"
+    recipient: "Gareth Owen"
+    recipient_type: "person"
+    person_id: "37598"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2022
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Michael Balderrama"
+    recipient_type: "person"
+    person_id: "78437"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Rich & Tone Talauega"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Tavon Olds-Sample"
+    recipient_type: "person"
+    person_id: "pbp-tavonoldssample"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Myles Frost"
+    recipient_type: "person"
+    person_id: "pbp-mylesfrost"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2022
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "MJ The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2022
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Myles Frost"
+    recipient_type: "person"
+    person_id: "pbp-mylesfrost"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2022
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "David Holcenberg"
+    recipient_type: "person"
+    person_id: "21853"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2022
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jason Michael Webb"
+    recipient_type: "person"
+    person_id: "53163"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2022
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Rich & Tone Talauega"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2022
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Quentin Earl Darrington"
+    recipient_type: "person"
+    person_id: "90588"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Myles Frost"
+    recipient_type: "person"
+    person_id: "pbp-mylesfrost"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2022
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "MJ The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
+  - id: "playbill-333029-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Myles Frost"
+    recipient_type: "person"
+    person_id: "pbp-mylesfrost"
+    productions:
+      - "MJ The Musical"
+    production_ids:
+      - "bway-333029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mj-the-musicalneil-simon-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -2262,7 +2622,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2279,6 +2638,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # MJ the Musical
@@ -2618,7 +2980,36 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 9 wins, 15 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding Ensemble in a Broadway Show | MJ The Musical | nominated |
+| 2022 | Outstanding Male Dancer in a Broadway Show | Myles Frost | won |
+| 2022 | Outstanding Choreography in a Broadway Show | Christopher Wheeldon | nominated |
+| 2022 | Outstanding Wig and Hair Design | Charles G. LaPointe | nominated |
+| 2022 | Outstanding Sound Design for a Musical | Gareth Owen | won |
+| 2022 | Outstanding Lighting Design for a Musical | Natasha Katz | won |
+| 2022 | Outstanding Choreography | Christopher Wheeldon | won |
+| 2022 | Outstanding Choreography | Michael Balderrama | won |
+| 2022 | Outstanding Choreography | Rich & Tone Talauega | won |
+| 2022 | Outstanding Featured Actor in a Musical | Tavon Olds-Sample | nominated |
+| 2022 | Outstanding Actor in a Musical | Myles Frost | nominated |
+| 2022 | Outstanding Production of a Musical | MJ The Musical | nominated |
+| 2022 | Outstanding Direction of a Musical | Christopher Wheeldon | nominated |
+| 2022 | Distinguished Performance | Myles Frost | nominated |
+| 2022 | Outstanding Orchestrations | David Holcenberg | nominated |
+| 2022 | Outstanding Orchestrations | Jason Michael Webb | nominated |
+| 2022 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2022 | Outstanding Choreography | Christopher Wheeldon | won |
+| 2022 | Outstanding Choreography | Rich & Tone Talauega | won |
+| 2022 | Outstanding Director of a Musical | Christopher Wheeldon | nominated |
+| 2022 | Outstanding Featured Actor in a Musical | Quentin Earl Darrington | nominated |
+| 2022 | Outstanding Actor in a Musical | Myles Frost | nominated |
+| 2022 | Outstanding New Broadway Musical | MJ The Musical | nominated |
+| 2022 | Theatre World Award | Myles Frost | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2640,10 +3031,10 @@ As Rob comes to check up on him, Jackson recalls when he played at the Apollo Th
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [MJ the Musical](https://en.wikipedia.org/wiki/MJ_the_Musical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

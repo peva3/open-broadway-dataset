@@ -869,6 +869,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "playbill-5151-1962-best-musical-00"
+    award: "Best Musical"
+    year: 1962
+    category: "Best Musical"
+    result: "won"
+    recipient: "Frank Loesser"
+    recipient_type: "person"
+    person_id: "35685"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-best-musical-01"
+    award: "Best Musical"
+    year: 1962
+    category: "Best Musical"
+    result: "won"
+    recipient: "Abe Burrows"
+    recipient_type: "person"
+    person_id: "554"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-best-musical-02"
+    award: "Best Musical"
+    year: 1962
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jack Weinstock"
+    recipient_type: "person"
+    person_id: "50737"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-best-musical-03"
+    award: "Best Musical"
+    year: 1962
+    category: "Best Musical"
+    result: "won"
+    recipient: "Willie Gilbert"
+    recipient_type: "person"
+    person_id: "pbp-williegilbert"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-special-award-00"
+    award: "Special Award"
+    year: 1962
+    category: "Special Award"
+    result: "won"
+    recipient: "Rudy Vallee"
+    recipient_type: "person"
+    person_id: "96831"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1962
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Frank Loesser"
+    recipient_type: "person"
+    person_id: "35685"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
+  - id: "playbill-5151-1962-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1962
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Abe Burrows"
+    recipient_type: "person"
+    person_id: "554"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-46th-street-theatre-vault-0000003108"
 source_material:
   work: null
   author: null
@@ -896,6 +1001,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1137,9 +1245,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 1 nomination.
+Awards: 14 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actor (Musical) | Robert Morse | won |
 | 1962 | Actor (Featured Role – Musical) | Charles Nelson Reilly | won |
@@ -1149,8 +1257,15 @@ Tony Awards: 7 wins, 1 nomination.
 | 1962 | Musical | How to Succeed in Business Without Really Trying | won |
 | 1962 | Original Musical Score | Frank Loesser | nominated |
 | 1962 | Producer (Musical) | Cy Feuer and Ernest Martin | won |
+| 1962 | Best Musical | Frank Loesser | won |
+| 1962 | Best Musical | Abe Burrows | won |
+| 1962 | Best Musical | Jack Weinstock | won |
+| 1962 | Best Musical | Willie Gilbert | won |
+| 1962 | Special Award | Rudy Vallee | won |
+| 1962 | Pulitzer Prize for Drama | Frank Loesser | won |
+| 1962 | Pulitzer Prize for Drama | Abe Burrows | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1182,3 +1297,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

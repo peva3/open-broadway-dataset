@@ -621,6 +621,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2025
+    category: "Outstanding Lead Performance in a Play"
+    result: "won"
+    recipient: "Laura Donnelly"
+    recipient_type: "person"
+    person_id: "64890"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2025
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2025
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Jez Butterworth"
+    recipient_type: "person"
+    person_id: "55353"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "won"
+    recipient: "Laura Donnelly"
+    recipient_type: "person"
+    person_id: "64890"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2025
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Rob Howell"
+    recipient_type: "person"
+    person_id: "93602"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
+  - id: "playbill-pb-thehillsofcalifornia-2024-09-15-2025-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2025
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Chivers"
+    recipient_type: "person"
+    person_id: "83875"
+    productions:
+      - "The Hills of California"
+    production_ids:
+      - "pb-thehillsofcalifornia-2024-09-15"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-hills-of-california-broadway-broadhurst-theatre-2024"
 source_material:
   work: null
   author: null
@@ -647,6 +767,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -822,9 +945,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 2 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Play | The Hills of California | nominated |
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | Laura Donnelly | nominated |
@@ -833,8 +956,16 @@ Tony Awards: 0 wins, 7 nominations.
 | 2025 | Best Lighting Design of a Play | Natasha Chivers | nominated |
 | 2025 | Best Sound Design of a Play | Nick Powell | nominated |
 | 2025 | Best Direction of a Play | Sam Mendes | nominated |
+| 2025 | Outstanding Lead Performance in a Play | Laura Donnelly | won |
+| 2025 | Outstanding Scenic Design of a Play | Rob Howell | nominated |
+| 2025 | Outstanding New Broadway Play | Jez Butterworth | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Play | Laura Donnelly | won |
+| 2025 | Outstanding Direction of a Play | Sam Mendes | nominated |
+| 2025 | Outstanding Scenic Design | Rob Howell | nominated |
+| 2025 | Outstanding Costume Design | Rob Howell | nominated |
+| 2025 | Outstanding Lighting Design | Natasha Chivers | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -861,3 +992,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

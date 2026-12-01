@@ -348,7 +348,22 @@ wikipedia:
   summary: "Grace is a 21st-century play written by Mick Gordon and A. C. Grayling."
   plot: "The title character, a cynical atheist science professor, is participating in a psychology experiment in Canada in which the scientists claim to have developed a helmet that can invoke religious experiences. Grace, although skeptical (when asked what the helmet is called, she mockingly answers, \"The God Helmet\"), is mesmerized by the feelings she experiences while using the device. Throughout the play, she is \"pulled out of the scene\" and asked questions about her experiences.\nGrace's son, Tom, is considering becoming a priest, and when Grace learns this, she is mortified and demonizes him in front of Tom's girlfriend, Ruth. Grace believes that anyone who tries to preach religion is being an active part of the world problems stemming from what she sees as religious fanaticism, especially violence. Tom tries to assure Grace that he's trying to form a \"better religion,\" one that does not promote violence, but personal improvement and love. Grace stubbornly refuses to listen to Tom and after a bitter argument, the two become estranged. Meanwhile, Grace's husband, Tony, is a practicing Jew, and although he disagrees with Tom's Christian views, is far more tolerant and understanding.\nRuth tells Tom she is pregnant with his baby, and Tom considers this news the time to talk about marriage. Ruth is very reluctant to move forward, saying she is unsure of Tom's religious beliefs herself.\nOff scene, Tom is killed in an Islamic terrorist attack. A heartbroken Grace uses this as an example of her reasons behind her anti-religious views during her lectures that she teaches. Ruth tells Grace Tom had requested to have his funeral at a church, but Grace refuses in a fit of rage. Ruth tries to convince Grace to fulfill Tom's wishes, but Grace makes the decision to have a small, informal, non-religious funeral ceremony. In retaliation, Ruth tells Grace she cannot see her future grandchild.\nAfter the funeral, Grace begins to have visions of Tom through her helmet. She begins to question her own atheist views, although only mentions this to Tony. Tony recommends to Grace that she visit Ruth and tell her that she had been wrong about her views on religion. Grace sees Ruth at the cemetery paying her respects to Tom. Ruth mentions to Grace that the only reason she did not like Tom's religious views was because of her jealousy that Tom would prioritize God above her. After a heated discussion about how Grace and Tom had a toxic relationship because of her intolerance, and even after his death, Grace tells Ruth about her visions. Grace says that, although it's probably manufactured from her \"God Helmet,\" she finds comfort in her visions of Tom after his death. In the end of the conversation, Grace and Ruth each come to the conclusion that it is not even love, but kindness, that is most important to the well-being of the world and society. Ruth and Grace reconcile their differences and in the end scene they reminisce about Tom and Grace volunteers to tend to Ruth's crying baby."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-330383-2013-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2013
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Grace"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grace"
+    production_ids:
+      - "bway-330383"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grace-cort-theatre-vault-0000013959"
 source_material:
   work: null
   author: null
@@ -359,7 +374,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -376,6 +390,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Grace
@@ -529,7 +546,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2013 | Outstanding New Broadway Play | Grace | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -548,10 +571,10 @@ After the funeral, Grace begins to have visions of Tom through her helmet. She b
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Grace (play)](https://en.wikipedia.org/wiki/Grace_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -484,6 +484,96 @@ awards:
     note: "Producers: Scott Rudin, Roger Berlind, Eli Bush, Jon B. Platt, Scott M. Delman, Roy Furman, Stephanie P. McClelland, Ruth Hendel, Sonia Friedman/Tulchin Bartner, The Araca Group, Heni Koenigsberg, Daryl Roth, Joan Raffe & Jhett Tolentino, Joey Parnes, S.D. Wagner, John Johnson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2014
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Sophie Okonedo"
+    recipient_type: "person"
+    person_id: "100621"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
+  - id: "playbill-330770-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Denzel Washington"
+    recipient_type: "person"
+    person_id: "23105"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
+  - id: "playbill-330770-2014-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2014
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "A Raisin in the Sun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
+  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2014
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Anika Noni Rose"
+    recipient_type: "person"
+    person_id: "5067"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
+  - id: "playbill-330770-2014-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2014
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Sophie Okonedo"
+    recipient_type: "person"
+    person_id: "100621"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
+  - id: "playbill-330770-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sophie Okonedo"
+    recipient_type: "person"
+    person_id: "100621"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-330770"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000014034"
 source_material:
   work: null
   author: null
@@ -511,6 +601,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -676,17 +769,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 4 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Play) | LaTanya Richardson Jackson | nominated |
 | 2014 | Actress (Featured Role – Play) | Sophie Okonedo | won |
 | 2014 | Actress (Featured Role – Play) | Anika Noni Rose | nominated |
 | 2014 | Director (Play) | Kenny Leon | won |
 | 2014 | Revival (Play) | A Raisin in the Sun | won |
+| 2014 | Outstanding Featured Actress in a Play | Sophie Okonedo | nominated |
+| 2014 | Outstanding Actor in a Play | Denzel Washington | nominated |
+| 2014 | Distinguished Revival of a Play | A Raisin in the Sun | nominated |
+| 2014 | Outstanding Featured Actress in a Play | Anika Noni Rose | nominated |
+| 2014 | Outstanding Featured Actress in a Play | Sophie Okonedo | nominated |
+| 2014 | Theatre World Award | Sophie Okonedo | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -713,3 +812,4 @@ Walter is oblivious to the stark contrast between George and Joseph: his pursuit
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

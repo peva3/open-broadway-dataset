@@ -129,7 +129,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311836-2002-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2002
+    category: "Outstanding Solo Performance"
+    result: "nominated"
+    recipient: "Simon Callow"
+    recipient_type: "person"
+    person_id: "100275"
+    productions:
+      - "The Mystery of Charles Dickens"
+    production_ids:
+      - "bway-311836"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-charles-dickens-belasco-theatre-vault-0000010758"
+  - id: "playbill-311836-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Simon Callow"
+    recipient_type: "person"
+    person_id: "100275"
+    productions:
+      - "The Mystery of Charles Dickens"
+    production_ids:
+      - "bway-311836"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-charles-dickens-belasco-theatre-vault-0000010758"
 source_material:
   work: null
   author: null
@@ -144,7 +174,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -156,6 +185,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Mystery of Charles Dickens
@@ -280,7 +312,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Outstanding Solo Performance | Simon Callow | nominated |
+| 2002 | Theatre World Award | Simon Callow | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -297,7 +336,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -305,3 +343,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

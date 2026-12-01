@@ -822,6 +822,51 @@ awards:
     note: "Producers: Relevant Theatricals, John Cossette Productions, American Pop Anthology, Broadway Across America, James L. Nederlander"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329641-2010-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 2010
+    category: "Outstanding Musical Revue"
+    result: "nominated"
+    recipient: "Million Dollar Quartet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Million Dollar Quartet"
+    production_ids:
+      - "bway-329641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
+  - id: "playbill-329641-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Million Dollar Quartet"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Million Dollar Quartet"
+    production_ids:
+      - "bway-329641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
+  - id: "playbill-329641-2010-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Levi Kreis"
+    recipient_type: "person"
+    person_id: "66913"
+    productions:
+      - "Million Dollar Quartet"
+    production_ids:
+      - "bway-329641"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/million-dollar-quartet-nederlander-theatre-vault-0000002704"
 source_material:
   work: null
   author: null
@@ -849,6 +894,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1061,15 +1109,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Featured Role – Musical) | Levi Kreis | won |
 | 2010 | Book (Musical) | Colin Escott and Floyd Mutrux | nominated |
 | 2010 | Musical | Million Dollar Quartet | nominated |
+| 2010 | Outstanding Musical Revue | Million Dollar Quartet | nominated |
+| 2010 | Distinguished Production of a Musical | Million Dollar Quartet | nominated |
+| 2010 | Outstanding Featured Actor in a Musical | Levi Kreis | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1094,3 +1145,4 @@ At the end of the show, the traditional announcement is made that "Elvis has lef
 - `wikipedia` — [Million Dollar Quartet (musical)](https://en.wikipedia.org/wiki/Million_Dollar_Quartet_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

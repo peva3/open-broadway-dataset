@@ -896,6 +896,186 @@ awards:
     note: "Producers: Michael Manheim, James D. Stern, Douglas L. Meyer, Marc Routh, Richard Frankel, Tom Viertel, Steven Baruch, Annette Niemtzow, Daryl Roth, Robert G. Bartner, Steven and Shanna Silva, Endgame Entertainment, Patricia Monaco, Debi Coleman, Dancap Productions, Inc., Steve Kaplan, Relativity Media, LLC, Rich/Caudwell, Center Theatre Group, Michael Palitz, Richard J. Stern, Melissa Pinsly/Cel…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330146-2012-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Krystal Joy Brown"
+    recipient_type: "person"
+    person_id: "64197"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2012
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Leslie Odom, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2012
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2012
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Leap of Faith"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2012
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Ashley"
+    recipient_type: "person"
+    person_id: "18005"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2012
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Warren Leight"
+    recipient_type: "person"
+    person_id: "109523"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2012
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Janus Cercone"
+    recipient_type: "person"
+    person_id: "53043"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2012
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2012
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2012
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Leap of Faith"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
+  - id: "playbill-330146-2012-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2012
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Raúl Esparza"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Leap of Faith"
+    production_ids:
+      - "bway-330146"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/leap-of-faith-st-james-theatre-vault-0000013867"
 source_material:
   work: null
   author: null
@@ -923,6 +1103,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1181,13 +1364,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Musical | Leap of Faith | nominated |
+| 2012 | Outstanding Female Dancer in a Broadway Show | Krystal Joy Brown | nominated |
+| 2012 | Outstanding Choreographer in a Broadway Show | Sergio Trujillo | nominated |
+| 2012 | Outstanding Male Dancer in a Broadway Show | Leslie Odom, Jr. | won |
+| 2012 | Outstanding Actor in a Musical | Raúl Esparza | nominated |
+| 2012 | Outstanding Musical | Leap of Faith | nominated |
+| 2012 | Outstanding Director of a Musical | Christopher Ashley | nominated |
+| 2012 | Outstanding Book of a Musical | Warren Leight | nominated |
+| 2012 | Outstanding Book of a Musical | Janus Cercone | nominated |
+| 2012 | Outstanding Music | Alan Menken | nominated |
+| 2012 | Outstanding Choreography | Sergio Trujillo | nominated |
+| 2012 | Distinguished Production of a Musical | Leap of Faith | nominated |
+| 2012 | Outstanding Actor in a Musical | Raúl Esparza | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1210,3 +1405,4 @@ A con artist, the "Reverend" Jonas Nightingale, travels with his ministry, but h
 - `wikipedia` — [Leap of Faith (musical)](https://en.wikipedia.org/wiki/Leap_of_Faith_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

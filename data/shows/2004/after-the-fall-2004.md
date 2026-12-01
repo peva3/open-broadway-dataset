@@ -450,7 +450,52 @@ wikipedia:
   summary: "After the Fall is a play by the American dramatist Arthur Miller."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11468-2005-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2005
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Richard Hoover"
+    recipient_type: "person"
+    person_id: "92827"
+    productions:
+      - "After the Fall"
+    production_ids:
+      - "bway-11468"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-the-fall-american-airlines-theatre-vault-0000010381"
+  - id: "playbill-11468-2005-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2005
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Carla Gugino"
+    recipient_type: "person"
+    person_id: "14425"
+    productions:
+      - "After the Fall"
+    production_ids:
+      - "bway-11468"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-the-fall-american-airlines-theatre-vault-0000010381"
+  - id: "playbill-11468-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carla Gugino"
+    recipient_type: "person"
+    person_id: "14425"
+    productions:
+      - "After the Fall"
+    production_ids:
+      - "bway-11468"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/after-the-fall-american-airlines-theatre-vault-0000010381"
 source_material:
   work: null
   author: null
@@ -462,7 +507,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -479,6 +523,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # After The Fall
@@ -667,7 +714,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2005 | Outstanding Set Design for a Play | Richard Hoover | nominated |
+| 2005 | Outstanding Featured Actress in a Play | Carla Gugino | nominated |
+| 2005 | Theatre World Award | Carla Gugino | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -683,10 +738,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [After the Fall (play)](https://en.wikipedia.org/wiki/After_the_Fall_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

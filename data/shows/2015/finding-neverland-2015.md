@@ -1350,7 +1350,112 @@ wikipedia:
   summary: "Finding Neverland is a musical with music and lyrics by Gary Barlow and Eliot Kennedy and a book by James Graham adapted from the 1998 play The Man Who Was Peter Pan by Allan Knee and its 2004 film version Finding Neverland. An early version of the musical made its world premiere at the Curve Theatre in Leicester in 2012 with a book by Allan Knee, music by Scott Frankel and lyrics by Michael Korie. A reworked version with the current writing team made its world premiere in 2014 at the American Repertory Theater in Cambridge, Massachusetts. Following completion of its Cambridge run, the production transferred to Broadway in March 2015.\nAfter a 17-month Broadway run, Finding Neverland closed on 21 August 2016, and began a U.S. national tour the following month."
   plot: "The following synopsis is based on the Broadway version of the show."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331116-2015-best-choreographer-00"
+    award: "Best Choreographer"
+    year: 2015
+    category: "Best Choreographer"
+    result: "nominated"
+    recipient: "Mia Michaels"
+    recipient_type: "person"
+    person_id: "78379"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "nominated"
+    recipient: "Melanie Moore"
+    recipient_type: "person"
+    person_id: "78048"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Finding Neverland"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Matthew Morrison"
+    recipient_type: "person"
+    person_id: "76741"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
+  - id: "playbill-331116-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kelsey Grammer"
+    recipient_type: "person"
+    person_id: "63120"
+    productions:
+      - "Finding Neverland"
+    production_ids:
+      - "bway-331116"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/finding-neverland-lunt-fontanne-theatre-vault-0000014084"
 source_material:
   work: null
   author: null
@@ -1361,7 +1466,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1378,6 +1482,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Finding Neverland
@@ -1674,7 +1781,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 7 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2015 | Best Choreographer | Mia Michaels | nominated |
+| 2015 | Best Female Dancer | Melanie Moore | nominated |
+| 2015 | Outstanding Actor in a Musical | Matthew Morrison | nominated |
+| 2015 | Outstanding Featured Actress in a Musical | Carolee Carmello | nominated |
+| 2015 | Distinguished Production of a Musical | Finding Neverland | nominated |
+| 2015 | Distinguished Performance | Matthew Morrison | nominated |
+| 2015 | Distinguished Performance | Kelsey Grammer | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1689,10 +1808,10 @@ The following synopsis is based on the Broadway version of the show.
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Finding Neverland (musical)](https://en.wikipedia.org/wiki/Finding_Neverland_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

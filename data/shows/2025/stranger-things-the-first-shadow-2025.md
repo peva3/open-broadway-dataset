@@ -1381,6 +1381,306 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2025
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "Miriam Buether"
+    recipient_type: "person"
+    person_id: "80375"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-01"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2025
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "Jamie Harrison"
+    recipient_type: "person"
+    person_id: "52345"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-of-a-play-02"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2025
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "Chris Fisher"
+    recipient_type: "person"
+    person_id: "17704"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2025
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2025
+    category: "Outstanding Lighting Design of a Play"
+    result: "won"
+    recipient: "Jon Clark"
+    recipient_type: "person"
+    person_id: "59016"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-01"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Justin Martin"
+    recipient_type: "person"
+    person_id: "pbp-justinmartin"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2025
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Louis McCartney"
+    recipient_type: "person"
+    person_id: "pbp-louismccartney"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Kate Trefry"
+    recipient_type: "person"
+    person_id: "pbp-katetrefry"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2025
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: "pbp-59studio"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2025
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2025
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jon Clark"
+    recipient_type: "person"
+    person_id: "59016"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Miriam Buether"
+    recipient_type: "person"
+    person_id: "80375"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-01"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Jamie Harrison"
+    recipient_type: "person"
+    person_id: "52345"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-scenic-design-02"
+    award: "Outstanding Scenic Design"
+    year: 2025
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "Chris Fisher"
+    recipient_type: "person"
+    person_id: "17704"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Stephen Daldry"
+    recipient_type: "person"
+    person_id: "101237"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-direction-of-a-play-01"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Justin Martin"
+    recipient_type: "person"
+    person_id: "pbp-justinmartin"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Louis McCartney"
+    recipient_type: "person"
+    person_id: "pbp-louismccartney"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2025
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Kate Trefry"
+    recipient_type: "person"
+    person_id: "pbp-katetrefry"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
+  - id: "playbill-pb-strangerthingsthefirstshadow-2025-03-30-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Louis McCartney"
+    recipient_type: "person"
+    person_id: "pbp-louismccartney"
+    productions:
+      - "Stranger Things: The First Shadow"
+    production_ids:
+      - "pb-strangerthingsthefirstshadow-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stranger-things-the-first-shadow-broadway-marquis-theatre-2025"
 source_material:
   work: null
   author: null
@@ -1407,6 +1707,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1664,17 +1967,37 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 3 wins, 2 nominations.
+Awards: 14 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actor in a Leading Role in a Play | Louis McCartney | nominated |
 | 2025 | Best Scenic Design of a Play | Miriam Buether and 59 | won |
 | 2025 | Best Costume Design of a Play | Brigitte Reiffenstuel | nominated |
 | 2025 | Best Lighting Design of a Play | Jon Clark | won |
 | 2025 | Best Sound Design of a Play | Paul Arditti | won |
+| 2025 | Outstanding Scenic Design of a Play | Miriam Buether | won |
+| 2025 | Outstanding Scenic Design of a Play | Jamie Harrison | won |
+| 2025 | Outstanding Scenic Design of a Play | Chris Fisher | won |
+| 2025 | Outstanding Sound Design of a Play | Paul Arditti | won |
+| 2025 | Outstanding Lighting Design of a Play | Jon Clark | won |
+| 2025 | Outstanding Direction of a Play | Stephen Daldry | nominated |
+| 2025 | Outstanding Direction of a Play | Justin Martin | nominated |
+| 2025 | Outstanding Lead Performance in a Play | Louis McCartney | nominated |
+| 2025 | Outstanding Production of a Play | Kate Trefry | nominated |
+| 2025 | Outstanding Video/Projections | 59 Studio | nominated |
+| 2025 | Outstanding Sound Design | Paul Arditti | won |
+| 2025 | Outstanding Lighting Design | Jon Clark | won |
+| 2025 | Outstanding Scenic Design | Miriam Buether | won |
+| 2025 | Outstanding Scenic Design | Jamie Harrison | won |
+| 2025 | Outstanding Scenic Design | Chris Fisher | won |
+| 2025 | Outstanding Direction of a Play | Stephen Daldry | nominated |
+| 2025 | Outstanding Direction of a Play | Justin Martin | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Play | Louis McCartney | nominated |
+| 2025 | Outstanding New Broadway Play | Kate Trefry | nominated |
+| 2025 | Outstanding Debut Performance | Louis McCartney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1701,3 +2024,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -451,7 +451,37 @@ wikipedia:
   summary: "Mister Johnson (1939) is a novel by Joyce Cary. It is the story of a young Nigerian who falls foul of the British colonial authorities. Although the novel has a comic tone, the story itself is tragic. Joyce Cary has been quoted as saying that Mister Johnson was his favourite book that he had written. Mister Johnson is often read in schools and has had a wide audience. It has been adapted as a play by Norman Rosten and a 1990 film by Bruce Beresford. Nigerian author Chinua Achebe has said that Mister Johnson struck him as superficial and helped form his determination to write his own novels about Nigeria. Other critics have found Cary's portrayal of his main character patronising and Johnson himself childish."
   plot: "Johnson, a young African, is assigned as clerk at a British district office in Fada, Nigeria. He is from a different district and is regarded as a foreigner by those native to the area. Johnson works his way into local society, marrying there only one wife (he is monogamous), but never really fitting in. At the same time, he has difficulties in adjusting to the regulations and mechanism of the district office and his official duties. The district officer, Rudbeck, meanwhile, is dissatisfied with his work in the service and his life in Africa.\nRudbeck conceives the notion that a road linking Fada to the main highway and larger population centers will be of great benefit to the region. Johnson, as Rudbeck's clerk, also becomes enthused about this project. Johnson stands out as one of Cary's most exuberant characters, possessing a contagious enthusiasm that elevates the spirits of everyone around him. People are drawn to Johnson and follow him without realising that they are being led. Indeed, Johnson has no clear idea of where he is going.\nHis delight is in seeing those around him happy. His mood infects Rudbeck and, when Johnson suggests how the books may be fiddled to support Rudbeck's road project, the colonial officer is seduced. But Rudbeck's swindle is uncovered, and he returns to England to be with his wife. Johnson now goes to work for Gollup, a retired army sergeant who lives with his Nigerian mistress and runs the local store. Gollup is an abusive drunkard given to racist epithets, but he admires Johnson's good-humored courage in facing up to his words and blows.\nJohnson, in turn, enjoys the compliment to his courage and, when Gollup next attacks him, retaliates. Gollup does not take this kind of violence seriously and thinks no less of Johnson, but he cannot have an employee who has struck him in public. Johnson is let go and leaves Fada. Meanwhile, a shortage of political officers means that Rudbeck must return. He immediately recommences his road-building. Rudbeck and his superior work out the extent to which he can finagle road-building funds from the accounts, but the older man warns Rudbeck that another scandal will destroy his career.\nThe road-building brings Johnson back to Fada. Rudbeck hires him again and Johnson's infectious enthusiasm makes the road-building successful. But Rudbeck discovers that Johnson has been engaged in petty graft and dismisses him. Johnson turns to theft from the store to support his lifestyle and, when Gollup discovers him, stabs and kills the storekeeper. Now Rudbeck must try Johnson for murder. The trial brings Rudbeck to breaking point. Johnson's irrepressible optimism renders him incapable of offering a defence, and Rudbeck has no alternative but to find him guilty and sentence him to be hanged. In his report to the governor-general Rudbeck recommends a reprieve, but this is rejected. Johnson begs Rudbeck to keep him from the gallows by shooting him. Rudbeck follows his heart rather than the rules and eventually does so, despite the ramifications for his own career."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321255-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Earle Hyman"
+    recipient_type: "person"
+    person_id: "26475"
+    productions:
+      - "Mister Johnson"
+    production_ids:
+      - "bway-321255"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mister-johnson-martin-beck-theatre-vault-0000008273"
+  - id: "playbill-321255-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gaby Rodgers"
+    recipient_type: "person"
+    person_id: "37485"
+    productions:
+      - "Mister Johnson"
+    production_ids:
+      - "bway-321255"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mister-johnson-martin-beck-theatre-vault-0000008273"
 source_material:
   work: null
   author: null
@@ -465,7 +495,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -479,6 +508,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mister Johnson
@@ -634,7 +666,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Theatre World Award | Earle Hyman | won |
+| 1956 | Theatre World Award | Gaby Rodgers | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -655,7 +694,6 @@ The road-building brings Johnson back to Fada. Rudbeck hires him again and Johns
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -663,3 +701,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mister Johnson (novel)](https://en.wikipedia.org/wiki/Mister_Johnson_%28novel%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

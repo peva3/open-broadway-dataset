@@ -519,6 +519,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
+  - id: "playbill-5559-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bob Scheerer"
+    recipient_type: "person"
+    person_id: "12141"
+    productions:
+      - "Lend an Ear"
+    production_ids:
+      - "bway-5559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
+  - id: "playbill-5559-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gene Nelson"
+    recipient_type: "person"
+    person_id: "37999"
+    productions:
+      - "Lend an Ear"
+    production_ids:
+      - "bway-5559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
+  - id: "playbill-5559-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Carol Channing"
+    recipient_type: "person"
+    person_id: "14687"
+    productions:
+      - "Lend an Ear"
+    production_ids:
+      - "bway-5559"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-an-ear-national-theatre-vault-0000002806"
 source_material:
   work: null
   author: null
@@ -549,6 +594,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -730,13 +778,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 4 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Choreographer | Gower Champion | won |
+| 1949 | Theatre World Award | Bob Scheerer | won |
+| 1949 | Theatre World Award | Gene Nelson | won |
+| 1949 | Theatre World Award | Carol Channing | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -763,3 +814,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lend an Ear](https://en.wikipedia.org/wiki/Lend_an_Ear) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

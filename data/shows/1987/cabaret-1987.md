@@ -986,6 +986,51 @@ awards:
     note: "Produced by Barry Weissler and Fran Weissler"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1988/category/any/show/any/"
+  - id: "playbill-3767-1988-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1988
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036"
+  - id: "playbill-3767-1988-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1988
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Cabaret"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036"
+  - id: "playbill-3767-1988-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1988
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Joel Grey"
+    recipient_type: "person"
+    person_id: "56581"
+    productions:
+      - "Cabaret"
+    production_ids:
+      - "bway-3767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cabaret-imperial-theatre-vault-0000006036"
 source_material:
   work: null
   author: null
@@ -1012,6 +1057,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1271,16 +1319,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1988 | Actor (Featured Role – Musical) | Werner Klemperer | nominated |
 | 1988 | Actress (Featured Role – Musical) | Alyson Reid | nominated |
 | 1988 | Actress (Featured Role – Musical) | Regina Resnik | nominated |
 | 1988 | Revival | Cabaret | nominated |
+| 1988 | Outstanding Director of a Musical | Harold Prince | nominated |
+| 1988 | Outstanding Revival | Cabaret | nominated |
+| 1988 | Outstanding Actor in a Musical | Joel Grey | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1306,3 +1357,4 @@ At Fräulein Schneider and Herr Schultz's engagement party, Cliff arrives and de
 - `wikipedia` — [Cabaret (musical)](https://en.wikipedia.org/wiki/Cabaret_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

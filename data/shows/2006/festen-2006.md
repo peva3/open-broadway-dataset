@@ -384,7 +384,22 @@ wikipedia:
   summary: "Festen is a British stage adaptation of the 1998 Danish film of the same name (The Celebration being the film's release title in North America). The adaptation is by English playwright David Eldridge. It was first staged in 2004 by producer Marla Rubin at the Almeida Theatre in London, and has since been staged in many countries around the world."
   plot: "As in the original movie, Festen satirises the hypocrisy of a large and wealthy family by observing the events that unfold at the ancestral home during a reunion held to celebrate the oldest family member's 60th birthday.\nAs the time arises for birthday speeches to be made to the party's subject, one of his sons stands and asks the assembled guests to choose which of two prepared speeches he should read. The guests select one not knowing its contents, and the son declares it the \"truth speech\". As he begins to talk, it becomes dramatically clear that he is not praising his father but accusing him of having sexually abused him and his sister, who committed suicide shortly before the events, during their childhood. The rest of the story traces the family's turbulent battle with the truth to discover whether the son's cold rage is justified or the product of a deranged imagination."
   awards_text: "The London production was nominated for five Olivier Awards in 2005. It also won both the Evening Standard and Critics Circle Best Director Awards and the Evening Standard Best Designer award, in addition to the Whatsonstage Theatregoer's Choice Award for Best New Play."
-awards: []
+awards:
+  - id: "playbill-11435-2006-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2006
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Festen"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Festen"
+    production_ids:
+      - "bway-11435"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/festen-music-box-theatre-vault-0000002566"
 source_material:
   work: null
   author: null
@@ -395,7 +410,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -412,6 +426,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Festen
@@ -595,7 +612,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2006 | Outstanding New Broadway Play | Festen | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -611,10 +634,10 @@ As the time arises for birthday speeches to be made to the party's subject, one 
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Festen (play)](https://en.wikipedia.org/wiki/Festen_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

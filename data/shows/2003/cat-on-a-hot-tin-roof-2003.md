@@ -478,6 +478,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-11479-2004-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2004
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Ned Beatty"
+    recipient_type: "person"
+    person_id: "84030"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
+  - id: "playbill-11479-2004-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2004
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Margo Martindale"
+    recipient_type: "person"
+    person_id: "72858"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
+  - id: "playbill-11479-2004-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2004
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Cat on a Hot Tin Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
+  - id: "playbill-11479-2004-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2004
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Margo Martindale"
+    recipient_type: "person"
+    person_id: "72858"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
+  - id: "playbill-11479-2004-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2004
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Ned Beatty"
+    recipient_type: "person"
+    person_id: "84030"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11479"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-music-box-theatre-vault-0000002570"
 source_material:
   work: null
   author: null
@@ -505,6 +580,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -691,13 +769,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Featured Role – Play) | Margo Martindale | nominated |
+| 2004 | Outstanding Featured Actor in a Play | Ned Beatty | won |
+| 2004 | Outstanding Featured Actress in a Play | Margo Martindale | nominated |
+| 2004 | Distinguished Revival of a Play | Cat on a Hot Tin Roof | nominated |
+| 2004 | Outstanding Featured Actress in a Play | Margo Martindale | nominated |
+| 2004 | Outstanding Featured Actor in a Play | Ned Beatty | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -724,3 +807,4 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

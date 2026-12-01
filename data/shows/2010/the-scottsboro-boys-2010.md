@@ -885,6 +885,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329768-2011-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Joshua Henry"
+    recipient_type: "person"
+    person_id: "60359"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656"
+  - id: "playbill-329768-2011-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Colman Domingo"
+    recipient_type: "person"
+    person_id: "19386"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656"
+  - id: "playbill-329768-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Scottsboro Boys"
+    production_ids:
+      - "bway-329768"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-scottsboro-boys-lyceum-theatre-vault-0000013656"
 source_material:
   work: null
   author: null
@@ -912,6 +957,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1160,9 +1208,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 12 nominations.
+Awards: 1 win, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Musical) | Joshua Henry | nominated |
 | 2011 | Actor (Featured Role – Musical) | Colman Domingo | nominated |
@@ -1176,8 +1224,11 @@ Tony Awards: 0 wins, 12 nominations.
 | 2011 | Original Musical Score | The Scottsboro Boys | nominated |
 | 2011 | Scenic Design (Musical) | Beowulf Boritt | nominated |
 | 2011 | Sound Design (Musical) | Peter Hylenski | nominated |
+| 2011 | Outstanding Male Dancer in a Broadway Show | Joshua Henry | nominated |
+| 2011 | Outstanding Male Dancer in a Broadway Show | Colman Domingo | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Susan Stroman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1204,3 +1255,4 @@ The scene fades back to the bus stop, just as the bus arrives. The lady, who is,
 - `wikipedia` — [The Scottsboro Boys (musical)](https://en.wikipedia.org/wiki/The_Scottsboro_Boys_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -587,6 +587,81 @@ awards:
     note: "Produced by Eric Krebs, Jonathan Reinis, Lawrence Horowitz, Anita Waxman, Elizabeth Williams, CTM Productions, Anne Squadron, Lincoln Center Theater, Crossroads Theatre Company, San Diego Repertory Theatre, Alabama Shakespeare Festival"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-5258-1999-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 1999
+    category: "Outstanding Musical Revue"
+    result: "nominated"
+    recipient: "It Ain't Nothin' But the Blues"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
+  - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Eloise Laws"
+    recipient_type: "person"
+    person_id: "30200"
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
+  - id: "playbill-5258-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Ron Taylor"
+    recipient_type: "person"
+    person_id: "95698"
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
+  - id: "playbill-5258-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Gretha Boston"
+    recipient_type: "person"
+    person_id: "42098"
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
+  - id: "playbill-5258-1999-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1999
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "It Ain't Nothin' But the Blues"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "It Ain't Nothin' But the Blues"
+    production_ids:
+      - "bway-5258"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/it-aint-nothin-but-the-blues-vivian-beaumont-theatre-vault-0000011232"
 source_material:
   work: null
   author: null
@@ -614,6 +689,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -801,16 +879,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Featured Role – Musical) | Ron Taylor | nominated |
 | 1999 | Actress (Featured Role – Musical) | Gretha Boston | nominated |
 | 1999 | Book (Musical) | Charles Bevel, Lita Gaithers, Randal Myler, Ron Taylor and Dan Wheetman | nominated |
 | 1999 | Musical | It Ain't Nothin' But the Blues. | nominated |
+| 1999 | Outstanding Musical Revue | It Ain't Nothin' But the Blues | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Eloise Laws | nominated |
+| 1999 | Outstanding Featured Actor in a Musical | Ron Taylor | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Gretha Boston | nominated |
+| 1999 | Distinguished Production of a Musical | It Ain't Nothin' But the Blues | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -832,3 +915,4 @@ No plot summary recorded.
 - `wikipedia` — [It Ain't Nothin' but the Blues](https://en.wikipedia.org/wiki/It_Ain%27t_Nothin%27_but_the_Blues) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

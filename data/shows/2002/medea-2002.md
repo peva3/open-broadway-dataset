@@ -406,6 +406,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-311691-2003-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2003
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Mel Mercier"
+    recipient_type: "person"
+    person_id: "78019"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311691"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-brooks-atkinson-theatre-vault-0000007992"
+  - id: "playbill-311691-2003-outstanding-sound-design-01"
+    award: "Outstanding Sound Design"
+    year: 2003
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "David Meschter"
+    recipient_type: "person"
+    person_id: "22059"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311691"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-brooks-atkinson-theatre-vault-0000007992"
+  - id: "playbill-311691-2003-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2003
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Medea"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311691"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-brooks-atkinson-theatre-vault-0000007992"
+  - id: "playbill-311691-2003-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2003
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Deborah Warner"
+    recipient_type: "person"
+    person_id: "22718"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311691"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-brooks-atkinson-theatre-vault-0000007992"
+  - id: "playbill-311691-2003-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2003
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Fiona Shaw"
+    recipient_type: "person"
+    person_id: "33776"
+    productions:
+      - "Medea"
+    production_ids:
+      - "bway-311691"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/medea-brooks-atkinson-theatre-vault-0000007992"
 source_material:
   work: null
   author: null
@@ -433,6 +508,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -609,14 +687,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actress (Play) | Fiona Shaw | nominated |
 | 2003 | Director (Play) | Deborah Warner | nominated |
+| 2003 | Outstanding Sound Design | Mel Mercier | nominated |
+| 2003 | Outstanding Sound Design | David Meschter | nominated |
+| 2003 | Outstanding Revival of a Play | Medea | nominated |
+| 2003 | Outstanding Director of a Play | Deborah Warner | nominated |
+| 2003 | Outstanding Actress in a Play | Fiona Shaw | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -645,3 +728,4 @@ In the next scene a messenger recounts Glauce and Creon's deaths. When the child
 - `wikipedia` — [Medea (play)](https://en.wikipedia.org/wiki/Medea_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

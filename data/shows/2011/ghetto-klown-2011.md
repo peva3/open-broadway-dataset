@@ -294,7 +294,37 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-329907-2011-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2011
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "John Leguizamo"
+    recipient_type: "person"
+    person_id: "57967"
+    productions:
+      - "Ghetto Klown"
+    production_ids:
+      - "bway-329907"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
+  - id: "playbill-329907-2011-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2011
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "John Leguizamo"
+    recipient_type: "person"
+    person_id: "57967"
+    productions:
+      - "Ghetto Klown"
+    production_ids:
+      - "bway-329907"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ghetto-klown-lyceum-theatre-vault-0000013719"
 source_material:
   work: null
   author: null
@@ -309,7 +339,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -321,6 +350,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Ghetto Klown
@@ -471,7 +503,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2011 | Outstanding Solo Performance | John Leguizamo | won |
+| 2011 | Outstanding Solo Performance | John Leguizamo | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -488,7 +527,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-wikipedia-match`
 
@@ -496,3 +534,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

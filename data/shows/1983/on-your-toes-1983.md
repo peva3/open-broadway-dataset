@@ -807,6 +807,171 @@ awards:
     note: "Produced by Alfred de Liagre, Jr., Roger L. Stevens, John Mauceri, Donald R. Seawell and Andre Pastoria"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-6396-1983-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1983
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Natalia Makarova"
+    recipient_type: "person"
+    person_id: "83777"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1983
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1983
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Peter Martins"
+    recipient_type: "person"
+    person_id: "89321"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1983
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Hans Spialek"
+    recipient_type: "person"
+    person_id: "43127"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1983
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Zack Brown"
+    recipient_type: "person"
+    person_id: "112489"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1983
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "On Your Toes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1983
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "George Abbott"
+    recipient_type: "person"
+    person_id: "38274"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1983
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "On Your Toes"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1983
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Lara Teeter"
+    recipient_type: "person"
+    person_id: "64614"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-outstanding-debut-performance-01"
+    award: "Outstanding Debut Performance"
+    year: 1983
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Natalia Makarova"
+    recipient_type: "person"
+    person_id: "83777"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
+  - id: "playbill-6396-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Natalia Makarova"
+    recipient_type: "person"
+    person_id: "83777"
+    productions:
+      - "On Your Toes"
+    production_ids:
+      - "bway-6396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/on-your-toes-virginia-theatre-vault-0000005246"
 source_material:
   work: null
   author: null
@@ -832,6 +997,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1063,17 +1231,28 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 10 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actress (Musical) | Natalia Makarova | won |
 | 1983 | Actor (Featured Role – Musical) | Lara Teeter | nominated |
 | 1983 | Actress (Featured Role – Musical) | Christine Andreas | nominated |
 | 1983 | Choreographer | Donald Saddler | nominated |
 | 1983 | Revival | On Your Toes | won |
+| 1983 | Outstanding Actress in a Musical | Natalia Makarova | won |
+| 1983 | Outstanding Choreography | Donald Saddler | nominated |
+| 1983 | Outstanding Choreography | Peter Martins | nominated |
+| 1983 | Outstanding Orchestrations | Hans Spialek | won |
+| 1983 | Outstanding Costume Design | Zack Brown | nominated |
+| 1983 | Outstanding Revival | On Your Toes | won |
+| 1983 | Outstanding Director of a Musical | George Abbott | won |
+| 1983 | Outstanding Revival | On Your Toes | won |
+| 1983 | Outstanding Debut Performance | Lara Teeter | won |
+| 1983 | Outstanding Debut Performance | Natalia Makarova | won |
+| 1983 | Theatre World Award | Natalia Makarova | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1104,3 +1283,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [On Your Toes](https://en.wikipedia.org/wiki/On_Your_Toes) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

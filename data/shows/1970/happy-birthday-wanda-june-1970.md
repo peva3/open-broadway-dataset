@@ -247,7 +247,22 @@ wikipedia:
   summary: "Happy Birthday, Wanda June is a 1971 American comedy-drama film directed by Mark Robson, based on a 1970 play by Kurt Vonnegut."
   plot: "The opening of this play is \"This is a simple-minded play about men who enjoy killing, and those who don't.\"\nBig-game hunter and war hero Harold Ryan returns home to America, after having been presumed dead for several years. During the war, he killed over 200 men and women, and countless more animals — for sport. He was in the Amazon rainforest hunting for diamonds with Colonel Looseleaf Harper, a slow-witted aviation hero, who had the unhappy task of dropping the atomic bomb on Nagasaki.  Harold finds that his wife Penelope has developed relationships with men very much unlike himself, including a vacuum cleaner salesman called Shuttle and a hippie doctor called Dr. Woodly, who later becomes Ryan's foe. He also finds that his son, Paul, has been pampered and grown unmanly. Set in 1960s America, Ryan feels the country has become weak, all the heroes have been replaced by intolerable pacifists, and that in postwar America, no proper enemy is available for him to vanquish.\nWanda June is a young girl who died before she could celebrate her birthday when a drunk ice cream truck driver ran her over.  She is very pleased with her situation in Heaven, and feels that dying is a good thing: in Heaven, everyone loves the person who sent them there.  Her birthday cake was subsequently purchased by one of Penelope's lovers, for a celebration of Ryan's birthday in his absence.  Wanda June and several other deceased connections to Ryan (including his ex-wife Mildred who drank herself to death because she could not stand Harold's premature ejaculation, and Major Siegfried von Konigswald, the Beast of Yugoslavia, Ryan's most infamous victim) speak to the audience from Heaven, where Jesus, Judas Iscariot, Adolf Hitler, and Albert Einstein are happily playing shuffleboard."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321681-1971-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1971
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "Kurt Vonnegut, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Happy Birthday, Wanda June"
+    production_ids:
+      - "bway-321681"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/happy-birthday-wanda-june-edison-theatre-vault-0000013414"
 source_material:
   work: null
   author: null
@@ -261,7 +276,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -275,6 +289,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Happy Birthday, Wanda June
@@ -401,7 +418,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1971 | Most Promising Playwright | Kurt Vonnegut, Jr. | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -420,7 +443,6 @@ Wanda June is a young girl who died before she could celebrate her birthday when
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -428,3 +450,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy Birthday, Wanda June](https://en.wikipedia.org/wiki/Happy_Birthday%2C_Wanda_June) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

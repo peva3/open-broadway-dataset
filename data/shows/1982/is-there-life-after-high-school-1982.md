@@ -284,7 +284,22 @@ wikipedia:
   summary: "Is There Life After High School? is a musical with a book by Jeffrey Kindley and music and lyrics by Craig Carnelia. It is loosely inspired by Ralph Keyes' best-selling book of the same name.\nThe show uses songs and monologues to recall the joys, terrors, envies, hates, and loves that most teenagers experience throughout their four years of high school.\nThe world premiere was mounted by the Hartford Stage Company in Hartford, Connecticut. The Broadway production was staged by Robert Nigro and choreographed by Larry Fuller. It had a long preview period of 48 performances before opening on May 7, 1982, at the Ethel Barrymore Theatre. It closed after 17 performances. The cast included Sandy Faison, Harry Groener, David Patrick Kelly, Alma Cuervo, and James Widdoes, who won the Theatre World Award for his performance. Scott Bakula was one of the understudies.\nAn original cast album was released on the Original Cast label, and was re-issued on CD by the same company in 1995, with bonus tracks sung by the composer/lyricist.\nProducer and director Robert Neal Marshall produced the critically acclaimed London West End debut at the Donmar Warehouse in the Summer of 1986 as a special limited …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2889-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "James Widdoes"
+    recipient_type: "person"
+    person_id: "52300"
+    productions:
+      - "Is There Life After High School?"
+    production_ids:
+      - "bway-2889"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/is-there-life-after-high-school-ethel-barrymore-theatre-vault-0000004318"
 source_material:
   work: null
   author: null
@@ -298,7 +313,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -312,6 +326,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Is there life after high school?
@@ -470,7 +487,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1982 | Theatre World Award | James Widdoes | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -487,7 +510,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -495,3 +517,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Is There Life After High School?](https://en.wikipedia.org/wiki/Is_There_Life_After_High_School%3F) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

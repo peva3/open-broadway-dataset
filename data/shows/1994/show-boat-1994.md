@@ -2294,6 +2294,216 @@ awards:
     note: "Produced by Livent, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-7143-1995-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1995
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Lonette McKee"
+    recipient_type: "person"
+    person_id: "68471"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1995
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1995
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1995
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard Pilbrow"
+    recipient_type: "person"
+    person_id: "93041"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1995
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Elaine Stritch"
+    recipient_type: "person"
+    person_id: "28929"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1995
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1995
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Show Boat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1995
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Show Boat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1995
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Show Boat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1995
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Show Boat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1995
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1995
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Show Boat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1995
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
+  - id: "playbill-7143-1995-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1995
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gretha Boston"
+    recipient_type: "person"
+    person_id: "42098"
+    productions:
+      - "Show Boat"
+    production_ids:
+      - "bway-7143"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/show-boat-george-gershwin-theatre-vault-0000011032"
 source_material:
   work: null
   author: null
@@ -2320,6 +2530,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2736,9 +2949,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 5 nominations.
+Awards: 16 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actor (Musical) | Mark Jacoby | nominated |
 | 1995 | Actor (Musical) | John McMartin | nominated |
@@ -2750,8 +2963,22 @@ Tony Awards: 5 wins, 5 nominations.
 | 1995 | Costume Designer | Florence Klotz | won |
 | 1995 | Director (Musical) | Harold Prince | won |
 | 1995 | Revival (Musical) | Show Boat | won |
+| 1995 | Outstanding Actress in a Musical | Lonette McKee | nominated |
+| 1995 | Outstanding Director of a Musical | Harold Prince | won |
+| 1995 | Outstanding Costume Design | Florence Klotz | won |
+| 1995 | Outstanding Lighting Design | Richard Pilbrow | nominated |
+| 1995 | Outstanding Actress in a Musical | Elaine Stritch | nominated |
+| 1995 | Outstanding Set Design | Eugene Lee | won |
+| 1995 | Outstanding Musical | Show Boat | won |
+| 1995 | Outstanding Set Design | Show Boat | won |
+| 1995 | Outstanding Costume Design | Show Boat | won |
+| 1995 | Outstanding Lighting Design | Show Boat | won |
+| 1995 | Outstanding Director of a Musical | Harold Prince | won |
+| 1995 | Outstanding Revival of a Musical | Show Boat | won |
+| 1995 | Outstanding Choreography | Susan Stroman | won |
+| 1995 | Theatre World Award | Gretha Boston | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2776,3 +3003,4 @@ Ravenal returns and asks for passage on the boat. Andy hires him as the new lead
 - `wikipedia` — [Show Boat](https://en.wikipedia.org/wiki/Show_Boat) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

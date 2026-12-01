@@ -256,6 +256,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333087-2020-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2020
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "My Name is Lucy Barton"
+    production_ids:
+      - "bway-333087"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-name-is-lucy-bartonsamuel-j-friedman-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -282,6 +297,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -419,13 +437,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Performance by an Actress in a Leading Role in a Play | Laura Linney | nominated |
+| 2020 | Outstanding Solo Performance | Laura Linney | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -450,3 +469,4 @@ Flags: `no-understudies`, `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

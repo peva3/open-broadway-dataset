@@ -647,6 +647,216 @@ awards:
     note: "Music & Lyrics: Joe Iconis"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332846-2019-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2019
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Gerald Goehring"
+    recipient_type: "person"
+    person_id: "pbp-geraldgoehring"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "George Salazar"
+    recipient_type: "person"
+    person_id: "39362"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Stephanie Hsu"
+    recipient_type: "person"
+    person_id: "101141"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2019
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Joe Iconis"
+    recipient_type: "person"
+    person_id: "56350"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2019
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Joe Iconis"
+    recipient_type: "person"
+    person_id: "56350"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2019
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Charlie Rosen"
+    recipient_type: "person"
+    person_id: "17233"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2019
+    category: "Outstanding Costume Design for a Musical"
+    result: "nominated"
+    recipient: "Bobby Frederick Tilley II"
+    recipient_type: "person"
+    person_id: "12276"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Alex Basco Koch"
+    recipient_type: "person"
+    person_id: "2453"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Joe Iconis"
+    recipient_type: "person"
+    person_id: "56350"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Joe Tracz"
+    recipient_type: "person"
+    person_id: "56526"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2019
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Gerald Goehring"
+    recipient_type: "person"
+    person_id: "pbp-geraldgoehring"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2019
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Joe Iconis"
+    recipient_type: "person"
+    person_id: "56350"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Alex Basco Koch"
+    recipient_type: "person"
+    person_id: "2453"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
+  - id: "playbill-332846-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "George Salazar"
+    recipient_type: "person"
+    person_id: "39362"
+    productions:
+      - "Be More Chill"
+    production_ids:
+      - "bway-332846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/be-more-chilllyceum-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -674,6 +884,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -882,13 +1095,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Be More Chill | nominated |
+| 2019 | Outstanding Musical | Gerald Goehring | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | George Salazar | nominated |
+| 2019 | Outstanding Featured Actress in a Musical | Stephanie Hsu | nominated |
+| 2019 | Outstanding Music | Joe Iconis | nominated |
+| 2019 | Outstanding Lyrics | Joe Iconis | nominated |
+| 2019 | Outstanding Orchestrations | Charlie Rosen | nominated |
+| 2019 | Outstanding Costume Design for a Musical | Bobby Frederick Tilley II | nominated |
+| 2019 | Outstanding Projection Design | Alex Basco Koch | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Iconis | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Joe Tracz | nominated |
+| 2019 | Outstanding New Broadway Musical | Gerald Goehring | nominated |
+| 2019 | Outstanding New Score | Joe Iconis | nominated |
+| 2019 | Outstanding Projection Design | Alex Basco Koch | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | George Salazar | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -914,3 +1141,4 @@ Afterward, the SQUIP informs Jeremy that Christine won't date him until his soci
 - `wikipedia` — [Be More Chill (musical)](https://en.wikipedia.org/wiki/Be_More_Chill_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

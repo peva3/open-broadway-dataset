@@ -834,6 +834,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1957/category/any/show/any/"
+  - id: "playbill-5574-1957-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1957
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Stubby Kaye"
+    recipient_type: "person"
+    person_id: "101888"
+    productions:
+      - "Li'l Abner"
+    production_ids:
+      - "bway-5574"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208"
+  - id: "playbill-5574-1958-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1958
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Wynne Miller"
+    recipient_type: "person"
+    person_id: "112173"
+    productions:
+      - "Li'l Abner"
+    production_ids:
+      - "bway-5574"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208"
+  - id: "playbill-5574-1957-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1957
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Palmer"
+    recipient_type: "person"
+    person_id: "89372"
+    productions:
+      - "Li'l Abner"
+    production_ids:
+      - "bway-5574"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lil-abner-st-james-theatre-vault-0000004208"
 source_material:
   work: null
   author: null
@@ -861,6 +906,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1100,15 +1148,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 5 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1957 | Actress (Featured Role – Musical) | Edith Adams | won |
 | 1957 | Choreographer | Michael Kidd | won |
 | 1957 | Costume Designer | Alvin Colt | nominated |
+| 1957 | Outstanding Actor in a Musical | Stubby Kaye | won |
+| 1958 | Theatre World Award | Wynne Miller | won |
+| 1957 | Theatre World Award | Peter Palmer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1141,3 +1192,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Li'l Abner (musical)](https://en.wikipedia.org/wiki/Li%27l_Abner_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

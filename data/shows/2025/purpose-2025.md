@@ -493,6 +493,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2025
+    category: "Outstanding Featured Performance in a Play"
+    result: "won"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2025
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Branden Jacobs-Jenkins"
+    recipient_type: "person"
+    person_id: "pbp-brandenjacobsjenkins"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2025
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Branden Jacobs-Jenkins"
+    recipient_type: "person"
+    person_id: "pbp-brandenjacobsjenkins"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "LaTanya Richardson Jackson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-best-play-00"
+    award: "Best Play"
+    year: 2025
+    category: "Best Play"
+    result: "won"
+    recipient: "Branden Jacobs-Jenkins"
+    recipient_type: "person"
+    person_id: "pbp-brandenjacobsjenkins"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Phylicia Rashad"
+    recipient_type: "person"
+    person_id: "89991"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Kara Young"
+    recipient_type: "person"
+    person_id: "pbp-karayoung"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "LaTanya Richardson Jackson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Jon Michael Hill"
+    recipient_type: "person"
+    person_id: "59049"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2025
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Branden Jacobs-Jenkins"
+    recipient_type: "person"
+    person_id: "pbp-brandenjacobsjenkins"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2025
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Branden Jacobs-Jenkins"
+    recipient_type: "person"
+    person_id: "pbp-brandenjacobsjenkins"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
+  - id: "playbill-pb-purpose-2025-03-02-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Alana Arenas"
+    recipient_type: "person"
+    person_id: "pbp-alanaarenas"
+    productions:
+      - "Purpose"
+    production_ids:
+      - "pb-purpose-2025-03-02"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/purpose-broadway-helen-hayes-theatre-2025"
 source_material:
   work: null
   author: null
@@ -519,6 +714,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -665,9 +863,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 7 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Play | Purpose | won |
 | 2025 | Best Performance by an Actor in a Leading Role in a Play | Jon Michael Hill | nominated |
@@ -675,8 +873,21 @@ Tony Awards: 2 wins, 4 nominations.
 | 2025 | Best Performance by an Actress in a Leading Role in a Play | LaTanya Richardson Jackson | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Play | Glenn Davis | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Play | Kara Young | won |
+| 2025 | Outstanding Featured Performance in a Play | Kara Young | won |
+| 2025 | Outstanding Play | Branden Jacobs-Jenkins | won |
+| 2025 | Outstanding Production of a Play | Branden Jacobs-Jenkins | nominated |
+| 2025 | Distinguished Performance | Kara Young | nominated |
+| 2025 | Distinguished Performance | LaTanya Richardson Jackson | nominated |
+| 2025 | Best Play | Branden Jacobs-Jenkins | won |
+| 2025 | Outstanding Direction of a Play | Phylicia Rashad | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Play | Kara Young | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Play | LaTanya Richardson Jackson | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Play | Jon Michael Hill | nominated |
+| 2025 | Outstanding New Broadway Play | Branden Jacobs-Jenkins | nominated |
+| 2025 | Pulitzer Prize for Drama | Branden Jacobs-Jenkins | won |
+| 2025 | Outstanding Debut Performance | Alana Arenas | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -703,3 +914,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

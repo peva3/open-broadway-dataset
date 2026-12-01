@@ -449,6 +449,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2009
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2009
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Dale Ferguson"
+    recipient_type: "person"
+    person_id: "20516"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Geoffrey Rush"
+    recipient_type: "person"
+    person_id: "38219"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Exit the King"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2009
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Exit the King"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 2009
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Geoffrey Rush"
+    recipient_type: "person"
+    person_id: "38219"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Geoffrey Rush"
+    recipient_type: "person"
+    person_id: "38219"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2009
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Andrea Martin"
+    recipient_type: "person"
+    person_id: "4593"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
+  - id: "playbill-324609-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Geoffrey Rush"
+    recipient_type: "person"
+    person_id: "38219"
+    productions:
+      - "Exit the King"
+    production_ids:
+      - "bway-324609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/exit-the-king-ethel-barrymore-theatre-vault-0000004288"
 source_material:
   work: null
   author: null
@@ -472,6 +607,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -635,16 +773,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 5 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Play) | Geoffrey Rush | won |
 | 2009 | Costume Design (Play) | Dale Ferguson | nominated |
 | 2009 | Scenic Design (Play) | Dale Ferguson | nominated |
 | 2009 | Sound Design (Play) | Russell Goldsmith | nominated |
+| 2009 | Outstanding Featured Actress in a Play | Andrea Martin | nominated |
+| 2009 | Outstanding Set Design for a Play | Dale Ferguson | nominated |
+| 2009 | Outstanding Actor in a Play | Geoffrey Rush | won |
+| 2009 | Outstanding Revival of a Play | Exit the King | nominated |
+| 2009 | Distinguished Revival of a Play | Exit the King | nominated |
+| 2009 | Outstanding Performance | Geoffrey Rush | won |
+| 2009 | Outstanding Actor in a Play | Geoffrey Rush | won |
+| 2009 | Outstanding Featured Actress in a Play | Andrea Martin | nominated |
+| 2009 | Theatre World Award | Geoffrey Rush | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -667,3 +814,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

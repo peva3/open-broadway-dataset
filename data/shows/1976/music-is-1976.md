@@ -466,6 +466,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-6127-1977-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1977
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Music Is"
+    production_ids:
+      - "bway-6127"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
+  - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel Ben-Zali"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Music Is"
+    production_ids:
+      - "bway-6127"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
+  - id: "playbill-6127-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Christopher Hewett"
+    recipient_type: "person"
+    person_id: "18091"
+    productions:
+      - "Music Is"
+    production_ids:
+      - "bway-6127"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
+  - id: "playbill-6127-1977-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1977
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Catherine Cox"
+    recipient_type: "person"
+    person_id: "15349"
+    productions:
+      - "Music Is"
+    production_ids:
+      - "bway-6127"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/music-is-st-james-theatre-vault-0000004191"
 source_material:
   work: null
   author: null
@@ -493,6 +553,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -695,13 +758,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Choreographer | Patricia Birch | nominated |
+| 1977 | Outstanding Choreography | Patricia Birch | nominated |
+| 1977 | Outstanding Featured Actor in a Musical | Daniel Ben-Zali | nominated |
+| 1977 | Outstanding Featured Actor in a Musical | Christopher Hewett | nominated |
+| 1977 | Outstanding Actress in a Musical | Catherine Cox | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -726,3 +793,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Music Is](https://en.wikipedia.org/wiki/Music_Is) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

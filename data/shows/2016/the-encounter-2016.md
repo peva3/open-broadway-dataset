@@ -309,7 +309,97 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331549-2017-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2017
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Gareth Fry"
+    recipient_type: "person"
+    person_id: "37592"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
+  - id: "playbill-331549-2017-outstanding-sound-design-of-a-play-01"
+    award: "Outstanding Sound Design of a Play"
+    year: 2017
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Pete Malkin"
+    recipient_type: "person"
+    person_id: "88978"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
+  - id: "playbill-331549-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Simon McBurney"
+    recipient_type: "person"
+    person_id: "100290"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
+  - id: "playbill-331549-2017-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2017
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Gareth Fry"
+    recipient_type: "person"
+    person_id: "37592"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
+  - id: "playbill-331549-2017-outstanding-sound-design-01"
+    award: "Outstanding Sound Design"
+    year: 2017
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Pete Malkin"
+    recipient_type: "person"
+    person_id: "88978"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
+  - id: "playbill-331549-2017-outstanding-solo-performance-00"
+    award: "Outstanding Solo Performance"
+    year: 2017
+    category: "Outstanding Solo Performance"
+    result: "won"
+    recipient: "Simon McBurney"
+    recipient_type: "person"
+    person_id: "100290"
+    productions:
+      - "The Encounter"
+    production_ids:
+      - "bway-331549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-encounter-john-golden-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -322,7 +412,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -334,6 +423,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Encounter
@@ -477,7 +569,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2017 | Outstanding Sound Design of a Play | Gareth Fry | won |
+| 2017 | Outstanding Sound Design of a Play | Pete Malkin | won |
+| 2017 | Distinguished Performance | Simon McBurney | nominated |
+| 2017 | Outstanding Sound Design | Gareth Fry | nominated |
+| 2017 | Outstanding Sound Design | Pete Malkin | nominated |
+| 2017 | Outstanding Solo Performance | Simon McBurney | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -493,7 +596,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -501,3 +603,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

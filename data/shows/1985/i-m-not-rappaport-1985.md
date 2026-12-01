@@ -948,6 +948,51 @@ awards:
     note: "by Herb Gardner. Produced by James Walsh, Lewis Allen, and Martin Heinfling"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-11551-1986-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1986
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Herb Gardner"
+    recipient_type: "person"
+    person_id: "46491"
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333"
+  - id: "playbill-11551-1986-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1986
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "I'm Not Rappaport"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333"
+  - id: "playbill-11551-1986-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1986
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "I'm Not Rappaport"
+    production_ids:
+      - "bway-11551"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/im-not-rappaport-booth-theatre-vault-0000013333"
 source_material:
   work: null
   author: null
@@ -976,6 +1021,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1147,15 +1195,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Actor (Play) | Judd Hirsch | won |
 | 1986 | Lighting Designer | Pat Collins | won |
 | 1986 | Play | I'm Not Rappaport | won |
+| 1986 | John Gassner Award | Herb Gardner | won |
+| 1986 | Outstanding New Broadway Play | I'm Not Rappaport | won |
+| 1986 | Outstanding Actor in a Play | Judd Hirsch | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1189,3 +1240,4 @@ Nat: And you changed your name, too!
 - `wikipedia` — [I'm Not Rappaport](https://en.wikipedia.org/wiki/I%27m_Not_Rappaport) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

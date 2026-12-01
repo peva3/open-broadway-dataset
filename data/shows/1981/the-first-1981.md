@@ -755,6 +755,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-4546-1982-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1982
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Chapman"
+    recipient_type: "person"
+    person_id: "21613"
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-first-martin-beck-theatre-vault-0000008226"
+  - id: "playbill-4546-1982-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1982
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Lonette McKee"
+    recipient_type: "person"
+    person_id: "68471"
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-first-martin-beck-theatre-vault-0000008226"
+  - id: "playbill-4546-1982-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1982
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Alan Grier"
+    recipient_type: "person"
+    person_id: "21485"
+    productions:
+      - "The First"
+    production_ids:
+      - "bway-4546"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-first-martin-beck-theatre-vault-0000008226"
 source_material:
   work: null
   author: null
@@ -781,6 +826,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1009,15 +1057,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Featured Role – Musical) | David Alan Grier | nominated |
 | 1982 | Book (Musical) | The First | nominated |
 | 1982 | Director (Musical) | Martin Charnin | nominated |
+| 1982 | Outstanding Set Design | David Chapman | nominated |
+| 1982 | Outstanding Featured Actress in a Musical | Lonette McKee | nominated |
+| 1982 | Theatre World Award | David Alan Grier | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1041,3 +1092,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The First (musical)](https://en.wikipedia.org/wiki/The_First_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

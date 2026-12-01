@@ -461,7 +461,22 @@ wikipedia:
   summary: "Cat on a Hot Tin Roof is a 1955 American three-act play by Tennessee Williams. The play, an adaptation of his 1952 short story \"Three Players of a Summer Game\", was written between 1953 and 1955. One of Williams's more famous works and his personal favorite, it won the Pulitzer Prize for Drama in 1955. Set in the \"plantation home in the Mississippi Delta\" of Big Daddy Pollitt, a wealthy cotton tycoon, the play examines the relationships among members of Big Daddy's family, primarily between his son Brick and Maggie \"the Cat\", Brick's wife.\nCat on a Hot Tin Roof features motifs such as social mores, greed, superficiality, mendacity, decay, sexual desire, repression, and death. The dialogue throughout is often written using eye dialect (nonstandard spelling) intended to represent accents of the Southern United States. The original production starred Barbara Bel Geddes, Burl Ives, and Ben Gazzara. The play was adapted as a film of the same name in 1958, starring Elizabeth Taylor and Paul Newman as Maggie and Brick, with Ives and Madeleine Sherwood recreating their stage roles. \nWilliams made substantial excisions and alterations to the play for a revival in 1974. This has been the …"
   plot: "A family in the American South is in crisis, especially the husband and wife, Brick and Margaret (usually called Maggie or \"Maggie the Cat\"), and the crisis unspools with Brick's family over the course of one evening's gathering at the family plantation in Mississippi. The party celebrates the birthday of patriarch Big Daddy Pollitt, \"the Delta's biggest cotton-planter\", and his return from the Ochsner Clinic with what he has been told is a clean bill of health. All family members (except Big Daddy and his wife, Big Mama) are aware of Big Daddy's true diagnosis: he is dying of cancer. His family has lied to Big Daddy and Big Mama to spare them pain on the patriarch's birthday, but throughout the course of the play, it becomes clear that the Pollitt family has long constructed a web of deceit for itself.\nMaggie, determined and beautiful, has escaped a childhood of poverty to marry into the wealthy Pollitts, but finds herself unfulfilled. The family is aware that Brick has not slept with Maggie for a long time, which has strained their marriage. Brick, an aging football hero, infuriates her by ignoring his brother Gooper's attempts to gain control of the family fortune. Brick's indifference and his drinking have escalated with the suicide of his football buddy Skipper. Maggie fears that Brick's malaise will ensure that Gooper and his wife, Mae, inherit Big Daddy's estate.\n\nOver the evening, each member of the family faces the issues they have bottled up inside. Big Daddy attempts a reconciliation with the alcoholic Brick. Both Big Daddy and Maggie separately confront Brick about the true nature of his close friendship with Skipper, which appears to be the source of Brick's sorrow and the cause of his alcoholism. Brick explains to Big Daddy that the friendship troubled Maggie, who jealously believed it had a romantic undercurrent, and says Skipper took Maggie to bed to prove her wrong but could not complete the act, raising inner doubts that made him \"snap\". Brick also reveals that, shortly before his suicide, Skipper confessed his attraction to Brick, but Brick rejected him.\nDisgusted by the family's mendacity, Brick tells Big Daddy that the report from the clinic about his condition was falsified for his sake. Big Daddy storms out of the room, leading the rest to drift inside. Maggie, Brick, Mae, Gooper, and Doc Baugh (the family's physician) decide to tell Big Mama the truth about her husband's illness, and she is devastated by the news. Gooper and Mae start to discuss the division of the Pollitt estate. Big Mama defends her husband from their proposals.\nBig Daddy reappears and makes known his plans to die peacefully. Attempting to secure Brick's inheritance, Maggie tells him she is pregnant. Gooper and Mae know this is a lie, but Big Mama and Big Daddy believe that Maggie \"has life\". When they are alone again, Maggie locks away the liquor and promises Brick that she will \"make the lie true\"."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11387-2008-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2008
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "James Earl Jones"
+    recipient_type: "person"
+    person_id: "51464"
+    productions:
+      - "Cat on a Hot Tin Roof"
+    production_ids:
+      - "bway-11387"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cat-on-a-hot-tin-roof-broadhurst-theatre-vault-0000001990"
 source_material:
   work: null
   author: null
@@ -471,7 +486,6 @@ flags: []
 gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -488,6 +502,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Cat on a Hot Tin Roof
@@ -683,7 +700,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Outstanding Featured Actor in a Play | James Earl Jones | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -702,10 +725,10 @@ Big Daddy reappears and makes known his plans to die peacefully. Attempting to s
 
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Cat on a Hot Tin Roof](https://en.wikipedia.org/wiki/Cat_on_a_Hot_Tin_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

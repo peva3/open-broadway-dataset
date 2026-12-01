@@ -737,6 +737,321 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330249-2013-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2013
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Amy Clark"
+    recipient_type: "person"
+    person_id: "4349"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2013
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2013
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Jon Driscoll"
+    recipient_type: "person"
+    person_id: "59025"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2013
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Drew Levy"
+    recipient_type: "person"
+    person_id: "25825"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-sound-design-of-a-musical-01"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2013
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: "99012"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2013
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Christiane Noll"
+    recipient_type: "person"
+    person_id: "17843"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2013
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2013
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2013
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Chaplin"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Thomas Meehan"
+    recipient_type: "person"
+    person_id: "104650"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2013
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Christopher Curtis"
+    recipient_type: "person"
+    person_id: "18051"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2013
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Christopher Curtis"
+    recipient_type: "person"
+    person_id: "18051"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2013
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2013
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Warren Carlyle"
+    recipient_type: "person"
+    person_id: "109480"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Amy Clark"
+    recipient_type: "person"
+    person_id: "4349"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
+  - id: "playbill-330249-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rob McClure"
+    recipient_type: "person"
+    person_id: "93611"
+    productions:
+      - "Chaplin"
+    production_ids:
+      - "bway-330249"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/chaplin-ethel-barrymore-theatre-vault-0000013952"
 source_material:
   work: null
   author: null
@@ -760,6 +1075,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -998,13 +1316,34 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Musical) | Rob McClure | nominated |
+| 2013 | Outstanding Choreographer in a Broadway Show | Warren Carlyle | nominated |
+| 2013 | Outstanding Male Dancer in a Broadway Show | Rob McClure | nominated |
+| 2013 | Outstanding Costume Design | Amy Clark | nominated |
+| 2013 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2013 | Outstanding Lighting Design | Ken Billington | nominated |
+| 2013 | Outstanding Projection and Video Design | Jon Driscoll | nominated |
+| 2013 | Outstanding Sound Design of a Musical | Drew Levy | won |
+| 2013 | Outstanding Sound Design of a Musical | Scott Lehrer | won |
+| 2013 | Outstanding Orchestrations | Larry Hochman | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Christiane Noll | nominated |
+| 2013 | Outstanding Lighting Design | Ken Billington | nominated |
+| 2013 | Outstanding Actor in a Musical | Rob McClure | nominated |
+| 2013 | Outstanding New Broadway Musical | Chaplin | nominated |
+| 2013 | Outstanding Book of a Musical | Thomas Meehan | nominated |
+| 2013 | Outstanding Book of a Musical | Christopher Curtis | nominated |
+| 2013 | Outstanding New Score | Christopher Curtis | nominated |
+| 2013 | Outstanding Director of a Musical | Warren Carlyle | nominated |
+| 2013 | Outstanding Choreographer | Warren Carlyle | nominated |
+| 2013 | Outstanding Costume Design | Amy Clark | nominated |
+| 2013 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 2013 | Theatre World Award | Rob McClure | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1027,3 +1366,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

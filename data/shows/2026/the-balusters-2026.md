@@ -432,6 +432,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2026
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2026
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Anika Noni Rose"
+    recipient_type: "person"
+    person_id: "5067"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2026
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Maria-Christina Oliveras"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2026
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Richard Thomas"
+    recipient_type: "person"
+    person_id: "93194"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: "63500"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2026
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2026
+    category: "Outstanding Costume Design of a Play"
+    result: "nominated"
+    recipient: "Emilio Sosa"
+    recipient_type: "person"
+    person_id: "30660"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2026
+    category: "Outstanding Fight Choreography"
+    result: "nominated"
+    recipient: "Thomas Schall"
+    recipient_type: "person"
+    person_id: "104739"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2026
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Marylouise Burke"
+    recipient_type: "person"
+    person_id: "76402"
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
+  - id: "playbill-pb-thebalusters-2026-04-05-2026-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2026
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "David Lindsay-Abaire"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Balusters"
+    production_ids:
+      - "pb-thebalusters-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-balusters-broadway-samuel-j-friedman-theatre-2026"
 source_material:
   work: null
   author: null
@@ -458,6 +623,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -618,17 +786,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 2 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Play | The Balusters | nominated |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Richard Thomas | nominated |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Marylouise Burke | nominated |
 | 2026 | Best Costume Design of a Play | Emilio Sosa | nominated |
 | 2026 | Best Direction of a Play | Kenny Leon | nominated |
+| 2026 | Outstanding Play | David Lindsay-Abaire | won |
+| 2026 | Outstanding Lead Performance in a Play | Anika Noni Rose | nominated |
+| 2026 | Outstanding Featured Performance in a Play | Maria-Christina Oliveras | nominated |
+| 2026 | Outstanding Featured Performance in a Play | Richard Thomas | nominated |
+| 2026 | Outstanding Direction of a Play | Kenny Leon | nominated |
+| 2026 | Outstanding Scenic Design of a Play | Derek McLane | nominated |
+| 2026 | Outstanding Costume Design of a Play | Emilio Sosa | nominated |
+| 2026 | Outstanding Fight Choreography | Thomas Schall | nominated |
+| 2026 | Outstanding Production of a Play | David Lindsay-Abaire | nominated |
+| 2026 | Distinguished Performance | Marylouise Burke | nominated |
+| 2026 | Outstanding New Broadway Play | David Lindsay-Abaire | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -655,3 +834,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

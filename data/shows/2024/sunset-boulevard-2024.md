@@ -944,7 +944,292 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2025
+    category: "Outstanding Lighting Design of a Musical"
+    result: "won"
+    recipient: "Jack Knowles"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2025
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Nathan Amzi"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-projection-and-video-design-01"
+    award: "Outstanding Projection and Video Design"
+    year: 2025
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Joe Ransom"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2025
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Adam Fisher"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jamie Lloyd"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Nicole Scherzinger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Tom Francis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Nicole Scherzinger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tom Francis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jamie Lloyd"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2025
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "Nathan Amzi"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-video-projections-01"
+    award: "Outstanding Video/Projections"
+    year: 2025
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "Joe Ransom"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2025
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Adam Fisher"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Nicole Scherzinger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sunset Boulevard"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Nicole Scherzinger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
+  - id: "playbill-pb-sunsetboulevard-2024-09-29-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Tom Francis"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Sunset Boulevard"
+    production_ids:
+      - "pb-sunsetboulevard-2024-09-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sunset-boulevard-broadway-st-james-theatre-2024"
 source_material:
   work: null
   author: null
@@ -958,7 +1243,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -970,6 +1254,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Sunset Boulevard
@@ -1199,7 +1486,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 5 wins, 14 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Outstanding Lighting Design of a Musical | Jack Knowles | won |
+| 2025 | Outstanding Projection and Video Design | Nathan Amzi | nominated |
+| 2025 | Outstanding Projection and Video Design | Joe Ransom | nominated |
+| 2025 | Outstanding Sound Design of a Musical | Adam Fisher | nominated |
+| 2025 | Outstanding Direction of a Musical | Jamie Lloyd | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Nicole Scherzinger | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Tom Francis | nominated |
+| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
+| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | won |
+| 2025 | Distinguished Performance | Nicole Scherzinger | won |
+| 2025 | Distinguished Performance | Tom Francis | nominated |
+| 2025 | Outstanding Direction of a Musical | Jamie Lloyd | nominated |
+| 2025 | Outstanding Video/Projections | Nathan Amzi | nominated |
+| 2025 | Outstanding Video/Projections | Joe Ransom | nominated |
+| 2025 | Outstanding Sound Design | Adam Fisher | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Nicole Scherzinger | nominated |
+| 2025 | Outstanding Revival of a Musical | Sunset Boulevard | nominated |
+| 2025 | Outstanding Debut Performance | Nicole Scherzinger | won |
+| 2025 | Outstanding Debut Performance | Tom Francis | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1215,7 +1526,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -1225,3 +1535,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

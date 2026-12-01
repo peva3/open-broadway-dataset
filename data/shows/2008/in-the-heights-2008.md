@@ -2003,6 +2003,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11342-2007-most-promising-male-performer-00"
+    award: "Most Promising Male Performer"
+    year: 2007
+    category: "Most Promising Male Performer"
+    result: "won"
+    recipient: "Lin-Manuel Miranda"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "In the Heights"
+    production_ids:
+      - "bway-11342"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-the-heights-richard-rodgers-theatre-vault-0000003064"
 source_material:
   work: null
   author: null
@@ -2030,6 +2045,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2350,9 +2368,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 9 nominations.
+Awards: 5 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Musical) | Lin-Manuel Miranda | nominated |
 | 2008 | Actor (Featured Role – Musical) | Robin De Jesus | nominated |
@@ -2367,8 +2385,9 @@ Tony Awards: 4 wins, 9 nominations.
 | 2008 | Original Musical Score | In The Heights | won |
 | 2008 | Scenic Design (Musical) | Anna Louizos | nominated |
 | 2008 | Sound Design (Musical) | Acme Sound Partners | nominated |
+| 2007 | Most Promising Male Performer | Lin-Manuel Miranda | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2396,3 +2415,4 @@ Kevin and Camila host Nina, Benny, Usnavi, Vanessa, and Abuela Claudia for dinne
 - `wikipedia` — [In the Heights](https://en.wikipedia.org/wiki/In_the_Heights) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

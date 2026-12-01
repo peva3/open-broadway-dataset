@@ -470,7 +470,22 @@ wikipedia:
   summary: "The School for Scandal is a comedy of manners written by the Anglo-Irish playwright and Whig politician Richard Brinsley Sheridan. The comedy was first performed in London at Drury Lane Theatre on 8 May 1777."
   plot: "Scene I: Lady Sneerwell, a wealthy young widow, and her hireling Snake discuss her various scandal-spreading plots. Snake asks why she is so involved in the affairs of Sir Peter Teazle, his ward Maria, and Charles and Joseph Surface, two young men under Sir Peter's informal guardianship, and why she has not yielded to the attentions of Joseph, who is highly respectable. Lady Sneerwell confides that Joseph desires Maria, who is an heiress, and that Maria desires Charles. Thus she and Joseph are plotting to alienate Maria from Charles by putting out rumours of an affair between Charles and Sir Peter's new young wife, Lady Teazle. Joseph arrives to confer with Lady Sneerwell. Maria herself then enters, fleeing the attentions of Sir Benjamin Backbite and his uncle, Crabtree. Mrs. Candour enters and ironically talks about how \"tale-bearers are as bad as the tale-makers.\" Soon after that, Sir Benjamin and Crabtree also enter, bringing a good deal of gossip with them. One item is the imminent return of the Surface brothers' rich uncle Sir Oliver from the East Indies, where he has been for sixteen years; another is Charles' dire financial situation.\nScene II: Sir Peter complains of Lady Teazle's spendthrift ways. Rowley, the former steward of the Surfaces' late father, arrives, and Sir Peter gives him an earful on the subject. He also complains that Maria has refused Joseph, whom he calls \"a model for the young men of the age,\" and seems attached to Charles, whom he denounces as a profligate. Rowley defends Charles, and then announces that Sir Oliver has just arrived from the East Indies. Oliver has instructed them not to tell his nephews of his arrival so that he may \"make some trial of their dispositions\".\n\nScene I: Sir Peter argues with his wife, Lady Teazle, refusing to be \"ruined by [her] extravagance.\" He reminds her of her recent and far humbler country origins. Lady Teazle excuses herself by appealing to \"the fashion\", and departs to visit Lady Sneerwell. Despite their quarrel, Sir Peter still finds himself charmed by his wife even when she is arguing with him.\nScene II: At Lady Sneerwell's, the scandal-mongers have great fun at the expense of friends not present. Lady Teazle and Maria arrive; Lady Teazle joins in, but Maria is disgusted. So is Sir Peter, when he arrives, and rather breaks up the party with his comments. He departs, the others retire to the next room, and Joseph seizes the opportunity to court Maria, who rejects him again. Lady Teazle returns and dismisses Maria, and it is revealed that Lady Teazle is seriously flirting with Joseph – who doesn't want her, but cannot afford to alienate her.\nScene III: Sir Oliver calls on his old friend Sir Peter. He is amused by Sir Peter's marriage to a young wife. Their talk turns to the Surface brothers. Sir Peter praises Joseph's high morals but Sir Oliver suspects that he might be a hypocrite.\n\nScene I: Rowley describes his plan for Sir Oliver to visit each of the brothers incognito to test their characters. Sir Oliver will disguise himself as their needy relative Mr. Stanley, and ask each for his help. Rowley also brings in the \"friendly Jew\" Moses, a moneylender who has tried to help Charles, to explain Charles' position. Moses mentions that he is to introduce Charles to yet another moneylender (\"Mr. Premium\") that very evening. Sir Oliver decides (at Sir Peter's suggestion) that with Moses' assistance, he will pose as Premium when visiting Charles while still intending to visit Joseph as Stanley.\nSir Peter is left alone and when Maria enters, he tries to convince her to marry Joseph expressing him as a worthier match than Charles, whom she favours. When she is not persuaded, he threatens her with \"the authority of a guardian\". She goes, and Lady Teazle enters asking her husband for two hundred pounds. Sir Peter and Lady Teazle argue again, and conclude that they should separate.\nScene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. While they are …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324428-1996-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1996
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kate Forbes"
+    recipient_type: "person"
+    person_id: "62031"
+    productions:
+      - "The School for Scandal"
+    production_ids:
+      - "bway-324428"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-school-for-scandal-lyceum-theatre-vault-0000007102"
 source_material:
   work: null
   author: null
@@ -481,7 +496,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -498,6 +512,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The School for Scandal
@@ -685,7 +702,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1996 | Theatre World Award | Kate Forbes | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -709,10 +732,10 @@ Scene II: Sir Oliver (as Mr. Premium) arrives with Moses at Charles' house. Whil
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Scandal](https://en.wikipedia.org/wiki/The_School_for_Scandal) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

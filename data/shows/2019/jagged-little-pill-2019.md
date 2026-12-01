@@ -1191,6 +1191,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333033-2022-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Heather Lang"
+    recipient_type: "person"
+    person_id: "44868"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
+  - id: "playbill-333033-2020-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2020
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Tom Kitt"
+    recipient_type: "person"
+    person_id: "105470"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
+  - id: "playbill-333033-2020-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2020
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Lauren Patten"
+    recipient_type: "person"
+    person_id: "65088"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
+  - id: "playbill-333033-2020-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2020
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Elizabeth Stanley"
+    recipient_type: "person"
+    person_id: "29758"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
+  - id: "playbill-333033-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lauren Patten"
+    recipient_type: "person"
+    person_id: "65088"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
+  - id: "playbill-333033-2020-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Diablo Cody"
+    recipient_type: "person"
+    person_id: "23232"
+    productions:
+      - "Jagged Little Pill"
+    production_ids:
+      - "bway-333033"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jagged-little-pillbroadhurst-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -1218,6 +1308,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1461,9 +1554,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 13 nominations.
+Awards: 4 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Musical | Jagged Little Pill | nominated |
 | 2020 | Best Book of a Musical | Jagged Little Pill | won |
@@ -1480,8 +1573,14 @@ Tony Awards: 2 wins, 13 nominations.
 | 2020 | Best Direction of a Musical | Diane Paulus | nominated |
 | 2020 | Best Choreography | Sidi Larbi Cherkaoui | nominated |
 | 2020 | Best Orchestrations | Tom Kitt | nominated |
+| 2022 | Outstanding Female Dancer in a Broadway Show | Heather Lang | nominated |
+| 2020 | Outstanding Orchestrations | Tom Kitt | won |
+| 2020 | Outstanding Featured Actress in a Musical | Lauren Patten | won |
+| 2020 | Outstanding Actress in a Musical | Elizabeth Stanley | nominated |
+| 2020 | Distinguished Performance | Lauren Patten | nominated |
+| 2020 | Outstanding Production of a Musical | Diablo Cody | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1503,3 +1602,4 @@ Setting: Connecticut
 - `wikipedia` — [Jagged Little Pill (musical)](https://en.wikipedia.org/wiki/Jagged_Little_Pill_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

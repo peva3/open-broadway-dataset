@@ -950,6 +950,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-4586-1971-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1971
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1971
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Boris Aronson"
+    recipient_type: "person"
+    person_id: "12475"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1971
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1971
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1971
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Florence Klotz"
+    recipient_type: "person"
+    person_id: "34110"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1971
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Alexis Smith"
+    recipient_type: "person"
+    person_id: "2821"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1971
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1971
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Bennett"
+    recipient_type: "person"
+    person_id: "78460"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-best-musical-00"
+    award: "Best Musical"
+    year: 1971
+    category: "Best Musical"
+    result: "won"
+    recipient: "James Goldman"
+    recipient_type: "person"
+    person_id: "51569"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-best-musical-01"
+    award: "Best Musical"
+    year: 1971
+    category: "Best Musical"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
+  - id: "playbill-4586-1971-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1971
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4586"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/follies-winter-garden-theatre-vault-0000011547"
 source_material:
   work: null
   author: null
@@ -977,6 +1142,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1233,9 +1401,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 4 nominations.
+Awards: 18 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Musical) | Alexis Smith | won |
 | 1972 | Actress (Musical) | Dorothy Collins | nominated |
@@ -1248,8 +1416,19 @@ Tony Awards: 7 wins, 4 nominations.
 | 1972 | Musical | Follies | nominated |
 | 1972 | Original Musical Score | Follies | won |
 | 1972 | Scenic Designer | Boris Aronson | won |
+| 1971 | Outstanding Choreography | Michael Bennett | won |
+| 1971 | Outstanding Set Design | Boris Aronson | won |
+| 1971 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1971 | Outstanding Director | Harold Prince | won |
+| 1971 | Outstanding Costume Design | Florence Klotz | won |
+| 1971 | Outstanding Performance | Alexis Smith | won |
+| 1971 | Outstanding Music | Stephen Sondheim | won |
+| 1971 | Outstanding Director | Michael Bennett | won |
+| 1971 | Best Musical | James Goldman | won |
+| 1971 | Best Musical | Stephen Sondheim | won |
+| 1971 | Outstanding Musical | Follies | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1279,3 +1458,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

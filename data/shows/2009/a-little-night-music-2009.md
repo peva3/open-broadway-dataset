@@ -988,6 +988,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324694-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Catherine Zeta-Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2010
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2010
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Catherine Zeta-Jones"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
+  - id: "playbill-324694-2010-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2010
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "A Little Night Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Little Night Music"
+    production_ids:
+      - "bway-324694"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-little-night-music-walter-kerr-theatre-vault-0000010031"
 source_material:
   work: null
   author: null
@@ -1015,6 +1120,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1287,16 +1395,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Musical) | Catherine Zeta-Jones | won |
 | 2010 | Actress (Featured Role – Musical) | Angela Lansbury | nominated |
 | 2010 | Revival (Musical) | A Little Night Music | nominated |
 | 2010 | Sound Design (Musical) | Dan Moses Schreier and Gareth Owen | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Angela Lansbury | nominated |
+| 2010 | Outstanding Revival of a Musical | A Little Night Music | nominated |
+| 2010 | Outstanding Actress in a Musical | Catherine Zeta-Jones | won |
+| 2010 | Distinguished Revival of a Musical | A Little Night Music | nominated |
+| 2010 | Outstanding Featured Actress in a Musical | Angela Lansbury | nominated |
+| 2010 | Outstanding Actress in a Musical | Catherine Zeta-Jones | won |
+| 2010 | Outstanding Revival of a Musical | A Little Night Music | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1322,3 +1437,4 @@ Madame Armfeldt offers advice to young Fredrika. The elderly woman reflects poig
 - `wikipedia` — [A Little Night Music](https://en.wikipedia.org/wiki/A_Little_Night_Music) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

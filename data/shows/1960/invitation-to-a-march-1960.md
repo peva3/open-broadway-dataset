@@ -277,6 +277,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "playbill-323027-1961-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1961
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "James MacArthur"
+    recipient_type: "person"
+    person_id: "pbp-jamesmacarthur"
+    productions:
+      - "Invitation to a March"
+    production_ids:
+      - "bway-323027"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/invitation-to-a-march-music-box-theatre-vault-0000002631"
 source_material:
   work: null
   author: null
@@ -300,6 +315,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -433,13 +451,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actress (Featured Role – Play) | Eileen Heckart | nominated |
+| 1961 | Theatre World Award | James MacArthur | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -463,3 +482,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

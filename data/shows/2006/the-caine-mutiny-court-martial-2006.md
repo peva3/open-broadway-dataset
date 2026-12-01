@@ -441,6 +441,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11426-2006-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2006
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2006
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Željko Ivanek"
+    recipient_type: "person"
+    person_id: "112675"
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2006
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Caine Mutiny Court-Martial"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2006
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Caine Mutiny Court-Martial"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2006
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Željko Ivanek"
+    recipient_type: "person"
+    person_id: "112675"
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2006
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Caine Mutiny Court-Martial"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
+  - id: "playbill-11426-2006-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2006
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "The Caine Mutiny Court-Martial"
+    production_ids:
+      - "bway-11426"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-caine-mutiny-court-martial-gerald-schoenfeld-theatre-vault-0000009541"
 source_material:
   work: null
   author: null
@@ -468,6 +573,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -651,13 +759,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Play) | Zeljko Ivanek | nominated |
+| 2006 | Outstanding Director of a Play | Jerry Zaks | nominated |
+| 2006 | Outstanding Actor in a Play | Željko Ivanek | nominated |
+| 2006 | Outstanding Revival of a Play | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Distinguished Revival of a Play | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Outstanding Actor in a Play | Željko Ivanek | nominated |
+| 2006 | Outstanding Revival of a Play | The Caine Mutiny Court-Martial | nominated |
+| 2006 | Outstanding Director of a Play | Jerry Zaks | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -679,3 +794,4 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 - `wikipedia` — [The Caine Mutiny Court-Martial (play)](https://en.wikipedia.org/wiki/The_Caine_Mutiny_Court-Martial_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

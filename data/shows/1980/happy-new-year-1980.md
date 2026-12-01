@@ -442,6 +442,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-5012-1980-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1980
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Pierre Balmain"
+    recipient_type: "person"
+    person_id: "90152"
+    productions:
+      - "Happy New Year"
+    production_ids:
+      - "bway-5012"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/happy-new-year-morosco-theatre-vault-0000002381"
+  - id: "playbill-5012-1980-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1980
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Leslie Denniston"
+    recipient_type: "person"
+    person_id: "66675"
+    productions:
+      - "Happy New Year"
+    production_ids:
+      - "bway-5012"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/happy-new-year-morosco-theatre-vault-0000002381"
 source_material:
   work: null
   author: null
@@ -468,6 +498,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -663,13 +696,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Costume Designer | Pierre Balmain | nominated |
+| 1980 | Outstanding Costume Design | Pierre Balmain | won |
+| 1980 | Theatre World Award | Leslie Denniston | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -694,3 +729,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Happy New Year (musical)](https://en.wikipedia.org/wiki/Happy_New_Year_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -247,7 +247,37 @@ wikipedia:
   summary: "Bernardine is a play by Mary Chase. It premiered at the Playhouse Theatre on Broadway on October 16, 1952. It closed on February 28, 1953, after 157 performances. Actors John Kerr and Johnny Stewart won Theatre World Awards for their performances in the production. The play was later adapted into a 1957 film."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322830-1953-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1953
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Johnny Stewart"
+    recipient_type: "person"
+    person_id: "58976"
+    productions:
+      - "Bernardine"
+    production_ids:
+      - "bway-322830"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bernardine-playhouse-theatre-vault-0000009379"
+  - id: "playbill-322830-1953-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1953
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "John Kerr"
+    recipient_type: "person"
+    person_id: "57881"
+    productions:
+      - "Bernardine"
+    production_ids:
+      - "bway-322830"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bernardine-playhouse-theatre-vault-0000009379"
 source_material:
   work: null
   author: null
@@ -264,7 +294,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -278,6 +307,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Bernardine
@@ -404,7 +436,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1953 | Theatre World Award | Johnny Stewart | won |
+| 1953 | Theatre World Award | John Kerr | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -423,7 +462,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -431,3 +469,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bernardine (play)](https://en.wikipedia.org/wiki/Bernardine_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

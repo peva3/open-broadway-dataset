@@ -1154,6 +1154,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-3839-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Renoly Santiago"
+    recipient_type: "person"
+    person_id: "92253"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
+  - id: "playbill-3839-1998-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1998
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Paul Simon"
+    recipient_type: "person"
+    person_id: "87990"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
+  - id: "playbill-3839-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ednita Nazario"
+    recipient_type: "person"
+    person_id: "27593"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
+  - id: "playbill-3839-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Stanley Silverman"
+    recipient_type: "person"
+    person_id: "100953"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
+  - id: "playbill-3839-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ednita Nazario"
+    recipient_type: "person"
+    person_id: "27593"
+    productions:
+      - "The Capeman"
+    production_ids:
+      - "bway-3839"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-capeman-marquis-theatre-vault-0000008189"
 source_material:
   work: null
   author: null
@@ -1181,6 +1256,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1496,15 +1574,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Orchestrations | Stanley Silverman | nominated |
 | 1998 | Original Musical Score | The Capeman | nominated |
 | 1998 | Scenic Designer | Bob Crowley | nominated |
+| 1998 | Outstanding Featured Actor in a Musical | Renoly Santiago | nominated |
+| 1998 | Outstanding Music | Paul Simon | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Ednita Nazario | nominated |
+| 1998 | Outstanding Orchestrations | Stanley Silverman | nominated |
+| 1998 | Theatre World Award | Ednita Nazario | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1526,3 +1609,4 @@ No plot summary recorded.
 - `wikipedia` — [The Capeman](https://en.wikipedia.org/wiki/The_Capeman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

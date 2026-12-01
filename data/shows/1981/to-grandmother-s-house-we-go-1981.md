@@ -283,6 +283,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-323728-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Eva Le Gallienne"
+    recipient_type: "person"
+    person_id: "32623"
+    productions:
+      - "To Grandmother's House We Go"
+    production_ids:
+      - "bway-323728"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-grandmothers-house-we-go-biltmore-theatre-vault-0000001536"
 source_material:
   work: null
   author: null
@@ -306,6 +321,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -449,14 +467,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actress (Play) | Eva Le Gallienne | nominated |
 | 1981 | Actor (Featured Role – Play) | Shepperd Strudwick | nominated |
+| 1981 | Outstanding Actress in a Play | Eva Le Gallienne | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -480,3 +499,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

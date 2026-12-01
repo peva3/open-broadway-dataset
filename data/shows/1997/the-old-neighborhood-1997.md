@@ -352,7 +352,22 @@ wikipedia:
   summary: "The Old Neighborhood is a play in three parts by David Mamet. It was performed at the Booth Theatre in November 1997."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324084-1998-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1998
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "The Old Neighborhood"
+    production_ids:
+      - "bway-324084"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-old-neighborhood-booth-theatre-vault-0000001672"
 source_material:
   work: null
   author: null
@@ -364,7 +379,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -381,6 +395,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Old Neighborhood
@@ -535,7 +552,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1998 | Outstanding Featured Actress in a Play | Patti LuPone | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -551,10 +574,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Old Neighborhood (play)](https://en.wikipedia.org/wiki/The_Old_Neighborhood_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

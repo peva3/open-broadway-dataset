@@ -1035,6 +1035,141 @@ awards:
     note: "Producers: Barry and Fran Weissler, Clear Channel Entertainment, Edwin W. Schloss"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-7432-2005-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2005
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Denis O'Hare"
+    recipient_type: "person"
+    person_id: "22947"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2005
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sweet Charity"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christina Applegate"
+    recipient_type: "person"
+    person_id: "17855"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Wayne Cilento"
+    recipient_type: "person"
+    person_id: "109592"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2005
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Walter Bobbie"
+    recipient_type: "person"
+    person_id: "108942"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2005
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Denis O'Hare"
+    recipient_type: "person"
+    person_id: "22947"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2005
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Sweet Charity"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
+  - id: "playbill-7432-2005-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2005
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Christina Applegate"
+    recipient_type: "person"
+    person_id: "17855"
+    productions:
+      - "Sweet Charity"
+    production_ids:
+      - "bway-7432"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sweet-charity-al-hirschfeld-theatre-vault-0000008205"
 source_material:
   work: null
   author: null
@@ -1061,6 +1196,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1349,15 +1487,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Musical) | Christina Applegate | nominated |
 | 2005 | Choreographer | Wayne Cilento | nominated |
 | 2005 | Revival (Musical) | Sweet Charity | nominated |
+| 2005 | Outstanding Set Design for a Musical | Scott Pask | nominated |
+| 2005 | Outstanding Featured Actor in a Musical | Denis O'Hare | won |
+| 2005 | Outstanding Revival of a Musical | Sweet Charity | nominated |
+| 2005 | Outstanding Actress in a Musical | Christina Applegate | nominated |
+| 2005 | Outstanding Choreography | Wayne Cilento | nominated |
+| 2005 | Outstanding Director of a Musical | Walter Bobbie | nominated |
+| 2005 | Outstanding Actor in a Musical | Denis O'Hare | nominated |
+| 2005 | Outstanding Revival of a Musical | Sweet Charity | nominated |
+| 2005 | Theatre World Award | Christina Applegate | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1382,3 +1529,4 @@ After being trapped in a broken elevator, Oscar and Charity are finally rescued 
 - `wikipedia` — [Sweet Charity](https://en.wikipedia.org/wiki/Sweet_Charity) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -720,6 +720,36 @@ awards:
     note: "Produced by The Shubert Organization, Three Knights, Ltd., and Robert Fox, Ltd"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1987/category/any/show/any/"
+  - id: "playbill-323670-1987-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1987
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tony Jay"
+    recipient_type: "person"
+    person_id: "105908"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-broadhurst-theatre-vault-0000002013"
+  - id: "playbill-323670-1987-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1987
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Jane Carr"
+    recipient_type: "person"
+    person_id: "52504"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323670"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-broadhurst-theatre-vault-0000002013"
 source_material:
   work: null
   author: null
@@ -748,6 +778,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -971,13 +1004,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1987 | Revival | The Life and Adventures of Nicholas Nickleby | nominated |
+| 1987 | Outstanding Featured Actor in a Play | Tony Jay | nominated |
+| 1987 | Outstanding Featured Actress in a Play | Jane Carr | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1000,3 +1035,4 @@ No plot summary recorded.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

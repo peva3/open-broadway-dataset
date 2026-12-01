@@ -294,6 +294,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1959/category/any/show/any/"
+  - id: "playbill-322968-1959-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1959
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Dolores Hart"
+    recipient_type: "person"
+    person_id: "23811"
+    productions:
+      - "The Pleasure of His Company"
+    production_ids:
+      - "bway-322968"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pleasure-of-his-company-longacre-theatre-vault-0000006938"
 source_material:
   work: null
   author: null
@@ -321,6 +336,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -458,16 +476,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Actor (Play) | Cyril Ritchard | nominated |
 | 1959 | Actor (Featured Role – Play) | Charlie Ruggles | won |
 | 1959 | Actress (Featured Role – Play) | Dolores Hart | nominated |
 | 1959 | Director [Play or Musical] | Cyril Richard | nominated |
+| 1959 | Theatre World Award | Dolores Hart | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -496,3 +515,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Pleasure of His Company](https://en.wikipedia.org/wiki/The_Pleasure_of_His_Company) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -239,6 +239,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-323850-1985-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1985
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Pack of Lies"
+    production_ids:
+      - "bway-323850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
+  - id: "playbill-323850-1985-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1985
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Patrick McGoohan"
+    recipient_type: "person"
+    person_id: "87229"
+    productions:
+      - "Pack of Lies"
+    production_ids:
+      - "bway-323850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
+  - id: "playbill-323850-1985-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1985
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Pack of Lies"
+    production_ids:
+      - "bway-323850"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/pack-of-lies-royale-theatre-vault-0000010204"
 source_material:
   work: null
   author: null
@@ -266,6 +311,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -401,13 +449,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actress (Play) | Rosemary Harris | nominated |
+| 1985 | Outstanding Actress in a Play | Rosemary Harris | won |
+| 1985 | Outstanding Actor in a Play | Patrick McGoohan | nominated |
+| 1985 | Outstanding Actress in a Play | Rosemary Harris | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -432,3 +483,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Pack of Lies](https://en.wikipedia.org/wiki/Pack_of_Lies) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

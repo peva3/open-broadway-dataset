@@ -820,6 +820,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331688-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2017
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Michael Korie"
+    recipient_type: "person"
+    person_id: "78858"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2017
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2017
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2017
+    category: "Outstanding Wig and Hair Design"
+    result: "won"
+    recipient: "David Brian Brown"
+    recipient_type: "person"
+    person_id: "21564"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "War Paint"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2017
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2017
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Kenneth Posner"
+    recipient_type: "person"
+    person_id: "63422"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
+  - id: "playbill-331688-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Christine Ebersole"
+    recipient_type: "person"
+    person_id: "17916"
+    productions:
+      - "War Paint"
+    production_ids:
+      - "bway-331688"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-paint-nederlander-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -847,6 +1027,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1074,16 +1257,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Actress (Musical) | Christine Ebersole | nominated |
 | 2017 | Actress (Musical) | Patti LuPone | nominated |
 | 2017 | Costume Design (Musical) | Catherine Zuber | nominated |
 | 2017 | Scenic Design (Musical) | David Korins | nominated |
+| 2017 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
+| 2017 | Outstanding Actress in a Musical | Patti LuPone | nominated |
+| 2017 | Outstanding Lyrics | Michael Korie | nominated |
+| 2017 | Outstanding Orchestrations | Bruce Coughlin | nominated |
+| 2017 | Outstanding Costume Design of a Musical | Catherine Zuber | won |
+| 2017 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
+| 2017 | Outstanding Wig and Hair Design | David Brian Brown | won |
+| 2017 | Outstanding Musical | War Paint | nominated |
+| 2017 | Outstanding Costume Design | Catherine Zuber | won |
+| 2017 | Outstanding Lighting Design | Kenneth Posner | nominated |
+| 2017 | Outstanding Actress in a Musical | Patti LuPone | nominated |
+| 2017 | Outstanding Actress in a Musical | Christine Ebersole | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1114,3 +1309,4 @@ In the 1950s, Tommy and Harry urge their respective employers to update their ad
 - `wikipedia` — [War Paint (musical)](https://en.wikipedia.org/wiki/War_Paint_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

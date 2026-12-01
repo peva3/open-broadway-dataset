@@ -250,7 +250,67 @@ wikipedia:
   summary: "Mayor is a musical with a book by Warren Leight and music  and lyrics by Charles Strouse. It is based on the  memoir by former New York City Mayor Ed Koch and depicts a single day in the life of the city's mayor. The musical ran on Broadway in 1985 after an Off-Broadway run."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2908-1986-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1986
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Charles Strouse"
+    recipient_type: "person"
+    person_id: "17016"
+    productions:
+      - "Mayor"
+    production_ids:
+      - "bway-2908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
+  - id: "playbill-2908-1986-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kathryn McAteer"
+    recipient_type: "person"
+    person_id: "62659"
+    productions:
+      - "Mayor"
+    production_ids:
+      - "bway-2908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
+  - id: "playbill-2908-1986-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1986
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Warren Leight"
+    recipient_type: "person"
+    person_id: "109523"
+    productions:
+      - "Mayor"
+    production_ids:
+      - "bway-2908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
+  - id: "playbill-2908-1985-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1985
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Nancy Giles"
+    recipient_type: "person"
+    person_id: "83487"
+    productions:
+      - "Mayor"
+    production_ids:
+      - "bway-2908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mayor-latin-quarter-vault-0000013336"
 source_material:
   work: null
   author: null
@@ -265,7 +325,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -279,6 +338,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mayor
@@ -409,7 +471,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Outstanding Music | Charles Strouse | nominated |
+| 1986 | Outstanding Featured Actress in a Musical | Kathryn McAteer | nominated |
+| 1986 | Outstanding Book of a Musical | Warren Leight | nominated |
+| 1985 | Theatre World Award | Nancy Giles | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -427,7 +498,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -435,3 +505,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mayor (musical)](https://en.wikipedia.org/wiki/Mayor_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

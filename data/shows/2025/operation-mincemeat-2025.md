@@ -974,6 +974,426 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David Cumming"
+    recipient_type: "person"
+    person_id: "pbp-davidcumming"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Felix Hagan"
+    recipient_type: "person"
+    person_id: "pbp-felixhagan"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Natasha Hodgson"
+    recipient_type: "person"
+    person_id: "pbp-natashahodgson"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-03"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Zoë Roberts"
+    recipient_type: "person"
+    person_id: "pbp-zoeroberts"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Cumming"
+    recipient_type: "person"
+    person_id: "pbp-davidcumming"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Felix Hagan"
+    recipient_type: "person"
+    person_id: "pbp-felixhagan"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-02"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Natasha Hodgson"
+    recipient_type: "person"
+    person_id: "pbp-natashahodgson"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-lyrics-03"
+    award: "Outstanding Lyrics"
+    year: 2025
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Zoë Roberts"
+    recipient_type: "person"
+    person_id: "pbp-zoeroberts"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2025
+    category: "Outstanding Featured Performance in a Musical"
+    result: "won"
+    recipient: "Jak Malone"
+    recipient_type: "person"
+    person_id: "pbp-jakmalone"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "David Cumming"
+    recipient_type: "person"
+    person_id: "pbp-davidcumming"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Felix Hagan"
+    recipient_type: "person"
+    person_id: "pbp-felixhagan"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Natasha Hodgson"
+    recipient_type: "person"
+    person_id: "pbp-natashahodgson"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-production-of-a-musical-03"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Zoë Roberts"
+    recipient_type: "person"
+    person_id: "pbp-zoeroberts"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jak Malone"
+    recipient_type: "person"
+    person_id: "pbp-jakmalone"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Robert Hastie"
+    recipient_type: "person"
+    person_id: "pbp-roberthastie"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jenny Arnold"
+    recipient_type: "person"
+    person_id: "pbp-jennyarnold"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Robert Hastie"
+    recipient_type: "person"
+    person_id: "pbp-roberthastie"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "David Cumming"
+    recipient_type: "person"
+    person_id: "pbp-davidcumming"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Felix Hagan"
+    recipient_type: "person"
+    person_id: "pbp-felixhagan"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-02"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Natasha Hodgson"
+    recipient_type: "person"
+    person_id: "pbp-natashahodgson"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-score-03"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Zoë Roberts"
+    recipient_type: "person"
+    person_id: "pbp-zoeroberts"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "David Cumming"
+    recipient_type: "person"
+    person_id: "pbp-davidcumming"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Felix Hagan"
+    recipient_type: "person"
+    person_id: "pbp-felixhagan"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Natasha Hodgson"
+    recipient_type: "person"
+    person_id: "pbp-natashahodgson"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-book-of-a-musical-03"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Zoë Roberts"
+    recipient_type: "person"
+    person_id: "pbp-zoeroberts"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Jak Malone"
+    recipient_type: "person"
+    person_id: "pbp-jakmalone"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2025
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Operation Mincemeat"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
+  - id: "playbill-pb-operationmincemeat-2025-02-16-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Jak Malone"
+    recipient_type: "person"
+    person_id: "pbp-jakmalone"
+    productions:
+      - "Operation Mincemeat"
+    production_ids:
+      - "pb-operationmincemeat-2025-02-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/operation-mincemeat-broadway-john-golden-theatre-2025"
 source_material:
   work: null
   author: null
@@ -999,6 +1419,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1178,16 +1601,44 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 4 wins, 28 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Musical | Operation Mincemeat: A New Musical | nominated |
 | 2025 | Best Book of a Musical | Operation Mincemeat: A New Musical | nominated |
 | 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Operation Mincemeat: A New Musical | nominated |
 | 2025 | Best Performance by an Actor in a Featured Role in a Musical | Jak Malone | won |
+| 2025 | Outstanding Book of a Musical | David Cumming | nominated |
+| 2025 | Outstanding Book of a Musical | Felix Hagan | nominated |
+| 2025 | Outstanding Book of a Musical | Natasha Hodgson | nominated |
+| 2025 | Outstanding Book of a Musical | Zoë Roberts | nominated |
+| 2025 | Outstanding Lyrics | David Cumming | nominated |
+| 2025 | Outstanding Lyrics | Felix Hagan | nominated |
+| 2025 | Outstanding Lyrics | Natasha Hodgson | nominated |
+| 2025 | Outstanding Lyrics | Zoë Roberts | nominated |
+| 2025 | Outstanding Featured Performance in a Musical | Jak Malone | won |
+| 2025 | Outstanding Production of a Musical | David Cumming | nominated |
+| 2025 | Outstanding Production of a Musical | Felix Hagan | nominated |
+| 2025 | Outstanding Production of a Musical | Natasha Hodgson | nominated |
+| 2025 | Outstanding Production of a Musical | Zoë Roberts | nominated |
+| 2025 | Distinguished Performance | Jak Malone | nominated |
+| 2025 | Outstanding Direction of a Musical | Robert Hastie | nominated |
+| 2025 | Outstanding Choreography | Jenny Arnold | nominated |
+| 2025 | Outstanding Direction of a Musical | Robert Hastie | nominated |
+| 2025 | Outstanding Score | David Cumming | nominated |
+| 2025 | Outstanding Score | Felix Hagan | nominated |
+| 2025 | Outstanding Score | Natasha Hodgson | nominated |
+| 2025 | Outstanding Score | Zoë Roberts | nominated |
+| 2025 | Outstanding Book of a Musical | David Cumming | nominated |
+| 2025 | Outstanding Book of a Musical | Felix Hagan | nominated |
+| 2025 | Outstanding Book of a Musical | Natasha Hodgson | nominated |
+| 2025 | Outstanding Book of a Musical | Zoë Roberts | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Musical | Jak Malone | won |
+| 2025 | Outstanding New Broadway Musical | Operation Mincemeat | nominated |
+| 2025 | Outstanding Debut Performance | Jak Malone | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1213,3 +1664,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

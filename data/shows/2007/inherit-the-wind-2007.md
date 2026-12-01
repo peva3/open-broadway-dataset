@@ -745,6 +745,96 @@ awards:
     note: "Producers: Boyett Ostar Productions, The Shubert Organization, Lawrence Horowitz, Jon Avnet/Ralph Guild, Roy Furman, Debra Black/Daryl Roth, Bill Rollnick/Nancy Ellison Rollnick, Stephanie P. McClelland"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11376-2007-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2007
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "David Van Tieghem"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
+  - id: "playbill-11376-2007-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2007
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Doug Hughes"
+    recipient_type: "person"
+    person_id: "25587"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
+  - id: "playbill-11376-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Christopher Plummer"
+    recipient_type: "person"
+    person_id: "18134"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
+  - id: "playbill-11376-2007-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2007
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Inherit the Wind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
+  - id: "playbill-11376-2007-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2007
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Inherit the Wind"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
+  - id: "playbill-11376-2007-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2007
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Christopher Plummer"
+    recipient_type: "person"
+    person_id: "18134"
+    productions:
+      - "Inherit the Wind"
+    production_ids:
+      - "bway-11376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inherit-the-wind-lyceum-theatre-vault-0000007084"
 source_material:
   work: null
   author: null
@@ -773,6 +863,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -988,16 +1081,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Christopher Plummer | nominated |
 | 2007 | Costume Design (Play) | Santo Loquasto | nominated |
 | 2007 | Lighting Design (Play) | Brian MacDevitt | nominated |
 | 2007 | Revival (Play) | Inherit the Wind | nominated |
+| 2007 | Outstanding Music in a Play | David Van Tieghem | nominated |
+| 2007 | Outstanding Director of a Play | Doug Hughes | nominated |
+| 2007 | Outstanding Actor in a Play | Christopher Plummer | nominated |
+| 2007 | Distinguished Revival of a Play | Inherit the Wind | nominated |
+| 2007 | Outstanding Revival of a Play | Inherit the Wind | nominated |
+| 2007 | Outstanding Actor in a Play | Christopher Plummer | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1020,3 +1119,4 @@ No plot summary recorded.
 - `wikipedia` — [Inherit the Wind (play)](https://en.wikipedia.org/wiki/Inherit_the_Wind_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

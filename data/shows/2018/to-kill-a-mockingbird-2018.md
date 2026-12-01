@@ -1395,6 +1395,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2019
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jeff Daniels"
+    recipient_type: "person"
+    person_id: "54162"
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2019
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Aaron Sorkin"
+    recipient_type: "person"
+    person_id: "503"
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2019
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Celia Keenan-Bolger"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2019
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2019
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Aaron Sorkin"
+    recipient_type: "person"
+    person_id: "503"
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
+  - id: "playbill-332165-2019-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2019
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Gbenga Akinnagbe"
+    recipient_type: "person"
+    person_id: "37861"
+    productions:
+      - "To Kill A Mockingbird"
+    production_ids:
+      - "bway-332165"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/to-kill-a-mockingbirdsam-s-shubert-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -1422,6 +1542,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1661,9 +1784,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 4 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Original Score (Music and/or Lyrics) Written for the Theatre | To Kill a Mockingbird | nominated |
 | 2019 | Best Performance by an Actor in a Leading Role in a Play | Jeff Daniels | nominated |
@@ -1674,8 +1797,16 @@ Tony Awards: 1 win, 8 nominations.
 | 2019 | Best Lighting Design of a Play | Jennifer Tipton | nominated |
 | 2019 | Best Sound Design of a Play | Scott Lehrer | nominated |
 | 2019 | Best Direction of a Play | Bartlett Sher | nominated |
+| 2019 | Outstanding Featured Actress in a Play | Celia Keenan-Bolger | won |
+| 2019 | Distinguished Performance | Jeff Daniels | nominated |
+| 2019 | Distinguished Performance | Celia Keenan-Bolger | nominated |
+| 2019 | Outstanding Production of a Play | Aaron Sorkin | nominated |
+| 2019 | Outstanding Featured Actress in a Play | Celia Keenan-Bolger | won |
+| 2019 | Outstanding Director of a Play | Bartlett Sher | nominated |
+| 2019 | Outstanding New Broadway Play | Aaron Sorkin | nominated |
+| 2019 | Outstanding Debut Performance | Gbenga Akinnagbe | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1697,3 +1828,4 @@ No plot summary recorded.
 - `wikipedia` — [To Kill a Mockingbird (2018 play)](https://en.wikipedia.org/wiki/To_Kill_a_Mockingbird_%282018_play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

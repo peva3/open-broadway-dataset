@@ -387,14 +387,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actor (Featured Role – Play) | René Auberjonois | nominated |
 | 1974 | Actress (Featured Role – Play) | Frances Sternhagen | won |
 | 1974 | Lighting Designer | Tharon Musser | nominated |
 | 1974 | Original Musical Score | The Good Doctor | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

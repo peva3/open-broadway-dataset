@@ -606,6 +606,276 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2026
+    category: "Outstanding Lighting Design of a Play"
+    result: "won"
+    recipient: "Jack Knowles"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2026
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "Chloe Lamford"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2026
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2026
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Christopher Abbott"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-best-ensemble-performance-00"
+    award: "Best Ensemble Performance"
+    year: 2026
+    category: "Best Ensemble Performance"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2026
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jack Knowles"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "won"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Christopher Abbott"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
+  - id: "playbill-pb-deathofasalesman-2026-03-08-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Ben Ahlers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "pb-deathofasalesman-2026-03-08"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadway-winter-garden-theatre-2026"
 source_material:
   work: null
   author: null
@@ -632,6 +902,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -798,9 +1071,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 6 wins, 3 nominations.
+Awards: 18 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Arthur Miller's Death of a Salesman | nominated |
 | 2026 | Best Revival of a Play | Arthur Miller's Death of a Salesman | won |
@@ -811,8 +1084,26 @@ Tony Awards: 6 wins, 3 nominations.
 | 2026 | Best Lighting Design of a Play | Jack Knowles | won |
 | 2026 | Best Sound Design of a Play | Mikaal Sulaiman | won |
 | 2026 | Best Direction of a Play | Joe Mantello | won |
+| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
+| 2026 | Outstanding Lighting Design of a Play | Jack Knowles | won |
+| 2026 | Outstanding Scenic Design of a Play | Chloe Lamford | won |
+| 2026 | Outstanding Lead Performance in a Play | Laurie Metcalf | nominated |
+| 2026 | Outstanding Lead Performance in a Play | Nathan Lane | nominated |
+| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 2026 | Distinguished Performance | Laurie Metcalf | nominated |
+| 2026 | Distinguished Performance | Christopher Abbott | nominated |
+| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
+| 2026 | Best Ensemble Performance | Death of a Salesman | won |
+| 2026 | Outstanding Lighting Design | Jack Knowles | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Play | Laurie Metcalf | won |
+| 2026 | Outstanding Featured Performer in a Broadway Play | Christopher Abbott | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | Nathan Lane | won |
+| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
+| 2026 | Outstanding Revival of a Play | Death of a Salesman | won |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Ben Ahlers | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -839,3 +1130,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

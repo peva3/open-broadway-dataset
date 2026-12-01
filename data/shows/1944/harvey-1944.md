@@ -341,7 +341,22 @@ wikipedia:
   summary: "Harvey is a 1944 play by the American playwright Mary Chase, who received the Pulitzer Prize for Drama for the work in 1945. It has been adapted for film and television several times, most notably in a 1950 film starring James Stewart and Josephine Hull."
   plot: "Elwood P. Dowd is an affable man who claims to have an unseen (and presumably imaginary) friend Harvey – whom Elwood describes as a six foot, three-and-one-half inch pookah (Chase uses the spelling p-o-o-k-a as noted especially by the character Wilson who is reading the definition from a dictionary on page 33 of Chase's playbook) resembling an anthropomorphic rabbit. Elwood introduces Harvey to everyone he meets. His social-climbing sister, Veta Simmons, increasingly finds his eccentric behavior embarrassing. She decides to have him committed to a sanitarium. When they arrive at the sanitarium, a comedy of errors ensues. When Veta confesses that she has seen Harvey too, the young Dr. Sanderson commits Veta instead of Elwood. But when the mistake comes out, the search is on for Elwood and his invisible companion.\nWhen Elwood shows up at the sanitarium looking for his lost friend Harvey, it seems that the mild-mannered Elwood has had a strange influence on the staff, including sanitarium director Dr. Chumley. Only just before Elwood is to be given an injection that will make him into a \"perfectly normal human being, and you know what bastards they are!\" (in the words of a taxi driver who has become involved in the proceedings) does Veta realize that she would rather have Elwood the same as he has always been – carefree and kind – even if it means living with Harvey."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322675-1945-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1945
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Mary Chase"
+    recipient_type: "person"
+    person_id: "75666"
+    productions:
+      - "Harvey"
+    production_ids:
+      - "bway-322675"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/harvey-48th-street-theatre-vault-0000000264"
 source_material:
   work: null
   author: null
@@ -357,7 +372,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -371,6 +385,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Harvey
@@ -514,7 +531,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1945 | Pulitzer Prize for Drama | Mary Chase | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -533,7 +556,6 @@ When Elwood shows up at the sanitarium looking for his lost friend Harvey, it se
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -541,3 +563,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Harvey (play)](https://en.wikipedia.org/wiki/Harvey_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

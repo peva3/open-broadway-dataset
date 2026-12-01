@@ -1034,6 +1034,351 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331104-2014-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2014
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sydney Lucas"
+    recipient_type: "person"
+    person_id: "102551"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Sam Gold"
+    recipient_type: "person"
+    person_id: "98086"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2014
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Fun Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2014
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2014
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2014
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Kai Harada"
+    recipient_type: "person"
+    person_id: "61692"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2014
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "John Clancy"
+    recipient_type: "person"
+    person_id: "57126"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Fun Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-best-musical-00"
+    award: "Best Musical"
+    year: 2014
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-best-musical-01"
+    award: "Best Musical"
+    year: 2014
+    category: "Best Musical"
+    result: "won"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Judy Kuhn"
+    recipient_type: "person"
+    person_id: "60797"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Sam Gold"
+    recipient_type: "person"
+    person_id: "98086"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2014
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sydney Lucas"
+    recipient_type: "person"
+    person_id: "102551"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-new-off-broadway-musical-00"
+    award: "Outstanding New Off-Broadway Musical"
+    year: 2014
+    category: "Outstanding New Off-Broadway Musical"
+    result: "won"
+    recipient: "Fun Home"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2014
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2014
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Michael Cerveris"
+    recipient_type: "person"
+    person_id: "78530"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2014-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2014
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Lisa Kron"
+    recipient_type: "person"
+    person_id: "68009"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2015-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2015
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Emily Skeggs"
+    recipient_type: "person"
+    person_id: "30781"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
+  - id: "playbill-331104-2015-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2015
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sydney Lucas"
+    recipient_type: "person"
+    person_id: "102551"
+    productions:
+      - "Fun Home"
+    production_ids:
+      - "bway-331104"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fun-home-circle-in-the-square-theatre-vault-0000014079"
 source_material:
   work: null
   author: null
@@ -1061,6 +1406,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1265,9 +1613,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 7 nominations.
+Awards: 10 wins, 25 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Musical) | Michael Cerveris | won |
 | 2015 | Actress (Musical) | Beth Malone | nominated |
@@ -1281,8 +1629,31 @@ Tony Awards: 5 wins, 7 nominations.
 | 2015 | Orchestrations | John Clancy | nominated |
 | 2015 | Original Musical Score | Fun Home | won |
 | 2015 | Scenic Design (Musical) | David Zinn | nominated |
+| 2014 | Outstanding Lyrics | Lisa Kron | nominated |
+| 2014 | Outstanding Featured Actress in a Musical | Sydney Lucas | nominated |
+| 2014 | Outstanding Director of a Musical | Sam Gold | nominated |
+| 2014 | Outstanding Musical | Fun Home | nominated |
+| 2014 | Outstanding Music | Jeanine Tesori | nominated |
+| 2014 | Outstanding Book of a Musical | Lisa Kron | nominated |
+| 2014 | Outstanding Sound Design of a Musical | Kai Harada | nominated |
+| 2014 | Outstanding Orchestrations | John Clancy | nominated |
+| 2015 | Distinguished Production of a Musical | Fun Home | nominated |
+| 2015 | Distinguished Performance | Judy Kuhn | nominated |
+| 2015 | Distinguished Performance | Michael Cerveris | nominated |
+| 2014 | Best Musical | Jeanine Tesori | won |
+| 2014 | Best Musical | Lisa Kron | won |
+| 2014 | Outstanding Featured Actress in a Musical | Judy Kuhn | nominated |
+| 2014 | Outstanding Director of a Musical | Sam Gold | nominated |
+| 2014 | Outstanding Featured Actress in a Musical | Sydney Lucas | nominated |
+| 2014 | Outstanding New Off-Broadway Musical | Fun Home | won |
+| 2014 | Outstanding Book of a Musical | Lisa Kron | nominated |
+| 2014 | Outstanding Actor in a Musical | Michael Cerveris | nominated |
+| 2014 | Outstanding New Score | Jeanine Tesori | nominated |
+| 2014 | Outstanding New Score | Lisa Kron | nominated |
+| 2015 | Theatre World Award | Emily Skeggs | won |
+| 2015 | Theatre World Award | Sydney Lucas | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1308,3 +1679,4 @@ Alison remembers a time when Bruce took her and her brothers on a trip to New Yo
 - `wikipedia` — [Fun Home (musical)](https://en.wikipedia.org/wiki/Fun_Home_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

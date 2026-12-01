@@ -583,6 +583,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-333320-2022-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-scenic-design-for-a-musical-00"
+    award: "Outstanding Scenic Design for a Musical"
+    year: 2022
+    category: "Outstanding Scenic Design for a Musical"
+    result: "won"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2022
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Bradley King"
+    recipient_type: "person"
+    person_id: "12615"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2022
+    category: "Outstanding Projection Design"
+    result: "won"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: "pbp-59studio"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2022
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Carmen Cusack"
+    recipient_type: "person"
+    person_id: "14609"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2022
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2022
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Bradley King"
+    recipient_type: "person"
+    person_id: "12615"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2022
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: "pbp-59studio"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
+  - id: "playbill-333320-2022-outstanding-projection-and-video-design-01"
+    award: "Outstanding Projection and Video Design"
+    year: 2022
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Benjamin Pearcy"
+    recipient_type: "person"
+    person_id: "9435"
+    productions:
+      - "Flying Over Sunset"
+    production_ids:
+      - "bway-333320"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/flying-over-sunsetvivian-beaumont-theater-2021-2022"
 source_material:
   work: null
   author: null
@@ -612,6 +747,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -827,16 +965,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Flying Over Sunset | nominated |
 | 2022 | Best Performance by an Actress in a Leading Role in a Musical | Carmen Cusack | nominated |
 | 2022 | Best Scenic Design of a Musical | Beowulf Boritt and 59 Productions | nominated |
 | 2022 | Best Lighting Design of a Musical | Bradley King | nominated |
+| 2022 | Outstanding Male Dancer in a Broadway Show | Tony Yazbeck | nominated |
+| 2022 | Outstanding Scenic Design for a Musical | Beowulf Boritt | won |
+| 2022 | Outstanding Lighting Design for a Musical | Bradley King | won |
+| 2022 | Outstanding Projection Design | 59 Studio | won |
+| 2022 | Outstanding Actress in a Musical | Carmen Cusack | nominated |
+| 2022 | Outstanding Scenic Design | Beowulf Boritt | nominated |
+| 2022 | Outstanding Lighting Design | Bradley King | nominated |
+| 2022 | Outstanding Projection and Video Design | 59 Studio | nominated |
+| 2022 | Outstanding Projection and Video Design | Benjamin Pearcy | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -864,3 +1011,4 @@ Flags: `return-engagement`
 - `wikipedia` — [Flying Over Sunset](https://en.wikipedia.org/wiki/Flying_Over_Sunset) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

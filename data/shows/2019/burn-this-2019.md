@@ -402,6 +402,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332492-2019-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2019
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brandon Uranowitz"
+    recipient_type: "person"
+    person_id: "12674"
+    productions:
+      - "Burn This"
+    production_ids:
+      - "bway-332492"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/burn-thishudson-theatre-2018-2019"
+  - id: "playbill-332492-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2019
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "David Binder"
+    recipient_type: "person"
+    person_id: "pbp-davidbinder"
+    productions:
+      - "Burn This"
+    production_ids:
+      - "bway-332492"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/burn-thishudson-theatre-2018-2019"
+  - id: "playbill-332492-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Adam Driver"
+    recipient_type: "person"
+    person_id: "771"
+    productions:
+      - "Burn This"
+    production_ids:
+      - "bway-332492"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/burn-thishudson-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -428,6 +473,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -583,15 +631,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Revival of a Play | Burn This | nominated |
 | 2019 | Best Performance by an Actor in a Leading Role in a Play | Adam Driver | nominated |
 | 2019 | Best Performance by an Actor in a Featured Role in a Play | Brandon Uranowitz | nominated |
+| 2019 | Outstanding Featured Actor in a Play | Brandon Uranowitz | nominated |
+| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | David Binder | nominated |
+| 2019 | Distinguished Performance | Adam Driver | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -612,3 +663,4 @@ The play begins shortly after the funeral of Robbie, a young, gay dancer who dro
 - `wikipedia` — [Burn This](https://en.wikipedia.org/wiki/Burn_This) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

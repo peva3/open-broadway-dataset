@@ -659,6 +659,36 @@ awards:
     note: "by Arthur Kopit. Produced by Lyn Austin, Oliver Smith, Joel Schenker, and Roger L. Stevens"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "playbill-323209-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Stacy Keach"
+    recipient_type: "person"
+    person_id: "100766"
+    productions:
+      - "Indians"
+    production_ids:
+      - "bway-323209"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/indians-brooks-atkinson-theatre-vault-0000008045"
+  - id: "playbill-323209-1970-best-american-play-00"
+    award: "Best American Play"
+    year: 1970
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Arthur Kopit"
+    recipient_type: "person"
+    person_id: "7119"
+    productions:
+      - "Indians"
+    production_ids:
+      - "bway-323209"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/indians-brooks-atkinson-theatre-vault-0000008045"
 source_material:
   work: null
   author: null
@@ -687,6 +717,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -884,15 +917,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1970 | Actor (Play) | Stacy Keach | nominated |
 | 1970 | Lighting Designer | Thomas Skelton | nominated |
 | 1970 | Play | Indians | nominated |
+| 1970 | Outstanding Performance | Stacy Keach | won |
+| 1970 | Best American Play | Arthur Kopit | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -918,3 +953,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Indians (play)](https://en.wikipedia.org/wiki/Indians_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

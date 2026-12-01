@@ -497,7 +497,67 @@ wikipedia:
   summary: "Execution of Justice is an ensemble play by Emily Mann chronicling the case of Dan White, who assassinated San Francisco mayor George Moscone and openly gay city supervisor Harvey Milk in November 1978. The play was originally commissioned by the Eureka Theatre Company, but premiered at Arena Stage on May 10, 1985.\nIn the play, the trial itself is on trial in the court of theater, and is found guilty of a miscarriage of justice. In the actual trial, White was convicted only of a lesser charge of voluntary manslaughter, rather than two counts of first-degree murder; he was sentenced to less than eight years in prison. The dialogue mentions the urban legend that White's defense strategy was primarily the so-called \"Twinkie defense\"—painting his junk food consumption as a significant factor in his capacity for murder.\nThe play's Broadway premiere was on March 13, 1986. John Spencer played the role of Dan White. Also among the cast were Wesley Snipes, Stanley Tucci, Mary McDonnell, and Earle Hyman. The set was designed by Ming Cho Lee, costumes by Jennifer von Mayrhauser, lighting by Pat Collins."
   plot: null
   awards_text: "Execution of Justice won the HBO New Plays USA award, the Helen Hayes Award, the Bay Area Critics Circle Award. It was nominated for a Drama Desk and Outer Critics Circle Award."
-awards: []
+awards:
+  - id: "playbill-323866-1986-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1986
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Execution of Justice"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Execution of Justice"
+    production_ids:
+      - "bway-323866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
+  - id: "playbill-323866-1986-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 1986
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Thomas Morse"
+    recipient_type: "person"
+    person_id: "104668"
+    productions:
+      - "Execution of Justice"
+    production_ids:
+      - "bway-323866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
+  - id: "playbill-323866-1986-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1986
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Pat Collins"
+    recipient_type: "person"
+    person_id: "86779"
+    productions:
+      - "Execution of Justice"
+    production_ids:
+      - "bway-323866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
+  - id: "playbill-323866-1986-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1986
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Ming Cho Lee"
+    recipient_type: "person"
+    person_id: "80250"
+    productions:
+      - "Execution of Justice"
+    production_ids:
+      - "bway-323866"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/execution-of-justice-virginia-theatre-vault-0000005245"
 source_material:
   work: null
   author: null
@@ -509,7 +569,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -526,6 +585,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Execution of Justice
@@ -718,7 +780,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Outstanding New Play | Execution of Justice | nominated |
+| 1986 | Outstanding Music in a Play | Thomas Morse | nominated |
+| 1986 | Outstanding Lighting Design | Pat Collins | won |
+| 1986 | Outstanding Set Design | Ming Cho Lee | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -734,10 +805,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Execution of Justice](https://en.wikipedia.org/wiki/Execution_of_Justice) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

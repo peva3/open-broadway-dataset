@@ -348,6 +348,36 @@ awards:
     note: "by Peter Nichols. Produced by Circle in the Square, Ltd"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323612-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "The National Health"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The National Health"
+    production_ids:
+      - "bway-323612"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-national-health-circle-in-the-square-theatre-vault-0000003299"
+  - id: "playbill-323612-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Louis Beachner"
+    recipient_type: "person"
+    person_id: "68994"
+    productions:
+      - "The National Health"
+    production_ids:
+      - "bway-323612"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-national-health-circle-in-the-square-theatre-vault-0000003299"
 source_material:
   work: null
   author: null
@@ -378,6 +408,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -531,15 +564,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Play) | Leonard Frey | nominated |
 | 1975 | Director (Play) | Arvin Brown | nominated |
 | 1975 | Play | The National Health | nominated |
+| 1975 | Outstanding New Play (Foreign) | The National Health | nominated |
+| 1975 | Outstanding Featured Actor in a Play | Louis Beachner | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -566,3 +601,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The National Health](https://en.wikipedia.org/wiki/The_National_Health) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

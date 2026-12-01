@@ -1088,6 +1088,81 @@ awards:
     note: "Produced by Leland Hayward, Oscar Hammerstein II, Joshua Logan and Richard Rodgers"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "playbill-7271-1949-best-musical-00"
+    award: "Best Musical"
+    year: 1949
+    category: "Best Musical"
+    result: "won"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
+  - id: "playbill-7271-1949-best-musical-01"
+    award: "Best Musical"
+    year: 1949
+    category: "Best Musical"
+    result: "won"
+    recipient: "Oscar Hammerstein II"
+    recipient_type: "person"
+    person_id: "86224"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
+  - id: "playbill-7271-1950-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1950
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Joshua Logan"
+    recipient_type: "person"
+    person_id: "60363"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
+  - id: "playbill-7271-1950-pulitzer-prize-for-drama-01"
+    award: "Pulitzer Prize for Drama"
+    year: 1950
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Richard Rodgers"
+    recipient_type: "person"
+    person_id: "93093"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
+  - id: "playbill-7271-1950-pulitzer-prize-for-drama-02"
+    award: "Pulitzer Prize for Drama"
+    year: 1950
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Oscar Hammerstein II"
+    recipient_type: "person"
+    person_id: "86224"
+    productions:
+      - "South Pacific"
+    production_ids:
+      - "bway-7271"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/south-pacific-majestic-theatre-vault-0000007854"
 source_material:
   work: null
   author: null
@@ -1115,6 +1190,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1388,9 +1466,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 10 wins, 0 nominations.
+Awards: 15 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Scenic Designer | Jo Mielziner | won |
 | 1950 | Actor (Musical) | Ezio Pinza | won |
@@ -1402,8 +1480,13 @@ Tony Awards: 10 wins, 0 nominations.
 | 1950 | Musical | South Pacific | won |
 | 1950 | Original Musical Score | Richard Rodgers | won |
 | 1950 | Producer (Musical) | South Pacific | won |
+| 1949 | Best Musical | Richard Rodgers | won |
+| 1949 | Best Musical | Oscar Hammerstein II | won |
+| 1950 | Pulitzer Prize for Drama | Joshua Logan | won |
+| 1950 | Pulitzer Prize for Drama | Richard Rodgers | won |
+| 1950 | Pulitzer Prize for Drama | Oscar Hammerstein II | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1434,3 +1517,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [South Pacific (musical)](https://en.wikipedia.org/wiki/South_Pacific_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

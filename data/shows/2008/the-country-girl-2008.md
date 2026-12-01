@@ -390,7 +390,37 @@ wikipedia:
   summary: "The Country Girl may refer to:\n\nThe Country Girl (1766 play), a play by David Garrick\nThe Country Girl (1915 film), a 1915 silent film, based on the Garrick play\nThe Country Girl (1950 play), a play by Clifford Odets\nThe Country Girl (1954 film), a 1954 film based on the Odets play, starring Bing Crosby and Grace Kelly\nThe Country Girl (Hallmark), a 1974 presentation in the Hallmark Hall of Fame based on the Odets play\nThe Country Girls,   Edna O'Brien's first novel  1960"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11396-2008-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2008
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Frances McDormand"
+    recipient_type: "person"
+    person_id: "34748"
+    productions:
+      - "The Country Girl"
+    production_ids:
+      - "bway-11396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-country-girl-bernard-b-jacobs-theatre-vault-0000010171"
+  - id: "playbill-11396-2008-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2008
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Country Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Country Girl"
+    production_ids:
+      - "bway-11396"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-country-girl-bernard-b-jacobs-theatre-vault-0000010171"
 source_material:
   work: null
   author: null
@@ -402,7 +432,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -419,6 +448,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Country Girl
@@ -589,7 +621,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2008 | Outstanding Actress in a Play | Frances McDormand | nominated |
+| 2008 | Outstanding Revival of a Play | The Country Girl | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -605,10 +644,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Country Girl](https://en.wikipedia.org/wiki/The_Country_Girl) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

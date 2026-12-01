@@ -298,6 +298,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323585-1977-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1977
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Liv Ullmann"
+    recipient_type: "person"
+    person_id: "68117"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-323585"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-imperial-theatre-vault-0000006042"
 source_material:
   work: null
   author: null
@@ -324,6 +339,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,14 +495,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Play) | Liv Ullmann | nominated |
 | 1977 | Actress (Featured Role – Play) | Mary McCarty | nominated |
+| 1977 | Outstanding Actress in a Play | Liv Ullmann | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -508,3 +527,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

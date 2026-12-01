@@ -752,7 +752,22 @@ wikipedia:
   summary: "1600 Pennsylvania Avenue is a 1976 musical with music by Leonard Bernstein and book and lyrics by Alan Jay Lerner. It is considered to be a legendary Broadway flop, running only seven performances. It was Bernstein's last original score for Broadway."
   plot: "Philadelphia:\n\nA theater group is rehearsing a play.  The time of the rehearsal is the present, and the time of the play being rehearsed is 1792 to 1902.  The play being rehearsed is a history of the White House and the servants who serve the President.  One actor plays all the Presidents, and one actress plays all the First Ladies.  The main serving staff are the African-American characters of Lud Simmons and Seena. Three generations of adult and young Lud's are played by the same two actors. Lud is an escaped slave who later marries Seena.  The events covered in the play include the selection of a new capital city, the Burning of Washington in 1814, the prelude to the U.S. Civil War, the Impeachment of Andrew Johnson, the 1876 presidential election, and the administration of Chester Alan Arthur.  In between rehearsing the various scenes, the actors offer commentary and reflect on the past injustices suffered by black people throughout the time period covered by the play.  This culminates in the Actor Playing the President and the Actor Playing Lud refusing to continue rehearsing the show.  After reflection, the Actor Playing the President realizes all he wanted was to feel proud of his country and that he loves this land.\nNew York:\n\nThe four main cast members address the audience and inform them that the play covers the first one hundred years of the White House.  They say America is a play that is always in rehearsal, undergoing revisions and improvements.  The plot then covers the same historical material as the Philadelphia version; however, the actors' commentary is entirely removed."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-7192-1976-outstanding-music-and-lyrics-00"
+    award: "Outstanding Music and Lyrics"
+    year: 1976
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Leonard Bernstein"
+    recipient_type: "person"
+    person_id: "66345"
+    productions:
+      - "1600 Pennsylvania Avenue"
+    production_ids:
+      - "bway-7192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/1600-pennsylvania-avenue-mark-hellinger-theatre-vault-0000005790"
 source_material:
   work: null
   author: null
@@ -766,7 +781,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -780,6 +794,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # 1600 Pennsylvania Avenue
@@ -1003,7 +1020,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1976 | Outstanding Music and Lyrics | Leonard Bernstein | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1025,7 +1048,6 @@ The four main cast members address the audience and inform them that the play co
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -1033,3 +1055,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [1600 Pennsylvania Avenue (musical)](https://en.wikipedia.org/wiki/1600_Pennsylvania_Avenue_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

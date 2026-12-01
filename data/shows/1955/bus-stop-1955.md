@@ -265,6 +265,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322901-1955-best-american-play-00"
+    award: "Best American Play"
+    year: 1955
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "William Inge"
+    recipient_type: "person"
+    person_id: "110894"
+    productions:
+      - "Bus Stop"
+    production_ids:
+      - "bway-322901"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641"
+  - id: "playbill-322901-1955-special-award-00"
+    award: "Special Award"
+    year: 1955
+    category: "Special Award"
+    result: "won"
+    recipient: "Crahan Denton"
+    recipient_type: "person"
+    person_id: "19947"
+    productions:
+      - "Bus Stop"
+    production_ids:
+      - "bway-322901"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bus-stop-music-box-theatre-vault-0000002641"
 source_material:
   work: null
   author: null
@@ -294,6 +324,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -425,16 +458,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actress (Featured Role – Play) | Elaine Stritch | nominated |
 | 1956 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1956 | Play | Bus Stop | nominated |
 | 1956 | Scenic Designer | Boris Aronson | nominated |
+| 1955 | Best American Play | William Inge | nominated |
+| 1955 | Special Award | Crahan Denton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -460,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bus Stop (play)](https://en.wikipedia.org/wiki/Bus_Stop_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

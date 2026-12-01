@@ -813,7 +813,7 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+No award nominations or wins recorded for this production.
 
 ## Adaptations and Recordings
 

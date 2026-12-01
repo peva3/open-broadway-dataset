@@ -497,7 +497,112 @@ wikipedia:
   summary: "The 1940's Radio Hour is a musical by Walton Jones. Using popular songs from the 1940s, it portrays the final holiday broadcast of the Mutual Manhattan Variety Cavalcade on the New York radio station WOV in December 1942.  The show opened at St. James Theatre on October 7, 1979 after 14 previews and closed on January 6, 1980 after 105 shows."
   plot: "A little New York City radio station called WOV records a broadcast for American soldiers serving overseas in World War II. The narrative concerns the harassed producer, the drunken lead singer, the second banana who dreams of singing a ballad, the delivery boy who wants a chance in front of the mic, and the young trumpet player who chooses a fighter plane over Glenn Miller."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-6268-1980-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1980
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "The 1940's Radio Hour"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Crissy Wilzak"
+    recipient_type: "person"
+    person_id: "pbp-crissywilzak"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1980
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Joe Grifasi"
+    recipient_type: "person"
+    person_id: "56336"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1980
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Walton Jones"
+    recipient_type: "person"
+    person_id: "109383"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1980
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Jeff Keller"
+    recipient_type: "person"
+    person_id: "54188"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
+  - id: "playbill-6268-1980-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1980
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Stephen James"
+    recipient_type: "person"
+    person_id: "pbp-stephenjames"
+    productions:
+      - "The 1940's Radio Hour"
+    production_ids:
+      - "bway-6268"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-1940s-radio-hour-st-james-theatre-vault-0000004186"
 source_material:
   work: null
   author: null
@@ -510,7 +615,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -524,6 +628,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The 1940's Radio Hour
@@ -708,7 +815,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 6 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Outstanding Musical | The 1940's Radio Hour | nominated |
+| 1980 | Outstanding Featured Actress in a Musical | Crissy Wilzak | nominated |
+| 1980 | Outstanding Costume Design | William Ivey Long | nominated |
+| 1980 | Outstanding Featured Actor in a Musical | Joe Grifasi | nominated |
+| 1980 | Outstanding Director of a Musical | Walton Jones | nominated |
+| 1980 | Outstanding Featured Actor in a Musical | Jeff Keller | nominated |
+| 1980 | Theatre World Award | Stephen James | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -724,7 +843,6 @@ A little New York City radio station called WOV records a broadcast for American
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -732,3 +850,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The 1940's Radio Hour](https://en.wikipedia.org/wiki/The_1940%27s_Radio_Hour) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

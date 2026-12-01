@@ -1605,6 +1605,456 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332088-2018-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2018
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ashley Park"
+    recipient_type: "person"
+    person_id: "7486"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2018
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Mean Girls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2018
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Josh Marquette"
+    recipient_type: "person"
+    person_id: "60315"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2018
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Mean Girls"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2018
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Tina Fey"
+    recipient_type: "person"
+    person_id: "105127"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2018
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Nell Benjamin"
+    recipient_type: "person"
+    person_id: "84197"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Grey Henson"
+    recipient_type: "person"
+    person_id: "42111"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ashley Park"
+    recipient_type: "person"
+    person_id: "7486"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kate Rockwell"
+    recipient_type: "person"
+    person_id: "62118"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2018
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-projection-design-01"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Adam Young"
+    recipient_type: "person"
+    person_id: "840"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2018
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ashley Park"
+    recipient_type: "person"
+    person_id: "7486"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Nell Benjamin"
+    recipient_type: "person"
+    person_id: "84197"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-02"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Lorne Michaels"
+    recipient_type: "person"
+    person_id: "68708"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-03"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Tina Fey"
+    recipient_type: "person"
+    person_id: "105127"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-production-of-a-broadway-or-off-broadway-musical-04"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Jeff Richmond"
+    recipient_type: "person"
+    person_id: "54217"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Taylor Louderman"
+    recipient_type: "person"
+    person_id: "103140"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-projection-design-01"
+    award: "Outstanding Projection Design"
+    year: 2018
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Adam Young"
+    recipient_type: "person"
+    person_id: "840"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2018
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Lorne Michaels"
+    recipient_type: "person"
+    person_id: "68708"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Erika Henningsen"
+    recipient_type: "person"
+    person_id: "31356"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2018
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Tina Fey"
+    recipient_type: "person"
+    person_id: "105127"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Taylor Louderman"
+    recipient_type: "person"
+    person_id: "103140"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kerry Butler"
+    recipient_type: "person"
+    person_id: "63562"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ashley Park"
+    recipient_type: "person"
+    person_id: "7486"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
+  - id: "playbill-332088-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "Mean Girls"
+    production_ids:
+      - "bway-332088"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mean-girlsaugust-wilson-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -1632,6 +2082,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1920,9 +2373,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 12 nominations.
+Awards: 3 wins, 39 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Musical) | Taylor Louderman | nominated |
 | 2018 | Actor (Featured Role – Musical) | Grey Henson | nominated |
@@ -1936,8 +2389,38 @@ Tony Awards: 0 wins, 12 nominations.
 | 2018 | Original Musical Score | Mean Girls | nominated |
 | 2018 | Scenic Design (Musical) | Scott Pask, Finn Ross & Adam Young | nominated |
 | 2018 | Sound Design (Musical) | Brian Ronan | nominated |
+| 2018 | Outstanding Choreography in a Broadway Show | Casey Nicholaw | nominated |
+| 2018 | Outstanding Female Dancer in a Broadway Show | Ashley Park | nominated |
+| 2018 | Outstanding Ensemble in a Broadway Show | Mean Girls | won |
+| 2018 | Outstanding Wig and Hair Design | Josh Marquette | nominated |
+| 2018 | Outstanding Musical | Mean Girls | nominated |
+| 2018 | Outstanding Book of a Musical | Tina Fey | won |
+| 2018 | Outstanding Lyrics | Nell Benjamin | nominated |
+| 2018 | Outstanding Featured Actor in a Musical | Grey Henson | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Ashley Park | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Kate Rockwell | nominated |
+| 2018 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2018 | Outstanding Projection Design | Finn Ross | nominated |
+| 2018 | Outstanding Projection Design | Adam Young | nominated |
+| 2018 | Outstanding Costume Design of a Musical | Gregg Barnes | nominated |
+| 2018 | Distinguished Performance | Ashley Park | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Casey Nicholaw | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Nell Benjamin | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Lorne Michaels | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Tina Fey | nominated |
+| 2018 | Outstanding Production of a Broadway or Off-Broadway Musical | Jeff Richmond | nominated |
+| 2018 | Distinguished Performance | Taylor Louderman | nominated |
+| 2018 | Outstanding Projection Design | Finn Ross | nominated |
+| 2018 | Outstanding Projection Design | Adam Young | nominated |
+| 2018 | Outstanding New Broadway Musical | Lorne Michaels | nominated |
+| 2018 | Outstanding Actress in a Musical | Erika Henningsen | nominated |
+| 2018 | Outstanding Book of a Musical | Tina Fey | won |
+| 2018 | Outstanding Actress in a Musical | Taylor Louderman | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Kerry Butler | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Ashley Park | nominated |
+| 2018 | Outstanding Director of a Musical | Casey Nicholaw | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1964,3 +2447,4 @@ After the winter break, Cady is the new "Queen Bee", leading Karen and Gretchen 
 - `wikipedia` — [Mean Girls (musical)](https://en.wikipedia.org/wiki/Mean_Girls_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -455,6 +455,51 @@ awards:
     note: "Produced by Circle in the Square Theatre, Theodore Mann, Josephine R. Abady, Robert Bennett"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-324424-1995-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1995
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Anthony LaPaglia"
+    recipient_type: "person"
+    person_id: "6199"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-324424"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234"
+  - id: "playbill-324424-1995-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1995
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Mercedes Ruehl"
+    recipient_type: "person"
+    person_id: "78215"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-324424"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234"
+  - id: "playbill-324424-1995-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1995
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anthony LaPaglia"
+    recipient_type: "person"
+    person_id: "6199"
+    productions:
+      - "The Rose Tattoo"
+    production_ids:
+      - "bway-324424"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rose-tattoo-circle-in-the-square-theatre-vault-0000003234"
 source_material:
   work: null
   author: null
@@ -483,6 +528,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -660,13 +708,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Revival (Play) | The Rose Tattoo | nominated |
+| 1995 | Outstanding Featured Actor in a Play | Anthony LaPaglia | nominated |
+| 1995 | Outstanding Actress in a Play | Mercedes Ruehl | nominated |
+| 1995 | Theatre World Award | Anthony LaPaglia | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -689,3 +740,4 @@ No plot summary recorded.
 - `wikipedia` — [The Rose Tattoo](https://en.wikipedia.org/wiki/The_Rose_Tattoo) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

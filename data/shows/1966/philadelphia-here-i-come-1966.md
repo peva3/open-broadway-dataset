@@ -349,6 +349,51 @@ awards:
     note: "By Brian Friel. Produced by the David Merrick Arts Foundation"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1966/category/any/show/any/"
+  - id: "playbill-321544-1966-best-play-00"
+    award: "Best Play"
+    year: 1966
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Brian Friel"
+    recipient_type: "person"
+    person_id: "12854"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499"
+  - id: "playbill-321544-1966-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1966
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Patrick Bedford"
+    recipient_type: "person"
+    person_id: "87146"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499"
+  - id: "playbill-321544-1966-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1966
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Donal Donnelly"
+    recipient_type: "person"
+    person_id: "24155"
+    productions:
+      - "Philadelphia, Here I Come!"
+    production_ids:
+      - "bway-321544"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/philadelphia-here-i-come-helen-hayes-theatre-vault-0000004499"
 source_material:
   work: null
   author: null
@@ -375,6 +420,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -510,17 +558,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1966 | Actor (Play) | Donal Donnelly and Patrick Bedford | nominated |
 | 1966 | Actor (Featured Role – Play) | Eamon Kelly | nominated |
 | 1966 | Actress (Featured Role – Play) | Mairin D. O'Sullivan | nominated |
 | 1966 | Director (Play) | Hilton Edwards | nominated |
 | 1966 | Play | Philadelphia, Here I Come! | nominated |
+| 1966 | Best Play | Brian Friel | nominated |
+| 1966 | Outstanding Performance | Patrick Bedford | won |
+| 1966 | Outstanding Performance | Donal Donnelly | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -549,3 +600,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Philadelphia, Here I Come!](https://en.wikipedia.org/wiki/Philadelphia%2C_Here_I_Come%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

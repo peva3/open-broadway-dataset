@@ -1049,6 +1049,111 @@ awards:
     note: "Producers: James L. Nederlander, Clear Channel Entertainment, Kenneth Greenblatt, Terry Allen Kramer, Martin Richards"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-3779-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2005
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2005
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2005
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2005
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
+  - id: "playbill-3779-2005-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2005
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "La Cage aux Folles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "La Cage aux Folles"
+    production_ids:
+      - "bway-3779"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/la-cage-aux-folles-marquis-theatre-vault-0000008182"
 source_material:
   work: null
   author: null
@@ -1076,6 +1181,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1360,16 +1468,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 7 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Musical) | Gary Beach | nominated |
 | 2005 | Choreographer | Jerry Mitchell | won |
 | 2005 | Costume Design (Musical) | William Ivey Long | nominated |
 | 2005 | Revival (Musical) | La Cage aux Folles | won |
+| 2005 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2005 | Outstanding Revival of a Musical | La Cage aux Folles | won |
+| 2005 | Outstanding Choreography | Jerry Mitchell | won |
+| 2005 | Distinguished Revival of a Musical | La Cage aux Folles | won |
+| 2005 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2005 | Outstanding Choreography | Jerry Mitchell | won |
+| 2005 | Outstanding Revival of a Musical | La Cage aux Folles | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1396,3 +1511,4 @@ Back at the apartment, the Dindons plead with their daughter to abandon her …
 - `wikipedia` — [La Cage aux Folles (musical)](https://en.wikipedia.org/wiki/La_Cage_aux_Folles_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -387,6 +387,21 @@ awards:
     note: "by David Hare. Produced by Joseph Papp"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-323799-1983-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1983
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "David Hare"
+    recipient_type: "person"
+    person_id: "21818"
+    productions:
+      - "Plenty"
+    production_ids:
+      - "bway-323799"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plenty-plymouth-theatre-vault-0000009568"
 source_material:
   work: null
   author: null
@@ -414,6 +429,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -573,16 +591,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Play) | Edward Herrmann | nominated |
 | 1983 | Actress (Play) | Kate Nelligan | nominated |
 | 1983 | Actor (Featured Role – Play) | George N. Martin | nominated |
 | 1983 | Play | Plenty | nominated |
+| 1983 | Best Foreign Play | David Hare | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -607,3 +626,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plenty (play)](https://en.wikipedia.org/wiki/Plenty_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

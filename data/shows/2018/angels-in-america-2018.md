@@ -978,7 +978,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Play) | Andrew Garfield | won |
 | 2018 | Actor (Featured Role – Play) | Nathan Lane | won |
@@ -992,7 +992,7 @@ Tony Awards: 3 wins, 8 nominations.
 | 2018 | Scenic Design (Play) | Ian MacNeil and Edward Pierce | nominated |
 | 2018 | Sound Design (Play) | Ian Dickinson for Autograph | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

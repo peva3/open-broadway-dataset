@@ -357,6 +357,96 @@ awards:
     note: "Produced by Roundabout Theater Co., and Todd Haimes"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-311781-1993-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1993
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Anna Christie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
+  - id: "playbill-311781-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
+  - id: "playbill-311781-1993-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1993
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
+  - id: "playbill-311781-1993-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1993
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Anna Christie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
+  - id: "playbill-311781-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Liam Neeson"
+    recipient_type: "person"
+    person_id: "67111"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
+  - id: "playbill-311781-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Natasha Richardson"
+    recipient_type: "person"
+    person_id: "83880"
+    productions:
+      - "Anna Christie"
+    production_ids:
+      - "bway-311781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/anna-christie-criterion-center-stage-right-vault-0000003832"
 source_material:
   work: null
   author: null
@@ -384,6 +474,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,17 +632,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 6 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Play) | Liam Neeson | nominated |
 | 1993 | Actress (Play) | Natasha Richardson | nominated |
 | 1993 | Actress (Featured Role – Play) | Anne Meara | nominated |
 | 1993 | Director (Play) | David Leveaux | nominated |
 | 1993 | Revival | Anna Christie | won |
+| 1993 | Outstanding Revival of a Play | Anna Christie | won |
+| 1993 | Outstanding Actress in a Play | Natasha Richardson | nominated |
+| 1993 | Outstanding Debut Performance | Natasha Richardson | won |
+| 1993 | Outstanding Revival of a Play | Anna Christie | won |
+| 1993 | Theatre World Award | Liam Neeson | won |
+| 1993 | Theatre World Award | Natasha Richardson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -571,3 +670,4 @@ Anna Christie is the story of a former prostitute who falls in love, but runs in
 - `wikipedia` — [Anna Christie](https://en.wikipedia.org/wiki/Anna_Christie) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

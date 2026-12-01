@@ -263,6 +263,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "playbill-322771-1950-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1950
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "T.S. Eliot"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Cocktail Party"
+    production_ids:
+      - "bway-322771"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cocktail-party-henry-millers-theatre-vault-0000013155"
+  - id: "playbill-322771-1950-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1950
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "The Cocktail Party"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Cocktail Party"
+    production_ids:
+      - "bway-322771"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-cocktail-party-henry-millers-theatre-vault-0000013155"
 source_material:
   work: null
   author: null
@@ -292,6 +322,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -422,14 +455,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 4 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1950 | Play | The Cocktail Party | won |
 | 1950 | Producer (Play) | Gilbert Miller | won |
+| 1950 | Best Foreign Play | T.S. Eliot | won |
+| 1950 | Outstanding Play | The Cocktail Party | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -457,3 +492,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cocktail Party](https://en.wikipedia.org/wiki/The_Cocktail_Party) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -255,7 +255,82 @@ wikipedia:
   summary: "Present Laughter is a comic play written by Noël Coward in 1939, but not produced until 1942, because the Second World War began while it was in rehearsal, and the West End theatres closed. The title is drawn from a song in Shakespeare's Twelfth Night that urges carpe diem (\"present mirth hath present laughter\"). The play has been frequently revived in Britain, the US and beyond.\nThe plot depicts a few days in the life of the successful and self-obsessed light comedy actor Garry Essendine as he prepares to travel for a touring commitment in Africa. Amid a series of events bordering on farce, Garry has to deal with women who want to seduce him, placate both his long-suffering secretary and his wife, cope with a crazed young playwright, and overcome his impending mid-life crisis (he has recently turned forty). The character is a caricature of the author's real-life persona, as Coward acknowledged.\nCoward starred as Garry during the original run, which began with a long provincial tour to accommodate wartime audiences. He reprised the role in the first British revival and later in the United States and Paris. Subsequent productions have featured Albert Finney, Peter O'Toole, Donald …"
   plot: "All three acts of the play are set in Garry Essendine's London flat. He is a successful West End actor, who has just turned forty."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324318-1983-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1983
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Present Laughter"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-circle-in-the-square-theatre-vault-0000003269"
+  - id: "playbill-324318-1983-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1983
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Marjorie Kellogg"
+    recipient_type: "person"
+    person_id: "74422"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-circle-in-the-square-theatre-vault-0000003269"
+  - id: "playbill-324318-1983-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1983
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Dana Ivey"
+    recipient_type: "person"
+    person_id: "20792"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-circle-in-the-square-theatre-vault-0000003269"
+  - id: "playbill-324318-1983-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1983
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "George C. Scott"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-circle-in-the-square-theatre-vault-0000003269"
+  - id: "playbill-324318-1983-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1983
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "Present Laughter"
+    production_ids:
+      - "bway-324318"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/present-laughter-circle-in-the-square-theatre-vault-0000003269"
 source_material:
   work: null
   author: null
@@ -267,7 +342,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -281,6 +355,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Present Laughter
@@ -418,7 +495,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1983 | Outstanding Revival | Present Laughter | nominated |
+| 1983 | Outstanding Set Design | Marjorie Kellogg | nominated |
+| 1983 | Outstanding Featured Actress in a Play | Dana Ivey | nominated |
+| 1983 | Outstanding Director of a Play | George C. Scott | nominated |
+| 1983 | Outstanding Featured Actor in a Play | Nathan Lane | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -433,7 +520,6 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -441,3 +527,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Present Laughter](https://en.wikipedia.org/wiki/Present_Laughter) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

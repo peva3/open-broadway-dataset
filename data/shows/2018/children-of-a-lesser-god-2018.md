@@ -422,6 +422,96 @@ awards:
     note: "Author: Lucy Kirkwood Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, The Royal Court Theatre, Vicky Featherstone, Lucy Davies"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-331134-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Hal Luftig"
+    recipient_type: "person"
+    person_id: "42913"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
+  - id: "playbill-331134-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Kenny Leon"
+    recipient_type: "person"
+    person_id: "63500"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
+  - id: "playbill-331134-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Joshua Jackson"
+    recipient_type: "person"
+    person_id: "60360"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
+  - id: "playbill-331134-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lauren Ridloff"
+    recipient_type: "person"
+    person_id: "65094"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
+  - id: "playbill-331134-2018-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2018
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Lauren Ridloff"
+    recipient_type: "person"
+    person_id: "65094"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
+  - id: "playbill-331134-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Lauren Ridloff"
+    recipient_type: "person"
+    person_id: "65094"
+    productions:
+      - "Children of a Lesser God"
+    production_ids:
+      - "bway-331134"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/children-of-a-lesser-god-studio-54-2017-2018"
 source_material:
   work: null
   author: null
@@ -449,6 +539,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -615,15 +708,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Play) | Lauren Ridloff | nominated |
 | 2018 | Actress (Featured Role – Play) | Deborah Findlay | nominated |
 | 2018 | Play | The Children | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Hal Luftig | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Kenny Leon | nominated |
+| 2018 | Distinguished Performance | Joshua Jackson | nominated |
+| 2018 | Distinguished Performance | Lauren Ridloff | nominated |
+| 2018 | Outstanding Actress in a Play | Lauren Ridloff | nominated |
+| 2018 | Outstanding Debut Performance | Lauren Ridloff | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -645,3 +744,4 @@ No plot summary recorded.
 - `wikipedia` — [Children of a Lesser God (play)](https://en.wikipedia.org/wiki/Children_of_a_Lesser_God_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

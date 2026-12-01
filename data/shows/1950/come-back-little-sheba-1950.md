@@ -260,6 +260,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1950/category/any/show/any/"
+  - id: "playbill-322774-1950-special-award-00"
+    award: "Special Award"
+    year: 1950
+    category: "Special Award"
+    result: "won"
+    recipient: "Daniel Reed"
+    recipient_type: "person"
+    person_id: "21049"
+    productions:
+      - "Come Back, Little Sheba"
+    production_ids:
+      - "bway-322774"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-back-little-sheba-booth-theatre-vault-0000001757"
 source_material:
   work: null
   author: null
@@ -287,6 +302,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -415,14 +433,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 3 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1950 | Actor (Play) | Sidney Blackmer | won |
 | 1950 | Actress (Play) | Shirley Booth | won |
+| 1950 | Special Award | Daniel Reed | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -451,3 +470,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Come Back, Little Sheba (play)](https://en.wikipedia.org/wiki/Come_Back%2C_Little_Sheba_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

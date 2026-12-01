@@ -336,7 +336,67 @@ wikipedia:
   summary: "Birthday Candles is a play by Noah Haidle following a woman recreating the same birthday cake every year from age 17 to 101. Originally scheduled to open on Broadway in 2020, it was delayed due to the COVID-19 pandemic, eventually running at the American Airlines Theatre March through May 2022. It has been performed internationally and was nominated for two Outer Critics Circle Awards."
   plot: "Ernestine Ashworth recreates the same birthday cake each year as she ages from 17 to 101 without any external signs of aging. The actress playing Ashworth is on stage for the entire show. It is 90 minutes long, with no intermission."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333148-2022-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2022
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Birthday Candles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Birthday Candles"
+    production_ids:
+      - "bway-333148"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
+  - id: "playbill-333148-2022-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2022
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Debra Messing"
+    recipient_type: "person"
+    person_id: "22740"
+    productions:
+      - "Birthday Candles"
+    production_ids:
+      - "bway-333148"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
+  - id: "playbill-333148-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Enrico Colantoni"
+    recipient_type: "person"
+    person_id: "31054"
+    productions:
+      - "Birthday Candles"
+    production_ids:
+      - "bway-333148"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
+  - id: "playbill-333148-2022-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2022
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Crystal Finn"
+    recipient_type: "person"
+    person_id: "20076"
+    productions:
+      - "Birthday Candles"
+    production_ids:
+      - "bway-333148"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/birthday-candlesamerican-airlines-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -348,7 +408,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
 sources:
   - id: "obd-ibdb-2020"
@@ -366,6 +425,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Birthday Candles
@@ -528,7 +590,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding New Broadway Play | Birthday Candles | nominated |
+| 2022 | Outstanding Actress in a Play | Debra Messing | nominated |
+| 2022 | Theatre World Award | Enrico Colantoni | won |
+| 2022 | Theatre World Award | Crystal Finn | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -543,7 +614,6 @@ Ernestine Ashworth recreates the same birthday cake each year as she ages from 1
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
 
 Flags: `return-engagement`
@@ -553,3 +623,4 @@ Flags: `return-engagement`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Birthday Candles](https://en.wikipedia.org/wiki/Birthday_Candles) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

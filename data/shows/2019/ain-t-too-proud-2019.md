@@ -969,6 +969,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332192-2019-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2019
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2019
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Ain't Too Proud—The Life and Times of the Temptations"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Ephraim Sykes"
+    recipient_type: "person"
+    person_id: "31084"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2019
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jeremy Pope"
+    recipient_type: "person"
+    person_id: "54746"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2019
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Dominique Morisseau"
+    recipient_type: "person"
+    person_id: "23891"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-production-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Dominique Morisseau"
+    recipient_type: "person"
+    person_id: "23891"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jeremy Pope"
+    recipient_type: "person"
+    person_id: "54746"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ephraim Sykes"
+    recipient_type: "person"
+    person_id: "31084"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2019
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2019
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
+  - id: "playbill-332192-2019-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2019
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Ephraim Sykes"
+    recipient_type: "person"
+    person_id: "31084"
+    productions:
+      - "Ain't Too Proud—The Life and Times of the Temptations"
+    production_ids:
+      - "bway-332192"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/aint-too-proudthe-life-and-times-of-the-temptationsimperial-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -996,6 +1161,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1231,9 +1399,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 11 nominations.
+Awards: 2 wins, 21 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Musical | Ain’t Too Proud - The Life and Times of the Temptations | nominated |
 | 2019 | Best Book of a Musical | Ain’t Too Proud - The Life and Times of the Temptations | nominated |
@@ -1247,8 +1415,19 @@ Tony Awards: 1 win, 11 nominations.
 | 2019 | Best Direction of a Musical | Des McAnuff | nominated |
 | 2019 | Best Choreography | Sergio Trujillo | won |
 | 2019 | Best Orchestrations | Harold Wheeler | nominated |
+| 2019 | Outstanding Choreography in a Broadway Show | Sergio Trujillo | nominated |
+| 2019 | Outstanding Ensemble in a Broadway Show | Ain't Too Proud—The Life and Times of the Temptations | nominated |
+| 2019 | Outstanding Male Dancer in a Broadway Show | Ephraim Sykes | won |
+| 2019 | Outstanding Male Dancer in a Broadway Show | Jeremy Pope | nominated |
+| 2019 | Outstanding Book of a Musical | Dominique Morisseau | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Musical | Dominique Morisseau | nominated |
+| 2019 | Distinguished Performance | Jeremy Pope | nominated |
+| 2019 | Distinguished Performance | Ephraim Sykes | nominated |
+| 2019 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 2019 | Outstanding Choreographer | Sergio Trujillo | nominated |
+| 2019 | Outstanding Featured Actor in a Musical | Ephraim Sykes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1273,3 +1452,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ain't Too Proud](https://en.wikipedia.org/wiki/Ain%27t_Too_Proud) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

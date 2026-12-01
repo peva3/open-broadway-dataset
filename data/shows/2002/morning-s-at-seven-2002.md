@@ -592,6 +592,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311827-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Morning's at Seven"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2002
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2002
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Morning's at Seven"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2002
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Stephen Tobolowsky"
+    recipient_type: "person"
+    person_id: "101418"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Franz"
+    recipient_type: "person"
+    person_id: "29570"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2002
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Julie Hagerty"
+    recipient_type: "person"
+    person_id: "61181"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Morning's at Seven"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
+  - id: "playbill-311827-2002-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2002
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311827"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mornings-at-seven-lyceum-theatre-vault-0000007093"
 source_material:
   work: null
   author: null
@@ -620,6 +770,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -802,9 +955,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 9 nominations.
+Awards: 1 win, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Featured Role – Play) | William Biff McGuire | nominated |
 | 2002 | Actor (Featured Role – Play) | Stephen Tobolowsky | nominated |
@@ -815,8 +968,18 @@ Tony Awards: 0 wins, 9 nominations.
 | 2002 | Director (Play) | Daniel Sullivan | nominated |
 | 2002 | Revival (Play) | Morning's at Seven | nominated |
 | 2002 | Scenic Designer | John Lee Beatty | nominated |
+| 2002 | Outstanding Revival of a Play | Morning's at Seven | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Elizabeth Franz | nominated |
+| 2002 | Outstanding Set Design for a Play | John Lee Beatty | nominated |
+| 2002 | Distinguished Production of a Revival | Morning's at Seven | nominated |
+| 2002 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2002 | Outstanding Featured Actor in a Play | Stephen Tobolowsky | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Elizabeth Franz | nominated |
+| 2002 | Outstanding Featured Actress in a Play | Julie Hagerty | nominated |
+| 2002 | Outstanding Revival of a Play | Morning's at Seven | won |
+| 2002 | Outstanding Set Design | John Lee Beatty | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -839,3 +1002,4 @@ No plot summary recorded.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

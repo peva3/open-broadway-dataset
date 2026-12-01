@@ -708,6 +708,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-324003-1992-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1992
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Conversations with My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
+  - id: "playbill-324003-1992-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1992
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Conversations with My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
+  - id: "playbill-324003-1992-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1992
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Conversations with My Father"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Conversations with My Father"
+    production_ids:
+      - "bway-324003"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/conversations-with-my-father-royale-theatre-vault-0000010196"
 source_material:
   work: null
   author: null
@@ -736,6 +781,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -916,15 +964,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Play) | Judd Hirsch | won |
 | 1992 | Actor (Featured Role – Play) | Tony Shalhoub | nominated |
 | 1992 | Director (Play) | Daniel Sullivan | nominated |
+| 1992 | Outstanding Actor in a Play | Judd Hirsch | won |
+| 1992 | Outstanding Director | Daniel Sullivan | nominated |
+| 1992 | Outstanding New Broadway Play | Conversations with My Father | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -947,3 +998,4 @@ No plot summary recorded.
 - `wikipedia` — [Conversations with My Father](https://en.wikipedia.org/wiki/Conversations_with_My_Father) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

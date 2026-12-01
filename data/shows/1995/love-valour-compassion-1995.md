@@ -535,6 +535,141 @@ awards:
     note: "By Terrence McNally. Produced by Manhattan Theatre Club, Lynne Meadow, Barry Grove, and Jujamcyn Theatres"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-324046-1995-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1995
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1995
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1995
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1995
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jess Goldstein"
+    recipient_type: "person"
+    person_id: "55077"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1995
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "John Glover"
+    recipient_type: "person"
+    person_id: "57566"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1995
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-best-american-play-00"
+    award: "Best American Play"
+    year: 1995
+    category: "Best American Play"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1995
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
+  - id: "playbill-324046-1995-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1995
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Love! Valour! Compassion!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Love! Valour! Compassion!"
+    production_ids:
+      - "bway-324046"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/love-valour-compassion-walter-kerr-theatre-vault-0000010050"
 source_material:
   work: null
   author: null
@@ -562,6 +697,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -731,17 +869,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 7 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actor (Featured Role – Play) | John Glover | won |
 | 1995 | Actor (Featured Role – Play) | Stephen Bogardus | nominated |
 | 1995 | Actor (Featured Role – Play) | Anthony Heald | nominated |
 | 1995 | Director (Play) | Joe Mantello | nominated |
 | 1995 | Play | Love! Valour! Compassion! | won |
+| 1995 | Outstanding Play | Terrence McNally | won |
+| 1995 | Outstanding Featured Actor in a Play | Nathan Lane | won |
+| 1995 | Outstanding Lighting Design | Brian MacDevitt | nominated |
+| 1995 | Outstanding Costume Design | Jess Goldstein | nominated |
+| 1995 | Outstanding Featured Actor in a Play | John Glover | nominated |
+| 1995 | Outstanding Director of a Play | Joe Mantello | nominated |
+| 1995 | Best American Play | Terrence McNally | won |
+| 1995 | Outstanding Director of a Play | Joe Mantello | won |
+| 1995 | Outstanding New Broadway Play | Love! Valour! Compassion! | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -763,3 +910,4 @@ The setting is at a lakeside summer vacation house in Dutchess County, two hours
 - `wikipedia` — [Love! Valour! Compassion!](https://en.wikipedia.org/wiki/Love%21_Valour%21_Compassion%21) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

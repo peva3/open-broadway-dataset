@@ -1239,6 +1239,321 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1992/category/any/show/any/"
+  - id: "playbill-5305-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1992
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Savion Glover"
+    recipient_type: "person"
+    person_id: "98884"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1992
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1992
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Luther Henderson"
+    recipient_type: "person"
+    person_id: "70250"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1992
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Susan Birkenhead"
+    recipient_type: "person"
+    person_id: "102034"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1992
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Toni-Leslie James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1992
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1992
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Margo Lion"
+    recipient_type: "person"
+    person_id: "72856"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1992
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Hope Clarke"
+    recipient_type: "person"
+    person_id: "47230"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Hope Clarke"
+    recipient_type: "person"
+    person_id: "47230"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 1992
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Ted L. Levy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1992-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1992
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1993
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1993
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Jelly's Last Jam"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1993
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Hope Clarke"
+    recipient_type: "person"
+    person_id: "47230"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1993
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
+  - id: "playbill-5305-1993-outstanding-choreography-02"
+    award: "Outstanding Choreography"
+    year: 1993
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Ted L. Levy"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Jelly's Last Jam"
+    production_ids:
+      - "bway-5305"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jellys-last-jam-virginia-theatre-vault-0000005238"
 source_material:
   work: null
   author: null
@@ -1266,6 +1581,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1513,9 +1831,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 8 nominations.
+Awards: 13 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1992 | Actor (Musical) | Gregory Hines | won |
 | 1992 | Actor (Featured Role – Musical) | Keith David | nominated |
@@ -1528,8 +1846,29 @@ Tony Awards: 3 wins, 8 nominations.
 | 1992 | Musical | Jelly's Last Jam | nominated |
 | 1992 | Original Musical Score | Jelly's Last Jam | nominated |
 | 1992 | Scenic Designer | Robin Wagner | nominated |
+| 1992 | Outstanding Choreography | Gregory Hines | nominated |
+| 1992 | Outstanding Director of a Musical | George C. Wolfe | nominated |
+| 1992 | Outstanding Featured Actor in a Musical | Savion Glover | nominated |
+| 1992 | Outstanding Lighting Design | Jules Fisher | won |
+| 1992 | Outstanding Orchestrations | Luther Henderson | won |
+| 1992 | Outstanding Lyrics | Susan Birkenhead | won |
+| 1992 | Outstanding Costume Design | Toni-Leslie James | nominated |
+| 1992 | Outstanding Book of a Musical | George C. Wolfe | won |
+| 1992 | Outstanding Musical | Margo Lion | nominated |
+| 1992 | Outstanding Featured Actress in a Musical | Tonya Pinkins | won |
+| 1992 | Outstanding Choreography | Hope Clarke | nominated |
+| 1992 | Outstanding Choreography | Hope Clarke | nominated |
+| 1992 | Outstanding Choreography | Gregory Hines | nominated |
+| 1992 | Outstanding Choreography | Ted L. Levy | nominated |
+| 1992 | Outstanding Actor in a Musical | Gregory Hines | won |
+| 1993 | Outstanding Actor in a Musical | Gregory Hines | nominated |
+| 1993 | Outstanding Actress in a Musical | Tonya Pinkins | won |
+| 1993 | Outstanding New Broadway Musical | Jelly's Last Jam | nominated |
+| 1993 | Outstanding Choreography | Hope Clarke | won |
+| 1993 | Outstanding Choreography | Gregory Hines | won |
+| 1993 | Outstanding Choreography | Ted L. Levy | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1552,3 +1891,4 @@ Forced to go on the road, Morton becomes a prominent composer and musician, and 
 - `wikipedia` — [Jelly's Last Jam](https://en.wikipedia.org/wiki/Jelly%27s_Last_Jam) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

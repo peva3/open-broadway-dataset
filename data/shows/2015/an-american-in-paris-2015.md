@@ -1597,6 +1597,441 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331083-2015-best-male-dancer-00"
+    award: "Best Male Dancer"
+    year: 2015
+    category: "Best Male Dancer"
+    result: "won"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-best-choreographer-00"
+    award: "Best Choreographer"
+    year: 2015
+    category: "Best Choreographer"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "nominated"
+    recipient: "Jill Paice"
+    recipient_type: "person"
+    person_id: "55402"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-best-female-dancer-00"
+    award: "Best Female Dancer"
+    year: 2015
+    category: "Best Female Dancer"
+    result: "won"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Max von Essen"
+    recipient_type: "person"
+    person_id: "77447"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2015
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Christopher Austin"
+    recipient_type: "person"
+    person_id: "18006"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2015
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Craig Lucas"
+    recipient_type: "person"
+    person_id: "19977"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2015
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "An American in Paris"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2015
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Jon Weston"
+    recipient_type: "person"
+    person_id: "59075"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2015
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: "pbp-59studio"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2015
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2015
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2015
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2015
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "An American in Paris"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2015
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Bob Crowley"
+    recipient_type: "person"
+    person_id: "11967"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2015
+    category: "Outstanding Choreographer"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2015
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Christopher Wheeldon"
+    recipient_type: "person"
+    person_id: "18174"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2015
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Max von Essen"
+    recipient_type: "person"
+    person_id: "77447"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2015
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2015
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2015
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2015
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "An American in Paris"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2015
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Leanne Cope"
+    recipient_type: "person"
+    person_id: "65523"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
+  - id: "playbill-331083-2015-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2015
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Fairchild"
+    recipient_type: "person"
+    person_id: "94084"
+    productions:
+      - "An American in Paris"
+    production_ids:
+      - "bway-331083"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-american-in-paris-palace-theatre-vault-0000014074"
 source_material:
   work: null
   author: null
@@ -1624,6 +2059,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1921,9 +2359,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 8 nominations.
+Awards: 18 wins, 23 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actor (Musical) | Robert Fairchild | nominated |
 | 2015 | Actress (Musical) | Leanne Cope | nominated |
@@ -1937,8 +2375,37 @@ Tony Awards: 4 wins, 8 nominations.
 | 2015 | Musical | An American in Paris | nominated |
 | 2015 | Orchestrations | Christopher Austin, Don Sebesky, Bill Elliott | won |
 | 2015 | Scenic Design (Musical) | Bob Crowley, 59 Productions | won |
+| 2015 | Best Male Dancer | Robert Fairchild | won |
+| 2015 | Best Choreographer | Christopher Wheeldon | won |
+| 2015 | Best Female Dancer | Jill Paice | nominated |
+| 2015 | Best Female Dancer | Leanne Cope | won |
+| 2015 | Outstanding Featured Actor in a Musical | Max von Essen | nominated |
+| 2015 | Outstanding Orchestrations | Christopher Austin | won |
+| 2015 | Outstanding Book of a Musical | Craig Lucas | nominated |
+| 2015 | Outstanding Musical | An American in Paris | nominated |
+| 2015 | Outstanding Actress in a Musical | Leanne Cope | nominated |
+| 2015 | Outstanding Actor in a Musical | Robert Fairchild | won |
+| 2015 | Outstanding Sound Design of a Musical | Jon Weston | nominated |
+| 2015 | Outstanding Projection Design | 59 Studio | nominated |
+| 2015 | Outstanding Costume Design | Bob Crowley | nominated |
+| 2015 | Outstanding Set Design | Bob Crowley | won |
+| 2015 | Outstanding Choreography | Christopher Wheeldon | won |
+| 2015 | Outstanding Director of a Musical | Christopher Wheeldon | nominated |
+| 2015 | Distinguished Production of a Musical | An American in Paris | won |
+| 2015 | Distinguished Performance | Robert Fairchild | nominated |
+| 2015 | Distinguished Performance | Leanne Cope | nominated |
+| 2015 | Outstanding Set Design | Bob Crowley | nominated |
+| 2015 | Outstanding Choreographer | Christopher Wheeldon | won |
+| 2015 | Outstanding Director of a Musical | Christopher Wheeldon | won |
+| 2015 | Outstanding Featured Actor in a Musical | Max von Essen | nominated |
+| 2015 | Outstanding Actress in a Musical | Leanne Cope | nominated |
+| 2015 | Outstanding Actor in a Musical | Robert Fairchild | won |
+| 2015 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2015 | Outstanding New Broadway Musical | An American in Paris | won |
+| 2015 | Dorothy Loudon Award for Excellence in the Theater | Leanne Cope | won |
+| 2015 | Theatre World Award | Robert Fairchild | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1966,3 +2433,4 @@ At the Baurel home, Henri attempts to write a letter proposing to his girlfriend
 - `wikipedia` — [An American in Paris (musical)](https://en.wikipedia.org/wiki/An_American_in_Paris_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

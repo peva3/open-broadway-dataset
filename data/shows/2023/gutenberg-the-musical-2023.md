@@ -414,6 +414,81 @@ awards:
     note: "Book, Music & Lyrics: Scott Brown & Anthony King"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gutenberg! The Musical!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gutenberg! The Musical!"
+    production_ids:
+      - "pb-gutenbergthemusical-2023-09-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2024
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gutenberg! The Musical!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gutenberg! The Musical!"
+    production_ids:
+      - "pb-gutenbergthemusical-2023-09-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Alex Timbers"
+    recipient_type: "person"
+    person_id: "2555"
+    productions:
+      - "Gutenberg! The Musical!"
+    production_ids:
+      - "pb-gutenbergthemusical-2023-09-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Josh Gad"
+    recipient_type: "person"
+    person_id: "60303"
+    productions:
+      - "Gutenberg! The Musical!"
+    production_ids:
+      - "pb-gutenbergthemusical-2023-09-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-gutenbergthemusical-2023-09-17-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Andrew Rannells"
+    recipient_type: "person"
+    person_id: "4780"
+    productions:
+      - "Gutenberg! The Musical!"
+    production_ids:
+      - "pb-gutenbergthemusical-2023-09-17"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gutenberg-the-musical-broadway-james-earl-jones-theatre-2023"
 source_material:
   work: null
   author: null
@@ -438,6 +513,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -594,13 +672,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Revival of a Musical | Gutenberg! The Musical! | nominated |
+| 2024 | Outstanding Revival of a Musical | Gutenberg! The Musical! | nominated |
+| 2024 | Outstanding Revival of a Musical | Gutenberg! The Musical! | nominated |
+| 2024 | Outstanding Direction of a Musical | Alex Timbers | nominated |
+| 2024 | Distinguished Performance | Josh Gad | nominated |
+| 2024 | Distinguished Performance | Andrew Rannells | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -625,3 +708,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -350,6 +350,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-2796-1975-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kelly Garrett"
+    recipient_type: "person"
+    person_id: "63084"
+    productions:
+      - "The Night That Made America Famous"
+    production_ids:
+      - "bway-2796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-night-that-made-america-famous-ethel-barrymore-theatre-vault-0000004327"
+  - id: "playbill-2796-1975-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1975
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gilbert Price"
+    recipient_type: "person"
+    person_id: "40496"
+    productions:
+      - "The Night That Made America Famous"
+    production_ids:
+      - "bway-2796"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-night-that-made-america-famous-ethel-barrymore-theatre-vault-0000004327"
 source_material:
   work: null
   author: null
@@ -376,6 +406,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,14 +559,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Featured Role – Musical) | Gilbert Price | nominated |
 | 1975 | Actress (Featured Role – Musical) | Kelly Garrett | nominated |
+| 1975 | Outstanding Featured Actress in a Musical | Kelly Garrett | nominated |
+| 1975 | Outstanding Featured Actor in a Musical | Gilbert Price | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -557,3 +592,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Night That Made America Famous](https://en.wikipedia.org/wiki/The_Night_That_Made_America_Famous) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

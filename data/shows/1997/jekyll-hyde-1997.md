@@ -1996,7 +1996,187 @@ wikipedia:
   summary: "Jekyll & Hyde is a 1990 musical based on the 1886  novella The Strange Case of Dr Jekyll and Mr Hyde by Robert Louis Stevenson. Originally conceived for the stage by Frank Wildhorn and Steve Cuden, it features music by Frank Wildhorn, a book by Leslie Bricusse and lyrics by all of them. After a world premiere run in Houston, Texas, the musical embarked on a national tour of the United States prior to its Broadway debut in 1997. \nMany awarded international productions in various languages (more than 20 countries) have since been staged including two subsequent North American tours, two tours in the United Kingdom, a concert version, a revamped US tour in 2012, a 2013 Broadway revival featuring Constantine Maroulis, and an Australian concert version in 2019 starring Anthony Warlow."
   plot: "The majority of the show's story has not changed from production to production, but many of the songs have been altered, cut or replaced since the show debuted."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5302-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Linda Eder"
+    recipient_type: "person"
+    person_id: "67738"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Robin Phillips"
+    recipient_type: "person"
+    person_id: "95166"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-01"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "Christina Poddubiuk"
+    recipient_type: "person"
+    person_id: "pbp-christinapoddubiuk"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-set-design-for-a-musical-02"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "won"
+    recipient: "James Noone"
+    recipient_type: "person"
+    person_id: "51977"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Cuccioli"
+    recipient_type: "person"
+    person_id: "93937"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Robert Cuccioli"
+    recipient_type: "person"
+    person_id: "93937"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1997
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Jekyll & Hyde"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Linda Eder"
+    recipient_type: "person"
+    person_id: "67738"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Robin Phillips"
+    recipient_type: "person"
+    person_id: "95166"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1997
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Joey Pizzi"
+    recipient_type: "person"
+    person_id: "56667"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
+  - id: "playbill-5302-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Linda Eder"
+    recipient_type: "person"
+    person_id: "67738"
+    productions:
+      - "Jekyll & Hyde"
+    production_ids:
+      - "bway-5302"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jekyll-hyde-plymouth-theatre-vault-0000009551"
 source_material:
   work: null
   author: null
@@ -2007,7 +2187,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -2024,6 +2203,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jekyll & Hyde
@@ -2336,7 +2518,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 6 wins, 6 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Outstanding Actress in a Musical | Linda Eder | nominated |
+| 1997 | Outstanding Set Design for a Musical | Robin Phillips | won |
+| 1997 | Outstanding Set Design for a Musical | Christina Poddubiuk | won |
+| 1997 | Outstanding Set Design for a Musical | James Noone | won |
+| 1997 | Outstanding Actor in a Musical | Robert Cuccioli | won |
+| 1997 | Outstanding Actor in a Musical | Robert Cuccioli | won |
+| 1997 | Outstanding New Broadway Musical | Jekyll & Hyde | nominated |
+| 1997 | Outstanding Actress in a Musical | Linda Eder | nominated |
+| 1997 | Outstanding Lighting Design | Beverly Emmons | nominated |
+| 1997 | Outstanding Director of a Musical | Robin Phillips | nominated |
+| 1997 | Outstanding Choreography | Joey Pizzi | nominated |
+| 1997 | Theatre World Award | Linda Eder | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2351,10 +2550,10 @@ The majority of the show's story has not changed from production to production, 
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jekyll & Hyde (musical)](https://en.wikipedia.org/wiki/Jekyll_%26_Hyde_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

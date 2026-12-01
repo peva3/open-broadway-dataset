@@ -317,7 +317,22 @@ wikipedia:
   summary: "3 for Tonight is a musical revue in two acts with music by composer Walter Schumann and lyrics by Robert Wells. It premiered at the Plymouth Theatre on Broadway in 1955, where it played for 85 performances."
   plot: "3 for Tonight had music composed by Walter Schumann and lyrics by Robert Wells. In addition to the original material by Schumann and Wells, the revue also included the song \"In That Great Gettin' Up Mornin\" by Jester Hairston and two songs by Jack Norworth, \"By the Light of the Silvery Moon\" and \"Shine on, Harvest Moon\".\n3 for Tonight was described as \"not really a concert, not really a revue,\" instead a night of music celebrating the talents of the performers. It did not have a unifying theme or narrative, nor a specific style or era of music. A Time Magazine review of the show described it as \"sceneryless and recital-like.\""
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-2570-1955-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1955
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "3 for Tonight"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "3 for Tonight"
+    production_ids:
+      - "bway-2570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/3-for-tonight-plymouth-theatre-vault-0000009621"
 source_material:
   work: null
   author: null
@@ -332,7 +347,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -346,6 +360,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # 3 for Tonight
@@ -497,7 +514,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1955 | Outstanding Musical | 3 for Tonight | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -515,7 +538,6 @@ No cast recordings, film or television adaptations recorded yet.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -523,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [3 for Tonight](https://en.wikipedia.org/wiki/3_for_Tonight) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

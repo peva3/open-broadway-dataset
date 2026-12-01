@@ -600,6 +600,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-311808-1983-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1983
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Trevor Nunn"
+    recipient_type: "person"
+    person_id: "106147"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
+  - id: "playbill-311808-1983-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1983
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Stephen Moore"
+    recipient_type: "person"
+    person_id: "101351"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
+  - id: "playbill-311808-1983-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1983
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "All's Well That Ends Well"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
+  - id: "playbill-311808-1983-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1983
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Gunter"
+    recipient_type: "person"
+    person_id: "57606"
+    productions:
+      - "All's Well That Ends Well"
+    production_ids:
+      - "bway-311808"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/alls-well-that-ends-well-martin-beck-theatre-vault-0000008223"
 source_material:
   work: null
   author: null
@@ -626,6 +686,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -814,9 +877,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 1 win, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Featured Role – Play) | Stephen Moore | nominated |
 | 1983 | Actress (Featured Role – Play) | Margaret Tyzack | nominated |
@@ -825,8 +888,12 @@ Tony Awards: 0 wins, 7 nominations.
 | 1983 | Lighting Designer | Robert Bryan | nominated |
 | 1983 | Revival | All's Well That Ends Well | nominated |
 | 1983 | Scenic Designer | John Gunter | nominated |
+| 1983 | Outstanding Director of a Play | Trevor Nunn | won |
+| 1983 | Outstanding Featured Actor in a Play | Stephen Moore | nominated |
+| 1983 | Outstanding Revival | All's Well That Ends Well | nominated |
+| 1983 | Outstanding Set Design | John Gunter | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -853,3 +920,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [All's Well That Ends Well](https://en.wikipedia.org/wiki/All%27s_Well_That_Ends_Well) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

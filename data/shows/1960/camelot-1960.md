@@ -1254,6 +1254,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1961/category/any/show/any/"
+  - id: "playbill-3795-1961-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1961
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Oliver Smith"
+    recipient_type: "person"
+    person_id: "85993"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-majestic-theatre-vault-0000007848"
+  - id: "playbill-3795-1961-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1961
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Robert Goulet"
+    recipient_type: "person"
+    person_id: "94168"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "bway-3795"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-majestic-theatre-vault-0000007848"
 source_material:
   work: null
   author: null
@@ -1281,6 +1311,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1589,17 +1622,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 1 nomination.
+Awards: 6 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actor (Musical) | Richard Burton | won |
 | 1961 | Actress (Musical) | Julie Andrews | nominated |
 | 1961 | Conductor and Musical Director | Franz Allers | won |
 | 1961 | Costume Design (Musical) | Adrian and Tony Duquette | won |
 | 1961 | Scenic Design (Musical) | Oliver Smith | won |
+| 1961 | Outstanding Set Design | Oliver Smith | won |
+| 1961 | Theatre World Award | Robert Goulet | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1624,3 +1659,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

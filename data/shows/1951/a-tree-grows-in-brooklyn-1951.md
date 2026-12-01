@@ -690,7 +690,37 @@ wikipedia:
   summary: "A Tree Grows in Brooklyn is a musical with a book by George Abbott and Betty Smith, lyrics by Dorothy Fields, and music by Arthur Schwartz.\nFirst produced in 1951, the musical is based on Smith's autobiographical novel A Tree Grows in Brooklyn (1943), but when Shirley Booth was cast as Aunt Cissy (spelled Sissy in the book), a secondary character in the novel, the prominence of this role was expanded and tailored to Booth's comedic talents, diminishing the relative importance of other characters, in particular young Francie, through whose eyes the plot of the novel unfolds."
   plot: "The musical opens on a Saturday morning when the community is getting the week's pay (Payday). Hildy is waiting with her friend Katie for her boyfriend Johnny Nolan. While they wait they switch hats. Johnny arrives (Mine Till Monday) and thinks Katie is Hildy as Katie is wearing Hildy's hat and kisses her. Hildy angrily leaves. Meanwhile, Cissy, Katie's sister, hopes to marry Oscar, who would be her tenth husband, all of who she calls Harry after her first who left when he had to go back to his other wife. Oscar agrees to marry her if she can produce a baby. Katie and Johnny decide to marry (Make the Man Love Me) and Johnny resolves to quit drinking and spending money at saloons (I'm Like a New Broom). Johnny gets drunk anyway and doesn't have enough money to pay for their first piece of furniture, a bed. Katie pays for it, giving up having a grand wedding in church (Looks who Dancing). Meanwhile, Hildy has ended up marrying Aloysius (Mine Next Monday). Cissy pretends she is pregnant and has Johnny and Katie smuggle in an adopted baby while she sends Oscar away repeatedly to fetch food (Love is the Reason). Katie has had to get a job as a janitress to support herself, Johnny, and their daughter Francie. Johnny, who disappeared for two days, reappears during a rooftop party (If You Haven't Got A Sweetheart). Johnny tells Katie he got a job as a piano player and that sings will be better for them (I'll Buy You A Star).\n\nAs the curtain rises on Act Two an old clothes man passes through an alley (That's How it Goes). Francie Nolan is teased by the other children until Katie comes to her defense. Cissy is excited to meet her first husband after his other wife has died, and narrates his qualities to Francie (He Had Refinement). Johnny is hoping to win a raffle at his job for a piano, which he hopes to give to Francie. He comforts Francie when she realizes that she no longer wants to make believe (Growing Pains). Cissy and her first Harry meet and are disgusted by each other and Cissy's beloved Oscar walks in on the scene, suspects the worst, and abandons Cissy (Is That My Prince?). At the raffle, Johnny wins, but is refused the prize as the rules forbid employees receiving the prize and he is thrown out. A surreal ballet chronicles his resulting downfall. Johnny leaves Katie and Francie to find work in the city (Don't Be Afraid of Anything). Cissy and Oscar reconcile and Cissy reveals that she pregnant with Oscar's child. Katie receives news that Johnny has been killed. She uses the money he left for her to buy flowers for Francie's graduation, making Francie the first person in the family to graduate (Finale)."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-7615-1951-special-award-00"
+    award: "Special Award"
+    year: 1951
+    category: "Special Award"
+    result: "won"
+    recipient: "Naomi Mitty"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "A Tree Grows in Brooklyn"
+    production_ids:
+      - "bway-7615"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tree-grows-in-brooklyn-alvin-theatre-vault-0000000921"
+  - id: "playbill-7615-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marcia Van Dyke"
+    recipient_type: "person"
+    person_id: "72193"
+    productions:
+      - "A Tree Grows in Brooklyn"
+    production_ids:
+      - "bway-7615"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tree-grows-in-brooklyn-alvin-theatre-vault-0000000921"
 source_material:
   work: null
   author: null
@@ -704,7 +734,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -718,6 +747,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Tree Grows in Brooklyn
@@ -938,7 +970,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Special Award | Naomi Mitty | won |
+| 1951 | Theatre World Award | Marcia Van Dyke | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -957,7 +996,6 @@ As the curtain rises on Act Two an old clothes man passes through an alley (That
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -965,3 +1003,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tree Grows in Brooklyn (musical)](https://en.wikipedia.org/wiki/A_Tree_Grows_in_Brooklyn_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

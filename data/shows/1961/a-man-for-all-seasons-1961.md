@@ -415,6 +415,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "playbill-323058-1962-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1962
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Robert Bolt"
+    recipient_type: "person"
+    person_id: "93785"
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-man-for-all-seasons-anta-playhouse-vault-0000005306"
+  - id: "playbill-323058-1962-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1962
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Keith Baxter"
+    recipient_type: "person"
+    person_id: "62962"
+    productions:
+      - "A Man for All Seasons"
+    production_ids:
+      - "bway-323058"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-man-for-all-seasons-anta-playhouse-vault-0000005306"
 source_material:
   work: null
   author: null
@@ -442,6 +472,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -603,16 +636,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 0 nominations.
+Awards: 6 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actor (Play) | Paul Scofield | won |
 | 1962 | Director (Play) | Noel Willman | won |
 | 1962 | Play | A Man for All Seasons | won |
 | 1962 | Producer (Play) | Robert Whitehead and Roger L. Stevens | won |
+| 1962 | Best Foreign Play | Robert Bolt | won |
+| 1962 | Theatre World Award | Keith Baxter | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -637,3 +672,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Man for All Seasons (play)](https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

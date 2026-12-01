@@ -354,6 +354,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-lead-performer-in-a-play-00"
+    award: "Outstanding Lead Performer in a Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Play"
+    result: "nominated"
+    recipient: "Rachel McAdams"
+    recipient_type: "person"
+    person_id: "pbp-rachelmcadams"
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Mary Jane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rachel McAdams"
+    recipient_type: "person"
+    person_id: "pbp-rachelmcadams"
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2024
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Mary Jane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2024
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Rachel McAdams"
+    recipient_type: "person"
+    person_id: "pbp-rachelmcadams"
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-maryjane-2024-04-07-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Rachel McAdams"
+    recipient_type: "person"
+    person_id: "pbp-rachelmcadams"
+    productions:
+      - "Mary Jane"
+    production_ids:
+      - "pb-maryjane-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-jane-broadway-samuel-j-friedman-theatre-2024"
 source_material:
   work: null
   author: null
@@ -380,6 +470,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -527,16 +620,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Play | Mary Jane | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Play | Rachel McAdams | nominated |
 | 2024 | Best Sound Design of a Play | Leah Gelpe | nominated |
 | 2024 | Best Direction of a Play | Anne Kauffman | nominated |
+| 2024 | Outstanding Lead Performer in a Play | Rachel McAdams | nominated |
+| 2024 | Outstanding Revival of a Play | Mary Jane | nominated |
+| 2024 | Distinguished Performance | Rachel McAdams | nominated |
+| 2024 | Outstanding Revival of a Play | Mary Jane | nominated |
+| 2024 | Outstanding Lead Performer in a Broadway Play | Rachel McAdams | nominated |
+| 2024 | Theatre World Award | Rachel McAdams | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -563,3 +662,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1275,6 +1275,66 @@ awards:
     note: "Produced by Dodger Productions & Kardana Productions, Inc., The John F. Kennedy Center for the Performing Arts, The Nederlander Organization"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-5154-1995-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1995
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
+  - id: "playbill-5154-1995-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1995
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
+  - id: "playbill-5154-1995-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1995
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Matthew Broderick"
+    recipient_type: "person"
+    person_id: "76668"
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
+  - id: "playbill-5154-1995-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1995
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "How to Succeed in Business Without Really Trying"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "How to Succeed in Business Without Really Trying"
+    production_ids:
+      - "bway-5154"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/how-to-succeed-in-business-without-really-trying-richard-rodgers-theatre-vault-0000003075"
 source_material:
   work: null
   author: null
@@ -1302,6 +1362,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1588,16 +1651,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actor (Musical) | Matthew Broderick | won |
 | 1995 | Choreographer | Wayne Cilento | nominated |
 | 1995 | Director (Musical) | Des McAnuff | nominated |
 | 1995 | Revival (Musical) | How to Succeed in Business Without Really Trying | nominated |
+| 1995 | Outstanding Musical | How to Succeed in Business Without Really Trying | nominated |
+| 1995 | Outstanding Actor in a Musical | Matthew Broderick | nominated |
+| 1995 | Outstanding Actor in a Musical | Matthew Broderick | won |
+| 1995 | Outstanding Revival of a Musical | How to Succeed in Business Without Really Trying | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1626,3 +1693,4 @@ Two days later, Rosemary has been neglected by Finch. She decides to quit, but h
 - `wikipedia` — [How to Succeed in Business Without Really Trying (musical)](https://en.wikipedia.org/wiki/How_to_Succeed_in_Business_Without_Really_Trying_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

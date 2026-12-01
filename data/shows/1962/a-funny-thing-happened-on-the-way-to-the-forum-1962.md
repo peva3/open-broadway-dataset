@@ -612,6 +612,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "playbill-4698-1962-special-award-00"
+    award: "Special Award"
+    year: 1962
+    category: "Special Award"
+    result: "won"
+    recipient: "George Abbott"
+    recipient_type: "person"
+    person_id: "38274"
+    productions:
+      - "A Funny Thing Happened on the Way to the Forum"
+    production_ids:
+      - "bway-4698"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-funny-thing-happened-on-the-way-to-the-forum-alvin-theatre-vault-0000000896"
 source_material:
   work: null
   author: null
@@ -639,6 +654,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -833,9 +851,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 2 nominations.
+Awards: 7 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Actor (Musical) | Zero Mostel | won |
 | 1963 | Actor (Featured Role – Musical) | David Burns | won |
@@ -845,8 +863,9 @@ Tony Awards: 6 wins, 2 nominations.
 | 1963 | Director (Musical) | George Abbott | won |
 | 1963 | Musical | A Funny Thing Happened on the Way to the Forum | won |
 | 1963 | Producer (Musical) | Harold Prince | won |
+| 1962 | Special Award | George Abbott | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -875,3 +894,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Funny Thing Happened on the Way to the Forum](https://en.wikipedia.org/wiki/A_Funny_Thing_Happened_on_the_Way_to_the_Forum) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

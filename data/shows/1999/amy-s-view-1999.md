@@ -370,6 +370,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311801-1999-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1999
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Judi Dench"
+    recipient_type: "person"
+    person_id: "60654"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1999
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Amy's View"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-special-citation-00"
+    award: "Special Citation"
+    year: 1999
+    category: "Special Citation"
+    result: "won"
+    recipient: "David Hare"
+    recipient_type: "person"
+    person_id: "21818"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1999
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Amy's View"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1999
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Judi Dench"
+    recipient_type: "person"
+    person_id: "60654"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1999
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Samantha Bond"
+    recipient_type: "person"
+    person_id: "98243"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
+  - id: "playbill-311801-1999-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1999
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tate Donovan"
+    recipient_type: "person"
+    person_id: "103108"
+    productions:
+      - "Amy's View"
+    production_ids:
+      - "bway-311801"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amys-view-ethel-barrymore-theatre-vault-0000004300"
 source_material:
   work: null
   author: null
@@ -397,6 +502,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -554,14 +662,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actress (Play) | Judi Dench | won |
 | 1999 | Actress (Featured Role – Play) | Samantha Bond | nominated |
+| 1999 | Outstanding Actress in a Play | Judi Dench | nominated |
+| 1999 | Distinguished Production of a Play | Amy's View | nominated |
+| 1999 | Special Citation | David Hare | won |
+| 1999 | Outstanding New Broadway Play | Amy's View | nominated |
+| 1999 | Outstanding Actress in a Play | Judi Dench | nominated |
+| 1999 | Outstanding Featured Actress in a Play | Samantha Bond | nominated |
+| 1999 | Outstanding Featured Actor in a Play | Tate Donovan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -596,3 +711,4 @@ Act Two takes place six years later, in 1985, in the same living-room. Amy and D
 - `wikipedia` — [Amy's View](https://en.wikipedia.org/wiki/Amy%27s_View) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

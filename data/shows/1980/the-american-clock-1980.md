@@ -373,7 +373,22 @@ wikipedia:
   summary: "The American Clock is a play by Arthur Miller. The play is about 1930s America during The Great Depression. It is based in part on Studs Terkel's Hard Times: An Oral History of the Great Depression."
   plot: "The Baum family—father Moe, mother Rose and son Lee are trying to cope during the Great Depression of the 1930s. They were wealthy but lost their money during the Depression. They are forced to move from their home in Manhattan to live with relatives in Brooklyn. Lee wants to be a writer (and narrates the play)."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-312450-1981-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1981
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Joan Copeland"
+    recipient_type: "person"
+    person_id: "55873"
+    productions:
+      - "The American Clock"
+    production_ids:
+      - "bway-312450"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-american-clock-biltmore-theatre-vault-0000001537"
 source_material:
   work: null
   author: null
@@ -386,7 +401,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -400,6 +414,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The American Clock
@@ -559,7 +576,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1981 | Outstanding Actress in a Play | Joan Copeland | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -575,7 +598,6 @@ The Baum family—father Moe, mother Rose and son Lee are trying to cope during 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -583,3 +605,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The American Clock](https://en.wikipedia.org/wiki/The_American_Clock) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

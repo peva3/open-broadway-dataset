@@ -1364,6 +1364,111 @@ awards:
     note: "Producers: Robert Fox, Ron Kastner, Roger Marino, Michael Watt, Harvey Weinstein, WWLC"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2003/category/any/show/any/"
+  - id: "playbill-4949-2003-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2003
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2003
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "John Dossett"
+    recipient_type: "person"
+    person_id: "57296"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2003
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2003
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2003
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Sam Mendes"
+    recipient_type: "person"
+    person_id: "98157"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2003
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
+  - id: "playbill-4949-2003-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2003
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tammy Blanchard"
+    recipient_type: "person"
+    person_id: "103020"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-4949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-shubert-theatre-vault-0000010464"
 source_material:
   work: null
   author: null
@@ -1391,6 +1496,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1701,16 +1809,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2003 | Actress (Musical) | Bernadette Peters | nominated |
 | 2003 | Actor (Featured Role – Musical) | John Dossett | nominated |
 | 2003 | Actress (Featured Role – Musical) | Tammy Blanchard | nominated |
 | 2003 | Revival (Musical) | Gypsy | nominated |
+| 2003 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2003 | Outstanding Featured Actor in a Musical | John Dossett | nominated |
+| 2003 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
+| 2003 | Distinguished Production of a Revival | Gypsy | nominated |
+| 2003 | Outstanding Director of a Musical | Sam Mendes | nominated |
+| 2003 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2003 | Theatre World Award | Tammy Blanchard | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1738,3 +1853,4 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

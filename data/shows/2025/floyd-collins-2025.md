@@ -565,6 +565,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Floyd Collins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Jeremy Jordan"
+    recipient_type: "person"
+    person_id: "54737"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2025
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Jason Gotay"
+    recipient_type: "person"
+    person_id: "53124"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2025
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Scott Zielinski"
+    recipient_type: "person"
+    person_id: "99093"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-lighting-design-of-a-musical-01"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2025
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Ruey Horng Sun"
+    recipient_type: "person"
+    person_id: "pbp-rueyhorngsun"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2025
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Dan Moses Schreier"
+    recipient_type: "person"
+    person_id: "20711"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Floyd Collins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2025
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Floyd Collins"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
+  - id: "playbill-pb-floydcollins-2025-03-30-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Jeremy Jordan"
+    recipient_type: "person"
+    person_id: "54737"
+    productions:
+      - "Floyd Collins"
+    production_ids:
+      - "pb-floydcollins-2025-03-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/floyd-collins-broadway-vivian-beaumont-theater-2025"
 source_material:
   work: null
   author: null
@@ -590,6 +725,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -782,9 +920,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 0 wins, 15 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Revival of a Musical | Floyd Collins | nominated |
 | 2025 | Best Performance by an Actor in a Leading Role in a Musical | Jeremy Jordan | nominated |
@@ -792,8 +930,17 @@ Tony Awards: 0 wins, 6 nominations.
 | 2025 | Best Lighting Design of a Musical | Scott Zielinski and Ruey Horng Sun | nominated |
 | 2025 | Best Sound Design of a Musical | Dan Moses Schreier | nominated |
 | 2025 | Best Orchestrations | Bruce Coughlin | nominated |
+| 2025 | Outstanding Revival of a Musical | Floyd Collins | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Jeremy Jordan | nominated |
+| 2025 | Outstanding Featured Performance in a Musical | Jason Gotay | nominated |
+| 2025 | Outstanding Lighting Design of a Musical | Scott Zielinski | nominated |
+| 2025 | Outstanding Lighting Design of a Musical | Ruey Horng Sun | nominated |
+| 2025 | Outstanding Sound Design of a Musical | Dan Moses Schreier | nominated |
+| 2025 | Outstanding Revival of a Musical | Floyd Collins | nominated |
+| 2025 | Outstanding Revival of a Musical | Floyd Collins | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Jeremy Jordan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -819,3 +966,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

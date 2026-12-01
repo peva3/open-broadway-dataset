@@ -542,6 +542,66 @@ awards:
     note: "by Peter Shaffer. Produced by The Shubert Organization, Robert Fox, Ltd., and Roger Berlind"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-323960-1990-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1990
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Lettice and Lovage"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
+  - id: "playbill-323960-1990-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1990
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
+  - id: "playbill-323960-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Margaret Tyzack"
+    recipient_type: "person"
+    person_id: "72691"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
+  - id: "playbill-323960-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Maggie Smith"
+    recipient_type: "person"
+    person_id: "71652"
+    productions:
+      - "Lettice and Lovage"
+    production_ids:
+      - "bway-323960"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lettice-and-lovage-ethel-barrymore-theatre-vault-0000004308"
 source_material:
   work: null
   author: null
@@ -569,6 +629,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -734,16 +797,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 4 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actress (Play) | Maggie Smith | won |
 | 1990 | Actress (Featured Role – Play) | Margaret Tyzack | won |
 | 1990 | Director (Play) | Michael Blakemore | nominated |
 | 1990 | Play | Lettice and Lovage | nominated |
+| 1990 | Outstanding New Broadway Play | Lettice and Lovage | nominated |
+| 1990 | Outstanding Director | Michael Blakemore | won |
+| 1990 | Outstanding Actress in a Play | Margaret Tyzack | nominated |
+| 1990 | Outstanding Actress in a Play | Maggie Smith | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -765,3 +832,4 @@ Lettice and Lovage is set in England.  The action takes place in three primary l
 - `wikipedia` — [Lettice and Lovage](https://en.wikipedia.org/wiki/Lettice_and_Lovage) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

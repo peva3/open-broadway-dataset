@@ -344,6 +344,96 @@ awards:
     note: "by Ntozake Shange. Produced by Joseph Papp"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-8194-1977-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1977
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jennifer Tipton"
+    recipient_type: "person"
+    person_id: "54612"
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
+  - id: "playbill-8194-1977-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1977
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Oz Scott"
+    recipient_type: "person"
+    person_id: "pbp-ozscott"
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
+  - id: "playbill-8194-1977-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1977
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Trezana Beverley"
+    recipient_type: "person"
+    person_id: "pbp-trezanabeverley"
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
+  - id: "playbill-8194-1977-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1977
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "Joseph Papp"
+    recipient_type: "person"
+    person_id: "59906"
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
+  - id: "playbill-8194-1977-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1977
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
+  - id: "playbill-8194-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Trezana Beverley"
+    recipient_type: "person"
+    person_id: "pbp-trezanabeverley"
+    productions:
+      - "For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf"
+    production_ids:
+      - "bway-8194"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/for-colored-girls-who-have-considered-suicide-when-the-rainbow-is-enuf-booth-theatre-vault-0000001696"
 source_material:
   work: null
   author: null
@@ -367,6 +457,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -521,14 +614,20 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 4 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actress (Featured Role – Play) | Trazana Beverley | won |
 | 1977 | Play | For Colored Girls Who Have Considered Suicide/When the Rainbow is Enuf | nominated |
+| 1977 | Outstanding Lighting Design | Jennifer Tipton | won |
+| 1977 | Outstanding Director of a Play | Oz Scott | nominated |
+| 1977 | Outstanding Actress in a Play | Trezana Beverley | nominated |
+| 1977 | Unique Theatrical Experience | Joseph Papp | nominated |
+| 1977 | Outstanding New Broadway Musical | For Colored Girls Who Have Considered Suicide/When the Rainbow Is Enuf | won |
+| 1977 | Theatre World Award | Trezana Beverley | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -552,3 +651,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

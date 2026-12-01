@@ -1103,6 +1103,366 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-331724-2018-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Hailey Kilgore"
+    recipient_type: "person"
+    person_id: "42850"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2018
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Darlesia Cearcy"
+    recipient_type: "person"
+    person_id: "21302"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2018
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2018
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Clint Ramos"
+    recipient_type: "person"
+    person_id: "19145"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2018
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-lighting-design-for-a-musical-01"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2018
+    category: "Outstanding Lighting Design for a Musical"
+    result: "won"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2018
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Dane Laffrey"
+    recipient_type: "person"
+    person_id: "20838"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "AnnMarie Milazzo"
+    recipient_type: "person"
+    person_id: "5349"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2018
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Kenita R. Miller"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2018
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Ken Davenport"
+    recipient_type: "person"
+    person_id: "63151"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Ken Davenport"
+    recipient_type: "person"
+    person_id: "63151"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "nominated"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Alex Newell"
+    recipient_type: "person"
+    person_id: "2528"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Hailey Kilgore"
+    recipient_type: "person"
+    person_id: "42850"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Hailey Kilgore"
+    recipient_type: "person"
+    person_id: "42850"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "AnnMarie Milazzo"
+    recipient_type: "person"
+    person_id: "5349"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2018
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2018
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Clint Ramos"
+    recipient_type: "person"
+    person_id: "19145"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2018
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Camille A. Brown"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Arden"
+    recipient_type: "person"
+    person_id: "78420"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2018
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Ken Davenport"
+    recipient_type: "person"
+    person_id: "63151"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
+  - id: "playbill-331724-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Hailey Kilgore"
+    recipient_type: "person"
+    person_id: "42850"
+    productions:
+      - "Once On This Island"
+    production_ids:
+      - "bway-331724"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-on-this-islandcircle-in-the-square-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -1130,6 +1490,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1364,9 +1727,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 4 wins, 28 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Musical) | Hailey Kilgore | nominated |
 | 2018 | Costume Design (Musical) | Clint Ramos | nominated |
@@ -1376,8 +1739,32 @@ Tony Awards: 1 win, 7 nominations.
 | 2018 | Revival (Musical) | Once On This Island | won |
 | 2018 | Scenic Design (Musical) | Dane Laffrey | nominated |
 | 2018 | Sound Design (Musical) | Peter Hylenski | nominated |
+| 2018 | Outstanding Female Dancer in a Broadway Show | Hailey Kilgore | nominated |
+| 2018 | Outstanding Ensemble in a Broadway Show | Darlesia Cearcy | nominated |
+| 2018 | Outstanding Choreography in a Broadway Show | Camille A. Brown | nominated |
+| 2018 | Outstanding Costume Design of a Musical | Clint Ramos | nominated |
+| 2018 | Outstanding Lighting Design for a Musical | Jules Fisher | won |
+| 2018 | Outstanding Lighting Design for a Musical | Peggy Eisenhauer | won |
+| 2018 | Outstanding Set Design for a Musical | Dane Laffrey | nominated |
+| 2018 | Outstanding Orchestrations | AnnMarie Milazzo | nominated |
+| 2018 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2018 | Outstanding Choreography | Camille A. Brown | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Kenita R. Miller | nominated |
+| 2018 | Outstanding Revival of a Musical | Ken Davenport | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Ken Davenport | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Michael Arden | nominated |
+| 2018 | Distinguished Performance | Alex Newell | nominated |
+| 2018 | Distinguished Performance | Hailey Kilgore | nominated |
+| 2018 | Outstanding Actress in a Musical | Hailey Kilgore | nominated |
+| 2018 | Outstanding Orchestrations | AnnMarie Milazzo | nominated |
+| 2018 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2018 | Outstanding Costume Design | Clint Ramos | nominated |
+| 2018 | Outstanding Choreographer | Camille A. Brown | nominated |
+| 2018 | Outstanding Director of a Musical | Michael Arden | nominated |
+| 2018 | Outstanding Revival of a Musical | Ken Davenport | nominated |
+| 2018 | Outstanding Debut Performance | Hailey Kilgore | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1402,3 +1789,4 @@ Ti Moune travels across the island ("Waiting for Life (Reprise)"), and the story
 - `wikipedia` — [Once on This Island](https://en.wikipedia.org/wiki/Once_on_This_Island) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

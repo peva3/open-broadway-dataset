@@ -600,6 +600,126 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329764-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Importance of Being Earnest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2011
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Importance of Being Earnest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Desmond Heeley"
+    recipient_type: "person"
+    person_id: "23182"
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
+  - id: "playbill-329764-2011-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2011
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Importance of Being Earnest"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Importance of Being Earnest"
+    production_ids:
+      - "bway-329764"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-importance-of-being-earnest-american-airlines-theatre-vault-0000013709"
 source_material:
   work: null
   author: null
@@ -627,6 +747,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -829,15 +952,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Play) | Brian Bedford | nominated |
 | 2011 | Costume Design (Play) | Desmond Heeley | won |
 | 2011 | Revival (Play) | The Importance of Being Earnest | nominated |
+| 2011 | Outstanding Costume Design | Desmond Heeley | nominated |
+| 2011 | Outstanding Featured Actor in a Play | Brian Bedford | won |
+| 2011 | Outstanding Revival of a Play | The Importance of Being Earnest | nominated |
+| 2011 | Distinguished Revival of a Play | The Importance of Being Earnest | nominated |
+| 2011 | Outstanding Featured Actor in a Play | Brian Bedford | won |
+| 2011 | Outstanding Costume Design | Desmond Heeley | nominated |
+| 2011 | Outstanding Set Design | Desmond Heeley | nominated |
+| 2011 | Outstanding Revival of a Play | The Importance of Being Earnest | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -859,3 +990,4 @@ The play is set in "The Present" (1895 at the time of the premiere).
 - `wikipedia` — [The Importance of Being Earnest](https://en.wikipedia.org/wiki/The_Importance_of_Being_Earnest) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

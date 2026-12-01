@@ -295,7 +295,172 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2023
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Cookie Jordan"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2023
+    category: "Outstanding Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Japhy Weideman"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Ray Fisher"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Piano Lesson"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "John David Washington"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Danielle Brooks"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Michael Potts"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
+  - id: "playbill-pb-thepianolesson-2022-09-25-2023-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2023
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "John David Washington"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Piano Lesson"
+    production_ids:
+      - "pb-thepianolesson-2022-09-25"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-piano-lesson-broadway-ethel-barrymore-theatre-2022"
 source_material:
   work: null
   author: null
@@ -309,7 +474,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -321,6 +485,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Piano Lesson
@@ -454,7 +621,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 9 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Wig and Hair | Cookie Jordan | nominated |
+| 2023 | Outstanding Lighting Design of a Play | Japhy Weideman | nominated |
+| 2023 | Outstanding Featured Performance in a Play | Danielle Brooks | nominated |
+| 2023 | Outstanding Featured Performance in a Play | Ray Fisher | nominated |
+| 2023 | Outstanding Revival of a Play | The Piano Lesson | won |
+| 2023 | Outstanding Revival of a Play | The Piano Lesson | nominated |
+| 2023 | Distinguished Performance | Danielle Brooks | nominated |
+| 2023 | Distinguished Performance | John David Washington | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Play | Danielle Brooks | nominated |
+| 2023 | Outstanding Featured Performer in a Broadway Play | Michael Potts | nominated |
+| 2023 | Outstanding Debut Performance | John David Washington | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -470,7 +653,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -480,3 +662,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -468,6 +468,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-324372-1990-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1990
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Vanessa Redgrave"
+    recipient_type: "person"
+    person_id: "106714"
+    productions:
+      - "Orpheus Descending"
+    production_ids:
+      - "bway-324372"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/orpheus-descending-neil-simon-theatre-vault-0000000861"
 source_material:
   work: null
   author: null
@@ -495,6 +510,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -680,13 +698,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Lighting Designer | Paul Pyant and Neil Peter Jampolis | nominated |
+| 1990 | Outstanding Actress in a Play | Vanessa Redgrave | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -712,3 +731,4 @@ In the final scene, Carol walks in the remains of the burnt-out emporium while a
 - `wikipedia` — [Orpheus Descending](https://en.wikipedia.org/wiki/Orpheus_Descending) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

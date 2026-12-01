@@ -971,7 +971,7 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 Tony Awards: 0 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Musical | Beetlejuice | nominated |
 | 2019 | Best Book of a Musical | Beetlejuice | nominated |
@@ -982,7 +982,7 @@ Tony Awards: 0 wins, 8 nominations.
 | 2019 | Best Lighting Design of a Musical | Kenneth Posner and Peter Nigrini | nominated |
 | 2019 | Best Sound Design of a Musical | Peter Hylenski | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

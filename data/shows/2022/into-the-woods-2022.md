@@ -853,6 +853,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Phillipa Soo"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2023
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Julia Lester"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2023
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Scott Lehrer"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-sound-design-of-a-musical-01"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2023
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Alex Neumann"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-puppetry-00"
+    award: "Outstanding Puppetry"
+    year: 2023
+    category: "Outstanding Puppetry"
+    result: "nominated"
+    recipient: "James Ortiz"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-puppetry-01"
+    award: "Outstanding Puppetry"
+    year: 2023
+    category: "Outstanding Puppetry"
+    result: "nominated"
+    recipient: "Kennedy Kanagawa"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Patina Miller"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Lear deBessonet"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2023
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Julia Lester"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
+  - id: "playbill-pb-intothewoods-2022-07-03-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Into the Woods"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Into the Woods"
+    production_ids:
+      - "pb-intothewoods-2022-07-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/into-the-woods-broadway-st-james-theatre-2022"
 source_material:
   work: null
   author: null
@@ -878,6 +1088,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1091,9 +1304,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 4 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Musical | Into the Woods | nominated |
 | 2023 | Best Performance by an Actor in a Leading Role in a Musical | Brian d'Arcy James | nominated |
@@ -1101,8 +1314,22 @@ Tony Awards: 0 wins, 6 nominations.
 | 2023 | Best Performance by an Actress in a Featured Role in a Musical | Julia Lester | nominated |
 | 2023 | Best Sound Design of a Musical | Scott Lehrer & Alex Neumann | nominated |
 | 2023 | Best Direction of a Musical | Lear deBessonet | nominated |
+| 2023 | Outstanding Revival of a Musical | Into the Woods | nominated |
+| 2023 | Outstanding Lead Performance in a Musical | Sara Bareilles | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Phillipa Soo | nominated |
+| 2023 | Outstanding Featured Performance in a Musical | Julia Lester | nominated |
+| 2023 | Outstanding Sound Design of a Musical | Scott Lehrer | won |
+| 2023 | Outstanding Sound Design of a Musical | Alex Neumann | won |
+| 2023 | Outstanding Puppetry | James Ortiz | nominated |
+| 2023 | Outstanding Puppetry | Kennedy Kanagawa | nominated |
+| 2023 | Outstanding Revival of a Musical | Into the Woods | won |
+| 2023 | Distinguished Performance | Patina Miller | nominated |
+| 2023 | Distinguished Performance | Sara Bareilles | nominated |
+| 2023 | Outstanding Direction of a Musical | Lear deBessonet | won |
+| 2023 | Outstanding Featured Performer in a Broadway Musical | Julia Lester | nominated |
+| 2023 | Outstanding Revival of a Musical | Into the Woods | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1128,3 +1355,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

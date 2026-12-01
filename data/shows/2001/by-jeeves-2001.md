@@ -438,7 +438,22 @@ wikipedia:
   summary: "By Jeeves, originally Jeeves, is a musical with music by Andrew Lloyd Webber, and lyrics and book by Alan Ayckbourn. It is based on the series of novels and short stories by P. G. Wodehouse that centre around the character of Bertie Wooster and his loyal valet, Jeeves.\nPremiering on April 22, 1975, at Her Majesty's Theatre in London, the show flopped initially, running for only a month. After an extensive rewrite, the show was produced in 1996 in both London and America, and premiered on Broadway in 2001."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-3753-2002-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2002
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Martin Jarvis"
+    recipient_type: "person"
+    person_id: "75285"
+    productions:
+      - "By Jeeves"
+    production_ids:
+      - "bway-3753"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/by-jeeves-helen-hayes-theatre-vault-0000006705"
 source_material:
   work: null
   author: null
@@ -450,7 +465,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -467,6 +481,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # By Jeeves
@@ -671,7 +688,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2002 | Theatre World Award | Martin Jarvis | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -687,10 +710,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [By Jeeves](https://en.wikipedia.org/wiki/By_Jeeves) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

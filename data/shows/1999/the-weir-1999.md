@@ -417,7 +417,37 @@ wikipedia:
   summary: "The Weir is a play written by Conor McPherson in 1997. It was first produced at The Royal Court Theatre Upstairs in London, England, on 4 July 1997. It opened on Broadway at the Walter Kerr Theatre on 1 April 1999. As well as several other locations in the UK and the U.S., the play has been performed in Ireland, Germany, the Czech Republic, Slovenia, Australia and Canada."
   plot: "The play opens in a County Leitrim pub with Brendan, the publican, and Jack, a car mechanic and garage owner. These two begin to discuss their respective days and are soon joined by Jim. The three then discuss Valerie, a pretty young woman from Dublin who has just rented an old house in the area.\nFinbar, a businessman, arrives with Valerie, and the play revolves around reminiscences and banter. After a few drinks, the group begin telling stories with a supernatural slant, related to their own experience or those of others in the area, and which arise out of the popular preoccupations of  Irish folklore: ghosts, fairies and mysterious happenings.\nAfter each man (except Brendan) has told a story, Valerie tells her own: the reason why she has left Dublin. Valerie's story is melancholy and undoubtedly true, with a ghostly twist which echoes the earlier tales, and shocks the men who become softer, kinder, and more real. There is the hint that the story may lead to salvation and, eventually, a happy ending for two of the characters. Finbar and Jim leave, and in the last part of the play, Jack's final monologue is a story of personal loss which, he comments, is at least not a ghostly tale but in some ways is nonetheless about a haunting.\nThe building of a hydroelectric dam, or weir, on a local waterway many years before is mentioned early in the conversation."
   awards_text: "1999 Laurence Olivier Award for Best New Play"
-awards: []
+awards:
+  - id: "playbill-311873-1999-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1999
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Weir"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Weir"
+    production_ids:
+      - "bway-311873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044"
+  - id: "playbill-311873-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Brendan Coyle"
+    recipient_type: "person"
+    person_id: "12736"
+    productions:
+      - "The Weir"
+    production_ids:
+      - "bway-311873"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-weir-walter-kerr-theatre-vault-0000010044"
 source_material:
   work: null
   author: null
@@ -428,7 +458,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -445,6 +474,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Weir
@@ -601,7 +633,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1999 | Outstanding New Broadway Play | The Weir | nominated |
+| 1999 | Theatre World Award | Brendan Coyle | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -619,10 +658,10 @@ The building of a hydroelectric dam, or weir, on a local waterway many years bef
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Weir](https://en.wikipedia.org/wiki/The_Weir) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

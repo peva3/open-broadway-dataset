@@ -812,6 +812,486 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2024
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Robert Pickens"
+    recipient_type: "person"
+    person_id: "pbp-robertpickens"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-wig-and-hair-01"
+    award: "Outstanding Wig and Hair"
+    year: 2024
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Katie Gell"
+    recipient_type: "person"
+    person_id: "pbp-katiegell"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2024
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "Ryan Rumery"
+    recipient_type: "person"
+    person_id: "97556"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2024
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "David Adjmi"
+    recipient_type: "person"
+    person_id: "pbp-davidadjmi"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Daniel Aukin"
+    recipient_type: "person"
+    person_id: "20858"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Will Butler"
+    recipient_type: "person"
+    person_id: "pbp-willbutler"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Justin Craig"
+    recipient_type: "person"
+    person_id: "61564"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2024
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Will Butler"
+    recipient_type: "person"
+    person_id: "pbp-willbutler"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2024
+    category: "Outstanding Scenic Design of a Play"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-00"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Will Brill"
+    recipient_type: "person"
+    person_id: "109928"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-01"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Andrew R. Butler"
+    recipient_type: "person"
+    person_id: "pbp-andrewrbutler"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-02"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Juliana Canfield"
+    recipient_type: "person"
+    person_id: "pbp-julianacanfield"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-03"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Eli Gelb"
+    recipient_type: "person"
+    person_id: "pbp-eligelb"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-04"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Tom Pecinka"
+    recipient_type: "person"
+    person_id: "pbp-tompecinka"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-05"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Sarah Pidgeon"
+    recipient_type: "person"
+    person_id: "pbp-sarahpidgeon"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-ensemble-award-06"
+    award: "Ensemble Award"
+    year: 2024
+    category: "Ensemble Award"
+    result: "won"
+    recipient: "Chris Stack"
+    recipient_type: "person"
+    person_id: "pbp-chrisstack"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2024
+    category: "Outstanding Costume Design of a Play"
+    result: "won"
+    recipient: "Enver Chakartash"
+    recipient_type: "person"
+    person_id: "pbp-enverchakartash"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Daniel Aukin"
+    recipient_type: "person"
+    person_id: "20858"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Eli Gelb"
+    recipient_type: "person"
+    person_id: "pbp-eligelb"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sarah Pidgeon"
+    recipient_type: "person"
+    person_id: "pbp-sarahpidgeon"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2024
+    category: "Outstanding Production of a Play"
+    result: "won"
+    recipient: "David Adjmi"
+    recipient_type: "person"
+    person_id: "pbp-davidadjmi"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-best-play-00"
+    award: "Best Play"
+    year: 2024
+    category: "Best Play"
+    result: "won"
+    recipient: "David Adjmi"
+    recipient_type: "person"
+    person_id: "pbp-davidadjmi"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2024
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Enver Chakartash"
+    recipient_type: "person"
+    person_id: "pbp-enverchakartash"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2024
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "David Adjmi"
+    recipient_type: "person"
+    person_id: "pbp-davidadjmi"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2024
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Sarah Pidgeon"
+    recipient_type: "person"
+    person_id: "pbp-sarahpidgeon"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2024
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Will Butler"
+    recipient_type: "person"
+    person_id: "pbp-willbutler"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2024
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Daniel Aukin"
+    recipient_type: "person"
+    person_id: "20858"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2024
+    category: "Outstanding Scenic Design"
+    result: "won"
+    recipient: "David Zinn"
+    recipient_type: "person"
+    person_id: "22451"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2024
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Ryan Rumery"
+    recipient_type: "person"
+    person_id: "97556"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Tom Pecinka"
+    recipient_type: "person"
+    person_id: "pbp-tompecinka"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sarah Pidgeon"
+    recipient_type: "person"
+    person_id: "pbp-sarahpidgeon"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
+  - id: "playbill-pb-stereophonic-2024-04-07-2024-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2024
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Chris Stack"
+    recipient_type: "person"
+    person_id: "pbp-chrisstack"
+    productions:
+      - "Stereophonic"
+    production_ids:
+      - "pb-stereophonic-2024-04-07"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stereophonic-broadway-john-golden-theatre-2024"
 source_material:
   work: null
   author: null
@@ -838,6 +1318,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -998,9 +1481,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 8 nominations.
+Awards: 28 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Play | Stereophonic | won |
 | 2024 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Stereophonic | nominated |
@@ -1015,8 +1498,40 @@ Tony Awards: 5 wins, 8 nominations.
 | 2024 | Best Sound Design of a Play | Ryan Rumery | won |
 | 2024 | Best Direction of a Play | Daniel Aukin | won |
 | 2024 | Best Orchestrations | Will Butler and Justin Craig | nominated |
+| 2024 | Outstanding Wig and Hair | Robert Pickens | nominated |
+| 2024 | Outstanding Wig and Hair | Katie Gell | nominated |
+| 2024 | Outstanding Sound Design of a Play | Ryan Rumery | won |
+| 2024 | Outstanding Play | David Adjmi | won |
+| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
+| 2024 | Outstanding Orchestrations | Will Butler | nominated |
+| 2024 | Outstanding Orchestrations | Justin Craig | nominated |
+| 2024 | Outstanding Music in a Play | Will Butler | won |
+| 2024 | Outstanding Scenic Design of a Play | David Zinn | won |
+| 2024 | Ensemble Award | Will Brill | won |
+| 2024 | Ensemble Award | Andrew R. Butler | won |
+| 2024 | Ensemble Award | Juliana Canfield | won |
+| 2024 | Ensemble Award | Eli Gelb | won |
+| 2024 | Ensemble Award | Tom Pecinka | won |
+| 2024 | Ensemble Award | Sarah Pidgeon | won |
+| 2024 | Ensemble Award | Chris Stack | won |
+| 2024 | Outstanding Costume Design of a Play | Enver Chakartash | won |
+| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
+| 2024 | Distinguished Performance | Eli Gelb | nominated |
+| 2024 | Distinguished Performance | Sarah Pidgeon | nominated |
+| 2024 | Outstanding Production of a Play | David Adjmi | won |
+| 2024 | Best Play | David Adjmi | won |
+| 2024 | Outstanding Costume Design | Enver Chakartash | nominated |
+| 2024 | Outstanding New Broadway Play | David Adjmi | won |
+| 2024 | Outstanding Featured Performer in a Broadway Play | Sarah Pidgeon | nominated |
+| 2024 | Outstanding Score | Will Butler | nominated |
+| 2024 | Outstanding Direction of a Play | Daniel Aukin | won |
+| 2024 | Outstanding Scenic Design | David Zinn | won |
+| 2024 | Outstanding Sound Design | Ryan Rumery | won |
+| 2024 | Theatre World Award | Tom Pecinka | won |
+| 2024 | Theatre World Award | Sarah Pidgeon | won |
+| 2024 | Theatre World Award | Chris Stack | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1043,3 +1558,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

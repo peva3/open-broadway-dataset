@@ -387,6 +387,51 @@ awards:
     note: "Author: Terrence McNally Producers: Tom Kirdahy, Roy Furman, Paula Wagner & Debbie Bisno, Barbara Freitag & Loraine Alterman Boyle, Hunter Arnold, Paul Boskind, Ken Davenport, Lams Productions, Mark Lee & Ed Filipowski, Roberta Pereira/Brunish-Trinchero, Sanford Robertson, Tom Smedes & Peter Stern, Jack Thomas/Susan Dietz"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330823-2014-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2014
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Mothers and Sons"
+    production_ids:
+      - "bway-330823"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
+  - id: "playbill-330823-2014-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2014
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Mothers and Sons"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mothers and Sons"
+    production_ids:
+      - "bway-330823"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
+  - id: "playbill-330823-2014-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2014
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Tyne Daly"
+    recipient_type: "person"
+    person_id: "106355"
+    productions:
+      - "Mothers and Sons"
+    production_ids:
+      - "bway-330823"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mothers-and-sons-john-golden-theatre-vault-0000014048"
 source_material:
   work: null
   author: null
@@ -414,6 +459,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -564,14 +612,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Play) | Tyne Daly | nominated |
 | 2014 | Play | Mothers and Sons | nominated |
+| 2014 | Outstanding Actress in a Play | Tyne Daly | nominated |
+| 2014 | Distinguished Production of a Play | Mothers and Sons | nominated |
+| 2014 | Outstanding Actress in a Play | Tyne Daly | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -593,3 +644,4 @@ The play takes place 20 years after the events in McNally's 1990 television play
 - `wikipedia` — [Mothers and Sons (play)](https://en.wikipedia.org/wiki/Mothers_and_Sons_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

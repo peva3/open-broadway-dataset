@@ -689,6 +689,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-323945-1989-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1989
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Paul Gallo"
+    recipient_type: "person"
+    person_id: "87618"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1989
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1989
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Jerry Zaks"
+    recipient_type: "person"
+    person_id: "55057"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1989
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Philip Bosco"
+    recipient_type: "person"
+    person_id: "89670"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1989
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Tovah Feldshuh"
+    recipient_type: "person"
+    person_id: "106033"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1989
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-special-award-00"
+    award: "Special Award"
+    year: 1989
+    category: "Special Award"
+    result: "won"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1989
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
+  - id: "playbill-323945-1989-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1989
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-323945"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-royale-theatre-vault-0000010197"
 source_material:
   work: null
   author: null
@@ -716,6 +866,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -878,9 +1031,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 10 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actor (Play) | Philip Bosco | won |
 | 1989 | Actor (Play) | Victor Garber | nominated |
@@ -889,8 +1042,18 @@ Tony Awards: 2 wins, 5 nominations.
 | 1989 | Director (Play) | Jerry Zaks | won |
 | 1989 | Play | Lend Me a Tenor | nominated |
 | 1989 | Scenic Designer | Tony Walton | nominated |
+| 1989 | Outstanding Costume Design | William Ivey Long | won |
+| 1989 | Outstanding Lighting Design | Paul Gallo | nominated |
+| 1989 | Outstanding Set Design | Tony Walton | nominated |
+| 1989 | Outstanding Director of a Play | Jerry Zaks | won |
+| 1989 | Outstanding Actor in a Play | Philip Bosco | won |
+| 1989 | Outstanding Featured Actress in a Play | Tovah Feldshuh | won |
+| 1989 | Outstanding Set Design | Lend Me a Tenor | won |
+| 1989 | Special Award | Lend Me a Tenor | won |
+| 1989 | Outstanding Costume Design | Lend Me a Tenor | won |
+| 1989 | Outstanding Lighting Design | Lend Me a Tenor | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -912,3 +1075,4 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -340,6 +340,66 @@ awards:
     note: "Produced by National Actors Theatre, Tony Randall"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324454-1997-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1997
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "James Noone"
+    recipient_type: "person"
+    person_id: "51977"
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
+  - id: "playbill-324454-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Gin Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
+  - id: "playbill-324454-1997-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1997
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The Gin Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
+  - id: "playbill-324454-1997-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 1997
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Gin Game"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Gin Game"
+    production_ids:
+      - "bway-324454"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-gin-game-lyceum-theatre-vault-0000007099"
 source_material:
   work: null
   author: null
@@ -367,6 +427,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -513,15 +576,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Play) | Julie Harris | nominated |
 | 1997 | Director (Play) | Charles Nelson Reilly | nominated |
 | 1997 | Revival (Play) | The Gin Game | nominated |
+| 1997 | Outstanding Set Design for a Play | James Noone | nominated |
+| 1997 | Outstanding Revival of a Play | The Gin Game | nominated |
+| 1997 | Distinguished Production of a Revival | The Gin Game | nominated |
+| 1997 | Outstanding Revival of a Play | The Gin Game | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -544,3 +611,4 @@ While playing their games of gin, they engage in lengthy conversations about the
 - `wikipedia` — [The Gin Game](https://en.wikipedia.org/wiki/The_Gin_Game) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

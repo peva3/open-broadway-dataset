@@ -221,6 +221,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323332-1977-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1977
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1977
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "John Gielgud"
+    recipient_type: "person"
+    person_id: "57551"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Frank Milton"
+    recipient_type: "person"
+    person_id: "35778"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-new-play-foreign-01"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Robert Whitehead"
+    recipient_type: "person"
+    person_id: "94992"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-new-play-foreign-02"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Harold Pinter"
+    recipient_type: "person"
+    person_id: "43398"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-new-play-foreign-03"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "Roger L. Stevens"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-best-play-00"
+    award: "Best Play"
+    year: 1977
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Harold Pinter"
+    recipient_type: "person"
+    person_id: "43398"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ralph Richardson"
+    recipient_type: "person"
+    person_id: "91161"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
+  - id: "playbill-323332-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "John Gielgud"
+    recipient_type: "person"
+    person_id: "57551"
+    productions:
+      - "No Man's Land"
+    production_ids:
+      - "bway-323332"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-mans-land-longacre-theatre-vault-0000006892"
 source_material:
   work: null
   author: null
@@ -248,6 +383,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -379,14 +517,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 3 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Ralph Richardson | nominated |
 | 1977 | Lighting Designer | John Bury | nominated |
+| 1977 | Outstanding Lighting Design | John Bury | nominated |
+| 1977 | Unique Theatrical Experience | John Gielgud | won |
+| 1977 | Outstanding New Play (Foreign) | Frank Milton | nominated |
+| 1977 | Outstanding New Play (Foreign) | Robert Whitehead | nominated |
+| 1977 | Outstanding New Play (Foreign) | Harold Pinter | nominated |
+| 1977 | Outstanding New Play (Foreign) | Roger L. Stevens | nominated |
+| 1977 | Best Play | Harold Pinter | nominated |
+| 1977 | Outstanding Actor in a Play | Ralph Richardson | won |
+| 1977 | Outstanding Actor in a Play | John Gielgud | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -411,3 +558,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Man's Land (play)](https://en.wikipedia.org/wiki/No_Man%27s_Land_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

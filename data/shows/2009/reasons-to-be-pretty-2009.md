@@ -357,6 +357,96 @@ awards:
     note: "Author: Neil LaBute; Producers: Jeffrey Richards, Jerry Frankel, MCC Theater, Gary Goddard Entertainment, Ted Snowdon, Doug Nevin/Erica Lynn Schwartz, Ronald Frankel/Bat-Barry Productions, Kathleen Seidel, Kelpie Arts, LLC, Jam Theatricals, Rachel Helson/Heather Provost"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311895-2009-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2009
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Terry Kinney"
+    recipient_type: "person"
+    person_id: "103560"
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
+  - id: "playbill-311895-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Thomas Sadoski"
+    recipient_type: "person"
+    person_id: "104737"
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
+  - id: "playbill-311895-2009-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2009
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Neil LaBute"
+    recipient_type: "person"
+    person_id: "84138"
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
+  - id: "playbill-311895-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Thomas Sadoski"
+    recipient_type: "person"
+    person_id: "104737"
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
+  - id: "playbill-311895-2009-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2009
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Reasons to Be Pretty"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
+  - id: "playbill-311895-2009-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2009
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marin Ireland"
+    recipient_type: "person"
+    person_id: "73896"
+    productions:
+      - "Reasons to Be Pretty"
+    production_ids:
+      - "bway-311895"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/reasons-to-be-pretty-lyceum-theatre-vault-0000007080"
 source_material:
   work: null
   author: null
@@ -381,6 +471,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -539,14 +632,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actress (Featured Role – Play) | Marin Ireland | nominated |
 | 2009 | Play | Reasons to Be Pretty | nominated |
+| 2009 | Outstanding Director of a Play | Terry Kinney | nominated |
+| 2009 | Outstanding Actor in a Play | Thomas Sadoski | nominated |
+| 2009 | Outstanding Play | Neil LaBute | nominated |
+| 2009 | Outstanding Actor in a Play | Thomas Sadoski | nominated |
+| 2009 | Outstanding New Broadway Play | Reasons to Be Pretty | nominated |
+| 2009 | Theatre World Award | Marin Ireland | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -570,3 +669,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

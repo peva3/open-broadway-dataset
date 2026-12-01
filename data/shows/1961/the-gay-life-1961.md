@@ -950,14 +950,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Actress (Featured Role – Musical) | Elizabeth Allen | nominated |
 | 1962 | Conductor and Musical Director | Herbert Greene | nominated |
 | 1962 | Costume Designer | Lucinda Ballard | won |
 | 1962 | Scenic Designer | Oliver Smith | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

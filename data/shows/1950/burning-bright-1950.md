@@ -142,7 +142,22 @@ wikipedia:
   summary: "Burning Bright is a 1950 novella by John Steinbeck written as an experiment with producing a play in novel format. Rather than providing only the dialogue and brief stage directions as would be expected in a play, Steinbeck fleshes out the scenes with details of both the characters and the environment. The intention was to allow the play to be read by the non-theatrical reader while still allowing the dialogue to be lifted and performed with little adaptation by acting companies. While Steinbeck could see that providing little information in the way of physical description or stage direction allowed the director and actors greater freedom and scope for imaginative interpretation, he weighed this against the benefit of making the players aware of the author's intent and making the play accessible to the general reader."
   plot: "The story is a simple morality play concerning Joe Saul, an aging man desperate for a child. His young wife, Mordeen, who loves him, suspects that he is sterile, and in order to please him by bearing him a child, she becomes pregnant by Saul's cocky young assistant, Victor. The fourth character in the story is Friend Ed, a long-time friend of Saul and Mordeen, who helps the couple through the ordeal after Joe discovers that he is indeed infertile and the child can not be his. The story is meant to be that of an everyman (early in its development Steinbeck had thought of calling the play Everyman), so the setting for each of the three acts recasts the four characters in different situations: the first act is set in a circus, Saul and Victor are trapeze artists and Friend Ed, a clown; in the second act, Saul and Friend Ed become neighbouring farmers and Victor appears as Saul's farmhand. In the final act Saul is the captain of a ship, Mr. Victor, his mate, and Friend Ed a seaman about to put out on a different ship. Act three is divided into two scenes; the final scene is set in a hospital where the child is delivered; it makes no reference to any of the settings of the three acts, and so serves equally as a conclusion for any of the stories."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321111-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Martin Brooks"
+    recipient_type: "person"
+    person_id: "75223"
+    productions:
+      - "Burning Bright"
+    production_ids:
+      - "bway-321111"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/burning-bright-broadhurst-theatre-vault-0000002096"
 source_material:
   work: null
   author: null
@@ -158,7 +173,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -172,6 +186,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Burning Bright
@@ -290,7 +307,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Theatre World Award | Martin Brooks | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -308,7 +331,6 @@ The story is a simple morality play concerning Joe Saul, an aging man desperate 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -316,3 +338,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Burning Bright](https://en.wikipedia.org/wiki/Burning_Bright) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

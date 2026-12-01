@@ -282,6 +282,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-323715-1980-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1980
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1980
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Marshall W. Mason"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1980
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1980
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Talley's Folly"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1980
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Dennis Parichy"
+    recipient_type: "person"
+    person_id: "23065"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1979-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1979
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1979-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1979
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Talley's Folly"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1979-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1979
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-best-play-00"
+    award: "Best Play"
+    year: 1980
+    category: "Best Play"
+    result: "won"
+    recipient: "Lanford Wilson"
+    recipient_type: "person"
+    person_id: "64579"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1980
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
+  - id: "playbill-323715-1980-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1980
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Lanford Wilson"
+    recipient_type: "person"
+    person_id: "64579"
+    productions:
+      - "Talley's Folly"
+    production_ids:
+      - "bway-323715"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/talleys-folly-brooks-atkinson-theatre-vault-0000008029"
 source_material:
   work: null
   author: null
@@ -308,6 +473,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -441,17 +609,28 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 7 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actor (Play) | Judd Hirsch | nominated |
 | 1980 | Director (Play) | Marshall W. Mason | nominated |
 | 1980 | Lighting Designer | Dennis Parichy | nominated |
 | 1980 | Play | Talley's Folly | nominated |
 | 1980 | Scenic Designer | John Lee Beatty | won |
+| 1980 | Outstanding Set Design | John Lee Beatty | won |
+| 1980 | Outstanding Director of a Play | Marshall W. Mason | nominated |
+| 1980 | Outstanding Actor in a Play | Judd Hirsch | nominated |
+| 1980 | Outstanding New Play | Talley's Folly | nominated |
+| 1980 | Outstanding Lighting Design | Dennis Parichy | won |
+| 1979 | Outstanding Actor in a Play | Judd Hirsch | nominated |
+| 1979 | Outstanding New Play | Talley's Folly | nominated |
+| 1979 | Outstanding Set Design | John Lee Beatty | won |
+| 1980 | Best Play | Lanford Wilson | won |
+| 1980 | Outstanding Set Design | John Lee Beatty | won |
+| 1980 | Pulitzer Prize for Drama | Lanford Wilson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -484,3 +663,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Talley's Folly](https://en.wikipedia.org/wiki/Talley%27s_Folly) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

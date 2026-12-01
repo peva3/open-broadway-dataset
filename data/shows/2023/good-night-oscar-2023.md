@@ -462,6 +462,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Emily Bergl"
+    recipient_type: "person"
+    person_id: "30669"
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2023
+    category: "Outstanding Lead Performance in a Play"
+    result: "won"
+    recipient: "Sean Hayes"
+    recipient_type: "person"
+    person_id: "99137"
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2023
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Doug Wright"
+    recipient_type: "person"
+    person_id: "25624"
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sean Hayes"
+    recipient_type: "person"
+    person_id: "99137"
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2023
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Good Night, Oscar"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "won"
+    recipient: "Sean Hayes"
+    recipient_type: "person"
+    person_id: "99137"
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
+  - id: "playbill-pb-goodnightoscar-2023-04-09-2023-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2023
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "André Pluess"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Good Night, Oscar"
+    production_ids:
+      - "pb-goodnightoscar-2023-04-09"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-night-oscar-broadway-belasco-theatre-2023"
 source_material:
   work: null
   author: null
@@ -486,6 +591,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -640,15 +748,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Performance by an Actor in a Leading Role in a Play | Sean Hayes | won |
 | 2023 | Best Scenic Design of a Play | Rachel Hauck | nominated |
 | 2023 | Best Costume Design of a Play | Emilio Sosa | nominated |
+| 2023 | Outstanding Featured Performance in a Play | Emily Bergl | nominated |
+| 2023 | Outstanding Lead Performance in a Play | Sean Hayes | won |
+| 2023 | Outstanding Production of a Play | Doug Wright | nominated |
+| 2023 | Distinguished Performance | Sean Hayes | nominated |
+| 2023 | Outstanding New Broadway Play | Good Night, Oscar | nominated |
+| 2023 | Outstanding Lead Performer in a Broadway Play | Sean Hayes | won |
+| 2023 | Outstanding Sound Design | André Pluess | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -673,3 +788,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

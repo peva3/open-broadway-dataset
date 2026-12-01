@@ -794,7 +794,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1967 | Actor (Musical) | Alan Alda | nominated |
 | 1967 | Actress (Musical) | Barbara Harris | won |
@@ -804,7 +804,7 @@ Tony Awards: 1 win, 6 nominations.
 | 1967 | Musical | The Apple Tree | nominated |
 | 1967 | Original Musical Score | Jerry Bock and Sheldon Harnick | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

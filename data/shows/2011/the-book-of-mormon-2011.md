@@ -5551,6 +5551,501 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329767-2011-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Josh Gad"
+    recipient_type: "person"
+    person_id: "60303"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2011
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2011
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Brian Ronan"
+    recipient_type: "person"
+    person_id: "12938"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2011
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Ann Roth"
+    recipient_type: "person"
+    person_id: "5403"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2011
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Stephen Oremus"
+    recipient_type: "person"
+    person_id: "101358"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2011
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Larry Hochman"
+    recipient_type: "person"
+    person_id: "64720"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2011
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2011
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Matt Stone"
+    recipient_type: "person"
+    person_id: "76632"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 2011
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2011
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2011
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Matt Stone"
+    recipient_type: "person"
+    person_id: "76632"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-lyrics-02"
+    award: "Outstanding Lyrics"
+    year: 2011
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2011
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2011
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Matt Stone"
+    recipient_type: "person"
+    person_id: "76632"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-music-02"
+    award: "Outstanding Music"
+    year: 2011
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2011
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Nikki M. James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Rory O'Malley"
+    recipient_type: "person"
+    person_id: "95896"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2011
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Andrew Rannells"
+    recipient_type: "person"
+    person_id: "4780"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2011
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-best-musical-00"
+    award: "Best Musical"
+    year: 2011
+    category: "Best Musical"
+    result: "won"
+    recipient: "Robert Lopez"
+    recipient_type: "person"
+    person_id: "94444"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-best-musical-01"
+    award: "Best Musical"
+    year: 2011
+    category: "Best Musical"
+    result: "won"
+    recipient: "Matt Stone"
+    recipient_type: "person"
+    person_id: "76632"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-best-musical-02"
+    award: "Best Musical"
+    year: 2011
+    category: "Best Musical"
+    result: "won"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2011
+    category: "Outstanding New Score"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2011
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Book of Mormon"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2011
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Casey Nicholaw"
+    recipient_type: "person"
+    person_id: "15244"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 2011
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Trey Parker"
+    recipient_type: "person"
+    person_id: "106157"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2011
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Josh Gad"
+    recipient_type: "person"
+    person_id: "60303"
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
+  - id: "playbill-329767-2011-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2011
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Nikki M. James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Book of Mormon"
+    production_ids:
+      - "bway-329767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-book-of-mormon-eugene-oneill-theatre-vault-0000013715"
 source_material:
   work: null
   author: null
@@ -5579,6 +6074,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6037,9 +6535,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 9 wins, 5 nominations.
+Awards: 29 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actor (Musical) | Josh Gad | nominated |
 | 2011 | Actor (Musical) | Andrew Rannells | nominated |
@@ -6055,8 +6553,41 @@ Tony Awards: 9 wins, 5 nominations.
 | 2011 | Original Musical Score | The Book of Mormon | won |
 | 2011 | Scenic Design (Musical) | Scott Pask | won |
 | 2011 | Sound Design (Musical) | Brian Ronan | won |
+| 2011 | Outstanding Male Dancer in a Broadway Show | Josh Gad | nominated |
+| 2011 | Outstanding Choreographer in a Broadway Show | Casey Nicholaw | nominated |
+| 2011 | Outstanding Musical | The Book of Mormon | won |
+| 2011 | Outstanding Sound Design of a Musical | Brian Ronan | nominated |
+| 2011 | Outstanding Costume Design | Ann Roth | nominated |
+| 2011 | Outstanding Orchestrations | Stephen Oremus | won |
+| 2011 | Outstanding Orchestrations | Larry Hochman | won |
+| 2011 | Outstanding Book of a Musical | Robert Lopez | nominated |
+| 2011 | Outstanding Book of a Musical | Matt Stone | nominated |
+| 2011 | Outstanding Book of a Musical | Trey Parker | nominated |
+| 2011 | Outstanding Lyrics | Robert Lopez | won |
+| 2011 | Outstanding Lyrics | Matt Stone | won |
+| 2011 | Outstanding Lyrics | Trey Parker | won |
+| 2011 | Outstanding Music | Robert Lopez | won |
+| 2011 | Outstanding Music | Matt Stone | won |
+| 2011 | Outstanding Music | Trey Parker | won |
+| 2011 | Outstanding Choreography | Casey Nicholaw | nominated |
+| 2011 | Outstanding Director of a Musical | Casey Nicholaw | won |
+| 2011 | Outstanding Director of a Musical | Trey Parker | won |
+| 2011 | Outstanding Featured Actress in a Musical | Nikki M. James | nominated |
+| 2011 | Outstanding Featured Actor in a Musical | Rory O'Malley | nominated |
+| 2011 | Outstanding Actor in a Musical | Andrew Rannells | nominated |
+| 2011 | Distinguished Production of a Musical | The Book of Mormon | won |
+| 2011 | Best Musical | Robert Lopez | won |
+| 2011 | Best Musical | Matt Stone | won |
+| 2011 | Best Musical | Trey Parker | won |
+| 2011 | Outstanding New Score | The Book of Mormon | won |
+| 2011 | Outstanding New Broadway Musical | The Book of Mormon | won |
+| 2011 | Outstanding Choreographer | Casey Nicholaw | nominated |
+| 2011 | Outstanding Director of a Musical | Casey Nicholaw | won |
+| 2011 | Outstanding Director of a Musical | Trey Parker | won |
+| 2011 | Outstanding Actor in a Musical | Josh Gad | won |
+| 2011 | Outstanding Featured Actress in a Musical | Nikki M. James | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -6085,3 +6616,4 @@ Cunningham attempts to teach the Book of Mormon to the villagers, but when they 
 - `wikipedia` — [The Book of Mormon (musical)](https://en.wikipedia.org/wiki/The_Book_of_Mormon_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

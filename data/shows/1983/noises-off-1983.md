@@ -368,6 +368,81 @@ awards:
     note: "by Michael Frayn. Produced by James Nederlander, Robert Fryer, Jerome Minskoff, The Kennedy Center, Michael Codron, Jonathan Farkas, and MTM Enterprises, Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-323846-1984-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1984
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Noises Off"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
+  - id: "playbill-323846-1984-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1984
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
+  - id: "playbill-323846-1984-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1984
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Michael Annals"
+    recipient_type: "person"
+    person_id: "78419"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
+  - id: "playbill-323846-1984-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1984
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Victor Garber"
+    recipient_type: "person"
+    person_id: "107161"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
+  - id: "playbill-323846-1984-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1984
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "Noises Off"
+    production_ids:
+      - "bway-323846"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/noises-off-brooks-atkinson-theatre-vault-0000013339"
 source_material:
   work: null
   author: null
@@ -394,6 +469,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -554,16 +632,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Featured Role – Play) | Douglas Seale | nominated |
 | 1984 | Actress (Featured Role – Play) | Deborah Rush | nominated |
 | 1984 | Director (Play) | Michael Blakemore | nominated |
 | 1984 | Play | Noises Off | nominated |
+| 1984 | Outstanding New Play | Noises Off | nominated |
+| 1984 | Outstanding Director of a Play | Michael Blakemore | won |
+| 1984 | Outstanding Set Design | Michael Annals | nominated |
+| 1984 | Outstanding Ensemble Performance | Victor Garber | won |
+| 1984 | Outstanding Director | Michael Blakemore | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -592,3 +675,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Noises Off](https://en.wikipedia.org/wiki/Noises_Off) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

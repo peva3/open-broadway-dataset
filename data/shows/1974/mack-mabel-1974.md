@@ -630,7 +630,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5781-1975-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1975
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Mack & Mabel"
+    production_ids:
+      - "bway-5781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
+  - id: "playbill-5781-1975-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1975
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Robert Preston"
+    recipient_type: "person"
+    person_id: "94680"
+    productions:
+      - "Mack & Mabel"
+    production_ids:
+      - "bway-5781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
+  - id: "playbill-5781-1975-outstanding-music-and-lyrics-00"
+    award: "Outstanding Music and Lyrics"
+    year: 1975
+    category: "Outstanding Music and Lyrics"
+    result: "nominated"
+    recipient: "Jerry Herman"
+    recipient_type: "person"
+    person_id: "54944"
+    productions:
+      - "Mack & Mabel"
+    production_ids:
+      - "bway-5781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mack-mabel-majestic-theatre-vault-0000007831"
 source_material:
   work: null
   author: null
@@ -646,7 +691,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -655,6 +699,9 @@ sources:
       - "production_type"
       - "credits"
       - "performances"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mack & Mabel
@@ -861,7 +908,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
+| 1975 | Outstanding Actor in a Musical | Robert Preston | nominated |
+| 1975 | Outstanding Music and Lyrics | Jerry Herman | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -879,10 +934,10 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

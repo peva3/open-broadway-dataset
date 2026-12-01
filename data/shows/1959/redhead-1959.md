@@ -997,7 +997,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 7 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1959 | Actor (Musical) | Richard Kiley | won |
 | 1959 | Actress (Musical) | Gwen Verdon | won |
@@ -1008,7 +1008,7 @@ Tony Awards: 7 wins, 1 nomination.
 | 1959 | Musical | Redhead | won |
 | 1959 | Producer (Musical) | Robert Fryer and Lawrence Carr | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

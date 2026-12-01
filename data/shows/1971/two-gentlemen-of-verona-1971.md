@@ -884,6 +884,186 @@ awards:
     note: "Music by Galt MacDermot, lyrics by John Guare"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-7660-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Jonelle Allen"
+    recipient_type: "person"
+    person_id: "59224"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Raúl Juliá"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1972
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1972
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1972
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Galt MacDermot"
+    recipient_type: "person"
+    person_id: "37568"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1972
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 1972
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Mel Shapiro"
+    recipient_type: "person"
+    person_id: "78024"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1972
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Mel Shapiro"
+    recipient_type: "person"
+    person_id: "78024"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1972
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jean Erdman"
+    recipient_type: "person"
+    person_id: "53538"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-best-musical-00"
+    award: "Best Musical"
+    year: 1972
+    category: "Best Musical"
+    result: "won"
+    recipient: "Galt MacDermot"
+    recipient_type: "person"
+    person_id: "37568"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-best-musical-01"
+    award: "Best Musical"
+    year: 1972
+    category: "Best Musical"
+    result: "won"
+    recipient: "John Guare"
+    recipient_type: "person"
+    person_id: "57601"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
+  - id: "playbill-7660-1972-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1972
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jonelle Allen"
+    recipient_type: "person"
+    person_id: "59224"
+    productions:
+      - "Two Gentlemen of Verona"
+    production_ids:
+      - "bway-7660"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/two-gentlemen-of-verona-st-james-theatre-vault-0000004197"
 source_material:
   work: null
   author: null
@@ -910,6 +1090,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1176,17 +1359,29 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 13 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actor (Musical) | Clifton Davis | nominated |
 | 1972 | Actress (Musical) | Jonelle Allen | nominated |
 | 1972 | Book (Musical) | Two Gentlemen of Verona | won |
 | 1972 | Choreographer | Jean Erdman | nominated |
 | 1972 | Original Musical Score | Two Gentlemen of Verona | nominated |
+| 1972 | Outstanding Performance | Jonelle Allen | won |
+| 1972 | Outstanding Performance | Raúl Juliá | won |
+| 1972 | Outstanding Lyrics | John Guare | won |
+| 1972 | Outstanding Costume Design | Theoni V. Aldredge | won |
+| 1972 | Outstanding Music | Galt MacDermot | won |
+| 1972 | Outstanding Book of a Musical | John Guare | won |
+| 1972 | Outstanding Book of a Musical | Mel Shapiro | won |
+| 1972 | Outstanding Director | Mel Shapiro | won |
+| 1972 | Outstanding Choreography | Jean Erdman | won |
+| 1972 | Best Musical | Galt MacDermot | won |
+| 1972 | Best Musical | John Guare | won |
+| 1972 | Theatre World Award | Jonelle Allen | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1212,3 +1407,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Two Gentlemen of Verona (musical)](https://en.wikipedia.org/wiki/Two_Gentlemen_of_Verona_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

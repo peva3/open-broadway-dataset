@@ -724,6 +724,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1962/category/any/show/any/"
+  - id: "playbill-5001-1961-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1961
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bruce Yarnell"
+    recipient_type: "person"
+    person_id: "13270"
+    productions:
+      - "The Happiest Girl in the World"
+    production_ids:
+      - "bway-5001"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-happiest-girl-in-the-world-martin-beck-theatre-vault-0000008254"
 source_material:
   work: null
   author: null
@@ -752,6 +767,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -979,13 +997,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1962 | Choreographer | Dania Krupska | nominated |
+| 1961 | Theatre World Award | Bruce Yarnell | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1011,3 +1030,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Happiest Girl in the World](https://en.wikipedia.org/wiki/The_Happiest_Girl_in_the_World) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

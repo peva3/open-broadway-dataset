@@ -315,6 +315,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-322151-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Donald Sinden"
+    recipient_type: "person"
+    person_id: "24374"
+    productions:
+      - "London Assurance"
+    production_ids:
+      - "bway-322151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
+  - id: "playbill-322151-1975-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1975
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Elizabeth Spriggs"
+    recipient_type: "person"
+    person_id: "29756"
+    productions:
+      - "London Assurance"
+    production_ids:
+      - "bway-322151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
+  - id: "playbill-322151-1975-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1975
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Polly Adams"
+    recipient_type: "person"
+    person_id: "90272"
+    productions:
+      - "London Assurance"
+    production_ids:
+      - "bway-322151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
+  - id: "playbill-322151-1975-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 1975
+    category: "Unique Theatrical Experience"
+    result: "won"
+    recipient: "London Assurance"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "London Assurance"
+    production_ids:
+      - "bway-322151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
+  - id: "playbill-322151-1975-special-award-00"
+    award: "Special Award"
+    year: 1975
+    category: "Special Award"
+    result: "won"
+    recipient: "Donald Sinden"
+    recipient_type: "person"
+    person_id: "24374"
+    productions:
+      - "London Assurance"
+    production_ids:
+      - "bway-322151"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/london-assurance-palace-theatre-vault-0000009168"
 source_material:
   work: null
   author: null
@@ -341,6 +416,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -478,14 +556,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Featured Role – Play) | Elizabeth Spriggs | nominated |
 | 1975 | Director (Play) | Ronald Eyre | nominated |
+| 1975 | Outstanding Actor in a Play | Donald Sinden | nominated |
+| 1975 | Outstanding Featured Actress in a Play | Elizabeth Spriggs | nominated |
+| 1975 | Outstanding Featured Actress in a Play | Polly Adams | nominated |
+| 1975 | Unique Theatrical Experience | London Assurance | won |
+| 1975 | Special Award | Donald Sinden | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -517,3 +600,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [London Assurance](https://en.wikipedia.org/wiki/London_Assurance) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

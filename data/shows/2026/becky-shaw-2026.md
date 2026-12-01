@@ -304,6 +304,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Becky Shaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2026
+    category: "Outstanding Featured Performance in a Play"
+    result: "won"
+    recipient: "Alden Ehrenreich"
+    recipient_type: "person"
+    person_id: "pbp-aldenehrenreich"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2026
+    category: "Outstanding Featured Performance in a Play"
+    result: "nominated"
+    recipient: "Linda Emond"
+    recipient_type: "person"
+    person_id: "67741"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Trip Cullman"
+    recipient_type: "person"
+    person_id: "106178"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Becky Shaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Trip Cullman"
+    recipient_type: "person"
+    person_id: "106178"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Alden Ehrenreich"
+    recipient_type: "person"
+    person_id: "pbp-aldenehrenreich"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-best-individual-performance-00"
+    award: "Best Individual Performance"
+    year: 2026
+    category: "Best Individual Performance"
+    result: "won"
+    recipient: "Alden Ehrenreich"
+    recipient_type: "person"
+    person_id: "pbp-aldenehrenreich"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Becky Shaw"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Trip Cullman"
+    recipient_type: "person"
+    person_id: "106178"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Madeline Brewer"
+    recipient_type: "person"
+    person_id: "pbp-madelinebrewer"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
+  - id: "playbill-pb-beckyshaw-2026-03-22-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Alden Ehrenreich"
+    recipient_type: "person"
+    person_id: "pbp-aldenehrenreich"
+    productions:
+      - "Becky Shaw"
+    production_ids:
+      - "pb-beckyshaw-2026-03-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/becky-shaw-broadway-helen-hayes-theatre-2026"
 source_material:
   work: null
   author: null
@@ -330,6 +510,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -474,14 +657,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 5 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Play | Becky Shaw | nominated |
 | 2026 | Best Performance by an Actor in a Featured Role in a Play | Alden Ehrenreich | won |
+| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
+| 2026 | Outstanding Featured Performance in a Play | Alden Ehrenreich | won |
+| 2026 | Outstanding Featured Performance in a Play | Linda Emond | nominated |
+| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
+| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
+| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
+| 2026 | Distinguished Performance | Alden Ehrenreich | nominated |
+| 2026 | Best Individual Performance | Alden Ehrenreich | won |
+| 2026 | Outstanding Revival of a Play | Becky Shaw | nominated |
+| 2026 | Outstanding Direction of a Play | Trip Cullman | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Madeline Brewer | won |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Alden Ehrenreich | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -508,3 +703,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

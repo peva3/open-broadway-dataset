@@ -598,7 +598,22 @@ wikipedia:
   summary: "Barefoot Boy with Cheek is a 1947 comedic Broadway musical written by Max Shulman, with music by Sidney Lippman and lyrics by Sylvia Dee. The show, which satirizes college life at the \"fictitious\" University of Minnesota, is based on Shulman's 1943 novel of the same name. It premiered at the Martin Beck Theatre on April 3, 1947, and closed on July 5 of that year after 108 performances."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-3380-1947-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1947
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ellen Hanley"
+    recipient_type: "person"
+    person_id: "29940"
+    productions:
+      - "Barefoot Boy with Cheek"
+    production_ids:
+      - "bway-3380"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/barefoot-boy-with-cheek-martin-beck-theatre-vault-0000008293"
 source_material:
   work: null
   author: null
@@ -615,7 +630,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -629,6 +643,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Barefoot Boy With Cheek
@@ -820,7 +837,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1947 | Theatre World Award | Ellen Hanley | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -839,7 +862,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -847,3 +869,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Barefoot Boy with Cheek](https://en.wikipedia.org/wiki/Barefoot_Boy_with_Cheek) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

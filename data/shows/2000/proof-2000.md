@@ -1017,6 +1017,156 @@ awards:
     note: "by David Auburn. Producers: Manhattan Theatre Club, Lynne Meadow, Barry Grove, Roger Berlind, Carole Shorenstein Hays, Jujamcyn Theaters, Ostar Enterprises, Daryl Roth, Stuart Thompson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-11530-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2001
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "David Auburn"
+    recipient_type: "person"
+    person_id: "21509"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2001
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "Proof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-best-american-play-00"
+    award: "Best American Play"
+    year: 2001
+    category: "Best American Play"
+    result: "won"
+    recipient: "David Auburn"
+    recipient_type: "person"
+    person_id: "21509"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2001
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Proof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Mary-Louise Parker"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2001
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "David Auburn"
+    recipient_type: "person"
+    person_id: "21509"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2001
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Larry Bryggman"
+    recipient_type: "person"
+    person_id: "64657"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2001
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
+  - id: "playbill-11530-2001-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2001
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "David Auburn"
+    recipient_type: "person"
+    person_id: "21509"
+    productions:
+      - "Proof"
+    production_ids:
+      - "bway-11530"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/proof-walter-kerr-theatre-vault-0000010041"
 source_material:
   work: null
   author: null
@@ -1044,6 +1194,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1227,9 +1380,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 3 nominations.
+Awards: 11 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Play) | Mary-Louise Parker | won |
 | 2001 | Actor (Featured Role – Play) | Larry Bryggman | nominated |
@@ -1237,8 +1390,18 @@ Tony Awards: 3 wins, 3 nominations.
 | 2001 | Actress (Featured Role – Play) | Johanna Day | nominated |
 | 2001 | Director (Play) | Daniel Sullivan | won |
 | 2001 | Play | Proof | won |
+| 2001 | Outstanding Actress in a Play | Mary-Louise Parker | won |
+| 2001 | Outstanding Play | David Auburn | won |
+| 2001 | Distinguished Production of a Play | Proof | won |
+| 2001 | Best American Play | David Auburn | won |
+| 2001 | Outstanding New Broadway Play | Proof | won |
+| 2001 | Outstanding Actress in a Play | Mary-Louise Parker | won |
+| 2001 | John Gassner Award | David Auburn | won |
+| 2001 | Outstanding Featured Actor in a Play | Larry Bryggman | nominated |
+| 2001 | Outstanding Director of a Play | Daniel Sullivan | nominated |
+| 2001 | Pulitzer Prize for Drama | David Auburn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1260,3 +1423,4 @@ The play focuses on Catherine, the daughter of Robert, a recently deceased mathe
 - `wikipedia` — [Proof (play)](https://en.wikipedia.org/wiki/Proof_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

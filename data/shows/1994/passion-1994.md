@@ -923,6 +923,201 @@ awards:
     note: "Music and lyrics by Stephen Sondheim"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-6538-1994-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1994
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1994
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1994
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Sondheim"
+    recipient_type: "person"
+    person_id: "101404"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1994
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1994
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Adrianne Lobel"
+    recipient_type: "person"
+    person_id: "1193"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1994
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Passion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1994
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1994
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jere Shea"
+    recipient_type: "person"
+    person_id: "54697"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1994
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Donna Murphy"
+    recipient_type: "person"
+    person_id: "24471"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1994
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1994
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "James Lapine"
+    recipient_type: "person"
+    person_id: "51785"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1995-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1995
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Passion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
+  - id: "playbill-6538-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jere Shea"
+    recipient_type: "person"
+    person_id: "54697"
+    productions:
+      - "Passion"
+    production_ids:
+      - "bway-6538"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/passion-plymouth-theatre-vault-0000009555"
 source_material:
   work: null
   author: null
@@ -950,6 +1145,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1182,9 +1380,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 6 nominations.
+Awards: 11 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actor (Musical) | Jere Shea | nominated |
 | 1994 | Actress (Musical) | Donna Murphy | won |
@@ -1196,8 +1394,21 @@ Tony Awards: 4 wins, 6 nominations.
 | 1994 | Lighting Designer | Beverly Emmons | nominated |
 | 1994 | Musical | Passion | won |
 | 1994 | Original Musical Score | Passion | won |
+| 1994 | Outstanding Lighting Design | Beverly Emmons | nominated |
+| 1994 | Outstanding Lyrics | Stephen Sondheim | won |
+| 1994 | Outstanding Music | Stephen Sondheim | won |
+| 1994 | Outstanding Orchestrations | Jonathan Tunick | won |
+| 1994 | Outstanding Set Design | Adrianne Lobel | nominated |
+| 1994 | Outstanding Musical | Passion | won |
+| 1994 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 1994 | Outstanding Actor in a Musical | Jere Shea | nominated |
+| 1994 | Outstanding Actress in a Musical | Donna Murphy | won |
+| 1994 | Outstanding Book of a Musical | James Lapine | won |
+| 1994 | Outstanding Director of a Musical | James Lapine | nominated |
+| 1995 | Outstanding New Broadway Musical | Passion | nominated |
+| 1994 | Theatre World Award | Jere Shea | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1219,3 +1430,4 @@ The musical is usually presented in one act. An intermission was added only for 
 - `wikipedia` — [Passion (musical)](https://en.wikipedia.org/wiki/Passion_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

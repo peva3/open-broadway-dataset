@@ -896,6 +896,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331744-2017-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2017
+    category: "Outstanding Set Design for a Play"
+    result: "won"
+    recipient: "Nigel Hook"
+    recipient_type: "person"
+    person_id: "84817"
+    productions:
+      - "The Play That Goes Wrong"
+    production_ids:
+      - "bway-331744"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
+  - id: "playbill-331744-2017-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2017
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "The Play That Goes Wrong"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Play That Goes Wrong"
+    production_ids:
+      - "bway-331744"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
+  - id: "playbill-331744-2017-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2017
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Nigel Hook"
+    recipient_type: "person"
+    person_id: "84817"
+    productions:
+      - "The Play That Goes Wrong"
+    production_ids:
+      - "bway-331744"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-play-that-goes-wronglyceum-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -923,6 +968,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1097,13 +1145,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Scenic Design (Play) | Nigel Hook | won |
+| 2017 | Outstanding Set Design for a Play | Nigel Hook | won |
+| 2017 | Outstanding Play | The Play That Goes Wrong | nominated |
+| 2017 | Outstanding Set Design | Nigel Hook | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1127,3 +1178,4 @@ During the performance, a plethora of disasters befalls the actors, including do
 - `wikipedia` — [The Play That Goes Wrong](https://en.wikipedia.org/wiki/The_Play_That_Goes_Wrong) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

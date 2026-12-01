@@ -461,6 +461,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-333112-2020-outstanding-lighting-design-for-a-play-00"
+    award: "Outstanding Lighting Design for a Play"
+    year: 2020
+    category: "Outstanding Lighting Design for a Play"
+    result: "won"
+    recipient: "Heather Gilbert"
+    recipient_type: "person"
+    person_id: "44856"
+    productions:
+      - "The Sound Inside"
+    production_ids:
+      - "bway-333112"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sound-insidestudio-54-2019-2020"
 source_material:
   work: null
   author: null
@@ -489,6 +504,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -637,9 +655,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 2 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Play | The Sound Inside | nominated |
 | 2020 | Best Original Score (Music and/or Lyrics) Written for the Theatre | The Sound Inside | nominated |
@@ -647,8 +665,9 @@ Tony Awards: 1 win, 5 nominations.
 | 2020 | Best Lighting Design of a Play | Heather Gilbert | nominated |
 | 2020 | Best Sound Design of a Play | Daniel Kluger | nominated |
 | 2020 | Best Direction of a Play | David Cromer | nominated |
+| 2020 | Outstanding Lighting Design for a Play | Heather Gilbert | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -671,3 +690,4 @@ No plot summary recorded.
 - `wikipedia` — [The Sound Inside (play)](https://en.wikipedia.org/wiki/The_Sound_Inside_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

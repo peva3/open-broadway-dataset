@@ -471,6 +471,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-6899-1965-composer-and-lyricist-00"
+    award: "Composer and Lyricist"
+    year: 1965
+    category: "Composer and Lyricist"
+    result: "nominated"
+    recipient: "Anthony Newley"
+    recipient_type: "person"
+    person_id: "6222"
+    productions:
+      - "The Roar of the Greasepaint - The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-roar-of-the-greasepaint-the-smell-of-the-crowd-shubert-theatre-vault-0000010485"
+  - id: "playbill-6899-1965-composer-and-lyricist-01"
+    award: "Composer and Lyricist"
+    year: 1965
+    category: "Composer and Lyricist"
+    result: "nominated"
+    recipient: "Leslie Bricusse"
+    recipient_type: "person"
+    person_id: "66657"
+    productions:
+      - "The Roar of the Greasepaint - The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-roar-of-the-greasepaint-the-smell-of-the-crowd-shubert-theatre-vault-0000010485"
+  - id: "playbill-6899-1965-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1965
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joyce Jillson"
+    recipient_type: "person"
+    person_id: "60523"
+    productions:
+      - "The Roar of the Greasepaint - The Smell of the Crowd"
+    production_ids:
+      - "bway-6899"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-roar-of-the-greasepaint-the-smell-of-the-crowd-shubert-theatre-vault-0000010485"
 source_material:
   work: null
   author: null
@@ -498,6 +543,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -676,9 +724,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Musical) | Cyril Ritchard | nominated |
 | 1965 | Costume Designer | Freddy Wittop | nominated |
@@ -686,8 +734,11 @@ Tony Awards: 0 wins, 6 nominations.
 | 1965 | Original Musical Score | Leslie Bricusse and Anthony Newley | nominated |
 | 1965 | Producer (Musical) | David Merrick | nominated |
 | 1965 | Scenic Designer | Sean Kenny | nominated |
+| 1965 | Composer and Lyricist | Anthony Newley | nominated |
+| 1965 | Composer and Lyricist | Leslie Bricusse | nominated |
+| 1965 | Theatre World Award | Joyce Jillson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -712,3 +763,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Roar of the Greasepaint – The Smell of the Crowd](https://en.wikipedia.org/wiki/The_Roar_of_the_Greasepaint_%E2%80%93_The_Smell_of_the_Crowd) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

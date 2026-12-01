@@ -568,6 +568,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1995/category/any/show/any/"
+  - id: "playbill-324429-1995-outstanding-revival-reinterpretation-00"
+    award: "Outstanding Revival - Reinterpretation"
+    year: 1995
+    category: "Outstanding Revival - Reinterpretation"
+    result: "won"
+    recipient: "The Heiress"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
+  - id: "playbill-324429-1995-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1995
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Philip Bosco"
+    recipient_type: "person"
+    person_id: "89670"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
+  - id: "playbill-324429-1995-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1995
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Beverly Emmons"
+    recipient_type: "person"
+    person_id: "10931"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
+  - id: "playbill-324429-1995-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1995
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
+  - id: "playbill-324429-1995-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1995
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Gerald Gutierrez"
+    recipient_type: "person"
+    person_id: "39886"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
+  - id: "playbill-324429-1995-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1995
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Cherry Jones"
+    recipient_type: "person"
+    person_id: "17485"
+    productions:
+      - "The Heiress"
+    production_ids:
+      - "bway-324429"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heiress-cort-theatre-vault-0000003484"
 source_material:
   work: null
   author: null
@@ -595,6 +685,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -778,9 +871,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 3 nominations.
+Awards: 7 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1995 | Actress (Play) | Cherry Jones | won |
 | 1995 | Actress (Featured Role – Play) | Frances Sternhagen | won |
@@ -789,8 +882,14 @@ Tony Awards: 4 wins, 3 nominations.
 | 1995 | Lighting Designer | Beverly Emmons | nominated |
 | 1995 | Revival (Play) | The Heiress | won |
 | 1995 | Scenic Designer | John Lee Beatty | nominated |
+| 1995 | Outstanding Revival - Reinterpretation | The Heiress | won |
+| 1995 | Outstanding Actor in a Play | Philip Bosco | nominated |
+| 1995 | Outstanding Lighting Design | Beverly Emmons | nominated |
+| 1995 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 1995 | Outstanding Director of a Play | Gerald Gutierrez | won |
+| 1995 | Outstanding Actress in a Play | Cherry Jones | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -820,3 +919,4 @@ Years later, wealthy, independent, and single, Catherine still lives in the Wash
 - `wikipedia` — [The Heiress](https://en.wikipedia.org/wiki/The_Heiress) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

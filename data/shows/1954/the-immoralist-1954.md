@@ -185,7 +185,22 @@ wikipedia:
   summary: "The Immoralist is a play written by Augustus and Ruth Goetz based on the novel of the same name by André Gide. The original production starred James Dean, Louis Jourdan, and Geraldine Page."
   plot: "A gay archaeologist marries partly in hope of curbing his homosexual instincts. He is unable to consummate the marriage so the pair travel from Normandy to Algeria for a honeymoon, hoping that will kindle some romance. The husband is seduced by their Arab houseboy, but this allows him to sleep with his wife, who falls pregnant."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322867-1954-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1954
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "James Dean"
+    recipient_type: "person"
+    person_id: "pbp-jamesdean"
+    productions:
+      - "The Immoralist"
+    production_ids:
+      - "bway-322867"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-immoralist-royale-theatre-vault-0000010248"
 source_material:
   work: null
   author: null
@@ -200,7 +215,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -214,6 +228,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Immoralist
@@ -335,7 +352,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1954 | Theatre World Award | James Dean | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -352,7 +375,6 @@ A gay archaeologist marries partly in hope of curbing his homosexual instincts. 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -360,3 +382,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Immoralist (play)](https://en.wikipedia.org/wiki/The_Immoralist_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

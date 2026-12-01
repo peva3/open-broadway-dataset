@@ -490,7 +490,22 @@ wikipedia:
   summary: "A Cry of Players  is a drama by William Gibson, first performed in 1968, that portrays the young adult life of William Shakespeare. The title comes from Hamlet, spoken by the aforementioned, Act 3, Scene 2: \"Would not this, sir, and a forest of feathers-- if the rest of my fortunes turn Turk with me--with two provincial roses on my razed shoes, get me a fellowship in a cry of players, sir?\""
   plot: "The plot is a fictionalized or dramatized version of William Shakespeare's young adult life."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323195-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Frank Langella"
+    recipient_type: "person"
+    person_id: "35664"
+    productions:
+      - "A Cry of Players"
+    production_ids:
+      - "bway-323195"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-cry-of-players-vivian-beaumont-theatre-vault-0000011297"
 source_material:
   work: null
   author: null
@@ -504,7 +519,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -518,6 +532,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Cry of Players
@@ -685,7 +702,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Outstanding Performance | Frank Langella | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -702,7 +725,6 @@ The plot is a fictionalized or dramatized version of William Shakespeare's young
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -710,3 +732,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Cry of Players](https://en.wikipedia.org/wiki/A_Cry_of_Players) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

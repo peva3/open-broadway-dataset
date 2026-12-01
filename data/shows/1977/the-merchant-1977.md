@@ -369,7 +369,22 @@ wikipedia:
   summary: "The Merchant is a 1976 play in two acts by the English dramatist Arnold Wesker. It is based on William Shakespeare's The Merchant of Venice, and focuses on the Jewish Shylock character, that play's principal antagonist.\nWesker began writing the play after seeing a 1973 performance by Laurence Olivier. It premiered in Stockholm in 1976 and was later renamed Shylock.\nA Broadway production was planned for fall 1977, with Zero Mostel in the lead, following a pre-Broadway tryout at the Forrest Theatre in Philadelphia and the Kennedy Center in Washington, D.C. John Dexter served as director. The production played one preview on Friday, September 2, 1977, after which Mostel fell ill and was taken to the hospital. Performances were canceled until he could return, however Mostel died on September 8 from cardiac arrest.\nThe remainder of the Philadelphia engagement of The Merchant was canceled. The production played the Kennedy Center's Eisenhower Theatre, with Mostel's understudy, Joseph Leon, in the leading role of Shylock Kolner. Previews began on September 28, the play opened on September 30 and closed November 5.\nThe Merchant moved to Broadway, beginning previews on November 9 and …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323361-1978-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1978
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "The Merchant"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Merchant"
+    production_ids:
+      - "bway-323361"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-merchant-plymouth-theatre-vault-0000009578"
 source_material:
   work: null
   author: null
@@ -383,7 +398,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -397,6 +411,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Merchant
@@ -560,7 +577,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1978 | Outstanding New Play | The Merchant | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -577,7 +600,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -585,3 +607,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Merchant (play)](https://en.wikipedia.org/wiki/The_Merchant_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

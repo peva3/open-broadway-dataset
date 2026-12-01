@@ -407,6 +407,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311695-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Sam Robards"
+    recipient_type: "person"
+    person_id: "98178"
+    productions:
+      - "The Man Who Had All the Luck"
+    production_ids:
+      - "bway-311695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-man-who-had-all-the-luck-american-airlines-theatre-vault-0000010390"
 source_material:
   work: null
   author: null
@@ -434,6 +449,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -615,13 +633,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Featured Role – Play) | Sam Robards | nominated |
+| 2002 | Outstanding Featured Actor in a Play | Sam Robards | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -646,3 +665,4 @@ The play resumes following a three-year lapse at the farmhouse David and Hester 
 - `wikipedia` — [The Man Who Had All the Luck](https://en.wikipedia.org/wiki/The_Man_Who_Had_All_the_Luck) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

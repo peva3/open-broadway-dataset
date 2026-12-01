@@ -616,6 +616,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330737-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mary Bridget Davies"
+    recipient_type: "person"
+    person_id: "75626"
+    productions:
+      - "A Night With Janis Joplin"
+    production_ids:
+      - "bway-330737"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-night-with-janis-joplin-lyceum-theatre-vault-0000014030"
 source_material:
   work: null
   author: null
@@ -643,6 +658,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -869,13 +887,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actress (Musical) | Mary Bridget Davies | nominated |
+| 2014 | Theatre World Award | Mary Bridget Davies | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -897,3 +916,4 @@ No plot summary recorded.
 - `wikipedia` — [A Night with Janis Joplin](https://en.wikipedia.org/wiki/A_Night_with_Janis_Joplin) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

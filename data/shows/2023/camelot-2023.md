@@ -747,7 +747,112 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-fight-choreography-00"
+    award: "Outstanding Fight Choreography"
+    year: 2023
+    category: "Outstanding Fight Choreography"
+    result: "won"
+    recipient: "B. H. Barry"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2023
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Jennifer Moeller"
+    recipient_type: "person"
+    person_id: "54570"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2023
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2023
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Andrew Burnap"
+    recipient_type: "person"
+    person_id: "pbp-andrewburnap"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2023
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Camelot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2023
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
+  - id: "playbill-pb-camelot-2023-03-12-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Phillipa Soo"
+    recipient_type: "person"
+    person_id: "89944"
+    productions:
+      - "Camelot"
+    production_ids:
+      - "pb-camelot-2023-03-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/camelot-broadway-vivian-beaumont-theater-2023"
 source_material:
   work: null
   author: null
@@ -760,7 +865,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -772,6 +876,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Camelot
@@ -996,7 +1103,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 6 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2023 | Outstanding Fight Choreography | B. H. Barry | won |
+| 2023 | Outstanding Costume Design of a Musical | Jennifer Moeller | nominated |
+| 2023 | Outstanding Scenic Design of a Musical | Michael Yeargan | nominated |
+| 2023 | Outstanding Lead Performance in a Musical | Andrew Burnap | nominated |
+| 2023 | Outstanding Revival of a Musical | Camelot | nominated |
+| 2023 | Outstanding Direction of a Musical | Bartlett Sher | nominated |
+| 2023 | Distinguished Performance | Phillipa Soo | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1011,7 +1130,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -1021,3 +1139,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -297,7 +297,22 @@ wikipedia:
   summary: "An Act of God is a play by David Javerbaum. The stage play is adapted from Javerbaum's  The Last Testament: A Memoir By God."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-331190-2016-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2016
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Fitz Patton"
+    recipient_type: "person"
+    person_id: "33792"
+    productions:
+      - "An Act of God"
+    production_ids:
+      - "bway-331190"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/an-act-of-god-studio-54-vault-0000014102"
 source_material:
   work: null
   author: null
@@ -308,7 +323,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -325,6 +339,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # An Act of God
@@ -470,7 +487,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2016 | Outstanding Sound Design of a Play | Fitz Patton | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -485,10 +508,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [An Act of God](https://en.wikipedia.org/wiki/An_Act_of_God) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

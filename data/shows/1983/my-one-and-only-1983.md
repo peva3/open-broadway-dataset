@@ -838,6 +838,141 @@ awards:
     note: "Produced by Paramount Theatre Productions, Francine LeFrak, and Kenneth-Mark Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-6160-1983-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1983
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Rita Ryack"
+    recipient_type: "person"
+    person_id: "93540"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1983
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Michael Gibson"
+    recipient_type: "person"
+    person_id: "78695"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1983
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Charles \"Honi\" Coles"
+    recipient_type: "person"
+    person_id: "pbp-charleshonicoles"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1983
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Thommie Walsh"
+    recipient_type: "person"
+    person_id: "104833"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1983
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1983
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1983
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "My One and Only"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1983-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1983
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "My One and Only"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
+  - id: "playbill-6160-1984-special-award-00"
+    award: "Special Award"
+    year: 1984
+    category: "Special Award"
+    result: "won"
+    recipient: "My One and Only"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "My One and Only"
+    production_ids:
+      - "bway-6160"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-one-and-only-st-james-theatre-vault-0000004182"
 source_material:
   work: null
   author: null
@@ -866,6 +1001,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1116,9 +1254,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 6 nominations.
+Awards: 9 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Musical) | Tommy Tune | won |
 | 1983 | Actress (Musical) | Twiggy | nominated |
@@ -1129,8 +1267,17 @@ Tony Awards: 3 wins, 6 nominations.
 | 1983 | Costume Designer | Rita Ryack | nominated |
 | 1983 | Director (Musical) | Tommy Tune/Thommie Walsh | nominated |
 | 1983 | Musical | My One and Only | nominated |
+| 1983 | Outstanding Costume Design | Rita Ryack | nominated |
+| 1983 | Outstanding Orchestrations | Michael Gibson | won |
+| 1983 | Outstanding Featured Actor in a Musical | Charles "Honi" Coles | won |
+| 1983 | Outstanding Choreography | Thommie Walsh | won |
+| 1983 | Outstanding Choreography | Tommy Tune | won |
+| 1983 | Outstanding Choreography | Tommy Tune | won |
+| 1983 | Outstanding Musical | My One and Only | nominated |
+| 1983 | Outstanding Actress in a Musical | My One and Only | nominated |
+| 1984 | Special Award | My One and Only | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1156,3 +1303,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [My One and Only (musical)](https://en.wikipedia.org/wiki/My_One_and_Only_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

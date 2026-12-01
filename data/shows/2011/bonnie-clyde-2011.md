@@ -731,6 +731,156 @@ awards:
     note: "Music: Frank Wildhorn Lyrics: Don Black"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329983-2012-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2012
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Bonnie & Clyde"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Melissa Van Der Schyff"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2012
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "John McDaniel"
+    recipient_type: "person"
+    person_id: "58107"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2012
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Don Black"
+    recipient_type: "person"
+    person_id: "23912"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2012
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Frank Wildhorn"
+    recipient_type: "person"
+    person_id: "36091"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2012
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Melissa Van Der Schyff"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2012
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Don Black"
+    recipient_type: "person"
+    person_id: "23912"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2012
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Frank Wildhorn"
+    recipient_type: "person"
+    person_id: "36091"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2012
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Bonnie & Clyde"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
+  - id: "playbill-329983-2012-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2012
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jeremy Jordan"
+    recipient_type: "person"
+    person_id: "54737"
+    productions:
+      - "Bonnie & Clyde"
+    production_ids:
+      - "bway-329983"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bonnie-clyde-gerald-schoenfeld-theatre-vault-0000013754"
 source_material:
   work: null
   author: null
@@ -758,6 +908,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -986,14 +1139,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actress (Musical) | Laura Osnes | nominated |
 | 2012 | Original Musical Score | Bonnie & Clyde | nominated |
+| 2012 | Outstanding Musical | Bonnie & Clyde | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Melissa Van Der Schyff | nominated |
+| 2012 | Outstanding Orchestrations | John McDaniel | nominated |
+| 2012 | Outstanding Lyrics | Don Black | nominated |
+| 2012 | Outstanding Music | Frank Wildhorn | nominated |
+| 2012 | Outstanding Featured Actress in a Musical | Melissa Van Der Schyff | nominated |
+| 2012 | Outstanding New Score | Don Black | nominated |
+| 2012 | Outstanding New Score | Frank Wildhorn | nominated |
+| 2012 | Outstanding New Broadway Musical | Bonnie & Clyde | nominated |
+| 2012 | Theatre World Award | Jeremy Jordan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1023,3 +1186,4 @@ The infamous duo, meanwhile, continues on their robbery spree, growing increasin
 - `wikipedia` — [Bonnie & Clyde (musical)](https://en.wikipedia.org/wiki/Bonnie_%26_Clyde_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

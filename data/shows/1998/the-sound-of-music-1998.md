@@ -1224,6 +1224,96 @@ awards:
     note: "Produced by Hallmark, Thomas Viertel, Steven Baruch, Richard Frankel, Jujamcyn Theaters, The Rodgers and Hammerstein Organization, Charles Kelman Productions, Simone Genatt Haft, Marc Routh, Jay Binder, Robert Halmi Jr"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-7269-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bruce Coughlin"
+    recipient_type: "person"
+    person_id: "13145"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
+  - id: "playbill-7269-1998-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1998
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "The Sound of Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
+  - id: "playbill-7269-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Luker"
+    recipient_type: "person"
+    person_id: "91881"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
+  - id: "playbill-7269-1998-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1998
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Sound of Music"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
+  - id: "playbill-7269-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
+  - id: "playbill-7269-1998-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1998
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Heidi Ettinger"
+    recipient_type: "person"
+    person_id: "44926"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7269"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-sound-of-music-martin-beck-theatre-vault-0000008210"
 source_material:
   work: null
   author: null
@@ -1250,6 +1340,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1567,13 +1660,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Revival (Musical) | The Sound of Music | nominated |
+| 1998 | Outstanding Orchestrations | Bruce Coughlin | nominated |
+| 1998 | Distinguished Production of a Revival | The Sound of Music | nominated |
+| 1998 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
+| 1998 | Outstanding Revival of a Musical | The Sound of Music | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Jan Maxwell | nominated |
+| 1998 | Outstanding Set Design | Heidi Ettinger | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1601,3 +1700,4 @@ Max teaches the children how to sing on …
 - `wikipedia` — [The Sound of Music](https://en.wikipedia.org/wiki/The_Sound_of_Music) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

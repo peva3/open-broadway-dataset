@@ -796,6 +796,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-5437-1996-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1996
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "The King and I"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The King and I"
+    production_ids:
+      - "bway-5437"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-king-and-i-broadway-theatre-vault-0000012260"
 source_material:
   work: null
   author: null
@@ -823,6 +838,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1065,14 +1083,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actress (Featured Role – Musical) | Mary Beth Peil | nominated |
 | 1985 | Director (Musical) | Mitch Leigh | nominated |
+| 1996 | Outstanding Lighting Design | The King and I | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1099,3 +1118,4 @@ In her room, Anna replays the confrontation in her mind, her anger building ("Sh
 - `wikipedia` — [The King and I](https://en.wikipedia.org/wiki/The_King_and_I) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

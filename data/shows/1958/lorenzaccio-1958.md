@@ -330,7 +330,22 @@ wikipedia:
   summary: "Lorenzaccio is a French play of the Romantic period written by Alfred de Musset in 1834, set in 16th-century Florence, and depicting Lorenzino de' Medici, who killed Florence's tyrant, Alessandro de' Medici, his cousin. Having engaged in debaucheries to gain the Duke's confidence, he loses the trust of Florence's citizens, thus earning the insulting surname \"Lorenzaccio\". Though he kills Alessandro, he knows he will never return to his former state. Since opponents to the tyrant's regime fail to use Alessandro's death as a way to overthrow the dukedom and establish a republic, Lorenzo's action does not appear to aid the people's welfare.\nWritten soon after the July revolution of 1830, at the start of the July Monarchy, when King Louis Philippe I overthrew King Charles X of France, the play contains many cynical comments on the lack of true republican sentiments in the face of violent overthrow.\nThe play was inspired by George Sand's Une conspiration en 1537, in turn inspired by Varchi's chronicles. Like much of Romantic tragedy, including plays by Victor Hugo, it was influenced by William Shakespeare's Hamlet."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321329-1959-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1959
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Roger Mollien"
+    recipient_type: "person"
+    person_id: "95430"
+    productions:
+      - "Lorenzaccio"
+    production_ids:
+      - "bway-321329"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lorenzaccio-broadway-theatre-vault-0000012303"
 source_material:
   work: null
   author: null
@@ -347,7 +362,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -361,6 +375,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Lorenzaccio
@@ -503,7 +520,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1959 | Theatre World Award | Roger Mollien | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -522,7 +545,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -530,3 +552,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Lorenzaccio](https://en.wikipedia.org/wiki/Lorenzaccio) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

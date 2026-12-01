@@ -441,7 +441,82 @@ wikipedia:
   summary: "Kat and the Kings is a South African musical with a book and lyrics by David Kramer and music by Taliep Petersen.\nSet in late-1950s South Africa, it focuses on teenager Kat Diamond, who believes he's the best singer and dancer in District Six, a multi-racial slum in Cape Town. With his friends Ballie, Magoo, Bingo, and Lucy, he forms the a cappella group the Cavalla Kings, and the quintet - emulating the American doo wop and rock and roll they adore - becomes a sensation, graduating from street corners to \"whites only\" nightclubs (where the dictates of apartheid force them to use the rear entrance) and a recording contract.\nThe show was inspired by the memories of Salie Daniels, the real-life Kat who appeared as the narrator in the original production. After touring South Africa, the show was invited to the Tricycle Theatre in Kilburn in November 1997, and returned to that venue prior to its opening in the West End.  Directed by Kramer and choreographed by Loukmaan Adams and Jody Abrahams, it opened on March 23, 1998 at the Vaudeville Theatre, where it ran for slightly more than four months. In addition to Daniels, the cast included Abrahams as the young Kat, Adams as Bingo, …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-5404-2000-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2000
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Taliep Petersen"
+    recipient_type: "person"
+    person_id: "102960"
+    productions:
+      - "Kat and the Kings"
+    production_ids:
+      - "bway-5404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
+  - id: "playbill-5404-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Alistair Izobell"
+    recipient_type: "person"
+    person_id: "3620"
+    productions:
+      - "Kat and the Kings"
+    production_ids:
+      - "bway-5404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
+  - id: "playbill-5404-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Jody J. Abrahams"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Kat and the Kings"
+    production_ids:
+      - "bway-5404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
+  - id: "playbill-5404-2000-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Loukmaan Adams"
+    recipient_type: "person"
+    person_id: "69674"
+    productions:
+      - "Kat and the Kings"
+    production_ids:
+      - "bway-5404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
+  - id: "playbill-5404-2000-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2000
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Kat and the Kings"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Kat and the Kings"
+    production_ids:
+      - "bway-5404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/kat-and-the-kings-cort-theatre-vault-0000003478"
 source_material:
   work: null
   author: null
@@ -452,7 +527,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -469,6 +543,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Kat and the Kings
@@ -658,7 +735,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2000 | Outstanding Orchestrations | Taliep Petersen | nominated |
+| 2000 | Outstanding Featured Actor in a Musical | Alistair Izobell | nominated |
+| 2000 | Outstanding Choreography | Jody J. Abrahams | nominated |
+| 2000 | Outstanding Choreography | Loukmaan Adams | nominated |
+| 2000 | Distinguished Production of a Musical | Kat and the Kings | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -673,10 +760,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Kat and the Kings](https://en.wikipedia.org/wiki/Kat_and_the_Kings) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

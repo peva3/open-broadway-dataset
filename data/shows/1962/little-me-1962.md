@@ -773,6 +773,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1963/category/any/show/any/"
+  - id: "playbill-5640-1963-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1963
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Swen Swenson"
+    recipient_type: "person"
+    person_id: "102440"
+    productions:
+      - "Little Me"
+    production_ids:
+      - "bway-5640"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-me-lunt-fontanne-theatre-vault-0000005081"
 source_material:
   work: null
   author: null
@@ -800,6 +815,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1001,9 +1019,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 9 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Actor (Musical) | Sid Caesar | nominated |
 | 1963 | Actor (Featured Role – Musical) | Swen Swenson | nominated |
@@ -1015,8 +1033,9 @@ Tony Awards: 1 win, 9 nominations.
 | 1963 | Musical | Little Me | nominated |
 | 1963 | Original Musical Score | Cy Coleman and Carolyn Leigh | nominated |
 | 1963 | Producer (Musical) | Cy Feuer and Ernest Martin | nominated |
+| 1963 | Theatre World Award | Swen Swenson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1050,3 +1069,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Little Me (musical)](https://en.wikipedia.org/wiki/Little_Me_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

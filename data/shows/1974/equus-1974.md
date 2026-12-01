@@ -633,6 +633,216 @@ awards:
     note: "by Peter Shaffer. Produced by Kermit Bloomgarden and Doris Cole Abrahams"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323282-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Peter Firth"
+    recipient_type: "person"
+    person_id: "89143"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1975
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1975
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Andy Phillips"
+    recipient_type: "person"
+    person_id: "4894"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1975
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Napier"
+    recipient_type: "person"
+    person_id: "58223"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1975
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Frances Sternhagen"
+    recipient_type: "person"
+    person_id: "34832"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1975
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "John Dexter"
+    recipient_type: "person"
+    person_id: "57270"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "won"
+    recipient: "Equus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Anthony Hopkins"
+    recipient_type: "person"
+    person_id: "6182"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-best-play-00"
+    award: "Best Play"
+    year: 1975
+    category: "Best Play"
+    result: "won"
+    recipient: "Peter Shaffer"
+    recipient_type: "person"
+    person_id: "89429"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1975
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Anthony Hopkins"
+    recipient_type: "person"
+    person_id: "6182"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1975
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Peter Firth"
+    recipient_type: "person"
+    person_id: "89143"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1975
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Equus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-special-award-00"
+    award: "Special Award"
+    year: 1975
+    category: "Special Award"
+    result: "won"
+    recipient: "Peter Firth"
+    recipient_type: "person"
+    person_id: "89143"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
+  - id: "playbill-323282-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Firth"
+    recipient_type: "person"
+    person_id: "89143"
+    productions:
+      - "Equus"
+    production_ids:
+      - "bway-323282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/equus-plymouth-theatre-vault-0000009581"
 source_material:
   work: null
   author: null
@@ -660,6 +870,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -862,17 +1075,31 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 12 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Play) | Peter Firth | nominated |
 | 1975 | Actress (Featured Role – Play) | Frances Sternhagen | nominated |
 | 1975 | Director (Play) | John Dexter | won |
 | 1975 | Lighting Designer | Andy Phillips | nominated |
 | 1975 | Play | Equus | won |
+| 1975 | Outstanding Actor in a Play | Peter Firth | nominated |
+| 1975 | Outstanding Costume Design | John Napier | nominated |
+| 1975 | Outstanding Lighting Design | Andy Phillips | nominated |
+| 1975 | Outstanding Set Design | John Napier | nominated |
+| 1975 | Outstanding Featured Actress in a Play | Frances Sternhagen | won |
+| 1975 | Outstanding Director of a Play | John Dexter | won |
+| 1975 | Outstanding New Play (Foreign) | Equus | won |
+| 1975 | Outstanding Actor in a Play | Anthony Hopkins | won |
+| 1975 | Best Play | Peter Shaffer | won |
+| 1975 | Outstanding Performance | Anthony Hopkins | won |
+| 1975 | Outstanding Performance | Peter Firth | won |
+| 1975 | Outstanding Play | Equus | won |
+| 1975 | Special Award | Peter Firth | won |
+| 1975 | Theatre World Award | Peter Firth | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -906,3 +1133,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Equus (play)](https://en.wikipedia.org/wiki/Equus_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

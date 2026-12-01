@@ -707,7 +707,7 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 5 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1961 | Actor (Play) | Anthony Quinn | nominated |
 | 1961 | Costume Design (Play) | Motley | won |
@@ -716,7 +716,7 @@ Tony Awards: 5 wins, 1 nomination.
 | 1961 | Scenic Design (Play) | Oliver Smith | won |
 | 1961 | Stage Technician | Teddy Van Bemmel | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

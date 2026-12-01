@@ -485,6 +485,81 @@ awards:
     note: "Producers: The Araca Group, Stuart Thompson, Carl Moellenberg, Rodney Rigby, Olympus Theatricals, Broadway Across America, The Shubert Organization, Wendy Federman/Jamie deRoy/Richard Winkler, Lisa Cartwright, Spring Sirkin, Scott and Brian Zeilinger"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329649-2010-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2010
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
+  - id: "playbill-329649-2010-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2010
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Stanley Tucci"
+    recipient_type: "person"
+    person_id: "100968"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
+  - id: "playbill-329649-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Lend Me a Tenor"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
+  - id: "playbill-329649-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Jan Maxwell"
+    recipient_type: "person"
+    person_id: "52411"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
+  - id: "playbill-329649-2010-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2010
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "Lend Me a Tenor"
+    production_ids:
+      - "bway-329649"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lend-me-a-tenor-music-box-theatre-vault-0000002561"
 source_material:
   work: null
   author: null
@@ -512,6 +587,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -692,15 +770,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Featured Role – Play) | Jan Maxwell | nominated |
 | 2010 | Costume Design (Play) | Martin Pakledinaz | nominated |
 | 2010 | Revival (Play) | Lend Me a Tenor | nominated |
+| 2010 | Distinguished Revival of a Play | Lend Me a Tenor | nominated |
+| 2010 | Outstanding Director of a Play | Stanley Tucci | nominated |
+| 2010 | Outstanding Revival of a Play | Lend Me a Tenor | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Jan Maxwell | won |
+| 2010 | Outstanding Costume Design | Martin Pakledinaz | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -722,3 +805,4 @@ The play takes place in 1934, in a hotel suite in Cleveland, Ohio. The two-room 
 - `wikipedia` — [Lend Me a Tenor](https://en.wikipedia.org/wiki/Lend_Me_a_Tenor) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

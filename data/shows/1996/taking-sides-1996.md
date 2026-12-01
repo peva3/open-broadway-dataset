@@ -301,7 +301,52 @@ wikipedia:
   summary: "Taking Sides is a 1995 play by British playwright Ronald Harwood, about the post-war United States denazification investigation of the German conductor and composer Wilhelm Furtwängler on charges of having served the Nazi regime. Harwood drew among other things on a detailed diary kept by Furtwängler of his interrogation sessions. Although the investigation that is the focus of the play resulted in formal charges being brought against Furtwängler, he was eventually cleared by the tribunal."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324063-1997-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1997
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Daniel Massey"
+    recipient_type: "person"
+    person_id: "21000"
+    productions:
+      - "Taking Sides"
+    production_ids:
+      - "bway-324063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
+  - id: "playbill-324063-1997-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1997
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Taking Sides"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Taking Sides"
+    production_ids:
+      - "bway-324063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
+  - id: "playbill-324063-1997-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1997
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Taking Sides"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Taking Sides"
+    production_ids:
+      - "bway-324063"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/taking-sides-brooks-atkinson-theatre-vault-0000008002"
 source_material:
   work: null
   author: null
@@ -313,7 +358,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -330,6 +374,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Taking Sides
@@ -480,7 +527,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Outstanding Actor in a Play | Daniel Massey | nominated |
+| 1997 | Distinguished Production of a Play | Taking Sides | nominated |
+| 1997 | Outstanding New Broadway Play | Taking Sides | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -496,10 +551,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Taking Sides (play)](https://en.wikipedia.org/wiki/Taking_Sides_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

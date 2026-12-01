@@ -235,7 +235,67 @@ wikipedia:
   summary: "The Octette Bridge Club is a play by P.J. Barry. Set in Providence, Rhode Island, it focuses on eight sisters of Irish descent who meet on alternate Friday evenings to play bridge and gossip. The first act, which opens with the women posing for a photograph for the Sunday rotogravure section of the local newspaper, takes place in October 1934, and the second act is set just prior to Halloween ten years later.\nAnn Conroy, married to a man who drinks too much, is a no-nonsense schoolteacher who hosts the bridge nights. Martha McDermitt, the widowed eldest sister, is known for her sense of responsibility and stern personality. Mary Margaret Donovan is a spinster who lives with younger sister Alice Monahan and her husband Walter, who have no children. In the second act, Mary Margaret uses a wheelchair and has a slight speech impediment due to a stroke. Nora Hiller is an easy-going woman devoted to her husband Lawrence and their children. Connie Emerson is always quick with a wisecrack. Lil Carmody is a free spirit who plays piano, and Betsy Bailey is the youngest, a melancholy married woman with two children who is struggling to find her own identity.\nThe play premiered at the Humana …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323845-1985-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1985
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Carrie F. Robbins"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Octette Bridge Club"
+    production_ids:
+      - "bway-323845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
+  - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1985
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Anne Pitoniak"
+    recipient_type: "person"
+    person_id: "5895"
+    productions:
+      - "The Octette Bridge Club"
+    production_ids:
+      - "bway-323845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
+  - id: "playbill-323845-1985-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1985
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Octette Bridge Club"
+    production_ids:
+      - "bway-323845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
+  - id: "playbill-323845-1985-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1985
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Nancy Marchand"
+    recipient_type: "person"
+    person_id: "83537"
+    productions:
+      - "The Octette Bridge Club"
+    production_ids:
+      - "bway-323845"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-octette-bridge-club-music-box-theatre-vault-0000002592"
 source_material:
   work: null
   author: null
@@ -249,7 +309,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -263,6 +322,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Octette Bridge Club
@@ -406,7 +468,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1985 | Outstanding Costume Design | Carrie F. Robbins | nominated |
+| 1985 | Outstanding Featured Actress in a Play | Anne Pitoniak | nominated |
+| 1985 | Outstanding Set Design | John Lee Beatty | nominated |
+| 1985 | Outstanding Featured Actress in a Play | Nancy Marchand | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -423,7 +494,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -431,3 +501,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Octette Bridge Club](https://en.wikipedia.org/wiki/The_Octette_Bridge_Club) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -285,6 +285,81 @@ awards:
     note: "by David Mamet. Produced by Elliot Martin, The Shubert Organization, Arnold Bernhard, and The Goodman Theater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-11500-1984-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1984
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Glengarry Glen Ross"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
+  - id: "playbill-11500-1984-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1984
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Gregory Mosher"
+    recipient_type: "person"
+    person_id: "41996"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
+  - id: "playbill-11500-1984-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1984
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Joe Mantegna"
+    recipient_type: "person"
+    person_id: "56399"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
+  - id: "playbill-11500-1984-best-american-play-00"
+    award: "Best American Play"
+    year: 1984
+    category: "Best American Play"
+    result: "won"
+    recipient: "David Mamet"
+    recipient_type: "person"
+    person_id: "22027"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
+  - id: "playbill-11500-1984-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1984
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "David Mamet"
+    recipient_type: "person"
+    person_id: "22027"
+    productions:
+      - "Glengarry Glen Ross"
+    production_ids:
+      - "bway-11500"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/glengarry-glen-ross-john-golden-theatre-vault-0000008399"
 source_material:
   work: null
   author: null
@@ -311,6 +386,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -453,16 +531,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Actor (Featured Role – Play) | Joe Mantegna | won |
 | 1984 | Actor (Featured Role – Play) | Robert Prosky | nominated |
 | 1984 | Director (Play) | Gregory Mosher | nominated |
 | 1984 | Play | Glengarry Glen Ross | nominated |
+| 1984 | Outstanding New Play | Glengarry Glen Ross | nominated |
+| 1984 | Outstanding Director of a Play | Gregory Mosher | nominated |
+| 1984 | Outstanding Ensemble Performance | Joe Mantegna | won |
+| 1984 | Best American Play | David Mamet | won |
+| 1984 | Pulitzer Prize for Drama | David Mamet | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -495,3 +578,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Glengarry Glen Ross](https://en.wikipedia.org/wiki/Glengarry_Glen_Ross) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

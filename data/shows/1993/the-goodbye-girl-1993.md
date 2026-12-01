@@ -968,6 +968,111 @@ awards:
     note: "Produced by Office Two-One Inc., Gladys Nederlander, Stewart F. Lane, James M. Nederlander, Richard Kagan, and Emanuel Azenberg"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1993/category/any/show/any/"
+  - id: "playbill-4872-1993-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1993
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Marvin Hamlisch"
+    recipient_type: "person"
+    person_id: "75467"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1993
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "David Zippel"
+    recipient_type: "person"
+    person_id: "22452"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1993
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Goodbye Girl"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1993
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1993
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
+  - id: "playbill-4872-1993-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1993
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Martin Short"
+    recipient_type: "person"
+    person_id: "75363"
+    productions:
+      - "The Goodbye Girl"
+    production_ids:
+      - "bway-4872"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-goodbye-girl-marquis-theatre-vault-0000008192"
 source_material:
   work: null
   author: null
@@ -995,6 +1100,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1248,17 +1356,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1993 | Actor (Musical) | Martin Short | nominated |
 | 1993 | Actress (Musical) | Bernadette Peters | nominated |
 | 1993 | Choreographer | Graciela Daniele | nominated |
 | 1993 | Director (Musical) | Michael Kidd | nominated |
 | 1993 | Musical | The Goodbye Girl | nominated |
+| 1993 | Outstanding Music | Marvin Hamlisch | nominated |
+| 1993 | Outstanding Lyrics | David Zippel | nominated |
+| 1993 | Outstanding Actor in a Musical | Martin Short | nominated |
+| 1993 | Outstanding New Broadway Musical | The Goodbye Girl | nominated |
+| 1993 | Outstanding Actress in a Musical | Bernadette Peters | nominated |
+| 1993 | Outstanding Actor in a Musical | Martin Short | won |
+| 1993 | Theatre World Award | Martin Short | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1281,3 +1396,4 @@ While attempting to cohabit as peacefully as possible, despite their differences
 - `wikipedia` — [The Goodbye Girl (musical)](https://en.wikipedia.org/wiki/The_Goodbye_Girl_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

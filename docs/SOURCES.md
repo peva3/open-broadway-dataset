@@ -64,7 +64,7 @@ carries one open licence.
   original of the same name are separated, but a title-only match can still be
   wrong for obscure productions. Cast-level linking only resolves people who
   already have a credit row for that production, which means pre-2021 seed shows;
-  discovered runs have no credits yet. Non-Tony awards are not imported.
+  discovered runs have no credits yet. Non-Tony awards come from Playbill.
 
 ### Playbill — weekly Broadway grosses
 
@@ -104,14 +104,29 @@ carries one open licence.
   (cast plus every replacement) and is used for every production. Playbill's
   main cast list and its "Other Cast Replacements" list are kept apart in the
   schema, but the source does not date every change, so neither list is a
-  verified opening-night roster. 6,981 productions matched; a dated Playbill
+  verified opening-night roster. 7,091 productions matched; a dated Playbill
   theatre also replaces a seed venue that names only the pre-Broadway tryout
   house (*Show Boat* 1927 → Ziegfeld Theatre).
 - **Limits:** only shows whose Playbill record is tagged `venueType:broadway`
   are matched, so tryouts, concerts and opera that the seed miscategorised stay
-  unmatched (382 of 7,178 seed productions before discovery). A few pages have
+  unmatched (294 of 7,360 rendered productions). A few pages have
   no person list. Notes are
   human-written, so replacement dates are not normalised yet.
+
+### Playbill Vault — awards
+
+- **What:** every award table on a Playbill production page — Drama Desk, Drama
+  League, New York Drama Critics' Circle, Outer Critics Circle, Pulitzer,
+  Theatre World and others — with year, award, recipient, result and person link.
+- **Where:** the cached production pages used for credits; parsed rows are one
+  gzip JSON file per production under `data/cache/playbill_awards/<show_id>.json.gz`.
+- **Use here:** Playbill is the structured non-Tony award source. Tony rows are
+  skipped so the official Tony Awards pages remain the single Tony authority.
+  After ingestion **2,191 productions have award records** and
+  **15,843 award lines** are rendered, up from 1,648 shows and 6,104 lines.
+- **Limits:** only award tables Playbill publishes are visible; early ceremonies
+  and defunct bodies are uneven. Recipient names are linked only when the person
+  already appears in that production's credits.
 
 ### Drama Nerds Database — CC0 facts export
 

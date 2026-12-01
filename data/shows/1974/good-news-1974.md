@@ -568,7 +568,52 @@ wikipedia:
   summary: "Good News is a musical comedy in two acts with a book by Laurence Schwab and B.G. DeSylva, lyrics by DeSylva and Lew Brown, and music by Ray Henderson. The story is set in the Roaring Twenties at Tait College, where football star Tom Marlowe falls in love with studious Connie Lane, who is tutoring him so he can pass astronomy and be eligible to play in the big game.\nThe show opened on Broadway in 1927, the same year as Show Boat, but though its plot was decidedly old-fashioned in comparison to Show Boat and its daring storyline, it was also a hit.  Good News spawned two films (one in 1930 starring Bessie Love and one in 1947 starring June Allyson), an unsuccessful 1974 Broadway revival, and a 1993 updated production by Music Theatre of Wichita which created a largely new libretto and made changes to the score. It proved to be DeSylva, Brown, and Henderson's biggest hit out of a string of topical musicals."
   plot: "Act I\nWorld War I is over, the Roaring Twenties have arrived, and college campuses, such as fictional Tait College, are as much a social scene as an academic one (\"Opening Chorus\"). Football star Tom Marlowe neglects his studies and fails his astronomy class, which he had to pass to play in the big game. Charles Kenyon, his astronomy professor, gives Tom one more chance to pass the exam.\nBabe O'Day, a vivacious flapper, announces that she has broken up with Beef Saunders, a brawny and possessive football player. Babe wants a new boyfriend who does not care about old-fashioned rules of propriety (\"Flaming Youth\"). Tom asks his girlfriend Patricia to help him study for the test, but she is busy with sorority plans, so she recommends that he work with her studious cousin, Connie Lane. The boys marvel that Tom is remaining cheerful despite his circumstances, and Tom explains that college is the time for \"Happy Days\". Connie has a crush on Tom, but she says that she will \"Just Imagine\" that he is in love with her. Babe informs Bobby Randall, substitute player on the football team and Tom's roommate, that he is now her boyfriend. Connie and Tom meet to study and are initially uncomfortable working together, but soon they find they have a lot in common and similar philosophies of life (\"The Best Things In Life Are Free\").\nFriday morning Tom and Bobby wake up in their dormitory, and Tom leaves to meet Connie to study. A door-slamming farce follows during which Babe, Beef, Kearney (the football team's trainer), and Sylvester (a freshman who idolizes Tom) all end up in Tom and Bobby's dorm room, and Bobby must keep the men from finding out that Babe is there.\nCouples walk together \"On the Campus\". Flo, an outspoken energetic girl, leads the students in dancing the \"Varsity Drag\". Bobby tries to tell Babe he loves her but says he is too nervous to say it (\"Baby! What?\").\nTom takes his exam, but he later admits to Connie that during the test, he could not focus on astronomy; he was thinking about her. Tom declares that with Connie he is \"Lucky in Love\". Professor Kenyon grades Tom's test and knows that Tom deserves a failing grade, but because Kenyon is an alumnus of Tait and a loyal football fan, he keeps that secret and instead gives Tom the lowest passing grade so he can play in the big game. At the pep rally that evening the students sing the \"Tait Song\" as the school band plays. Bobby announces that if Tom wins the game tomorrow, Patricia has promised to marry him. During a chorus of \"Lucky in Love\" Connie faints and falls into Tom's arms (\"Finaletto\").\n\nAct II\nOn Saturday Patricia's sorority, Pi Beta Phi, is hosting a luncheon (\"The Girl of the Pi Beta Phi\"). The girls are excited about the football game (\"Today's the Day\"). Babe asks Bobby, who has been flirting with other girls, why he will not commit to her, and Bobby, who has sat on the bench all season and does not expect to play in the big game at all, tells her if he wins the game, he will marry her (\"In the Meantime\"). Connie confronts Tom and tears up her ticket to the game because she does not want to watch him win for Patricia, and Tom tells her he would rather lose the game. Flo says that she knows Tait is going to win and \"Good News\" must be on its way.\nOutside the entrance to the football field Connie meets Professor Kenyon, who is on his way to the game. Professor Kenyon tells her the truth: Tom did not deserve to pass the test, but to help the football team, he gave Tom the passing grade. Babe explains to Connie that Tom did not betray her—a long time ago, after a wild party involving homemade gin, Tom wrote a letter proposing to Patricia, and Patricia has kept the letter and is holding him to it.\nAt the end of the first half of the game the score is 3–0 against Tait. Coach Johnson decides to let Bobby play in the second half. When the second half is almost over, Tom gets the ball and runs for a touchdown, but he is tackled by the opposing team. He fumbles the ball, …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4867-1975-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1975
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "Good News"
+    production_ids:
+      - "bway-4867"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-news-st-james-theatre-vault-0000004195"
+  - id: "playbill-4867-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Scott Stevensen"
+    recipient_type: "person"
+    person_id: "99067"
+    productions:
+      - "Good News"
+    production_ids:
+      - "bway-4867"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-news-st-james-theatre-vault-0000004195"
+  - id: "playbill-4867-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Marti Rolph"
+    recipient_type: "person"
+    person_id: "75196"
+    productions:
+      - "Good News"
+    production_ids:
+      - "bway-4867"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/good-news-st-james-theatre-vault-0000004195"
 source_material:
   work: null
   author: null
@@ -581,7 +626,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -595,6 +639,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Good News
@@ -778,7 +825,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding Choreography | Donald Saddler | nominated |
+| 1975 | Theatre World Award | Scott Stevensen | won |
+| 1975 | Theatre World Award | Marti Rolph | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -804,7 +859,6 @@ At the end of the first half of the game the score is 3–0 against Tait. Coach 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -812,3 +866,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Good News (musical)](https://en.wikipedia.org/wiki/Good_News_%28musical%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

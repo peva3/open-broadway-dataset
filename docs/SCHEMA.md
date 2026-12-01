@@ -152,6 +152,28 @@ awards that belong to no single production. `production_ids` always uses the
 same public id as the file's `id` field. A record whose production or person
 could not be resolved keeps the printed text with no id rather than guessing.
 
+
+`award` names the awarding body (`tony`, `playbill`, and later others); `source`
+records where the record came from (`tonyawards`, `playbill`). A Playbill record
+uses its production page as `url` and sets `production_ids` to the single
+production it was read from:
+
+```yaml
+  - id: "playbill-2605-1933-pulitzer-prize-00"
+    award: "playbill"
+    year: 1933
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Maxwell Anderson"
+    recipient_type: "person"
+    person_id: "12345"
+    productions: ["Both Your Houses"]
+    production_ids: ["bway-2605"]
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/both-your-houses-..."
+```
+
 ## Flags
 
 | Flag | Meaning |

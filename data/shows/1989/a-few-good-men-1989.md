@@ -755,6 +755,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-311585-1990-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1990
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Megan Gallagher"
+    recipient_type: "person"
+    person_id: "77959"
+    productions:
+      - "A Few Good Men"
+    production_ids:
+      - "bway-311585"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
+  - id: "playbill-311585-1990-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1990
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Aaron Sorkin"
+    recipient_type: "person"
+    person_id: "503"
+    productions:
+      - "A Few Good Men"
+    production_ids:
+      - "bway-311585"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
+  - id: "playbill-311585-1990-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1990
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "A Few Good Men"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Few Good Men"
+    production_ids:
+      - "bway-311585"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
+  - id: "playbill-311585-1990-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1990
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Megan Gallagher"
+    recipient_type: "person"
+    person_id: "77959"
+    productions:
+      - "A Few Good Men"
+    production_ids:
+      - "bway-311585"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-few-good-men-music-box-theatre-vault-0000002585"
 source_material:
   work: null
   author: null
@@ -782,6 +842,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -969,13 +1032,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Play) | Tom Hulce | nominated |
+| 1990 | Outstanding Debut Performance | Megan Gallagher | won |
+| 1990 | John Gassner Award | Aaron Sorkin | won |
+| 1990 | Outstanding New Broadway Play | A Few Good Men | nominated |
+| 1990 | Theatre World Award | Megan Gallagher | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1002,3 +1069,4 @@ The murder and conspiracy charges against Dawson and Downey are dropped, but the
 - `wikipedia` — [A Few Good Men (play)](https://en.wikipedia.org/wiki/A_Few_Good_Men_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

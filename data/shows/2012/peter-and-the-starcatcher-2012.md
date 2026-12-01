@@ -861,6 +861,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-330118-2012-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2012
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Peter and the Starcatcher"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Peter and the Starcatcher"
+    production_ids:
+      - "bway-330118"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/peter-and-the-starcatcher-brooks-atkinson-theatre-vault-0000013872"
 source_material:
   work: null
   author: null
@@ -888,6 +903,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1089,9 +1107,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 5 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Featured Role – Play) | Christian Borle | won |
 | 2012 | Actress (Featured Role – Play) | Celia Keenan-Bolger | nominated |
@@ -1102,8 +1120,9 @@ Tony Awards: 5 wins, 4 nominations.
 | 2012 | Play | Peter and the Starcatcher | nominated |
 | 2012 | Scenic Design (Play) | Donyale Werle | won |
 | 2012 | Sound Design (Play) | Darron L West | won |
+| 2012 | Distinguished Production of a Play | Peter and the Starcatcher | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1133,3 +1152,4 @@ The next morning, Smee and Stache try to lure the children into the open. Smee r
 - `wikipedia` — [Peter and the Starcatcher](https://en.wikipedia.org/wiki/Peter_and_the_Starcatcher) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

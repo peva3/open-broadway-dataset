@@ -518,6 +518,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-332341-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Daniel Sullivan"
+    recipient_type: "person"
+    person_id: "21069"
+    productions:
+      - "Saint Joan"
+    production_ids:
+      - "bway-332341"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-332341-2018-outstanding-revival-of-a-broadway-or-off-broadway-play-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Manhattan Theatre Club"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Saint Joan"
+    production_ids:
+      - "bway-332341"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018"
+  - id: "playbill-332341-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Condola Rashad"
+    recipient_type: "person"
+    person_id: "19425"
+    productions:
+      - "Saint Joan"
+    production_ids:
+      - "bway-332341"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saint-joan-samuel-j-friedman-theatre-2017-2018"
 source_material:
   work: null
   author: null
@@ -545,6 +590,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -737,13 +785,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actress (Play) | Condola Rashad | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Daniel Sullivan | nominated |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Play | Manhattan Theatre Club | nominated |
+| 2018 | Distinguished Performance | Condola Rashad | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -774,3 +825,4 @@ Joan accepts …
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

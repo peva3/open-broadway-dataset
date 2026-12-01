@@ -357,6 +357,36 @@ awards:
     note: "by Lorraine Hansberry. Produced by Philip Rose and David J. Cogan"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-322986-1959-best-american-play-00"
+    award: "Best American Play"
+    year: 1959
+    category: "Best American Play"
+    result: "won"
+    recipient: "Lorraine Hansberry"
+    recipient_type: "person"
+    person_id: "68732"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-322986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000004376"
+  - id: "playbill-322986-1959-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1959
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Diana Sands"
+    recipient_type: "person"
+    person_id: "23316"
+    productions:
+      - "A Raisin in the Sun"
+    production_ids:
+      - "bway-322986"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-raisin-in-the-sun-ethel-barrymore-theatre-vault-0000004376"
 source_material:
   work: null
   author: null
@@ -383,6 +413,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -526,16 +559,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actor (Play) | Sidney Poitier | nominated |
 | 1960 | Actress (Play) | Claudia McNeil | nominated |
 | 1960 | Director (Play) | Lloyd Richards | nominated |
 | 1960 | Play | A Raisin in the Sun | nominated |
+| 1959 | Best American Play | Lorraine Hansberry | won |
+| 1959 | Outstanding Actress in a Play | Diana Sands | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -564,3 +599,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Raisin in the Sun](https://en.wikipedia.org/wiki/A_Raisin_in_the_Sun) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

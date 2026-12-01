@@ -458,6 +458,36 @@ awards:
     note: "by Timberlake Wertenbaker. Produced by Frank and Woji Gero, Karl Sydow, Raymond L:. Gaspard, Frederick Zollo, Diana Bliss, and Hartford Stage Company"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-323973-1991-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1991
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Tracey Ellis"
+    recipient_type: "person"
+    person_id: "106045"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-countrys-good-nederlander-theatre-vault-0000002711"
+  - id: "playbill-323973-1991-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1991
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Timberlake Wertenbaker"
+    recipient_type: "person"
+    person_id: "105015"
+    productions:
+      - "Our Country's Good"
+    production_ids:
+      - "bway-323973"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-countrys-good-nederlander-theatre-vault-0000002711"
 source_material:
   work: null
   author: null
@@ -485,6 +515,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -651,9 +684,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Play) | Peter Frechette | nominated |
 | 1991 | Actress (Play) | Cherry Jones | nominated |
@@ -661,8 +694,10 @@ Tony Awards: 0 wins, 6 nominations.
 | 1991 | Actress (Featured Role – Play) | J. Smith-Cameron | nominated |
 | 1991 | Director (Play) | Mark Lamos | nominated |
 | 1991 | Play | Our Country's Good | nominated |
+| 1991 | Outstanding Featured Actress in a Play | Tracey Ellis | nominated |
+| 1991 | Best Foreign Play | Timberlake Wertenbaker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -691,3 +726,4 @@ In prison, Liz tells Wisehammer her life story. Wisehammer protests that he is i
 - `wikipedia` — [Our Country's Good](https://en.wikipedia.org/wiki/Our_Country%27s_Good) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

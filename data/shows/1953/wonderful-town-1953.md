@@ -825,6 +825,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
+  - id: "playbill-7910-1953-best-musical-00"
+    award: "Best Musical"
+    year: 1953
+    category: "Best Musical"
+    result: "won"
+    recipient: "Adolph Green"
+    recipient_type: "person"
+    person_id: "1121"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-best-musical-01"
+    award: "Best Musical"
+    year: 1953
+    category: "Best Musical"
+    result: "won"
+    recipient: "Betty Comden"
+    recipient_type: "person"
+    person_id: "10545"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-best-musical-02"
+    award: "Best Musical"
+    year: 1953
+    category: "Best Musical"
+    result: "won"
+    recipient: "Leonard Bernstein"
+    recipient_type: "person"
+    person_id: "66345"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-best-musical-03"
+    award: "Best Musical"
+    year: 1953
+    category: "Best Musical"
+    result: "won"
+    recipient: "Joseph A. Fields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-best-musical-04"
+    award: "Best Musical"
+    year: 1953
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jerome Chodorov"
+    recipient_type: "person"
+    person_id: "54786"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1953
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Wonderful Town"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
+  - id: "playbill-7910-1953-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1953
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Edie Adams"
+    recipient_type: "person"
+    person_id: "pbp-edieadams"
+    productions:
+      - "Wonderful Town"
+    production_ids:
+      - "bway-7910"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/wonderful-town-winter-garden-theatre-vault-0000011590"
 source_material:
   work: null
   author: null
@@ -852,6 +957,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1084,9 +1192,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 0 nominations.
+Awards: 13 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1953 | Actress (Musical) | Rosalind Russell | won |
 | 1953 | Choreographer | Donald Saddler | won |
@@ -1094,8 +1202,15 @@ Tony Awards: 6 wins, 0 nominations.
 | 1953 | Musical | Wonderful Town | won |
 | 1953 | Producer (Musical) | Robert Fryer | won |
 | 1953 | Scenic Designer | Raoul Pene Du Bois | won |
+| 1953 | Best Musical | Adolph Green | won |
+| 1953 | Best Musical | Betty Comden | won |
+| 1953 | Best Musical | Leonard Bernstein | won |
+| 1953 | Best Musical | Joseph A. Fields | won |
+| 1953 | Best Musical | Jerome Chodorov | won |
+| 1953 | Outstanding Musical | Wonderful Town | won |
+| 1953 | Theatre World Award | Edie Adams | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1152,3 +1267,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Wonderful Town](https://en.wikipedia.org/wiki/Wonderful_Town) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

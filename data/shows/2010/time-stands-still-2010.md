@@ -395,7 +395,67 @@ wikipedia:
   summary: "Time Stands Still is a play written by  Donald Margulies and directed by Daniel J. Sullivan. It was nominated for two Tony Awards for Best Play and Best Performance by a Leading Actress in a Play for Laura Linney."
   plot: "Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journalist who has returned from covering the Iraq war after being injured by a roadside bomb, and her reporter boyfriend James who is swamped by guilt after leaving Sarah alone in Iraq. They receive a visit from their friend Richard, a photo editor, who introduces them to his new girlfriend Mandy, who is much younger than he. The play focuses on their relationships and Sarah and James' prospects at a more conventional life."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324666-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-324666"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-324666-2010-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2010
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Time Stands Still"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-324666"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-324666-2010-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2010
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Alicia Silverstone"
+    recipient_type: "person"
+    person_id: "3541"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-324666"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
+  - id: "playbill-324666-2010-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2010
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "Time Stands Still"
+    production_ids:
+      - "bway-324666"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/time-stands-still-samuel-j-friedman-theatre-vault-0000001506"
 source_material:
   work: null
   author: null
@@ -406,7 +466,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -423,6 +482,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Time Stands Still
@@ -609,7 +671,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
+| 2010 | Outstanding New Broadway Play | Time Stands Still | nominated |
+| 2010 | Outstanding Featured Actress in a Play | Alicia Silverstone | nominated |
+| 2010 | Outstanding Actress in a Play | Laura Linney | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -624,10 +695,10 @@ Time Stands Still is set in Brooklyn and revolves around Sarah, a photo journali
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Time Stands Still (play)](https://en.wikipedia.org/wiki/Time_Stands_Still_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

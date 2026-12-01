@@ -657,6 +657,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Tatianna Córdoba"
+    recipient_type: "person"
+    person_id: "pbp-tatiannacordoba"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2025
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Joy Huerta"
+    recipient_type: "person"
+    person_id: "pbp-joyhuerta"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 2025
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Benjamin Velez"
+    recipient_type: "person"
+    person_id: "pbp-benjaminvelez"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Lisa Loomer"
+    recipient_type: "person"
+    person_id: "pbp-lisaloomer"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Nell Benjamin"
+    recipient_type: "person"
+    person_id: "84197"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Joy Huerta"
+    recipient_type: "person"
+    person_id: "pbp-joyhuerta"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-production-of-a-musical-03"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Benjamin Velez"
+    recipient_type: "person"
+    person_id: "pbp-benjaminvelez"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Sergio Trujillo"
+    recipient_type: "person"
+    person_id: "99320"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tatianna Córdoba"
+    recipient_type: "person"
+    person_id: "pbp-tatiannacordoba"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Justina Machado"
+    recipient_type: "person"
+    person_id: "61609"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2025
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Real Women Have Curves"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2025
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Wilberth Gonzalez"
+    recipient_type: "person"
+    person_id: "pbp-wilberthgonzalez"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-realwomenhavecurves-2025-04-06-2025-outstanding-costume-design-01"
+    award: "Outstanding Costume Design"
+    year: 2025
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Paloma Young"
+    recipient_type: "person"
+    person_id: "86588"
+    productions:
+      - "Real Women Have Curves"
+    production_ids:
+      - "pb-realwomenhavecurves-2025-04-06"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/real-women-have-curves-broadway-james-earl-jones-theatre-2025"
 source_material:
   work: null
   author: null
@@ -682,6 +892,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -879,14 +1092,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Real Women Have Curves: The Musical | nominated |
 | 2025 | Best Performance by an Actress in a Featured Role in a Musical | Justina Machado | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Tatianna Córdoba | nominated |
+| 2025 | Outstanding Choreography | Sergio Trujillo | nominated |
+| 2025 | Outstanding Music | Joy Huerta | nominated |
+| 2025 | Outstanding Music | Benjamin Velez | nominated |
+| 2025 | Outstanding Production of a Musical | Lisa Loomer | nominated |
+| 2025 | Outstanding Production of a Musical | Nell Benjamin | nominated |
+| 2025 | Outstanding Production of a Musical | Joy Huerta | nominated |
+| 2025 | Outstanding Production of a Musical | Benjamin Velez | nominated |
+| 2025 | Outstanding Direction of a Musical | Sergio Trujillo | nominated |
+| 2025 | Distinguished Performance | Tatianna Córdoba | nominated |
+| 2025 | Distinguished Performance | Justina Machado | nominated |
+| 2025 | Outstanding New Broadway Musical | Real Women Have Curves | nominated |
+| 2025 | Outstanding Costume Design | Wilberth Gonzalez | nominated |
+| 2025 | Outstanding Costume Design | Paloma Young | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -912,3 +1139,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

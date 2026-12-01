@@ -416,6 +416,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2015/category/any/show/any/"
+  - id: "playbill-331114-2015-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2015
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Heidi Chronicles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
+  - id: "playbill-331114-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Bryce Pinkham"
+    recipient_type: "person"
+    person_id: "13335"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
+  - id: "playbill-331114-2015-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2015
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Elisabeth Moss"
+    recipient_type: "person"
+    person_id: "29398"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
+  - id: "playbill-331114-2015-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2015
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Heidi Chronicles"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
+  - id: "playbill-331114-2015-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2015
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Bryce Pinkham"
+    recipient_type: "person"
+    person_id: "13335"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
+  - id: "playbill-331114-2015-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2015
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Elisabeth Moss"
+    recipient_type: "person"
+    person_id: "29398"
+    productions:
+      - "The Heidi Chronicles"
+    production_ids:
+      - "bway-331114"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-heidi-chronicles-music-box-theatre-vault-0000014093"
 source_material:
   work: null
   author: null
@@ -443,6 +533,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -606,13 +699,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2015 | Actress (Play) | Elisabeth Moss | nominated |
+| 2015 | Distinguished Revival of a Play | The Heidi Chronicles | nominated |
+| 2015 | Distinguished Performance | Bryce Pinkham | nominated |
+| 2015 | Distinguished Performance | Elisabeth Moss | nominated |
+| 2015 | Outstanding Revival of a Play | The Heidi Chronicles | nominated |
+| 2015 | Outstanding Featured Actor in a Play | Bryce Pinkham | nominated |
+| 2015 | Outstanding Actress in a Play | Elisabeth Moss | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -637,3 +736,4 @@ Heidi realizes that remaining unmarried does not mean she cannot be a mother, an
 - `wikipedia` — [The Heidi Chronicles](https://en.wikipedia.org/wiki/The_Heidi_Chronicles) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -769,7 +769,52 @@ wikipedia:
   summary: "Song and Dance is a musical comprising two acts, one told entirely in \"Song\" and one entirely in \"Dance\", tied together by a unifying love story.\nThe \"Song\" act is Tell Me on a Sunday, with lyrics by Don Black and music by Andrew Lloyd Webber, about a young British woman's romantic misadventures in New York City and Hollywood. The \"Dance\" act is a ballet choreographed to Variations, composed by Andrew Lloyd Webber for his cellist brother Julian, which is based on the A Minor Caprice No. 24 by Paganini."
   plot: "Song focuses on an English girl who has recently arrived in New York City. Following an argument with her boyfriend, they decide to break up. She writes to her mother in England about what happened, and that she has met a new man, Hollywood producer Sheldon Bloom, with whom she travels to California. She eventually realizes that Sheldon has only been using her as a trophy, and she ends things once and for all.\nThe woman returns to New York disappointed and meets a younger man who she finds more fulfilling. When he has to leave on a business trip, the woman can't bear to let him go. Her friend later comes over to tell her about the man's infidelity, and she asks him for the truth.\nDepressed, the woman walks through the city streets. She meets a married man and reflects on whether their affair is wrong. The married man comes by to confess his love; however, she realizes that she has been using him. In the end she decides that it was not the end of the world to have no one.\nDance explores the story of the younger man, his various relationships and his commitment issues. At the end, the man sees the woman, and they make up, joining both at last in Song and Dance."
   awards_text: "Original London production\n\nOriginal Broadway production"
-awards: []
+awards:
+  - id: "playbill-7243-1986-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1986
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Song and Dance"
+    production_ids:
+      - "bway-7243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
+  - id: "playbill-7243-1986-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1986
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregg Burge"
+    recipient_type: "person"
+    person_id: "41931"
+    productions:
+      - "Song and Dance"
+    production_ids:
+      - "bway-7243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
+  - id: "playbill-7243-1986-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1986
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Andrew Lloyd Webber"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Song and Dance"
+    production_ids:
+      - "bway-7243"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/song-and-dance-royale-theatre-vault-0000010203"
 source_material:
   work: null
   author: null
@@ -781,7 +826,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -798,6 +842,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Song and Dance
@@ -999,7 +1046,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Outstanding Actress in a Musical | Bernadette Peters | won |
+| 1986 | Outstanding Featured Actor in a Musical | Gregg Burge | nominated |
+| 1986 | Outstanding Music | Andrew Lloyd Webber | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1018,10 +1073,10 @@ Dance explores the story of the younger man, his various relationships and his c
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Song and Dance](https://en.wikipedia.org/wiki/Song_and_Dance) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

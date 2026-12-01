@@ -388,6 +388,81 @@ awards:
     note: "by Harvey Fierstein. Produced by Kenneth Waissman, Martin Markinson, Lawrence Lane, John Glines, BetMar, and Donald Tick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1983/category/any/show/any/"
+  - id: "playbill-323849-1983-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1983
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
+  - id: "playbill-323849-1983-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1983
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
+  - id: "playbill-323849-1982-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1982
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Estelle Getty"
+    recipient_type: "person"
+    person_id: "31765"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
+  - id: "playbill-323849-1982-best-american-play-00"
+    award: "Best American Play"
+    year: 1982
+    category: "Best American Play"
+    result: "nominated"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
+  - id: "playbill-323849-1983-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1983
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Harvey Fierstein"
+    recipient_type: "person"
+    person_id: "44564"
+    productions:
+      - "Torch Song Trilogy"
+    production_ids:
+      - "bway-323849"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/torch-song-trilogy-little-theatre-vault-0000006731"
 source_material:
   work: null
   author: null
@@ -416,6 +491,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -582,14 +660,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 5 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1983 | Actor (Play) | Harvey Fierstein | won |
 | 1983 | Play | Torch Song Trilogy | won |
+| 1983 | Outstanding Actor in a Play | Harvey Fierstein | won |
+| 1983 | Outstanding New Play | Harvey Fierstein | won |
+| 1982 | Outstanding Featured Actress in a Play | Estelle Getty | nominated |
+| 1982 | Best American Play | Harvey Fierstein | nominated |
+| 1983 | Theatre World Award | Harvey Fierstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -615,3 +698,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Torch Song Trilogy](https://en.wikipedia.org/wiki/Torch_Song_Trilogy) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

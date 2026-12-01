@@ -904,6 +904,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "John Selya"
+    recipient_type: "person"
+    person_id: "58531"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Keith Roberts"
+    recipient_type: "person"
+    person_id: "63017"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Charlie Neshyba-Hodges"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Holley Farmer"
+    recipient_type: "person"
+    person_id: "47126"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Laura Mead"
+    recipient_type: "person"
+    person_id: "64975"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Karine Plantadit"
+    recipient_type: "person"
+    person_id: "61873"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2010
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2010
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Twyla Tharp"
+    recipient_type: "person"
+    person_id: "106328"
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Come Fly Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
+  - id: "playbill-329661-2010-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2010
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Come Fly Away"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Come Fly Away"
+    production_ids:
+      - "bway-329661"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/come-fly-away-marquis-theatre-vault-0000008175"
 source_material:
   work: null
   author: null
@@ -931,6 +1081,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1202,14 +1355,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Featured Role – Musical) | Karine Plantadit | nominated |
 | 2010 | Choreographer | Twyla Tharp | nominated |
+| 2010 | Outstanding Male Dancer in a Broadway Show | John Selya | nominated |
+| 2010 | Outstanding Male Dancer in a Broadway Show | Keith Roberts | nominated |
+| 2010 | Outstanding Male Dancer in a Broadway Show | Charlie Neshyba-Hodges | won |
+| 2010 | Outstanding Female Dancer in a Broadway Show | Holley Farmer | nominated |
+| 2010 | Outstanding Female Dancer in a Broadway Show | Laura Mead | nominated |
+| 2010 | Outstanding Female Dancer in a Broadway Show | Karine Plantadit | nominated |
+| 2010 | Outstanding Choreographer in a Broadway Show | Twyla Tharp | nominated |
+| 2010 | Outstanding Choreography | Twyla Tharp | won |
+| 2010 | Distinguished Production of a Musical | Come Fly Away | nominated |
+| 2010 | Outstanding New Broadway Musical | Come Fly Away | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1231,3 +1394,4 @@ No plot summary recorded.
 - `wikipedia` — [Come Fly Away](https://en.wikipedia.org/wiki/Come_Fly_Away) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

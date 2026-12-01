@@ -230,6 +230,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1953/category/any/show/any/"
+  - id: "playbill-322844-1953-best-american-play-00"
+    award: "Best American Play"
+    year: 1953
+    category: "Best American Play"
+    result: "won"
+    recipient: "William Inge"
+    recipient_type: "person"
+    person_id: "110894"
+    productions:
+      - "Picnic"
+    production_ids:
+      - "bway-322844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
+  - id: "playbill-322844-1953-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1953
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "William Inge"
+    recipient_type: "person"
+    person_id: "110894"
+    productions:
+      - "Picnic"
+    production_ids:
+      - "bway-322844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
+  - id: "playbill-322844-1953-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1953
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Paul Newman"
+    recipient_type: "person"
+    person_id: "87872"
+    productions:
+      - "Picnic"
+    production_ids:
+      - "bway-322844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
+  - id: "playbill-322844-1953-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1953
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Eileen Heckart"
+    recipient_type: "person"
+    person_id: "28759"
+    productions:
+      - "Picnic"
+    production_ids:
+      - "bway-322844"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/picnic-music-box-theatre-vault-0000002643"
 source_material:
   work: null
   author: null
@@ -260,6 +320,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -395,13 +458,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 5 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1953 | Director [Play or Musical] | Joshua Logan | won |
+| 1953 | Best American Play | William Inge | won |
+| 1953 | Pulitzer Prize for Drama | William Inge | won |
+| 1953 | Theatre World Award | Paul Newman | won |
+| 1953 | Theatre World Award | Eileen Heckart | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -428,3 +495,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Picnic (play)](https://en.wikipedia.org/wiki/Picnic_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

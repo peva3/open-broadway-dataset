@@ -689,6 +689,126 @@ awards:
     note: "Producers: David Richenthal, Manocherian/Leve/Boyett, Max Cooper, Allan S. Gordon, Roy Furman, Us Productions, É‰lan V. McAllister, Adam Epstein, Margo Lion, Dede Harris/Morton Swinsky, Clear Channel Entertainment, Old Ivy Productions, Jujamcyn Theaters, Jeffrey Ash, Berinstein/Selig, Golden/Skipper, Gene Korf, Robert Cole, Roundabout Theatre Company"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2002/category/any/show/any/"
+  - id: "playbill-311843-2002-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2002
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Richard Eyre"
+    recipient_type: "person"
+    person_id: "92701"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2002
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Murray"
+    recipient_type: "person"
+    person_id: "12918"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liam Neeson"
+    recipient_type: "person"
+    person_id: "67111"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Crucible"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 2002
+    category: "Distinguished Production of a Revival"
+    result: "won"
+    recipient: "The Crucible"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2002
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liam Neeson"
+    recipient_type: "person"
+    person_id: "67111"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2002
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Crucible"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
+  - id: "playbill-311843-2002-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2002
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Laura Linney"
+    recipient_type: "person"
+    person_id: "64959"
+    productions:
+      - "The Crucible"
+    production_ids:
+      - "bway-311843"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-crucible-virginia-theatre-vault-0000005231"
 source_material:
   work: null
   author: null
@@ -716,6 +836,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -921,9 +1044,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 1 win, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2002 | Actor (Play) | Liam Neeson | nominated |
 | 2002 | Actress (Play) | Laura Linney | nominated |
@@ -931,8 +1054,16 @@ Tony Awards: 0 wins, 6 nominations.
 | 2002 | Director (Play) | Richard Eyre | nominated |
 | 2002 | Lighting Designer | Paul Gallo | nominated |
 | 2002 | Revival (Play) | The Crucible | nominated |
+| 2002 | Outstanding Director of a Play | Richard Eyre | nominated |
+| 2002 | Outstanding Featured Actor in a Play | Brian Murray | nominated |
+| 2002 | Outstanding Actor in a Play | Liam Neeson | nominated |
+| 2002 | Outstanding Revival of a Play | The Crucible | nominated |
+| 2002 | Distinguished Production of a Revival | The Crucible | won |
+| 2002 | Outstanding Actor in a Play | Liam Neeson | nominated |
+| 2002 | Outstanding Revival of a Play | The Crucible | nominated |
+| 2002 | Outstanding Actress in a Play | Laura Linney | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -959,3 +1090,4 @@ Hale arrives at the …
 - `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

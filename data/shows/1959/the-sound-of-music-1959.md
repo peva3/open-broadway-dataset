@@ -901,6 +901,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1960/category/any/show/any/"
+  - id: "playbill-7266-1967-special-award-00"
+    award: "Special Award"
+    year: 1967
+    category: "Special Award"
+    result: "won"
+    recipient: "Constance Towers"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sound-of-music-lunt-fontanne-theatre-vault-0000005082"
+  - id: "playbill-7266-1960-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1960
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lauri Peters"
+    recipient_type: "person"
+    person_id: "65168"
+    productions:
+      - "The Sound of Music"
+    production_ids:
+      - "bway-7266"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sound-of-music-lunt-fontanne-theatre-vault-0000005082"
 source_material:
   work: null
   author: null
@@ -928,6 +958,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1199,9 +1232,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 6 wins, 4 nominations.
+Awards: 8 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1960 | Actress (Musical) | Mary Martin | won |
 | 1960 | Actor (Featured Role – Musical) | Theodore Bikel | nominated |
@@ -1213,8 +1246,10 @@ Tony Awards: 6 wins, 4 nominations.
 | 1960 | Musical | The Sound of Music | won |
 | 1960 | Producer (Musical) | Leland Hayward, Richard Halliday, and Rodgers and Hammerstein | won |
 | 1960 | Scenic Design (Musical) | Oliver Smith | won |
+| 1967 | Special Award | Constance Towers | won |
+| 1960 | Theatre World Award | Lauri Peters | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1246,3 +1281,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Sound of Music](https://en.wikipedia.org/wiki/The_Sound_of_Music) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

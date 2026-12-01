@@ -974,6 +974,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-333346-2022-outstanding-sound-design-for-a-musical-00"
+    award: "Outstanding Sound Design for a Musical"
+    year: 2022
+    category: "Outstanding Sound Design for a Musical"
+    result: "nominated"
+    recipient: "Ian Dickinson"
+    recipient_type: "person"
+    person_id: "47908"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-sound-design-for-a-musical-01"
+    award: "Outstanding Sound Design for a Musical"
+    year: 2022
+    category: "Outstanding Sound Design for a Musical"
+    result: "nominated"
+    recipient: "Autograph"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-scenic-design-for-a-musical-00"
+    award: "Outstanding Scenic Design for a Musical"
+    year: 2022
+    category: "Outstanding Scenic Design for a Musical"
+    result: "nominated"
+    recipient: "Bunny Christie"
+    recipient_type: "person"
+    person_id: "13468"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2022
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Liam Steel"
+    recipient_type: "person"
+    person_id: "67115"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2022
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Marianne Elliott"
+    recipient_type: "person"
+    person_id: "73279"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jennifer Simard"
+    recipient_type: "person"
+    person_id: "54604"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Matt Doyle"
+    recipient_type: "person"
+    person_id: "76572"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2022
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2022
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2022
+    category: "Outstanding Direction of a Musical"
+    result: "won"
+    recipient: "Marianne Elliott"
+    recipient_type: "person"
+    person_id: "73279"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Matt Doyle"
+    recipient_type: "person"
+    person_id: "76572"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Matt Doyle"
+    recipient_type: "person"
+    person_id: "76572"
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
+  - id: "playbill-333346-2022-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2022
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Company"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Company"
+    production_ids:
+      - "bway-333346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/companybernard-b-jacobs-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -1001,6 +1226,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1236,9 +1464,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 4 nominations.
+Awards: 14 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Revival of a Musical | Company | won |
 | 2022 | Best Performance by an Actor in a Featured Role in a Musical | Matt Doyle | won |
@@ -1249,8 +1477,23 @@ Tony Awards: 5 wins, 4 nominations.
 | 2022 | Best Sound Design of a Musical | Ian Dickinson for Autograph | nominated |
 | 2022 | Best Direction of a Musical | Marianne Elliott | won |
 | 2022 | Best Orchestrations | David Cullen | nominated |
+| 2022 | Outstanding Sound Design for a Musical | Ian Dickinson | nominated |
+| 2022 | Outstanding Sound Design for a Musical | Autograph | nominated |
+| 2022 | Outstanding Scenic Design for a Musical | Bunny Christie | nominated |
+| 2022 | Outstanding Choreography | Liam Steel | nominated |
+| 2022 | Outstanding Director of a Musical | Marianne Elliott | won |
+| 2022 | Outstanding Featured Actress in a Musical | Jennifer Simard | nominated |
+| 2022 | Outstanding Featured Actress in a Musical | Patti LuPone | won |
+| 2022 | Outstanding Featured Actor in a Musical | Matt Doyle | won |
+| 2022 | Outstanding Revival of a Musical | Company | won |
+| 2022 | Outstanding Revival of a Musical | Company | won |
+| 2022 | Outstanding Direction of a Musical | Marianne Elliott | won |
+| 2022 | Distinguished Performance | Matt Doyle | nominated |
+| 2022 | Outstanding Featured Actress in a Musical | Patti LuPone | won |
+| 2022 | Outstanding Featured Actor in a Musical | Matt Doyle | won |
+| 2022 | Outstanding Revival of a Broadway or Off-Broadway Musical | Company | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1272,3 +1515,4 @@ In the early 1990s, Furth and Sondheim revised the libretto, cutting and alterin
 - `wikipedia` — [Company (musical)](https://en.wikipedia.org/wiki/Company_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

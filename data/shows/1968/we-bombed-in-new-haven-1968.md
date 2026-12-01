@@ -331,7 +331,37 @@ wikipedia:
   summary: "We Bombed in New Haven is a 1967 play by Joseph Heller. An anti-war black comedy, it is thematically linked in part to Heller's famous novel Catch-22.\nThe play opened on Broadway at the Ambassador Theatre on October 16, 1968, and closed on December 29, 1968, after 85 performances.\nThe play is heavily metatheatrical, being not only staged at but also set at the Ambassador Theatre, the actors playing actors appearing in a play at the Ambassador. This play-within-a-play concerns a strategic bombing squadron; the squadron commander frequently steps out of character to reassure the audience that they are only watching a play.\nThis conceit is carried to the point where the actors themselves exhibit confusion over whether they really are actors playing airmen, or actual airmen. For instance, in the second act, Henderson (played by Ron Leibman) is scheduled to be killed – he knows this, being familiar with the script, and is not worried; but then later, a corporal is killed on a mission, and Henderson is unable to find him offstage. Henderson worries that the corporal really has been killed, and that perhaps the \"play\" is reality.\nThis \"phantasmagoric world in which actors might not know …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323193-1969-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1969
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Ron Leibman"
+    recipient_type: "person"
+    person_id: "95642"
+    productions:
+      - "We Bombed in New Haven"
+    production_ids:
+      - "bway-323193"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/we-bombed-in-new-haven-ambassador-theatre-vault-0000001010"
+  - id: "playbill-323193-1969-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1969
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Ron Leibman"
+    recipient_type: "person"
+    person_id: "95642"
+    productions:
+      - "We Bombed in New Haven"
+    production_ids:
+      - "bway-323193"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/we-bombed-in-new-haven-ambassador-theatre-vault-0000001010"
 source_material:
   work: null
   author: null
@@ -346,7 +376,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -360,6 +389,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # We Bombed in New Haven
@@ -516,7 +548,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1969 | Outstanding Performance | Ron Leibman | won |
+| 1969 | Theatre World Award | Ron Leibman | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -534,7 +573,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -542,3 +580,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [We Bombed in New Haven](https://en.wikipedia.org/wiki/We_Bombed_in_New_Haven) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

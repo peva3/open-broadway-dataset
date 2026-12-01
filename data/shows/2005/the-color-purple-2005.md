@@ -1983,6 +1983,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-3029-2006-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2006
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2006
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "LaChanze"
+    recipient_type: "person"
+    person_id: "64465"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2006
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Elisabeth Withers-Mendes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2006
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2006
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2006
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "The Color Purple"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2007-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2007
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Fantasia Barrino"
+    recipient_type: "person"
+    person_id: "33469"
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Felicia P. Fields"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
+  - id: "playbill-3029-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Elisabeth Withers-Mendes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Color Purple"
+    production_ids:
+      - "bway-3029"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-color-purple"
 source_material:
   work: null
   author: null
@@ -2010,6 +2145,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2368,9 +2506,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 10 nominations.
+Awards: 4 wins, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actress (Musical) | LaChanze | won |
 | 2006 | Actor (Featured Role – Musical) | Brandon Victor Dixon | nominated |
@@ -2383,8 +2521,17 @@ Tony Awards: 1 win, 10 nominations.
 | 2006 | Musical | The Color Purple | nominated |
 | 2006 | Original Musical Score | The Color Purple | nominated |
 | 2006 | Scenic Design (Musical) | John Lee Beatty | nominated |
+| 2006 | Distinguished Production of a Musical | The Color Purple | nominated |
+| 2006 | Outstanding Actress in a Musical | LaChanze | nominated |
+| 2006 | Outstanding Featured Actress in a Musical | Elisabeth Withers-Mendes | nominated |
+| 2006 | Outstanding Set Design | John Lee Beatty | nominated |
+| 2006 | Outstanding New Broadway Musical | The Color Purple | nominated |
+| 2006 | Outstanding New Score | The Color Purple | nominated |
+| 2007 | Theatre World Award | Fantasia Barrino | won |
+| 2006 | Theatre World Award | Felicia P. Fields | won |
+| 2006 | Theatre World Award | Elisabeth Withers-Mendes | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2416,3 +2563,4 @@ In 1932, Shug brings her lover Grady over for Easter. After learning the extent 
 - `wikipedia` — [The Color Purple (musical)](https://en.wikipedia.org/wiki/The_Color_Purple_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

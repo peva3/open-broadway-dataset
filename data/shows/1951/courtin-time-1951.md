@@ -503,7 +503,22 @@ wikipedia:
   summary: "Courtin' Time is a musical adapted by William Roos from Eden Phillpotts's 1916 play The Farmer's Wife, with lyrics and music by Jack Lawrence and Don Walker.\nSet in the state of Maine in the year 1898, the musical centers around the character of the widower Samuel Rilling who asks his long time housekeeper, Araminta, to aid him in finding a new wife. Araminta herself loves Samuel, but agrees to help him. After several potential candidates all end in failure for a variety of reasons, Rilling discovers that the ideal candidate is in fact Araminta.\nCourtin' Time premiered on Broadway at the National Theatre on June 13, 1951 in a production directed by Alfred Drake with choreography by George Balanchine. Ralph Alswang was the production's lighting and scenic designer, and Saul Bolasni designed the costumes. The cast was led by Joe E. Brown as Samuel Rilling and Billie Worth as Araminta. Other cast members included Carmen Mathews as Theresa Tapper, Rosemary Kuhlmann as Sadie, and Joseph Sweeney as Mr. Hearn. In mid run the production moved to the Royale Theatre where it closed on July 14, 1951 after 37 performances."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-4128-1952-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1952
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Conlow"
+    recipient_type: "person"
+    person_id: "89075"
+    productions:
+      - "Courtin' Time"
+    production_ids:
+      - "bway-4128"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/courtin-time-national-theatre-vault-0000002795"
 source_material:
   work: null
   author: null
@@ -519,7 +534,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -533,6 +547,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Courtin' Time
@@ -703,7 +720,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1952 | Theatre World Award | Peter Conlow | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -721,7 +744,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -729,3 +751,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Courtin' Time](https://en.wikipedia.org/wiki/Courtin%27_Time) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -887,6 +887,21 @@ awards:
     note: "Produced by Barry and Fran Weissler and Pace Theatrical Group"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1991/category/any/show/any/"
+  - id: "playbill-4492-1991-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1991
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Fiddler on the Roof"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fiddler on the Roof"
+    production_ids:
+      - "bway-4492"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fiddler-on-the-roof-george-gershwin-theatre-vault-0000011040"
 source_material:
   work: null
   author: null
@@ -914,6 +929,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1156,14 +1174,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 2 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1991 | Actor (Musical) | Topol | nominated |
 | 1991 | Revival | Fiddler on the Roof | won |
+| 1991 | Outstanding Revival | Fiddler on the Roof | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1189,3 +1208,4 @@ In bed with Golde, Tevye pretends to be waking from a nightmare. Golde offers to
 - `wikipedia` — [Fiddler on the Roof](https://en.wikipedia.org/wiki/Fiddler_on_the_Roof) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

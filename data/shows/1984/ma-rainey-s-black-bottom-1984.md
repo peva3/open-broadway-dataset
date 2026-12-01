@@ -322,6 +322,66 @@ awards:
     note: "by August Wilson. Produced by Ivan Bloch, Robert Cole, and Frederick M. Zollo"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1985/category/any/show/any/"
+  - id: "playbill-311686-1985-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1985
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Charles S. Dutton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
+  - id: "playbill-311686-1985-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1985
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Ma Rainey's Black Bottom"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
+  - id: "playbill-311686-1985-best-play-00"
+    award: "Best Play"
+    year: 1985
+    category: "Best Play"
+    result: "won"
+    recipient: "August Wilson"
+    recipient_type: "person"
+    person_id: "7678"
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
+  - id: "playbill-311686-1985-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1985
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Charles S. Dutton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ma Rainey's Black Bottom"
+    production_ids:
+      - "bway-311686"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ma-raineys-black-bottom-cort-theatre-vault-0000003491"
 source_material:
   work: null
   author: null
@@ -348,6 +408,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -501,15 +564,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1985 | Actor (Featured Role – Play) | Charles S. Dutton | nominated |
 | 1985 | Actress (Featured Role – Play) | Theresa Merritt | nominated |
 | 1985 | Play | Ma Rainey's Black Bottom | nominated |
+| 1985 | Outstanding Featured Actor in a Play | Charles S. Dutton | won |
+| 1985 | Outstanding New Play | Ma Rainey's Black Bottom | nominated |
+| 1985 | Best Play | August Wilson | won |
+| 1985 | Theatre World Award | Charles S. Dutton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -534,3 +601,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Ma Rainey's Black Bottom](https://en.wikipedia.org/wiki/Ma_Rainey%27s_Black_Bottom) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

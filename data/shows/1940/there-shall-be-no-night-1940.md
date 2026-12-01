@@ -331,7 +331,22 @@ wikipedia:
   summary: "There Shall Be No Night is a three-act play written by the American playwright Robert E. Sherwood."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-320608-1941-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 1941
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Robert E. Sherwood"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "There Shall Be No Night"
+    production_ids:
+      - "bway-320608"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/there-shall-be-no-night-alvin-theatre-vault-0000000945"
 source_material:
   work: null
   author: null
@@ -348,7 +363,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -362,6 +376,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # There Shall Be No Night
@@ -496,7 +513,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1941 | Pulitzer Prize for Drama | Robert E. Sherwood | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -515,7 +538,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -523,3 +545,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [There Shall Be No Night](https://en.wikipedia.org/wiki/There_Shall_Be_No_Night) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -439,6 +439,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1986/category/any/show/any/"
+  - id: "playbill-324346-1986-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1986
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "The Iceman Cometh"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-lunt-fontanne-theatre-vault-0000005034"
+  - id: "playbill-324346-1986-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1986
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-lunt-fontanne-theatre-vault-0000005034"
+  - id: "playbill-324346-1986-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1986
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Donald Moffat"
+    recipient_type: "person"
+    person_id: "24336"
+    productions:
+      - "The Iceman Cometh"
+    production_ids:
+      - "bway-324346"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-iceman-cometh-lunt-fontanne-theatre-vault-0000005034"
 source_material:
   work: null
   author: null
@@ -466,6 +511,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,16 +684,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1986 | Director (Play) | José Quintero | nominated |
 | 1986 | Lighting Designer | Thomas R. Skelton | nominated |
 | 1986 | Revival | The Iceman Cometh | nominated |
 | 1986 | Scenic Designer | Ben Edwards | nominated |
+| 1986 | Outstanding Revival | The Iceman Cometh | nominated |
+| 1986 | Outstanding Costume Design | Jane Greenwood | nominated |
+| 1986 | Outstanding Featured Actor in a Play | Donald Moffat | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -670,3 +721,4 @@ Most of the men Hickey talked with do go out into the world—dressed up, hopefu
 - `wikipedia` — [The Iceman Cometh](https://en.wikipedia.org/wiki/The_Iceman_Cometh) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

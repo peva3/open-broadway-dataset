@@ -419,6 +419,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-featured-performance-in-a-play-00"
+    award: "Outstanding Featured Performance in a Play"
+    year: 2023
+    category: "Outstanding Featured Performance in a Play"
+    result: "won"
+    recipient: "Miriam Silverman"
+    recipient_type: "person"
+    person_id: "80443"
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "pb-thesigninsidneybrusteinswindow-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Sign in Sidney Brustein's Window"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "pb-thesigninsidneybrusteinswindow-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2023
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Anne Kauffman"
+    recipient_type: "person"
+    person_id: "5845"
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "pb-thesigninsidneybrusteinswindow-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rachel Brosnahan"
+    recipient_type: "person"
+    person_id: "pbp-rachelbrosnahan"
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "pb-thesigninsidneybrusteinswindow-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
+  - id: "playbill-pb-thesigninsidneybrusteinswindow-2023-04-30-2023-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2023
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Oscar Isaac"
+    recipient_type: "person"
+    person_id: "pbp-oscarisaac"
+    productions:
+      - "The Sign in Sidney Brustein's Window"
+    production_ids:
+      - "pb-thesigninsidneybrusteinswindow-2023-04-30"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-sign-in-sidney-brusteins-window-broadway-james-earl-jones-theatre-2023"
 source_material:
   work: null
   author: null
@@ -444,6 +519,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -589,14 +667,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Revival of a Play | The Sign in Sidney Brustein's Window | nominated |
 | 2023 | Best Performance by an Actress in a Featured Role in a Play | Miriam Silverman | won |
+| 2023 | Outstanding Featured Performance in a Play | Miriam Silverman | won |
+| 2023 | Outstanding Revival of a Play | The Sign in Sidney Brustein's Window | nominated |
+| 2023 | Outstanding Direction of a Play | Anne Kauffman | won |
+| 2023 | Distinguished Performance | Rachel Brosnahan | nominated |
+| 2023 | Distinguished Performance | Oscar Isaac | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -622,3 +705,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -271,6 +271,51 @@ awards:
     note: "by Jules Feiffer. Produced by Harry Rigby and Terry Allen Kramer"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-323312-1976-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1976
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Lee Beatty"
+    recipient_type: "person"
+    person_id: "57964"
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/knock-knock-biltmore-theatre-vault-0000001547"
+  - id: "playbill-323312-1976-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1976
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Judd Hirsch"
+    recipient_type: "person"
+    person_id: "60644"
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/knock-knock-biltmore-theatre-vault-0000001547"
+  - id: "playbill-323312-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Daniel Seltzer"
+    recipient_type: "person"
+    person_id: "21058"
+    productions:
+      - "Knock Knock"
+    production_ids:
+      - "bway-323312"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/knock-knock-biltmore-theatre-vault-0000001547"
 source_material:
   work: null
   author: null
@@ -298,6 +343,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -439,15 +487,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Featured Role – Play) | Daniel Seltzer | nominated |
 | 1976 | Director (Play) | Marshall W. Mason | nominated |
 | 1976 | Play | Knock Knock | nominated |
+| 1976 | Outstanding Set Design | John Lee Beatty | nominated |
+| 1976 | Outstanding Featured Actor in a Play | Judd Hirsch | won |
+| 1976 | Theatre World Award | Daniel Seltzer | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -473,3 +524,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Knock Knock (play)](https://en.wikipedia.org/wiki/Knock_Knock_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

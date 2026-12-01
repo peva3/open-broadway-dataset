@@ -935,6 +935,321 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Zachary Downer"
+    recipient_type: "person"
+    person_id: "pbp-zacharydowner"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2026
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Lyrica Woodruff"
+    recipient_type: "person"
+    person_id: "pbp-lyricawoodruff"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Isabelle McCalla"
+    recipient_type: "person"
+    person_id: "48989"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2026
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "won"
+    recipient: "Max Clayton"
+    recipient_type: "person"
+    person_id: "77310"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2026
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2026
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "McKenzie Kurtz"
+    recipient_type: "person"
+    person_id: "pbp-mckenziekurtz"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2026
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Max Clayton"
+    recipient_type: "person"
+    person_id: "77310"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2026
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2026
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Cinco Paul"
+    recipient_type: "person"
+    person_id: "pbp-cincopaul"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sara Chase"
+    recipient_type: "person"
+    person_id: "98616"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2026
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Linda Cho"
+    recipient_type: "person"
+    person_id: "67727"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-scenic-design-00"
+    award: "Outstanding Scenic Design"
+    year: 2026
+    category: "Outstanding Scenic Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2026
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2026
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Mike Morris"
+    recipient_type: "person"
+    person_id: "79622"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2026
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2026
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Cinco Paul"
+    recipient_type: "person"
+    person_id: "pbp-cincopaul"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Max Clayton"
+    recipient_type: "person"
+    person_id: "77310"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Sara Chase"
+    recipient_type: "person"
+    person_id: "98616"
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
+  - id: "playbill-pb-schmigadoon-2026-04-05-2026-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2026
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Schmigadoon!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Schmigadoon!"
+    production_ids:
+      - "pb-schmigadoon-2026-04-05"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/schmigadoon-broadway-nederlander-theatre-2026"
 source_material:
   work: null
   author: null
@@ -960,6 +1275,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1169,9 +1487,9 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-Tony Awards: 4 wins, 8 nominations.
+Awards: 16 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Musical | Schmigadoon! | won |
 | 2026 | Best Book of a Musical | Schmigadoon! | won |
@@ -1185,8 +1503,29 @@ Tony Awards: 4 wins, 8 nominations.
 | 2026 | Best Direction of a Musical | Christopher Gattelli | nominated |
 | 2026 | Best Choreography | Christopher Gattelli | nominated |
 | 2026 | Best Orchestrations | Doug Besterman and Mike Morris | won |
+| 2026 | Outstanding Dancer in a Broadway Show | Zachary Downer | nominated |
+| 2026 | Outstanding Ensemble in a Broadway Show | Schmigadoon! | won |
+| 2026 | Outstanding Dancer in a Broadway Show | Lyrica Woodruff | nominated |
+| 2026 | Outstanding Dancer in a Broadway Show | Isabelle McCalla | won |
+| 2026 | Outstanding Dancer in a Broadway Show | Max Clayton | won |
+| 2026 | Outstanding Choreography in a Broadway Show | Christopher Gattelli | won |
+| 2026 | Outstanding Choreography | Christopher Gattelli | won |
+| 2026 | Outstanding Featured Performance in a Musical | McKenzie Kurtz | nominated |
+| 2026 | Outstanding Featured Performance in a Musical | Max Clayton | nominated |
+| 2026 | Outstanding Musical | Schmigadoon! | won |
+| 2026 | Outstanding Production of a Musical | Cinco Paul | nominated |
+| 2026 | Distinguished Performance | Sara Chase | nominated |
+| 2026 | Outstanding Costume Design | Linda Cho | won |
+| 2026 | Outstanding Scenic Design | Scott Pask | nominated |
+| 2026 | Outstanding Orchestrations | Doug Besterman | won |
+| 2026 | Outstanding Orchestrations | Mike Morris | won |
+| 2026 | Outstanding Choreography | Christopher Gattelli | won |
+| 2026 | Outstanding Book of a Musical | Cinco Paul | won |
+| 2026 | Outstanding Featured Performer in a Broadway Musical | Max Clayton | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Musical | Sara Chase | nominated |
+| 2026 | Outstanding New Broadway Musical | Schmigadoon! | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1212,3 +1551,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

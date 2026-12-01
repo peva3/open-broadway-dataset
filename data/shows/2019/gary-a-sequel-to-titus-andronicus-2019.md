@@ -480,6 +480,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332861-2019-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2019
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Campbell Young Associates"
+    recipient_type: "person"
+    person_id: "14111"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
+  - id: "playbill-332861-2019-outstanding-production-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Production of a Broadway or Off-Broadway Play"
+    year: 2019
+    category: "Outstanding Production of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Taylor Mac"
+    recipient_type: "person"
+    person_id: "103141"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
+  - id: "playbill-332861-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Julie White"
+    recipient_type: "person"
+    person_id: "61253"
+    productions:
+      - "Gary: A Sequel to Titus Andronicus"
+    production_ids:
+      - "bway-332861"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gary-a-sequel-to-titus-andronicusbooth-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -508,6 +553,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -664,9 +712,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Play | Gary: A Sequel to Titus Andronicus | nominated |
 | 2019 | Best Performance by an Actress in a Featured Role in a Play | Kristine Nielsen | nominated |
@@ -675,8 +723,11 @@ Tony Awards: 0 wins, 7 nominations.
 | 2019 | Best Costume Design of a Play | Ann Roth | nominated |
 | 2019 | Best Lighting Design of a Play | Jules Fisher + Peggy Eisenhauer | nominated |
 | 2019 | Best Direction of a Play | George C. Wolfe | nominated |
+| 2019 | Outstanding Wig and Hair Design | Campbell Young Associates | nominated |
+| 2019 | Outstanding Production of a Broadway or Off-Broadway Play | Taylor Mac | nominated |
+| 2019 | Distinguished Performance | Julie White | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -699,3 +750,4 @@ No plot summary recorded.
 - `wikipedia` — [Gary: A Sequel to Titus Andronicus](https://en.wikipedia.org/wiki/Gary%3A_A_Sequel_to_Titus_Andronicus) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

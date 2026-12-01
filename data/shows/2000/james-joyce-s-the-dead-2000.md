@@ -640,6 +640,171 @@ awards:
     note: "Music by Shaun Davey Lyrics by Richard Nelson & Shaun Davey"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-5294-2000-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2000
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Shaun Davey"
+    recipient_type: "person"
+    person_id: "99570"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sally Ann Howes"
+    recipient_type: "person"
+    person_id: "97881"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2000
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "James Joyce's The Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2000
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "James Joyce's The Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-best-musical-00"
+    award: "Best Musical"
+    year: 2000
+    category: "Best Musical"
+    result: "won"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-best-musical-01"
+    award: "Best Musical"
+    year: 2000
+    category: "Best Musical"
+    result: "won"
+    recipient: "Shaun Davey"
+    recipient_type: "person"
+    person_id: "99570"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Blair Brown"
+    recipient_type: "person"
+    person_id: "11693"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Stephen Spinella"
+    recipient_type: "person"
+    person_id: "101406"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
+  - id: "playbill-5294-2000-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2000
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "James Joyce's The Dead"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "James Joyce's The Dead"
+    production_ids:
+      - "bway-5294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/james-joyces-the-dead-belasco-theatre-vault-0000010760"
 source_material:
   work: null
   author: null
@@ -667,6 +832,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -882,17 +1050,28 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 5 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Musical) | Christopher Walken | nominated |
 | 2000 | Actor (Featured Role – Musical) | Stephen Spinella | nominated |
 | 2000 | Book (Musical) | Richard Nelson | won |
 | 2000 | Musical | James Joyce's The Dead | nominated |
 | 2000 | Original Musical Score | James Joyce's The Dead | nominated |
+| 2000 | Outstanding Music | Shaun Davey | nominated |
+| 2000 | Outstanding Featured Actress in a Musical | Sally Ann Howes | nominated |
+| 2000 | Outstanding Featured Actor in a Musical | Stephen Spinella | won |
+| 2000 | Outstanding Musical | James Joyce's The Dead | nominated |
+| 2000 | Distinguished Production of a Musical | James Joyce's The Dead | nominated |
+| 2000 | Best Musical | Richard Nelson | won |
+| 2000 | Best Musical | Shaun Davey | won |
+| 2000 | Outstanding Featured Actress in a Musical | Blair Brown | nominated |
+| 2000 | Outstanding Featured Actor in a Musical | Stephen Spinella | won |
+| 2000 | Outstanding Director of a Musical | Richard Nelson | nominated |
+| 2000 | Outstanding New Broadway Musical | James Joyce's The Dead | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -914,3 +1093,4 @@ No plot summary recorded.
 - `wikipedia` — [James Joyce's The Dead](https://en.wikipedia.org/wiki/James_Joyce%27s_The_Dead) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -337,6 +337,66 @@ awards:
     note: "Producer: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311857-2001-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2001
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Liev Schreiber"
+    recipient_type: "person"
+    person_id: "67180"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-311857"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
+  - id: "playbill-311857-2001-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2001
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Betrayal"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-311857"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
+  - id: "playbill-311857-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Juliette Binoche"
+    recipient_type: "person"
+    person_id: "61296"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-311857"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
+  - id: "playbill-311857-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Juliette Binoche"
+    recipient_type: "person"
+    person_id: "61296"
+    productions:
+      - "Betrayal"
+    production_ids:
+      - "bway-311857"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/betrayal-american-airlines-theatre-vault-0000010395"
 source_material:
   work: null
   author: null
@@ -364,6 +424,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -522,14 +585,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Play) | Juliette Binoche | nominated |
 | 2001 | Revival (Play) | Betrayal | nominated |
+| 2001 | Outstanding Actor in a Play | Liev Schreiber | nominated |
+| 2001 | Outstanding Revival of a Play | Betrayal | nominated |
+| 2001 | Outstanding Actress in a Play | Juliette Binoche | nominated |
+| 2001 | Theatre World Award | Juliette Binoche | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -576,3 +643,4 @@ During a party Jerry surprises Emma in her bedroom and declares his love for her
 - `wikipedia` — [Betrayal (play)](https://en.wikipedia.org/wiki/Betrayal_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

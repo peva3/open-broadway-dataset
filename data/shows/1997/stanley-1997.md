@@ -407,6 +407,81 @@ awards:
     note: "by Pam Gems. Produced by Circle in the Square, Gregory Mosher, M. Edgar Rosenblum, The Royal National Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-324068-1997-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1997
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Stanley"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
+  - id: "playbill-324068-1997-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1997
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Stanley"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
+  - id: "playbill-324068-1997-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1997
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Deborah Findlay"
+    recipient_type: "person"
+    person_id: "22679"
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
+  - id: "playbill-324068-1997-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1997
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "John Caird"
+    recipient_type: "person"
+    person_id: "57058"
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
+  - id: "playbill-324068-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Antony Sher"
+    recipient_type: "person"
+    person_id: "6394"
+    productions:
+      - "Stanley"
+    production_ids:
+      - "bway-324068"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/stanley-circle-in-the-square-theatre-vault-0000003226"
 source_material:
   work: null
   author: null
@@ -434,6 +509,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -609,15 +687,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Play) | Antony Sher | nominated |
 | 1997 | Director (Play) | John Caird | nominated |
 | 1997 | Play | Stanley | nominated |
+| 1997 | Outstanding Actor in a Play | Stanley | nominated |
+| 1997 | Outstanding New Broadway Play | Stanley | nominated |
+| 1997 | Outstanding Featured Actress in a Play | Deborah Findlay | won |
+| 1997 | Outstanding Director of a Play | John Caird | won |
+| 1997 | Theatre World Award | Antony Sher | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -639,3 +722,4 @@ No plot summary recorded.
 - `wikipedia` — [Stanley (play)](https://en.wikipedia.org/wiki/Stanley_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

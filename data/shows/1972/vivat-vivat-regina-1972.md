@@ -505,6 +505,21 @@ awards:
     note: "by Robert Bolt. Produced by David Merrick and Arthur Cantor"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-321701-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Eileen Atkins"
+    recipient_type: "person"
+    person_id: "28717"
+    productions:
+      - "Vivat! Vivat Regina!"
+    production_ids:
+      - "bway-321701"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vivat-vivat-regina-broadhurst-theatre-vault-0000002032"
 source_material:
   work: null
   author: null
@@ -533,6 +548,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -697,16 +715,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 1 win, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Play) | Eileen Atkins | nominated |
 | 1972 | Actor (Featured Role – Play) | Douglas Rain | nominated |
 | 1972 | Actor (Featured Role – Play) | Lee Richardson | nominated |
 | 1972 | Play | Vivat! Vivat Regina! | nominated |
+| 1972 | Outstanding Performance | Eileen Atkins | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -732,3 +751,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Vivat! Vivat Regina!](https://en.wikipedia.org/wiki/Vivat%21_Vivat_Regina%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

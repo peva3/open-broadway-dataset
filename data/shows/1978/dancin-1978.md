@@ -691,6 +691,81 @@ awards:
     note: "Produced by Jules Fisher, The Shubert Organization, and Columbia Pictures"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1978/category/any/show/any/"
+  - id: "playbill-4173-1978-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1978
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Bob Fosse"
+    recipient_type: "person"
+    person_id: "11992"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
+  - id: "playbill-4173-1978-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1978
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Dancin'"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
+  - id: "playbill-4173-1978-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1978
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
+  - id: "playbill-4173-1978-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1978
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Charles Ward"
+    recipient_type: "person"
+    person_id: "17122"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
+  - id: "playbill-4173-1978-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1978
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Vicki Frederick"
+    recipient_type: "person"
+    person_id: "107097"
+    productions:
+      - "Dancin'"
+    production_ids:
+      - "bway-4173"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/dancin-broadhurst-theatre-vault-0000002019"
 source_material:
   work: null
   author: null
@@ -720,6 +795,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -952,9 +1030,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 5 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1978 | Actor (Featured Role – Musical) | Wayne Cilento | nominated |
 | 1978 | Actress (Featured Role – Musical) | Ann Reinking | nominated |
@@ -963,8 +1041,13 @@ Tony Awards: 2 wins, 5 nominations.
 | 1978 | Director (Musical) | Bob Fosse | nominated |
 | 1978 | Lighting Designer | Jules Fisher | won |
 | 1978 | Musical | Dancin' | nominated |
+| 1978 | Outstanding Choreography | Bob Fosse | won |
+| 1978 | Outstanding Musical | Dancin' | nominated |
+| 1978 | Outstanding Lighting Design | Jules Fisher | won |
+| 1978 | Outstanding Featured Actor in a Musical | Charles Ward | nominated |
+| 1978 | Outstanding Actress in a Play | Vicki Frederick | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -990,3 +1073,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Dancin'](https://en.wikipedia.org/wiki/Dancin%27) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

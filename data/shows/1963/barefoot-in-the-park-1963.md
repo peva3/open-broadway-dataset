@@ -539,14 +539,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 1 win, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1964 | Actress (Play) | Elizabeth Ashley | nominated |
 | 1964 | Director (Play) | Mike Nichols | won |
 | 1964 | Play | Barefoot in the Park | nominated |
 | 1964 | Producer (Play) | Saint-Subber | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

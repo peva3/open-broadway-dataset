@@ -2139,6 +2139,171 @@ awards:
     note: "Music & Lyrics: Sara Bareilles"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331376-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Lorin Latarro"
+    recipient_type: "person"
+    person_id: "68668"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2016
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Waitress"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2016
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: "98603"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2016
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Sara Bareilles"
+    recipient_type: "person"
+    person_id: "98603"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2016
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Jessie Nelson"
+    recipient_type: "person"
+    person_id: "55285"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2016
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Waitress"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2016
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2016
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Waitress"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
+  - id: "playbill-331376-2016-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2016
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Christopher Fitzgerald"
+    recipient_type: "person"
+    person_id: "18069"
+    productions:
+      - "Waitress"
+    production_ids:
+      - "bway-331376"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waitress-brooks-atkinson-theatre-vault-0000014142"
 source_material:
   work: null
   author: null
@@ -2166,6 +2331,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2472,16 +2640,27 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 2 wins, 13 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actress (Musical) | Jessie Mueller | nominated |
 | 2016 | Actor (Featured Role – Musical) | Christopher Fitzgerald | nominated |
 | 2016 | Musical | Waitress | nominated |
 | 2016 | Original Musical Score | Waitress | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Lorin Latarro | nominated |
+| 2016 | Outstanding Musical | Waitress | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
+| 2016 | Outstanding Music | Sara Bareilles | nominated |
+| 2016 | Outstanding Lyrics | Sara Bareilles | nominated |
+| 2016 | Outstanding Book of a Musical | Jessie Nelson | nominated |
+| 2016 | Outstanding Actress in a Musical | Jessie Mueller | nominated |
+| 2016 | Distinguished Production of a Musical | Waitress | nominated |
+| 2016 | Outstanding Actress in a Musical | Jessie Mueller | nominated |
+| 2016 | Outstanding New Score | Waitress | nominated |
+| 2016 | Outstanding Featured Actor in a Musical | Christopher Fitzgerald | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2511,3 +2690,4 @@ Jenna …
 - `wikipedia` — [Waitress (musical)](https://en.wikipedia.org/wiki/Waitress_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

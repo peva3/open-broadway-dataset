@@ -1354,6 +1354,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11385-2009-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2009
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2009-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2009
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 2008
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2008
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Laura Benanti"
+    recipient_type: "person"
+    person_id: "64856"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2008
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Gypsy"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2008
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Arthur Laurents"
+    recipient_type: "person"
+    person_id: "7134"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2008
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Boyd Gaines"
+    recipient_type: "person"
+    person_id: "12539"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2008
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Patti LuPone"
+    recipient_type: "person"
+    person_id: "87355"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
+  - id: "playbill-11385-2008-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Tony Yazbeck"
+    recipient_type: "person"
+    person_id: "105993"
+    productions:
+      - "Gypsy"
+    production_ids:
+      - "bway-11385"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/gypsy-st-james-theatre-vault-0000004168"
 source_material:
   work: null
   author: null
@@ -1381,6 +1561,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1692,9 +1875,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 4 nominations.
+Awards: 9 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actress (Musical) | Patti LuPone | won |
 | 2008 | Actor (Featured Role – Musical) | Boyd Gaines | won |
@@ -1703,8 +1886,20 @@ Tony Awards: 3 wins, 4 nominations.
 | 2008 | Director (Musical) | Arthur Laurents | nominated |
 | 2008 | Revival (Musical) | Gypsy | nominated |
 | 2008 | Sound Design (Musical) | Dan Moses Schreier | nominated |
+| 2009 | Outstanding Actress in a Musical | Patti LuPone | won |
+| 2009 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2008 | Outstanding Featured Actor in a Musical | Boyd Gaines | won |
+| 2008 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
+| 2008 | Outstanding Performance | Patti LuPone | won |
+| 2008 | Distinguished Revival of a Musical | Gypsy | nominated |
+| 2008 | Outstanding Featured Actress in a Musical | Laura Benanti | won |
+| 2008 | Outstanding Revival of a Musical | Gypsy | nominated |
+| 2008 | Outstanding Director of a Musical | Arthur Laurents | nominated |
+| 2008 | Outstanding Actor in a Musical | Boyd Gaines | nominated |
+| 2008 | Outstanding Actress in a Musical | Patti LuPone | won |
+| 2008 | Outstanding Featured Actor in a Musical | Tony Yazbeck | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1732,3 +1927,4 @@ On the last day of the booking, the star stripper in the burlesque show is arres
 - `wikipedia` — [Gypsy (musical)](https://en.wikipedia.org/wiki/Gypsy_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

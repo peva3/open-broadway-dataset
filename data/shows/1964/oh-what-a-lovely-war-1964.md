@@ -383,6 +383,36 @@ awards:
     note: "Devised by Joan Littlewood for Theatre Workshop, Charles Chilton and Members of the Cast. Produced by David Merrick and Gerry Raffles"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1965/category/any/show/any/"
+  - id: "playbill-6342-1965-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1965
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Oh What a Lovely War"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Oh What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oh-what-a-lovely-war-broadhurst-theatre-vault-0000002060"
+  - id: "playbill-6342-1965-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1965
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Victor Spinetti"
+    recipient_type: "person"
+    person_id: "107244"
+    productions:
+      - "Oh What a Lovely War"
+    production_ids:
+      - "bway-6342"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/oh-what-a-lovely-war-broadhurst-theatre-vault-0000002060"
 source_material:
   work: null
   author: null
@@ -411,6 +441,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -558,16 +591,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1965 | Actor (Featured Role – Musical) | Victor Spinetti | won |
 | 1965 | Actress (Featured Role – Musical) | Barbara Windsor | nominated |
 | 1965 | Director (Musical) | Joan Littlewood | nominated |
 | 1965 | Musical | Oh, What a Lovely War | nominated |
+| 1965 | Outstanding Musical | Oh What a Lovely War | won |
+| 1965 | Theatre World Award | Victor Spinetti | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -599,3 +634,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Oh! What a Lovely War](https://en.wikipedia.org/wiki/Oh%21_What_a_Lovely_War) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

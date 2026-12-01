@@ -795,6 +795,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1981/category/any/show/any/"
+  - id: "playbill-311570-1981-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1981
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Nicholas Kepros"
+    recipient_type: "person"
+    person_id: "84585"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1981
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1981
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1981
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "John Bury"
+    recipient_type: "person"
+    person_id: "57003"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1981
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ian McKellen"
+    recipient_type: "person"
+    person_id: "47943"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1981
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1981
+    category: "Outstanding New Play"
+    result: "won"
+    recipient: "Amadeus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1981
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tim Curry"
+    recipient_type: "person"
+    person_id: "104936"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-best-play-00"
+    award: "Best Play"
+    year: 1981
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Peter Shaffer"
+    recipient_type: "person"
+    person_id: "89429"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1981
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ian McKellen"
+    recipient_type: "person"
+    person_id: "47943"
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
+  - id: "playbill-311570-1981-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1981
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Amadeus"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Amadeus"
+    production_ids:
+      - "bway-311570"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/amadeus-broadhurst-theatre-vault-0000002018"
 source_material:
   work: null
   author: null
@@ -821,6 +986,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1048,9 +1216,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 2 nominations.
+Awards: 10 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1981 | Actor (Play) | Ian McKellen | won |
 | 1981 | Actor (Play) | Tim Curry | nominated |
@@ -1059,8 +1227,19 @@ Tony Awards: 5 wins, 2 nominations.
 | 1981 | Lighting Designer | John Bury | won |
 | 1981 | Play | Amadeus | won |
 | 1981 | Scenic Designer | John Bury | won |
+| 1981 | Outstanding Featured Actor in a Play | Nicholas Kepros | nominated |
+| 1981 | Outstanding Costume Design | John Bury | nominated |
+| 1981 | Outstanding Lighting Design | John Bury | nominated |
+| 1981 | Outstanding Set Design | John Bury | nominated |
+| 1981 | Outstanding Actor in a Play | Ian McKellen | won |
+| 1981 | Outstanding Director of a Play | Peter Hall | won |
+| 1981 | Outstanding New Play | Amadeus | won |
+| 1981 | Outstanding Actor in a Play | Tim Curry | nominated |
+| 1981 | Best Play | Peter Shaffer | nominated |
+| 1981 | Outstanding Actor in a Play | Ian McKellen | won |
+| 1981 | Outstanding New Broadway Play | Amadeus | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1089,3 +1268,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Amadeus (play)](https://en.wikipedia.org/wiki/Amadeus_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

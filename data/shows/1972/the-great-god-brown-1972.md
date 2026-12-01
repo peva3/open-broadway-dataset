@@ -300,6 +300,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-322132-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "The Great God Brown"
+    production_ids:
+      - "bway-322132"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
+  - id: "playbill-322132-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "John Glover"
+    recipient_type: "person"
+    person_id: "57566"
+    productions:
+      - "The Great God Brown"
+    production_ids:
+      - "bway-322132"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
+  - id: "playbill-322132-1973-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1973
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "The Great God Brown"
+    production_ids:
+      - "bway-322132"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-great-god-brown-lyceum-theatre-vault-0000007133"
 source_material:
   work: null
   author: null
@@ -326,6 +371,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -459,13 +507,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Featured Role – Play) | Katherine Helmond | nominated |
+| 1973 | Outstanding Performance | John McMartin | won |
+| 1973 | Outstanding Performance | John Glover | won |
+| 1973 | Outstanding Director | Harold Prince | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -489,3 +540,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Great God Brown](https://en.wikipedia.org/wiki/The_Great_God_Brown) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

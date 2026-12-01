@@ -170,7 +170,22 @@ wikipedia:
   summary: "Fallen Angels is a comedy by the English playwright Noël Coward. It opened at the Globe Theatre (now called the Gielgud Theatre), London, on 21 April 1925 and ran until 29 August. Its depiction of two married women admitting to premarital sex and contemplating adultery met with hostility from the theatre censor, the office of the Lord Chamberlain, and the necessary licence was granted only after the personal intervention of the Chamberlain."
   plot: "The play is set in the London flat of Frederick and Julia Sterroll in 1925.\n\nAct 1\nTwo youngish men, Frederick Sterroll and William Banbury, go off on a golfing trip, leaving their wives to amuse themselves as best they can. The wives have each received a postcard from Maurice Duclos, whose lovers they both had been before their marriages. He tells them he is due in London and hopes to call on them imminently. Unsure whether they will be able to resist Maurice's powerful charm, they decide to leave before he arrives, but as they are about to go, suitcases in hand, the doorbell rings.\n\nAct 2\nThe ring at the door had not been Maurice (it was the plumber), and the two women have decided to brave the forthcoming encounter. While waiting, quite nervously, for Maurice's arrival, they drink too many cocktails and too much champagne. Their old rivalry for Maurice's affections surfaces, they begin to bicker, and a tremendous quarrel ensues. By the end of the act Maurice has still not appeared and Julia has ordered Jane out of the flat.\n\nAct 3\nThe next morning Julia wrongly imagines Jane has gone off with Maurice. In fury Julia tells William about his wife's supposed liaison. Jane, meanwhile, having spent the night innocently alone at a hotel, concludes that Julia and Maurice have gone off together, and she tells Frederick about her suspicions. Maurice finally arrives, and (almost) reassures the husbands that nobody has gone off with anybody, and there is nothing to worry about. He has taken the flat above the Sterrolls, and invites both couples to come and see it. The men decline, and Maurice escorts Julia and Jane to his flat. Presently the voices of all three are heard singing a sentimental love song; the husbands exchange panicked glances and rush upstairs."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322053-1956-special-citation-00"
+    award: "Special Citation"
+    year: 1956
+    category: "Special Citation"
+    result: "won"
+    recipient: "Alice Pearce"
+    recipient_type: "person"
+    person_id: "3422"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "bway-322053"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-playhouse-theatre-vault-0000009364"
 source_material:
   work: null
   author: null
@@ -186,7 +201,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -200,6 +214,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Fallen Angels
@@ -320,7 +337,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1956 | Special Citation | Alice Pearce | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -347,7 +370,6 @@ The next morning Julia wrongly imagines Jane has gone off with Maurice. In fury 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -355,3 +377,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Fallen Angels (play)](https://en.wikipedia.org/wiki/Fallen_Angels_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -943,6 +943,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1989/category/any/show/any/"
+  - id: "playbill-5558-1989-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1989
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Willa Kim"
+    recipient_type: "person"
+    person_id: "110069"
+    productions:
+      - "Legs Diamond"
+    production_ids:
+      - "bway-5558"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/legs-diamond-mark-hellinger-theatre-vault-0000005764"
 source_material:
   work: null
   author: null
@@ -970,6 +985,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1240,15 +1258,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1989 | Actress (Featured Role – Musical) | Julie Wilson | nominated |
 | 1989 | Choreographer | Alan Johnson | nominated |
 | 1989 | Costume Designer | Willa Kim | nominated |
+| 1989 | Outstanding Costume Design | Willa Kim | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1270,3 +1289,4 @@ No plot summary recorded.
 - `wikipedia` — [Legs Diamond (musical)](https://en.wikipedia.org/wiki/Legs_Diamond_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -355,7 +355,52 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-332736-2019-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2019
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Jeremy Kareken"
+    recipient_type: "person"
+    person_id: "pbp-jeremykareken"
+    productions:
+      - "The Lifespan of a Fact"
+    production_ids:
+      - "bway-332736"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
+  - id: "playbill-332736-2019-john-gassner-award-01"
+    award: "John Gassner Award"
+    year: 2019
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "David Murrell"
+    recipient_type: "person"
+    person_id: "22091"
+    productions:
+      - "The Lifespan of a Fact"
+    production_ids:
+      - "bway-332736"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
+  - id: "playbill-332736-2019-john-gassner-award-02"
+    award: "John Gassner Award"
+    year: 2019
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Gordon Farrell"
+    recipient_type: "person"
+    person_id: "pbp-gordonfarrell"
+    productions:
+      - "The Lifespan of a Fact"
+    production_ids:
+      - "bway-332736"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lifespan-of-a-factstudio-54-2018-2019"
 source_material:
   work: null
   author: null
@@ -368,7 +413,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -380,6 +424,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Lifespan of a Fact
@@ -523,7 +570,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 3 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2019 | John Gassner Award | Jeremy Kareken | won |
+| 2019 | John Gassner Award | David Murrell | won |
+| 2019 | John Gassner Award | Gordon Farrell | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -539,7 +594,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-wikipedia-match`
 
@@ -547,3 +601,4 @@ Flags: `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

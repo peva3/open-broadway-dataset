@@ -346,6 +346,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2023/category/any/show/any/"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2023
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Justin Ellington"
+    recipient_type: "person"
+    person_id: "61568"
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lighting-design-of-a-play-00"
+    award: "Outstanding Lighting Design of a Play"
+    year: 2023
+    category: "Outstanding Lighting Design of a Play"
+    result: "nominated"
+    recipient: "Allen Lee Hughes"
+    recipient_type: "person"
+    person_id: "3786"
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-scenic-design-of-a-play-00"
+    award: "Outstanding Scenic Design of a Play"
+    year: 2023
+    category: "Outstanding Scenic Design of a Play"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lead-performance-in-a-play-00"
+    award: "Outstanding Lead Performance in a Play"
+    year: 2023
+    category: "Outstanding Lead Performance in a Play"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Ohio State Murders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Ohio State Murders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2023
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Ohio State Murders"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
+  - id: "playbill-pb-ohiostatemurders-2022-11-13-2023-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2023
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Ohio State Murders"
+    production_ids:
+      - "pb-ohiostatemurders-2022-11-13"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ohio-state-murders-broadway-james-earl-jones-theatre-2022"
 source_material:
   work: null
   author: null
@@ -371,6 +491,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -513,13 +636,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2023 | Best Performance by an Actress in a Leading Role in a Play | Audra McDonald | nominated |
+| 2023 | Outstanding Sound Design of a Play | Justin Ellington | nominated |
+| 2023 | Outstanding Lighting Design of a Play | Allen Lee Hughes | nominated |
+| 2023 | Outstanding Scenic Design of a Play | Beowulf Boritt | nominated |
+| 2023 | Outstanding Lead Performance in a Play | Audra McDonald | nominated |
+| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
+| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
+| 2023 | Outstanding Revival of a Play | Ohio State Murders | nominated |
+| 2023 | Outstanding Lead Performer in a Broadway Play | Audra McDonald | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -545,3 +676,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

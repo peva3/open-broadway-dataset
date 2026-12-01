@@ -547,6 +547,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329640-2011-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "David Korins"
+    recipient_type: "person"
+    person_id: "21926"
+    productions:
+      - "Lombardi"
+    production_ids:
+      - "bway-329640"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
+  - id: "playbill-329640-2011-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 2011
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Zachary Borovay"
+    recipient_type: "person"
+    person_id: "pbp-zacharyborovay"
+    productions:
+      - "Lombardi"
+    production_ids:
+      - "bway-329640"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
+  - id: "playbill-329640-2011-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2011
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "Lombardi"
+    production_ids:
+      - "bway-329640"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
+  - id: "playbill-329640-2011-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2011
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Judith Light"
+    recipient_type: "person"
+    person_id: "60713"
+    productions:
+      - "Lombardi"
+    production_ids:
+      - "bway-329640"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lombardi-circle-in-the-square-theatre-vault-0000003213"
 source_material:
   work: null
   author: null
@@ -574,6 +634,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -762,13 +825,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Actress (Featured Role – Play) | Judith Light | nominated |
+| 2011 | Outstanding Set Design | David Korins | nominated |
+| 2011 | Outstanding Set Design | Zachary Borovay | nominated |
+| 2011 | Outstanding Featured Actress in a Play | Judith Light | nominated |
+| 2011 | Outstanding Actress in a Play | Judith Light | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -792,3 +859,4 @@ After he writes his news story, Michael reveals to Lombardi that he is quitting 
 - `wikipedia` — [Lombardi (play)](https://en.wikipedia.org/wiki/Lombardi_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

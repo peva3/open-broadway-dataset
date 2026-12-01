@@ -527,6 +527,111 @@ awards:
     note: "Music by Eubie Blake, lyrics by Noble Sissle, Andy Razaf, F. E. Miller, Johnny Brandon, and Jim Europe"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-2826-1979-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1979
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Eubie!"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1979
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Lynnie Godfrey"
+    recipient_type: "person"
+    person_id: "70524"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1979
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Billy Wilson"
+    recipient_type: "person"
+    person_id: "11637"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1979
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Henry LeTang"
+    recipient_type: "person"
+    person_id: "46233"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-special-award-00"
+    award: "Special Award"
+    year: 1979
+    category: "Special Award"
+    result: "won"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-special-award-00"
+    award: "Special Award"
+    year: 1979
+    category: "Special Award"
+    result: "won"
+    recipient: "Maurice Hines"
+    recipient_type: "person"
+    person_id: "77164"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
+  - id: "playbill-2826-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Gregory Hines"
+    recipient_type: "person"
+    person_id: "41977"
+    productions:
+      - "Eubie!"
+    production_ids:
+      - "bway-2826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/eubie-ambassador-theatre-vault-0000000992"
 source_material:
   work: null
   author: null
@@ -553,6 +658,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -739,15 +847,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Featured Role – Musical) | Gregory Hines | nominated |
 | 1979 | Choreographer | Henry LeTang and Billy Wilson | nominated |
 | 1979 | Original Musical Score | Eubie! | nominated |
+| 1979 | Outstanding Musical | Eubie! | nominated |
+| 1979 | Outstanding Featured Actress in a Musical | Lynnie Godfrey | nominated |
+| 1979 | Outstanding Choreography | Billy Wilson | nominated |
+| 1979 | Outstanding Choreography | Henry LeTang | nominated |
+| 1979 | Special Award | Gregory Hines | won |
+| 1979 | Special Award | Maurice Hines | won |
+| 1979 | Theatre World Award | Gregory Hines | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -771,3 +886,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Eubie!](https://en.wikipedia.org/wiki/Eubie%21) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

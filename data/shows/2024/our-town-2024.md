@@ -413,6 +413,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-ourtown-2024-09-22-2025-outstanding-costume-design-of-a-play-00"
+    award: "Outstanding Costume Design of a Play"
+    year: 2025
+    category: "Outstanding Costume Design of a Play"
+    result: "won"
+    recipient: "Dede Ayite"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Our Town"
+    production_ids:
+      - "pb-ourtown-2024-09-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024"
+  - id: "playbill-pb-ourtown-2024-09-22-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ephraim Sykes"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Our Town"
+    production_ids:
+      - "pb-ourtown-2024-09-22"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/our-town-broadway-ethel-barrymore-theatre-2024"
 source_material:
   work: null
   author: null
@@ -441,6 +471,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -581,13 +614,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Revival of a Play | Thornton Wilder's Our Town | nominated |
+| 2025 | Outstanding Costume Design of a Play | Dede Ayite | won |
+| 2025 | Distinguished Performance | Ephraim Sykes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -615,3 +650,4 @@ Flags: `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -376,7 +376,37 @@ wikipedia:
   summary: "Plaza Suite is a comedy play by Neil Simon."
   plot: "The play is composed of three acts, each involving different characters but all set in Suite 719 of New York City's Plaza Hotel. The first act, Visitor From Mamaroneck, introduces the audience to not-so-blissfully wedded couple Sam and Karen Nash, who are revisiting their honeymoon suite in an attempt by Karen to bring the love back into their marriage. Her plan backfires and the two become embroiled in a heated argument about whether or not Sam is having an affair with his secretary. The act ends with Sam leaving (allegedly to attend to urgent business) and Karen sadly reflecting on how much things have changed since they were young.\nThe second act, Visitor from Hollywood, involves a meeting between movie producer Jesse Kiplinger and his childhood sweetheart, suburban housewife Muriel Tate. Serial divorcé Jesse attempts to seduce Muriel, who represents to him a longed-for innocence and purity. Meanwhile, celebrity-obsessed Muriel wants to hear every sordid detail of Hollywood life. She attempts to maintain her virtuous self-image which becomes increasingly at odds with her behaviour, and the act ends with the pair beginning to have sex as Muriel makes Jesse recite the names of the celebrities he sat nearby at the most recent Academy Awards dinner.\nThe third act, Visitor from Forest Hills, revolves around married couple Roy and Norma Hubley on their daughter Mimsey's wedding day. In a rush of nervousness, Mimsey has locked herself in the suite's bathroom and refuses to leave. Her parents make frantic attempts to cajole her into attending her wedding while the gathered guests await the trio's arrival downstairs. It appears that the marriage will go ahead, as the act ends."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-333374-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Sarah Jessica Parker"
+    recipient_type: "person"
+    person_id: "98746"
+    productions:
+      - "Plaza Suite"
+    production_ids:
+      - "bway-333374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plaza-suitehudson-theatre-2021-2022"
+  - id: "playbill-333374-2022-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2022
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jane Greenwood"
+    recipient_type: "person"
+    person_id: "52592"
+    productions:
+      - "Plaza Suite"
+    production_ids:
+      - "bway-333374"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/plaza-suitehudson-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -388,7 +418,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record."
 sources:
   - id: "obd-ibdb-2020"
@@ -406,6 +435,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Plaza Suite
@@ -560,7 +592,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Distinguished Performance | Sarah Jessica Parker | nominated |
+| 2022 | Outstanding Costume Design | Jane Greenwood | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -577,7 +616,6 @@ The third act, Visitor from Forest Hills, revolves around married couple Roy and
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run is a return engagement of an earlier production with the same title, not a new staging; confirm whether it should share that production's record.
 
 Flags: `return-engagement`
@@ -587,3 +625,4 @@ Flags: `return-engagement`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Plaza Suite](https://en.wikipedia.org/wiki/Plaza_Suite) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

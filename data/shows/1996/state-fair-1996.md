@@ -870,6 +870,81 @@ awards:
     note: "Music by Richard Rodgers/Lyrics by Oscar Hammerstein II (only the songs Driving at Night, You Never Had It So Good, When I Go Out Walking With My Baby and Boys and Girls Like You and Me are eligible for Tony Award consideration.)"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1996/category/any/show/any/"
+  - id: "playbill-7308-1996-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Scott Wise"
+    recipient_type: "person"
+    person_id: "99089"
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
+  - id: "playbill-7308-1996-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Donna McKechnie"
+    recipient_type: "person"
+    person_id: "24465"
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
+  - id: "playbill-7308-1996-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1996
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Ben Wright"
+    recipient_type: "person"
+    person_id: "9341"
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
+  - id: "playbill-7308-1996-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1996
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "State Fair"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
+  - id: "playbill-7308-1996-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1996
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "State Fair"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "State Fair"
+    production_ids:
+      - "bway-7308"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/state-fair-music-box-theatre-vault-0000002579"
 source_material:
   work: null
   author: null
@@ -897,6 +972,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1156,14 +1234,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1996 | Actor (Featured Role – Musical) | Scott Wise | nominated |
 | 1996 | Original Musical Score | State Fair | nominated |
+| 1996 | Outstanding Featured Actor in a Musical | Scott Wise | nominated |
+| 1996 | Outstanding Featured Actress in a Musical | Donna McKechnie | nominated |
+| 1996 | Outstanding Featured Actor in a Musical | Ben Wright | nominated |
+| 1996 | Distinguished Production of a Musical | State Fair | nominated |
+| 1996 | Outstanding New Broadway Musical | State Fair | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1191,3 +1274,4 @@ It is now Friday, the last day of the fair. Despite Harry's presence, Pat and Ma
 - `wikipedia` — [State Fair (musical)](https://en.wikipedia.org/wiki/State_Fair_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -519,6 +519,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-311870-1999-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1999
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Marian Seldes"
+    recipient_type: "person"
+    person_id: "73238"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
+  - id: "playbill-311870-1999-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1999
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "John David Ridge"
+    recipient_type: "person"
+    person_id: "57233"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
+  - id: "playbill-311870-1999-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1999
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Toby Stephens"
+    recipient_type: "person"
+    person_id: "105199"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
+  - id: "playbill-311870-1999-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1999
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Toby Stephens"
+    recipient_type: "person"
+    person_id: "105199"
+    productions:
+      - "Ring Round the Moon"
+    production_ids:
+      - "bway-311870"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ring-round-the-moon-belasco-theatre-vault-0000010761"
 source_material:
   work: null
   author: null
@@ -546,6 +606,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -744,14 +807,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actress (Play) | Marian Seldes | nominated |
 | 1999 | Costume Designer | John David Ridge | nominated |
+| 1999 | Outstanding Featured Actress in a Play | Marian Seldes | nominated |
+| 1999 | Outstanding Costume Design | John David Ridge | nominated |
+| 1999 | Outstanding Actor in a Play | Toby Stephens | nominated |
+| 1999 | Theatre World Award | Toby Stephens | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -773,3 +840,4 @@ No plot summary recorded.
 - `wikipedia` — [Ring Round the Moon](https://en.wikipedia.org/wiki/Ring_Round_the_Moon) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

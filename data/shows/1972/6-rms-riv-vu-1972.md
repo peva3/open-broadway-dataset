@@ -235,6 +235,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-323255-1973-most-promising-playwright-00"
+    award: "Most Promising Playwright"
+    year: 1973
+    category: "Most Promising Playwright"
+    result: "won"
+    recipient: "Bob Randall"
+    recipient_type: "person"
+    person_id: "12120"
+    productions:
+      - "6 Rms Riv Vu"
+    production_ids:
+      - "bway-323255"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/6-rms-riv-vu-helen-hayes-theatre-vault-0000004484"
+  - id: "playbill-323255-1973-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1973
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jennifer Warren"
+    recipient_type: "person"
+    person_id: "54622"
+    productions:
+      - "6 Rms Riv Vu"
+    production_ids:
+      - "bway-323255"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/6-rms-riv-vu-helen-hayes-theatre-vault-0000004484"
 source_material:
   work: null
   author: null
@@ -262,6 +292,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -398,13 +431,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Jane Alexander | nominated |
+| 1973 | Most Promising Playwright | Bob Randall | won |
+| 1973 | Theatre World Award | Jennifer Warren | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -429,3 +464,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [6 Rms Riv Vu](https://en.wikipedia.org/wiki/6_Rms_Riv_Vu) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

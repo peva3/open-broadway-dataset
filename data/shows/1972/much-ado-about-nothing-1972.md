@@ -663,6 +663,51 @@ awards:
     note: "Music by Peter Link"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1973/category/any/show/any/"
+  - id: "playbill-323529-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Douglass Watson"
+    recipient_type: "person"
+    person_id: "25774"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545"
+  - id: "playbill-323529-1973-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1973
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Sam Waterston"
+    recipient_type: "person"
+    person_id: "98226"
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545"
+  - id: "playbill-323529-1973-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1973
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Much Ado About Nothing"
+    production_ids:
+      - "bway-323529"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/much-ado-about-nothing-winter-garden-theatre-vault-0000011545"
 source_material:
   work: null
   author: null
@@ -689,6 +734,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -902,9 +950,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 7 nominations.
+Awards: 3 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1973 | Actress (Play) | Kathleen Widdoes | nominated |
 | 1973 | Actor (Featured Role – Play) | Barnard Hughes | nominated |
@@ -913,8 +961,11 @@ Tony Awards: 0 wins, 7 nominations.
 | 1973 | Director (Play) | A.J. Antoon | nominated |
 | 1973 | Lighting Designer | Martin Aronstein | nominated |
 | 1973 | Original Musical Score | Much Ado About Nothing | nominated |
+| 1973 | Outstanding Performance | Douglass Watson | won |
+| 1973 | Outstanding Performance | Sam Waterston | won |
+| 1973 | Outstanding Costume Design | Theoni V. Aldredge | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -938,3 +989,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Much Ado About Nothing](https://en.wikipedia.org/wiki/Much_Ado_About_Nothing) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

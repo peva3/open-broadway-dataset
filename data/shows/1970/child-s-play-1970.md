@@ -357,6 +357,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1970/category/any/show/any/"
+  - id: "playbill-323219-1970-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1970
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Fritz Weaver"
+    recipient_type: "person"
+    person_id: "37218"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
+  - id: "playbill-323219-1970-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1970
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Joseph Hardy"
+    recipient_type: "person"
+    person_id: "59653"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
+  - id: "playbill-323219-1970-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1970
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Jo Mielziner"
+    recipient_type: "person"
+    person_id: "55771"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
+  - id: "playbill-323219-1970-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1970
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Child's Play"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
+  - id: "playbill-323219-1970-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1970
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Rounds"
+    recipient_type: "person"
+    person_id: "22222"
+    productions:
+      - "Child's Play"
+    production_ids:
+      - "bway-323219"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/childs-play-royale-theatre-vault-0000010220"
 source_material:
   work: null
   author: null
@@ -384,6 +459,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -530,9 +608,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 5 wins, 1 nomination.
+Awards: 10 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1970 | Actor (Play) | Fritz Weaver | won |
 | 1970 | Actor (Featured Role – Play) | Ken Howard | won |
@@ -540,8 +618,13 @@ Tony Awards: 5 wins, 1 nomination.
 | 1970 | Lighting Designer | Jo Mielziner | won |
 | 1970 | Play | Child's Play | nominated |
 | 1970 | Scenic Designer | Jo Mielziner | won |
+| 1970 | Outstanding Performance | Fritz Weaver | won |
+| 1970 | Outstanding Director | Joseph Hardy | won |
+| 1970 | Outstanding Set Design | Jo Mielziner | won |
+| 1970 | Outstanding Play | Child's Play | won |
+| 1970 | Theatre World Award | David Rounds | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -572,3 +655,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Child's Play (play)](https://en.wikipedia.org/wiki/Child%27s_Play_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

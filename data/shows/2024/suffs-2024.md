@@ -939,6 +939,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Shaina Taub"
+    recipient_type: "person"
+    person_id: "pbp-shainataub"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-02"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Andrea Grody"
+    recipient_type: "person"
+    person_id: "4582"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2024
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Charles G. LaPointe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2024
+    category: "Outstanding Sound Design of a Musical"
+    result: "nominated"
+    recipient: "Jason Crystal"
+    recipient_type: "person"
+    person_id: "53112"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2024
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Lap Chi Chu"
+    recipient_type: "person"
+    person_id: "pbp-lapchichu"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2024
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Paul Tazewell"
+    recipient_type: "person"
+    person_id: "88040"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2024
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Riccardo Hernández"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2024
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Shaina Taub"
+    recipient_type: "person"
+    person_id: "pbp-shainataub"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-featured-performer-in-a-musical-00"
+    award: "Outstanding Featured Performer in a Musical"
+    year: 2024
+    category: "Outstanding Featured Performer in a Musical"
+    result: "nominated"
+    recipient: "Emily Skinner"
+    recipient_type: "person"
+    person_id: "30782"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2024
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Shaina Taub"
+    recipient_type: "person"
+    person_id: "pbp-shainataub"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Nikki M. James"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jenn Colella"
+    recipient_type: "person"
+    person_id: "54409"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Leigh Silverman"
+    recipient_type: "person"
+    person_id: "65812"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2024
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Leigh Silverman"
+    recipient_type: "person"
+    person_id: "65812"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2024
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Starobin"
+    recipient_type: "person"
+    person_id: "79203"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2024
+    category: "Outstanding Score"
+    result: "won"
+    recipient: "Shaina Taub"
+    recipient_type: "person"
+    person_id: "pbp-shainataub"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2024
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Shaina Taub"
+    recipient_type: "person"
+    person_id: "pbp-shainataub"
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
+  - id: "playbill-pb-suffs-2024-03-31-2024-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2024
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Suffs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Suffs"
+    production_ids:
+      - "pb-suffs-2024-03-31"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/suffs-broadway-music-box-theatre-2024"
 source_material:
   work: null
   author: null
@@ -964,6 +1249,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1169,9 +1457,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 7 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Musical | Suffs | nominated |
 | 2024 | Best Book of a Musical | Suffs | won |
@@ -1179,8 +1467,27 @@ Tony Awards: 2 wins, 4 nominations.
 | 2024 | Best Performance by an Actress in a Featured Role in a Musical | Nikki M. James | nominated |
 | 2024 | Best Costume Design of a Musical | Paul Tazewell | nominated |
 | 2024 | Best Direction of a Musical | Leigh Silverman | nominated |
+| 2024 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2024 | Outstanding Orchestrations | Shaina Taub | nominated |
+| 2024 | Outstanding Orchestrations | Andrea Grody | nominated |
+| 2024 | Outstanding Wig and Hair | Charles G. LaPointe | nominated |
+| 2024 | Outstanding Sound Design of a Musical | Jason Crystal | nominated |
+| 2024 | Outstanding Lighting Design of a Musical | Lap Chi Chu | nominated |
+| 2024 | Outstanding Costume Design of a Musical | Paul Tazewell | won |
+| 2024 | Outstanding Scenic Design of a Musical | Riccardo Hernández | nominated |
+| 2024 | Outstanding Music | Shaina Taub | won |
+| 2024 | Outstanding Featured Performer in a Musical | Emily Skinner | nominated |
+| 2024 | Outstanding Production of a Musical | Shaina Taub | nominated |
+| 2024 | Distinguished Performance | Nikki M. James | nominated |
+| 2024 | Distinguished Performance | Jenn Colella | nominated |
+| 2024 | Outstanding Direction of a Musical | Leigh Silverman | nominated |
+| 2024 | Outstanding Direction of a Musical | Leigh Silverman | nominated |
+| 2024 | Outstanding Orchestrations | Michael Starobin | nominated |
+| 2024 | Outstanding Score | Shaina Taub | won |
+| 2024 | Outstanding Book of a Musical | Shaina Taub | won |
+| 2024 | Outstanding New Broadway Musical | Suffs | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1206,3 +1513,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

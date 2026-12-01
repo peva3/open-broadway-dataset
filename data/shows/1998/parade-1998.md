@@ -1109,6 +1109,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-6521-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Howell Binkley"
+    recipient_type: "person"
+    person_id: "47577"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1999
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1999
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Don Sebesky"
+    recipient_type: "person"
+    person_id: "24103"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-new-musical-00"
+    award: "Outstanding New Musical"
+    year: 1999
+    category: "Outstanding New Musical"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-new-musical-01"
+    award: "Outstanding New Musical"
+    year: 1999
+    category: "Outstanding New Musical"
+    result: "won"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1999
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Carolee Carmello"
+    recipient_type: "person"
+    person_id: "14884"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Rufus Bonds, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1999
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1999
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1999
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Riccardo Hernández"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1999
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Jonathan Deans"
+    recipient_type: "person"
+    person_id: "59116"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1999
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-best-musical-00"
+    award: "Best Musical"
+    year: 1999
+    category: "Best Musical"
+    result: "won"
+    recipient: "Jason Robert Brown"
+    recipient_type: "person"
+    person_id: "53182"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-best-musical-01"
+    award: "Best Musical"
+    year: 1999
+    category: "Best Musical"
+    result: "won"
+    recipient: "Alfred Uhry"
+    recipient_type: "person"
+    person_id: "3070"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brent Carver"
+    recipient_type: "person"
+    person_id: "12755"
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
+  - id: "playbill-6521-1999-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1999
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Parade"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Parade"
+    production_ids:
+      - "bway-6521"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/parade-vivian-beaumont-theatre-vault-0000011233"
 source_material:
   work: null
   author: null
@@ -1136,6 +1421,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1428,9 +1716,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 7 nominations.
+Awards: 11 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Musical) | Brent Carver | nominated |
 | 1999 | Actress (Musical) | Carolee Carmello | nominated |
@@ -1441,8 +1729,27 @@ Tony Awards: 2 wins, 7 nominations.
 | 1999 | Orchestrations | Don Sebesky | nominated |
 | 1999 | Original Musical Score | Parade. | won |
 | 1999 | Scenic Designer | Ricardo Hernandez | nominated |
+| 1999 | Outstanding Lighting Design | Howell Binkley | nominated |
+| 1999 | Outstanding Director of a Musical | Harold Prince | nominated |
+| 1999 | Outstanding Choreography | Patricia Birch | nominated |
+| 1999 | Outstanding Book of a Musical | Alfred Uhry | won |
+| 1999 | Outstanding Orchestrations | Don Sebesky | won |
+| 1999 | Outstanding New Musical | Jason Robert Brown | won |
+| 1999 | Outstanding New Musical | Alfred Uhry | won |
+| 1999 | Outstanding Actor in a Musical | Brent Carver | won |
+| 1999 | Outstanding Actress in a Musical | Carolee Carmello | won |
+| 1999 | Outstanding Featured Actor in a Musical | Rufus Bonds, Jr. | nominated |
+| 1999 | Outstanding Lyrics | Jason Robert Brown | nominated |
+| 1999 | Outstanding Music | Jason Robert Brown | won |
+| 1999 | Outstanding Set Design for a Musical | Riccardo Hernández | nominated |
+| 1999 | Outstanding Sound Design | Jonathan Deans | nominated |
+| 1999 | Distinguished Production of a Musical | Parade | nominated |
+| 1999 | Best Musical | Jason Robert Brown | won |
+| 1999 | Best Musical | Alfred Uhry | won |
+| 1999 | Outstanding Actor in a Musical | Brent Carver | nominated |
+| 1999 | Outstanding New Broadway Musical | Parade | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1468,3 +1775,4 @@ Leo's trial begins, presided over by Judge Roan. A hysterical crowd gathers outs
 - `wikipedia` — [Parade (musical)](https://en.wikipedia.org/wiki/Parade_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

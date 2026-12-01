@@ -707,6 +707,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-5687-2005-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2005
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Kim Scharnberg"
+    recipient_type: "person"
+    person_id: "63818"
+    productions:
+      - "Little Women"
+    production_ids:
+      - "bway-5687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
+  - id: "playbill-5687-2005-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2005
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Maureen McGovern"
+    recipient_type: "person"
+    person_id: "77072"
+    productions:
+      - "Little Women"
+    production_ids:
+      - "bway-5687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
+  - id: "playbill-5687-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Little Women"
+    production_ids:
+      - "bway-5687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
+  - id: "playbill-5687-2005-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2005
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sutton Foster"
+    recipient_type: "person"
+    person_id: "102288"
+    productions:
+      - "Little Women"
+    production_ids:
+      - "bway-5687"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-women-virginia-theatre-vault-0000005227"
 source_material:
   work: null
   author: null
@@ -734,6 +794,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -974,13 +1037,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actress (Musical) | Sutton Foster | nominated |
+| 2005 | Outstanding Orchestrations | Kim Scharnberg | nominated |
+| 2005 | Outstanding Featured Actress in a Musical | Maureen McGovern | nominated |
+| 2005 | Outstanding Actress in a Musical | Sutton Foster | nominated |
+| 2005 | Outstanding Actress in a Musical | Sutton Foster | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1008,3 +1075,4 @@ Marmee receives a letter informing her that her husband has contracted pneumonia
 - `wikipedia` — [Little Women (musical)](https://en.wikipedia.org/wiki/Little_Women_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

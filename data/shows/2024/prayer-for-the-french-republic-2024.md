@@ -378,6 +378,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2024/category/any/show/any/"
+  - id: "playbill-pb-prayerforthefrenchrepublic-2023-12-24-2024-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2024
+    category: "Outstanding Production of a Play"
+    result: "nominated"
+    recipient: "Joshua Harmon"
+    recipient_type: "person"
+    person_id: "60356"
+    productions:
+      - "Prayer for the French Republic"
+    production_ids:
+      - "pb-prayerforthefrenchrepublic-2023-12-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024"
+  - id: "playbill-pb-prayerforthefrenchrepublic-2023-12-24-2024-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2024
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Betsy Aidem"
+    recipient_type: "person"
+    person_id: "10374"
+    productions:
+      - "Prayer for the French Republic"
+    production_ids:
+      - "pb-prayerforthefrenchrepublic-2023-12-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/prayer-for-the-french-republic-broadway-samuel-j-friedman-theatre-2024"
 source_material:
   work: null
   author: null
@@ -404,6 +434,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -558,15 +591,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2024 | Best Play | Prayer for the French Republic | nominated |
 | 2024 | Best Performance by an Actress in a Leading Role in a Play | Betsy Aidem | nominated |
 | 2024 | Best Lighting Design of a Play | Amith Chandrashaker | nominated |
+| 2024 | Outstanding Production of a Play | Joshua Harmon | nominated |
+| 2024 | Distinguished Performance | Betsy Aidem | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -593,3 +628,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

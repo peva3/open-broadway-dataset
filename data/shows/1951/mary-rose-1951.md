@@ -149,7 +149,22 @@ wikipedia:
   summary: "Mary Rose is a play by J. M. Barrie, who is best known for Peter Pan. It was first produced in April 1920 at the Haymarket Theatre, London, with incidental music specially composed by Norman O'Neill. The play was produced in New York that year. Its most recent revival in New York was in 2007 and in London in 2012."
   plot: "This is the fictional story of Mary Rose, a girl who vanishes twice. As a child, Mary Rose was taken by her father to a remote Scottish island. While she is briefly out of her father's sight, Mary Rose vanishes. The entire island is searched exhaustively. Twenty-one days later, Mary Rose reappears as mysteriously as she disappeared ... but she shows no effects of having been gone for three weeks, and she has no knowledge of any gap or missing time.\nYears later, as a young wife and mother, the adult Mary Rose persuades her husband to take her to the same island. Again she vanishes: this time for a period of decades. When she is found again, she is not a single day older and has no awareness of the passage of time. In the interim, her son has grown to adulthood and is now physically older than his mother."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322012-1951-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1951
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "James Daly"
+    recipient_type: "person"
+    person_id: "51389"
+    productions:
+      - "Mary Rose"
+    production_ids:
+      - "bway-322012"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mary-rose-anta-playhouse-vault-0000005336"
 source_material:
   work: null
   author: null
@@ -165,7 +180,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -179,6 +193,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Mary Rose
@@ -284,7 +301,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1951 | Theatre World Award | James Daly | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -303,7 +326,6 @@ Years later, as a young wife and mother, the adult Mary Rose persuades her husba
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -311,3 +333,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Mary Rose (play)](https://en.wikipedia.org/wiki/Mary_Rose_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

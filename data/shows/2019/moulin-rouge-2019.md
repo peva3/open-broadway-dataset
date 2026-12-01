@@ -1321,6 +1321,156 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2020/category/any/show/any/"
+  - id: "playbill-332133-2022-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2022
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Moulin Rouge! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2022-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2022
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Robyn Hurder"
+    recipient_type: "person"
+    person_id: "95215"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2022-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2022
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Sonya Tayeh"
+    recipient_type: "person"
+    person_id: "100589"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-outstanding-sound-design-for-a-musical-00"
+    award: "Outstanding Sound Design for a Musical"
+    year: 2020
+    category: "Outstanding Sound Design for a Musical"
+    result: "won"
+    recipient: "Peter Hylenski"
+    recipient_type: "person"
+    person_id: "89234"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-outstanding-costume-design-for-a-musical-00"
+    award: "Outstanding Costume Design for a Musical"
+    year: 2020
+    category: "Outstanding Costume Design for a Musical"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-outstanding-scenic-design-for-a-musical-00"
+    award: "Outstanding Scenic Design for a Musical"
+    year: 2020
+    category: "Outstanding Scenic Design for a Musical"
+    result: "won"
+    recipient: "Derek McLane"
+    recipient_type: "person"
+    person_id: "23124"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2020
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Sonya Tayeh"
+    recipient_type: "person"
+    person_id: "100589"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2020
+    category: "Outstanding Production of a Musical"
+    result: "won"
+    recipient: "John Logan"
+    recipient_type: "person"
+    person_id: "57995"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "KO"
+    recipient_type: "person"
+    person_id: "pbp-ko"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
+  - id: "playbill-332133-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Danny Burstein"
+    recipient_type: "person"
+    person_id: "21151"
+    productions:
+      - "Moulin Rouge! The Musical"
+    production_ids:
+      - "bway-332133"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/moulin-rouge-the-musical-hirschfeld-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -1347,6 +1497,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1676,9 +1829,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 10 wins, 4 nominations.
+Awards: 16 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2020 | Best Musical | Moulin Rouge! The Musical | won |
 | 2020 | Best Book of a Musical | Moulin Rouge! The Musical | nominated |
@@ -1694,8 +1847,18 @@ Tony Awards: 10 wins, 4 nominations.
 | 2020 | Best Direction of a Musical | Alex Timbers | won |
 | 2020 | Best Choreography | Sonya Tayeh | won |
 | 2020 | Best Orchestrations | Justin Levine, with Katie Kresek, Charlie Rosen and Matt Stine | won |
+| 2022 | Outstanding Ensemble in a Broadway Show | Moulin Rouge! The Musical | nominated |
+| 2022 | Outstanding Female Dancer in a Broadway Show | Robyn Hurder | nominated |
+| 2022 | Outstanding Choreography in a Broadway Show | Sonya Tayeh | nominated |
+| 2020 | Outstanding Sound Design for a Musical | Peter Hylenski | won |
+| 2020 | Outstanding Costume Design for a Musical | Catherine Zuber | won |
+| 2020 | Outstanding Scenic Design for a Musical | Derek McLane | won |
+| 2020 | Outstanding Choreography | Sonya Tayeh | won |
+| 2020 | Outstanding Production of a Musical | John Logan | won |
+| 2020 | Distinguished Performance | KO | nominated |
+| 2020 | Distinguished Performance | Danny Burstein | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1725,3 +1888,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Moulin Rouge! (musical)](https://en.wikipedia.org/wiki/Moulin_Rouge%21_%28musical%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

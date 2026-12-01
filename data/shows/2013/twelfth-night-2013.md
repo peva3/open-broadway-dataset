@@ -519,6 +519,171 @@ awards:
     note: "Producers: Sonia Friedman Productions, Scott Landis, Roger Berlind, Glass Half Full Productions/Just for Laughs Theatricals, 1001 Nights Productions, Tulchin Bartner Productions, Jane Bergère, Paula Marie Black, Rupert Gavin, Stephanie P. McClelland, Shakespeare's Globe Centre USA, Max Cooper, Tanya Link Productions, Shakespeare Road, Shakespeare's Globe"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330734-2014-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2014
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Twelfth Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2014
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Tim Carroll"
+    recipient_type: "person"
+    person_id: "104926"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2014
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jenny Tiramani"
+    recipient_type: "person"
+    person_id: "54677"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2014
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Twelfth Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-special-citation-00"
+    award: "Special Citation"
+    year: 2014
+    category: "Special Citation"
+    result: "won"
+    recipient: "Twelfth Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2014
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Paul Chahidi"
+    recipient_type: "person"
+    person_id: "87509"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2014
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Tim Carroll"
+    recipient_type: "person"
+    person_id: "104926"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Mark Rylance"
+    recipient_type: "person"
+    person_id: "74783"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2014
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jenny Tiramani"
+    recipient_type: "person"
+    person_id: "54677"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2014
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Twelfth Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
+  - id: "playbill-330734-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Paul Chahidi"
+    recipient_type: "person"
+    person_id: "87509"
+    productions:
+      - "Twelfth Night"
+    production_ids:
+      - "bway-330734"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/twelfth-night-belasco-theatre-vault-0000014022"
 source_material:
   work: null
   author: null
@@ -544,6 +709,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -726,9 +894,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 5 nominations.
+Awards: 7 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Samuel Barnett | nominated |
 | 2014 | Actor (Featured Role – Play) | Mark Rylance | won |
@@ -737,8 +905,19 @@ Tony Awards: 2 wins, 5 nominations.
 | 2014 | Costume Design (Play) | Jenny Tiramani | won |
 | 2014 | Director (Play) | Tim Carroll | nominated |
 | 2014 | Revival (Play) | Twelfth Night | nominated |
+| 2014 | Outstanding Revival of a Play | Twelfth Night | won |
+| 2014 | Outstanding Director of a Play | Tim Carroll | won |
+| 2014 | Outstanding Costume Design | Jenny Tiramani | nominated |
+| 2014 | Distinguished Revival of a Play | Twelfth Night | nominated |
+| 2014 | Special Citation | Twelfth Night | won |
+| 2014 | Outstanding Featured Actor in a Play | Paul Chahidi | nominated |
+| 2014 | Outstanding Director of a Play | Tim Carroll | won |
+| 2014 | Outstanding Actor in a Play | Mark Rylance | nominated |
+| 2014 | Outstanding Costume Design | Jenny Tiramani | nominated |
+| 2014 | Outstanding Revival of a Play | Twelfth Night | nominated |
+| 2014 | Theatre World Award | Paul Chahidi | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -770,3 +949,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

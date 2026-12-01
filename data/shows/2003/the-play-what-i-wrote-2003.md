@@ -414,7 +414,37 @@ wikipedia:
   summary: "The Play What I Wrote is a comedy play written by Hamish McColl, Sean Foley and Eddie Braben, starring Foley and McColl (the double act The Right Size, playing characters named \"Sean\" and \"Hamish\"), with Toby Jones, directed by Kenneth Branagh and produced in its original production by David Pugh and Dafydd Rogers. The show is a celebration of the British comedy double act Morecambe and Wise, and an irreverent and farcical exploration of the nature of double acts in general."
   plot: "Its title is drawn from one of Morecambe and Wise's catchphrases, as is \"A Tight Squeeze for the Scarlet Pimple\", the \"play within a play\" (with a cameo by a mystery guest star) which formed the play's second half.  It is named after the \"play wot I wrote\", a series of inept plays, supposedly written by a proud Ernie Wise, and featuring a celebrity guest which formed the finale to each Morecambe and Wise show.  In The Play What I Wrote, \"Sean\" writes a similarly inept play and is humoured by \"Hamish\" in the first half by having it performed.  As in the Morecambe and Wise antecedent, the celebrity would play him or herself set up to appear, rather foolishly, as the title character of this play within a play. Celebrities who appeared as the mystery guest during the show's London run included Ralph Fiennes (who appeared on opening night), Ewan McGregor, Bob Geldof, Cilla Black and Sue Johnston. Kevin Kline, Roger Moore (who suffered a heart attack onstage during a performance), Alan Alda, Al Roker, Jeff Goldblum and Daniel Radcliffe were among those who appeared in the Broadway run."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-311609-2003-unique-theatrical-experience-00"
+    award: "Unique Theatrical Experience"
+    year: 2003
+    category: "Unique Theatrical Experience"
+    result: "nominated"
+    recipient: "The Play What I Wrote"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Play What I Wrote"
+    production_ids:
+      - "bway-311609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-play-what-i-wrote-lyceum-theatre-vault-0000007092"
+  - id: "playbill-311609-2003-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2003
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Play What I Wrote"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Play What I Wrote"
+    production_ids:
+      - "bway-311609"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-play-what-i-wrote-lyceum-theatre-vault-0000007092"
 source_material:
   work: null
   author: null
@@ -425,7 +455,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -442,6 +471,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Play What I Wrote
@@ -620,7 +652,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 2 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2003 | Unique Theatrical Experience | The Play What I Wrote | nominated |
+| 2003 | Outstanding New Broadway Play | The Play What I Wrote | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -635,10 +674,10 @@ Its title is drawn from one of Morecambe and Wise's catchphrases, as is "A Tight
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Play What I Wrote](https://en.wikipedia.org/wiki/The_Play_What_I_Wrote) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

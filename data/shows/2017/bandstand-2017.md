@@ -898,6 +898,321 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2017/category/any/show/any/"
+  - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jaime Verazin"
+    recipient_type: "person"
+    person_id: "51081"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Andrea Dotto"
+    recipient_type: "person"
+    person_id: "4574"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Ryan Kasprzak"
+    recipient_type: "person"
+    person_id: "97537"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2017
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Max Clayton"
+    recipient_type: "person"
+    person_id: "77310"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2017
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Mary Callanan"
+    recipient_type: "person"
+    person_id: "75645"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2017
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "won"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2017
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "Paloma Young"
+    recipient_type: "person"
+    person_id: "86588"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2017
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Jeff Croiter"
+    recipient_type: "person"
+    person_id: "54159"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Greg Anthony Rassen"
+    recipient_type: "person"
+    person_id: "41873"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "Bill Elliott"
+    recipient_type: "person"
+    person_id: "11116"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Richard Oberacker"
+    recipient_type: "person"
+    person_id: "93020"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2017
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Rob Taylor"
+    recipient_type: "person"
+    person_id: "93628"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2017
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Richard Oberacker"
+    recipient_type: "person"
+    person_id: "93020"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2017
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2017
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2017
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laura Osnes"
+    recipient_type: "person"
+    person_id: "64988"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2017
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Bandstand"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2017
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Andy Blankenbuehler"
+    recipient_type: "person"
+    person_id: "4859"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Greg Anthony Rassen"
+    recipient_type: "person"
+    person_id: "41873"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-orchestrations-01"
+    award: "Outstanding Orchestrations"
+    year: 2017
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Bill Elliott"
+    recipient_type: "person"
+    person_id: "11116"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
+  - id: "playbill-331414-2017-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2017
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Nevin Steinberg"
+    recipient_type: "person"
+    person_id: "84483"
+    productions:
+      - "Bandstand"
+    production_ids:
+      - "bway-331414"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bandstand-bernard-b-jacobs-theatre-2016-2017"
 source_material:
   work: null
   author: null
@@ -925,6 +1240,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1162,14 +1480,35 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 1 nomination.
+Awards: 5 wins, 18 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2017 | Choreographer | Andy Blankenbuehler | won |
 | 2017 | Orchestrations | Bill Elliott and Greg Anthony Rassen | nominated |
+| 2017 | Outstanding Female Dancer in a Broadway Show | Jaime Verazin | nominated |
+| 2017 | Outstanding Female Dancer in a Broadway Show | Andrea Dotto | nominated |
+| 2017 | Outstanding Male Dancer in a Broadway Show | Ryan Kasprzak | nominated |
+| 2017 | Outstanding Male Dancer in a Broadway Show | Max Clayton | nominated |
+| 2017 | Outstanding Ensemble in a Broadway Show | Mary Callanan | nominated |
+| 2017 | Outstanding Choreography in a Broadway Show | Andy Blankenbuehler | won |
+| 2017 | Outstanding Costume Design of a Musical | Paloma Young | nominated |
+| 2017 | Outstanding Lighting Design for a Musical | Jeff Croiter | nominated |
+| 2017 | Outstanding Orchestrations | Greg Anthony Rassen | won |
+| 2017 | Outstanding Orchestrations | Bill Elliott | won |
+| 2017 | Outstanding Book of a Musical | Richard Oberacker | nominated |
+| 2017 | Outstanding Book of a Musical | Rob Taylor | nominated |
+| 2017 | Outstanding Music | Richard Oberacker | nominated |
+| 2017 | Outstanding Choreography | Andy Blankenbuehler | won |
+| 2017 | Outstanding Actress in a Musical | Laura Osnes | nominated |
+| 2017 | Distinguished Performance | Laura Osnes | nominated |
+| 2017 | Outstanding Musical | Bandstand | nominated |
+| 2017 | Outstanding Choreographer | Andy Blankenbuehler | nominated |
+| 2017 | Outstanding Orchestrations | Greg Anthony Rassen | nominated |
+| 2017 | Outstanding Orchestrations | Bill Elliott | nominated |
+| 2017 | Outstanding Sound Design | Nevin Steinberg | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1195,3 +1534,4 @@ With renewed determination that ("Nobody") tells them 'no', the Band begins play
 - `wikipedia` — [Bandstand (musical)](https://en.wikipedia.org/wiki/Bandstand_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

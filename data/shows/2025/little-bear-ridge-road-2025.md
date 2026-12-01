@@ -244,6 +244,66 @@ awards:
     note: "Author: Samuel D. Hunter"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2026
+    category: "Outstanding Direction of a Play"
+    result: "won"
+    recipient: "Joe Mantello"
+    recipient_type: "person"
+    person_id: "56401"
+    productions:
+      - "Little Bear Ridge Road"
+    production_ids:
+      - "pb-littlebearridgeroad-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
+  - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Laurie Metcalf"
+    recipient_type: "person"
+    person_id: "65196"
+    productions:
+      - "Little Bear Ridge Road"
+    production_ids:
+      - "pb-littlebearridgeroad-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
+  - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-best-play-00"
+    award: "Best Play"
+    year: 2026
+    category: "Best Play"
+    result: "won"
+    recipient: "Samuel D. Hunter"
+    recipient_type: "person"
+    person_id: "pbp-samueldhunter"
+    productions:
+      - "Little Bear Ridge Road"
+    production_ids:
+      - "pb-littlebearridgeroad-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
+  - id: "playbill-pb-littlebearridgeroad-2025-10-12-2026-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2026
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Samuel D. Hunter"
+    recipient_type: "person"
+    person_id: "pbp-samueldhunter"
+    productions:
+      - "Little Bear Ridge Road"
+    production_ids:
+      - "pb-littlebearridgeroad-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/little-bear-ridge-road-broadway-booth-theatre-2025"
 source_material:
   work: null
   author: null
@@ -270,6 +330,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -404,13 +467,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Play | Little Bear Ridge Road | nominated |
+| 2026 | Outstanding Direction of a Play | Joe Mantello | won |
+| 2026 | Distinguished Performance | Laurie Metcalf | nominated |
+| 2026 | Best Play | Samuel D. Hunter | won |
+| 2026 | Outstanding New Broadway Play | Samuel D. Hunter | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -437,3 +504,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

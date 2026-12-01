@@ -558,6 +558,111 @@ awards:
     note: "Produced by Emanuel Azenberg"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-7508-1979-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1979
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Neil Simon"
+    recipient_type: "person"
+    person_id: "84165"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1979
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "They're Playing Our Song"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1979
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Marvin Hamlisch"
+    recipient_type: "person"
+    person_id: "75467"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1979
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Tharon Musser"
+    recipient_type: "person"
+    person_id: "103653"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1979
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Lucie Arnaz"
+    recipient_type: "person"
+    person_id: "69779"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-special-award-00"
+    award: "Special Award"
+    year: 1979
+    category: "Special Award"
+    result: "won"
+    recipient: "Lucie Arnaz"
+    recipient_type: "person"
+    person_id: "69779"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
+  - id: "playbill-7508-1979-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1979
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Lucie Arnaz"
+    recipient_type: "person"
+    person_id: "69779"
+    productions:
+      - "They're Playing Our Song"
+    production_ids:
+      - "bway-7508"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/theyre-playing-our-song-imperial-theatre-vault-0000006039"
 source_material:
   work: null
   author: null
@@ -585,6 +690,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -785,16 +893,23 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 2 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Musical) | Robert Klein | nominated |
 | 1979 | Book (Musical) | They're Playing Our Song | nominated |
 | 1979 | Director (Musical) | Robert Moore | nominated |
 | 1979 | Musical | They're Playing Our Song | nominated |
+| 1979 | Outstanding Book of a Musical | Neil Simon | nominated |
+| 1979 | Outstanding Musical | They're Playing Our Song | nominated |
+| 1979 | Outstanding Music | Marvin Hamlisch | nominated |
+| 1979 | Outstanding Lighting Design | Tharon Musser | nominated |
+| 1979 | Outstanding Actress in a Musical | Lucie Arnaz | nominated |
+| 1979 | Special Award | Lucie Arnaz | won |
+| 1979 | Theatre World Award | Lucie Arnaz | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -823,3 +938,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [They're Playing Our Song](https://en.wikipedia.org/wiki/They%27re_Playing_Our_Song) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

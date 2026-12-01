@@ -459,6 +459,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-liberation-2025-10-12-2026-outstanding-production-of-a-play-00"
+    award: "Outstanding Production of a Play"
+    year: 2026
+    category: "Outstanding Production of a Play"
+    result: "won"
+    recipient: "Bess Wohl"
+    recipient_type: "person"
+    person_id: "10156"
+    productions:
+      - "Liberation"
+    production_ids:
+      - "pb-liberation-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/liberation-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-liberation-2025-10-12-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Susannah Flood"
+    recipient_type: "person"
+    person_id: "102237"
+    productions:
+      - "Liberation"
+    production_ids:
+      - "pb-liberation-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/liberation-broadway-james-earl-jones-theatre-2025"
+  - id: "playbill-pb-liberation-2025-10-12-2026-pulitzer-prize-for-drama-00"
+    award: "Pulitzer Prize for Drama"
+    year: 2026
+    category: "Pulitzer Prize for Drama"
+    result: "won"
+    recipient: "Bess Wohl"
+    recipient_type: "person"
+    person_id: "10156"
+    productions:
+      - "Liberation"
+    production_ids:
+      - "pb-liberation-2025-10-12"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/liberation-broadway-james-earl-jones-theatre-2025"
 source_material:
   work: null
   author: null
@@ -485,6 +530,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -634,17 +682,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 3 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Play | Liberation | won |
 | 2026 | Best Performance by an Actress in a Leading Role in a Play | Susannah Flood | nominated |
 | 2026 | Best Performance by an Actress in a Featured Role in a Play | Betsy Aidem | nominated |
 | 2026 | Best Costume Design of a Play | Qween Jean | nominated |
 | 2026 | Best Direction of a Play | Whitney White | nominated |
+| 2026 | Outstanding Production of a Play | Bess Wohl | won |
+| 2026 | Distinguished Performance | Susannah Flood | nominated |
+| 2026 | Pulitzer Prize for Drama | Bess Wohl | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -671,3 +722,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

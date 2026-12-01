@@ -598,6 +598,456 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2025/category/any/show/any/"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2025
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "BOOP! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-dancer-in-a-broadway-show-00"
+    award: "Outstanding Dancer in a Broadway Show"
+    year: 2025
+    category: "Outstanding Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: "pbp-jasmineamyrogers"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2025
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2025
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "BOOP! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-wig-and-hair-00"
+    award: "Outstanding Wig and Hair"
+    year: 2025
+    category: "Outstanding Wig and Hair"
+    result: "nominated"
+    recipient: "Sabana Majeed"
+    recipient_type: "person"
+    person_id: "pbp-sabanamajeed"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lighting-design-of-a-musical-00"
+    award: "Outstanding Lighting Design of a Musical"
+    year: 2025
+    category: "Outstanding Lighting Design of a Musical"
+    result: "nominated"
+    recipient: "Philip S. Rosenberg"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2025
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2025
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "David Rockwell"
+    recipient_type: "person"
+    person_id: "22204"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-scenic-design-of-a-musical-01"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2025
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2025
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2025
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "David Foster"
+    recipient_type: "person"
+    person_id: "pbp-davidfoster"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2025
+    category: "Outstanding Lead Performance in a Musical"
+    result: "won"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: "pbp-jasmineamyrogers"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-01"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "David Foster"
+    recipient_type: "person"
+    person_id: "pbp-davidfoster"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-production-of-a-musical-02"
+    award: "Outstanding Production of a Musical"
+    year: 2025
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Susan Birkenhead"
+    recipient_type: "person"
+    person_id: "102034"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2025
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: "pbp-jasmineamyrogers"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-video-projections-00"
+    award: "Outstanding Video/Projections"
+    year: 2025
+    category: "Outstanding Video/Projections"
+    result: "nominated"
+    recipient: "Finn Ross"
+    recipient_type: "person"
+    person_id: "33771"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2025
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Gregg Barnes"
+    recipient_type: "person"
+    person_id: "41930"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2025
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2025
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Jerry Mitchell"
+    recipient_type: "person"
+    person_id: "54992"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-score-00"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "David Foster"
+    recipient_type: "person"
+    person_id: "pbp-davidfoster"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-score-01"
+    award: "Outstanding Score"
+    year: 2025
+    category: "Outstanding Score"
+    result: "nominated"
+    recipient: "Susan Birkenhead"
+    recipient_type: "person"
+    person_id: "102034"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2025
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Bob Martin"
+    recipient_type: "person"
+    person_id: "12082"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2025
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "won"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: "pbp-jasmineamyrogers"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2025
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "BOOP! The Musical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
+  - id: "playbill-pb-boopthemusical-2025-03-16-2025-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2025
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Jasmine Amy Rogers"
+    recipient_type: "person"
+    person_id: "pbp-jasmineamyrogers"
+    productions:
+      - "BOOP! The Musical"
+    production_ids:
+      - "pb-boopthemusical-2025-03-16"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/boop-the-musical-broadway-broadhurst-theatre-2025"
 source_material:
   work: null
   author: null
@@ -625,6 +1075,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -824,15 +1277,45 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 7 wins, 26 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2025 | Best Performance by an Actress in a Leading Role in a Musical | Jasmine Amy Rogers | nominated |
 | 2025 | Best Costume Design of a Musical | Gregg Barnes | nominated |
 | 2025 | Best Choreography | Jerry Mitchell | nominated |
+| 2025 | Outstanding Ensemble in a Broadway Show | BOOP! The Musical | nominated |
+| 2025 | Outstanding Dancer in a Broadway Show | Jasmine Amy Rogers | nominated |
+| 2025 | Outstanding Choreography in a Broadway Show | Jerry Mitchell | nominated |
+| 2025 | Outstanding Musical | BOOP! The Musical | nominated |
+| 2025 | Outstanding Wig and Hair | Sabana Majeed | nominated |
+| 2025 | Outstanding Lighting Design of a Musical | Philip S. Rosenberg | nominated |
+| 2025 | Outstanding Costume Design of a Musical | Gregg Barnes | won |
+| 2025 | Outstanding Scenic Design of a Musical | David Rockwell | nominated |
+| 2025 | Outstanding Scenic Design of a Musical | Finn Ross | nominated |
+| 2025 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2025 | Outstanding Book of a Musical | Bob Martin | nominated |
+| 2025 | Outstanding Music | David Foster | nominated |
+| 2025 | Outstanding Choreography | Jerry Mitchell | won |
+| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
+| 2025 | Outstanding Lead Performance in a Musical | Jasmine Amy Rogers | won |
+| 2025 | Outstanding Production of a Musical | Bob Martin | nominated |
+| 2025 | Outstanding Production of a Musical | David Foster | nominated |
+| 2025 | Outstanding Production of a Musical | Susan Birkenhead | nominated |
+| 2025 | Distinguished Performance | Jasmine Amy Rogers | nominated |
+| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
+| 2025 | Outstanding Video/Projections | Finn Ross | nominated |
+| 2025 | Outstanding Costume Design | Gregg Barnes | won |
+| 2025 | Outstanding Choreography | Jerry Mitchell | won |
+| 2025 | Outstanding Direction of a Musical | Jerry Mitchell | nominated |
+| 2025 | Outstanding Score | David Foster | nominated |
+| 2025 | Outstanding Score | Susan Birkenhead | nominated |
+| 2025 | Outstanding Book of a Musical | Bob Martin | nominated |
+| 2025 | Outstanding Lead Performer in a Broadway Musical | Jasmine Amy Rogers | won |
+| 2025 | Outstanding New Broadway Musical | BOOP! The Musical | nominated |
+| 2025 | Outstanding Debut Performance | Jasmine Amy Rogers | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -859,3 +1342,4 @@ Flags: `no-cast`, `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

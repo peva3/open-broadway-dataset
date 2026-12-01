@@ -229,6 +229,81 @@ awards:
     note: "by Louis La Russo II. Produced by Joe Garofalo"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-312416-1976-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1976
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Lamppost Reunion"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lamppost Reunion"
+    production_ids:
+      - "bway-312416"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
+  - id: "playbill-312416-1976-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1976
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Frank Quinn"
+    recipient_type: "person"
+    person_id: "35872"
+    productions:
+      - "Lamppost Reunion"
+    production_ids:
+      - "bway-312416"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
+  - id: "playbill-312416-1976-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1976
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Robert U. Taylor"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lamppost Reunion"
+    production_ids:
+      - "bway-312416"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
+  - id: "playbill-312416-1976-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1976
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Tom Signorelli"
+    recipient_type: "person"
+    person_id: "105616"
+    productions:
+      - "Lamppost Reunion"
+    production_ids:
+      - "bway-312416"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
+  - id: "playbill-312416-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Danny Aiello"
+    recipient_type: "person"
+    person_id: "21141"
+    productions:
+      - "Lamppost Reunion"
+    production_ids:
+      - "bway-312416"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lamppost-reunion-little-theatre-vault-0000006739"
 source_material:
   work: null
   author: null
@@ -253,6 +328,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -377,14 +455,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 1 win, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Featured Role – Play) | Gabriel Dell | nominated |
 | 1976 | Play | Lamppost Reunion | nominated |
+| 1976 | Outstanding New Play | Lamppost Reunion | nominated |
+| 1976 | Outstanding Actor in a Play | Frank Quinn | nominated |
+| 1976 | Outstanding Set Design | Robert U. Taylor | nominated |
+| 1976 | Outstanding Director of a Play | Tom Signorelli | nominated |
+| 1976 | Theatre World Award | Danny Aiello | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -409,3 +492,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

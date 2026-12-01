@@ -421,6 +421,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2019/category/any/show/any/"
+  - id: "playbill-332882-2019-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2019
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Hampton Fluker"
+    recipient_type: "person"
+    person_id: "43028"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-revival-of-a-broadway-or-off-broadway-play-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    year: 2019
+    category: "Outstanding Revival of a Broadway or Off-Broadway Play"
+    result: "nominated"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Annette Bening"
+    recipient_type: "person"
+    person_id: "5964"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2019
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Tracy Letts"
+    recipient_type: "person"
+    person_id: "106077"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2019
+    category: "Outstanding Revival of a Play"
+    result: "won"
+    recipient: "Roundabout Theatre Company"
+    recipient_type: "person"
+    person_id: "96436"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2019
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Jack O'Brien"
+    recipient_type: "person"
+    person_id: "50540"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2019
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Jeff Sugg"
+    recipient_type: "person"
+    person_id: "54232"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2019
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "John Gromada"
+    recipient_type: "person"
+    person_id: "57599"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
+  - id: "playbill-332882-2019-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2019
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Benjamin Walker"
+    recipient_type: "person"
+    person_id: "9456"
+    productions:
+      - "All My Sons"
+    production_ids:
+      - "bway-332882"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-my-sonsamerican-airlines-theatre-2018-2019"
 source_material:
   work: null
   author: null
@@ -448,6 +583,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -617,15 +755,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2019 | Best Revival of a Play | Arthur Miller’s All My Sons | nominated |
 | 2019 | Best Performance by an Actress in a Leading Role in a Play | Annette Bening | nominated |
 | 2019 | Best Performance by an Actor in a Featured Role in a Play | Benjamin Walker | nominated |
+| 2019 | Outstanding Featured Actor in a Play | Hampton Fluker | nominated |
+| 2019 | Outstanding Revival of a Broadway or Off-Broadway Play | Roundabout Theatre Company | nominated |
+| 2019 | Distinguished Performance | Annette Bening | nominated |
+| 2019 | Distinguished Performance | Tracy Letts | nominated |
+| 2019 | Outstanding Revival of a Play | Roundabout Theatre Company | won |
+| 2019 | Outstanding Director of a Play | Jack O'Brien | nominated |
+| 2019 | Outstanding Projection Design | Jeff Sugg | nominated |
+| 2019 | Outstanding Sound Design | John Gromada | nominated |
+| 2019 | Outstanding Featured Actor in a Play | Benjamin Walker | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -655,3 +802,4 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 - `wikipedia` — [All My Sons](https://en.wikipedia.org/wiki/All_My_Sons) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

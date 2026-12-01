@@ -1602,6 +1602,66 @@ awards:
     note: "Music: Alan Menken Lyrics: Howard Ashman and Glenn Slater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-11353-2008-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2008
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "George Tsypin"
+    recipient_type: "person"
+    person_id: "39505"
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
+  - id: "playbill-11353-2008-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2008
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Natasha Katz"
+    recipient_type: "person"
+    person_id: "83878"
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
+  - id: "playbill-11353-2008-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2008
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Sierra Boggess"
+    recipient_type: "person"
+    person_id: "100208"
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
+  - id: "playbill-11353-2008-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2008
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Sherie Rene Scott"
+    recipient_type: "person"
+    person_id: "99772"
+    productions:
+      - "The Little Mermaid"
+    production_ids:
+      - "bway-11353"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-little-mermaid-lunt-fontanne-theatre-vault-0000005011"
 source_material:
   work: null
   author: null
@@ -1629,6 +1689,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1986,14 +2049,18 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Lighting Design (Musical) | Natasha Katz | nominated |
 | 2008 | Original Musical Score | The Little Mermaid | nominated |
+| 2008 | Outstanding Set Design for a Musical | George Tsypin | nominated |
+| 2008 | Outstanding Lighting Design | Natasha Katz | nominated |
+| 2008 | Outstanding Actress in a Musical | Sierra Boggess | nominated |
+| 2008 | Outstanding Featured Actress in a Musical | Sherie Rene Scott | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2022,3 +2089,4 @@ Sebastian and Flounder bring Ariel, newly human, to shore. Scuttle and the seagu
 - `wikipedia` — [The Little Mermaid (musical)](https://en.wikipedia.org/wiki/The_Little_Mermaid_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

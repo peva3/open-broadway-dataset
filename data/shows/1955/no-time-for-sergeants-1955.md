@@ -441,6 +441,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322913-1956-special-citation-00"
+    award: "Special Citation"
+    year: 1956
+    category: "Special Citation"
+    result: "won"
+    recipient: "Peter Larkin"
+    recipient_type: "person"
+    person_id: "89287"
+    productions:
+      - "No Time for Sergeants"
+    production_ids:
+      - "bway-322913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-time-for-sergeants-alvin-theatre-vault-0000000915"
+  - id: "playbill-322913-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Andy Griffith"
+    recipient_type: "person"
+    person_id: "4869"
+    productions:
+      - "No Time for Sergeants"
+    production_ids:
+      - "bway-322913"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-time-for-sergeants-alvin-theatre-vault-0000000915"
 source_material:
   work: null
   author: null
@@ -471,6 +501,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -628,13 +661,15 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 3 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Scenic Designer | Peter Larkin | won |
+| 1956 | Special Citation | Peter Larkin | won |
+| 1956 | Theatre World Award | Andy Griffith | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -661,3 +696,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No Time for Sergeants](https://en.wikipedia.org/wiki/No_Time_for_Sergeants) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

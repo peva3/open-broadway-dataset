@@ -1516,6 +1516,306 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2018/category/any/show/any/"
+  - id: "playbill-330669-2018-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2018
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Diana Rigg"
+    recipient_type: "person"
+    person_id: "23311"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2018
+    category: "Outstanding Costume Design of a Musical"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2018
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Harry Hadden-Paton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2018
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Lincoln Center Theater"
+    recipient_type: "person"
+    person_id: "pbp-lincolncentertheater"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-00"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-revival-of-a-broadway-or-off-broadway-musical-01"
+    award: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    year: 2018
+    category: "Outstanding Revival of a Broadway or Off-Broadway Musical"
+    result: "won"
+    recipient: "Lincoln Center Theater"
+    recipient_type: "person"
+    person_id: "pbp-lincolncentertheater"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Harry Hadden-Paton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2018
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Lauren Ambrose"
+    recipient_type: "person"
+    person_id: "65058"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2018
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Norbert Leo Butz"
+    recipient_type: "person"
+    person_id: "85246"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2018
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Lauren Ambrose"
+    recipient_type: "person"
+    person_id: "65058"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2018
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Harry Hadden-Paton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2018
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Marc Salzberg"
+    recipient_type: "person"
+    person_id: "72053"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2018
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Catherine Zuber"
+    recipient_type: "person"
+    person_id: "15490"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2018
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Michael Yeargan"
+    recipient_type: "person"
+    person_id: "79307"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2018
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Christopher Gattelli"
+    recipient_type: "person"
+    person_id: "18077"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2018
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Bartlett Sher"
+    recipient_type: "person"
+    person_id: "8630"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2018
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Lincoln Center Theater"
+    recipient_type: "person"
+    person_id: "pbp-lincolncentertheater"
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
+  - id: "playbill-330669-2018-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 2018
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "Harry Hadden-Paton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "My Fair Lady"
+    production_ids:
+      - "bway-330669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/my-fair-ladyvivian-beaumont-theater-2017-2018"
 source_material:
   work: null
   author: null
@@ -1543,6 +1843,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1839,9 +2142,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 9 nominations.
+Awards: 11 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2018 | Actor (Musical) | Harry Hadden-Paton | nominated |
 | 2018 | Actress (Musical) | Lauren Ambrose | nominated |
@@ -1853,8 +2156,28 @@ Tony Awards: 1 win, 9 nominations.
 | 2018 | Lighting Design (Musical) | Donald Holder | nominated |
 | 2018 | Revival (Musical) | My Fair Lady | nominated |
 | 2018 | Scenic Design (Musical) | Michael Yeargan | nominated |
+| 2018 | Outstanding Male Dancer in a Broadway Show | Norbert Leo Butz | nominated |
+| 2018 | Outstanding Featured Actress in a Musical | Diana Rigg | nominated |
+| 2018 | Outstanding Costume Design of a Musical | Catherine Zuber | won |
+| 2018 | Outstanding Director of a Musical | Bartlett Sher | nominated |
+| 2018 | Outstanding Actor in a Musical | Harry Hadden-Paton | nominated |
+| 2018 | Outstanding Revival of a Musical | Lincoln Center Theater | won |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Bartlett Sher | won |
+| 2018 | Outstanding Revival of a Broadway or Off-Broadway Musical | Lincoln Center Theater | won |
+| 2018 | Distinguished Performance | Harry Hadden-Paton | nominated |
+| 2018 | Distinguished Performance | Lauren Ambrose | nominated |
+| 2018 | Outstanding Featured Actor in a Musical | Norbert Leo Butz | won |
+| 2018 | Outstanding Actress in a Musical | Lauren Ambrose | won |
+| 2018 | Outstanding Actor in a Musical | Harry Hadden-Paton | nominated |
+| 2018 | Outstanding Sound Design | Marc Salzberg | nominated |
+| 2018 | Outstanding Costume Design | Catherine Zuber | won |
+| 2018 | Outstanding Set Design | Michael Yeargan | nominated |
+| 2018 | Outstanding Choreographer | Christopher Gattelli | nominated |
+| 2018 | Outstanding Director of a Musical | Bartlett Sher | won |
+| 2018 | Outstanding Revival of a Musical | Lincoln Center Theater | won |
+| 2018 | Outstanding Debut Performance | Harry Hadden-Paton | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1886,3 +2209,4 @@ Higgins despondently visits his mother's house, where he finds Eliza. Eliza decl
 - `wikipedia` — [My Fair Lady](https://en.wikipedia.org/wiki/My_Fair_Lady) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

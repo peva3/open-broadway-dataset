@@ -293,7 +293,37 @@ wikipedia:
   summary: "Scapino, also written Scapino!, is a 1974 play adapted by Jim Dale and Frank Dunlop from Les Fourberies de Scapin by Molière, which opened at the Brooklyn Academy of Music in  New York. A production by the Young Vic, it starred Jim Dale, Denise Coffey and Ian Trigger and was directed by Frank Dunlop. The production later moved to the Circle in the Square Theater and then the Ambassador Theatre in New York.\nIn this adaptation Molière's French play is transposed to modern Naples in a British pantomime-style. Here the deceitful valet Scapino contrives to bring his master's children of two sons and two daughters and their various loves together through all kinds of trickery - despite his master's own plans for them. The music was by Jim Dale.\nIn 1974 Frank Dunlop was nominated for the Drama Desk Award for Outstanding Director; Dale won the Outer Critics Circle Award and the Drama Desk Award in 1974, while in 1975 Dale was nominated for Best Actor and Dunlop for Best Director at the 29th Tony Awards."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321763-1974-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1974
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Jim Dale"
+    recipient_type: "person"
+    person_id: "55467"
+    productions:
+      - "Scapino"
+    production_ids:
+      - "bway-321763"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/scapino-circle-in-the-square-theatre-vault-0000003300"
+  - id: "playbill-321763-1974-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1974
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Frank Dunlop"
+    recipient_type: "person"
+    person_id: "35405"
+    productions:
+      - "Scapino"
+    production_ids:
+      - "bway-321763"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/scapino-circle-in-the-square-theatre-vault-0000003300"
 source_material:
   work: null
   author: null
@@ -309,7 +339,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -323,6 +352,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Scapino
@@ -475,7 +507,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Outstanding Performance | Jim Dale | won |
+| 1974 | Outstanding Director | Frank Dunlop | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -493,7 +532,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-understudies`, `no-box-office`
 
@@ -501,3 +539,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Scapino (play)](https://en.wikipedia.org/wiki/Scapino_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

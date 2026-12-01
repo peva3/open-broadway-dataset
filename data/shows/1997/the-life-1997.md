@@ -1196,6 +1196,336 @@ awards:
     note: "Music by Cy Coleman, lyrics by Ira Gasman"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-5584-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Martin Pakledinaz"
+    recipient_type: "person"
+    person_id: "75332"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1997
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Harold Wheeler"
+    recipient_type: "person"
+    person_id: "43476"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Pamela Isaacs"
+    recipient_type: "person"
+    person_id: "86644"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Sam Harris"
+    recipient_type: "person"
+    person_id: "98102"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Lillias White"
+    recipient_type: "person"
+    person_id: "67599"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-new-musical-00"
+    award: "Outstanding New Musical"
+    year: 1997
+    category: "Outstanding New Musical"
+    result: "won"
+    recipient: "The Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1997
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard Pilbrow"
+    recipient_type: "person"
+    person_id: "93041"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1997
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "The Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1997
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-best-musical-00"
+    award: "Best Musical"
+    year: 1997
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-best-musical-01"
+    award: "Best Musical"
+    year: 1997
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Ira Gasman"
+    recipient_type: "person"
+    person_id: "pbp-iragasman"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-best-musical-02"
+    award: "Best Musical"
+    year: 1997
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "David Newman"
+    recipient_type: "person"
+    person_id: "22102"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1997
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Joey McKneely"
+    recipient_type: "person"
+    person_id: "56662"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Blakemore"
+    recipient_type: "person"
+    person_id: "78471"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Chuck Cooper"
+    recipient_type: "person"
+    person_id: "18209"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Kevin Ramsey"
+    recipient_type: "person"
+    person_id: "63703"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Lillias White"
+    recipient_type: "person"
+    person_id: "67599"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Pamela Isaacs"
+    recipient_type: "person"
+    person_id: "86644"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1997
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "The Life"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
+  - id: "playbill-5584-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Sam Harris"
+    recipient_type: "person"
+    person_id: "98102"
+    productions:
+      - "The Life"
+    production_ids:
+      - "bway-5584"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-ethel-barrymore-theatre-vault-0000004302"
 source_material:
   work: null
   author: null
@@ -1222,6 +1552,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1481,9 +1814,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 10 nominations.
+Awards: 9 wins, 25 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actress (Musical) | Pamela Isaacs | nominated |
 | 1997 | Actor (Featured Role – Musical) | Chuck Cooper | won |
@@ -1497,8 +1830,30 @@ Tony Awards: 2 wins, 10 nominations.
 | 1997 | Musical | The Life | nominated |
 | 1997 | Orchestrations | Don Sebesky and Harold Wheeler | nominated |
 | 1997 | Original Musical Score | The Life | nominated |
+| 1997 | Outstanding Costume Design | Martin Pakledinaz | nominated |
+| 1997 | Outstanding Orchestrations | Harold Wheeler | nominated |
+| 1997 | Outstanding Actress in a Musical | Pamela Isaacs | nominated |
+| 1997 | Outstanding Director of a Musical | Michael Blakemore | nominated |
+| 1997 | Outstanding Featured Actor in a Musical | Sam Harris | nominated |
+| 1997 | Outstanding Featured Actress in a Musical | Lillias White | won |
+| 1997 | Outstanding New Musical | The Life | won |
+| 1997 | Outstanding Music | Cy Coleman | won |
+| 1997 | Outstanding Lighting Design | Richard Pilbrow | nominated |
+| 1997 | Distinguished Production of a Musical | The Life | won |
+| 1997 | Outstanding New Broadway Musical | The Life | won |
+| 1997 | Best Musical | Cy Coleman | nominated |
+| 1997 | Best Musical | Ira Gasman | nominated |
+| 1997 | Best Musical | David Newman | nominated |
+| 1997 | Outstanding Choreography | Joey McKneely | nominated |
+| 1997 | Outstanding Director of a Musical | Michael Blakemore | nominated |
+| 1997 | Outstanding Featured Actor in a Musical | Chuck Cooper | nominated |
+| 1997 | Outstanding Featured Actor in a Musical | Kevin Ramsey | nominated |
+| 1997 | Outstanding Featured Actress in a Musical | Lillias White | won |
+| 1997 | Outstanding Actress in a Musical | Pamela Isaacs | nominated |
+| 1997 | Outstanding New Broadway Musical | The Life | won |
+| 1997 | Outstanding Actor in a Musical | Sam Harris | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1529,3 +1884,4 @@ The next morning Jojo double crosses Queen and comes to Lacy's with Memphis, who
 - `wikipedia` — [The Life (musical)](https://en.wikipedia.org/wiki/The_Life_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

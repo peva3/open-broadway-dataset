@@ -245,6 +245,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-2744-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Linda Hopkins"
+    recipient_type: "person"
+    person_id: "67764"
+    productions:
+      - "Inner City"
+    production_ids:
+      - "bway-2744"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/inner-city-ethel-barrymore-theatre-vault-0000004339"
 source_material:
   work: null
   author: null
@@ -270,6 +285,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -399,13 +417,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Featured Role – Musical) | Linda Hopkins | won |
+| 1972 | Outstanding Performance | Linda Hopkins | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -430,3 +449,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

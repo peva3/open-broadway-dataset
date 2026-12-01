@@ -430,6 +430,111 @@ awards:
     note: "by August Wilson. Producers: Sageworks, Benjamin Mordecai, Jujamcyn Theaters, 52nd Street Productions, Spring Sirkin, Peggy Hill, Manhattan Theatre Club, Kardana-Swinsky Productions"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311851-2001-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 2001
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "David Gallo"
+    recipient_type: "person"
+    person_id: "21753"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2001
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2001
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Charles Brown"
+    recipient_type: "person"
+    person_id: "16013"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2001
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Leslie Uggams"
+    recipient_type: "person"
+    person_id: "66785"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Viola Davis"
+    recipient_type: "person"
+    person_id: "107543"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
+  - id: "playbill-311851-2001-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2001
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "King Hedley II"
+    production_ids:
+      - "bway-311851"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-hedley-ii-virginia-theatre-vault-0000005232"
 source_material:
   work: null
   author: null
@@ -458,6 +563,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -624,9 +732,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 4 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Play) | Brian Stokes Mitchell | nominated |
 | 2001 | Actress (Play) | Leslie Uggams | nominated |
@@ -634,8 +742,15 @@ Tony Awards: 1 win, 5 nominations.
 | 2001 | Actress (Featured Role – Play) | Viola Davis | won |
 | 2001 | Director (Play) | Marion McClinton | nominated |
 | 2001 | Play | King Hedley II | nominated |
+| 2001 | Outstanding Set Design for a Play | David Gallo | nominated |
+| 2001 | Outstanding Featured Actress in a Play | Viola Davis | won |
+| 2001 | Outstanding Featured Actor in a Play | Charles Brown | won |
+| 2001 | Outstanding Actor in a Play | Brian Stokes Mitchell | nominated |
+| 2001 | Outstanding Actress in a Play | Leslie Uggams | nominated |
+| 2001 | Outstanding Actress in a Play | Viola Davis | won |
+| 2001 | Outstanding Actor in a Play | Brian Stokes Mitchell | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -658,3 +773,4 @@ No plot summary recorded.
 - `wikipedia` — [King Hedley II](https://en.wikipedia.org/wiki/King_Hedley_II) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

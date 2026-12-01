@@ -1008,7 +1008,82 @@ wikipedia:
   summary: "A Tale of Two Cities is a musical with book, music and lyrics by Jill Santoriello based on the 1859 novel of the same name by Charles Dickens.\nAfter tryouts at the Asolo Repertory Theatre in Sarasota, Florida, in October and November 2007, the show opened on Broadway on September 18, 2008, following previews that began on August 19 at the Al Hirschfeld Theatre.  The musical closed on November 9, 2008, after a run of 60 performances and 33 previews. The show received the 2009 Outer Critics Circle Award nomination for Outstanding New Musical for its Broadway run. James Barbour  received a 2009 Drama Desk Award nomination for his performance as Sydney Carton."
   plot: "The musical opens with Lucie Manette as a child, en route from France to England.  She is delivered by Mr. Jarvis Lorry, an employee of Tellson's Bank to the home of Miss Pross, who had been nanny to Lucie's now-deceased mother. Later, Mr. Lorry returns to the Pross household to tell the now-adult Lucie that her father, Dr. Alex Manette, has been found alive in the Bastille after 17 years (Prologue: The Shadows of the Night).\n\nDr. Manette, Lucie and Lorry set sail for England and meet Charles Darnay. Upon arriving, Darnay is arrested as a spy as he is discovered in possession of papers showing British troop placements.  It is later found that the papers were dropped by John Barsad, henchman of Darnay's uncle, the Marquis St. Evermonde's (Dover). Lucie requests that Mr. Lorry arrange for a lawyer to defend Darnay in exchange for the kindness he has shown her and her father during their journey and Lorry agrees.\nWe are then taken to the law office of Mr. Stryver and Sydney Carton - who arrives clearly intoxicated (The Way it Ought to Be - London). Carton decides with his friend, grave robber Jerry Cruncher, to attempt to blackmail Barsad by visiting several local taverns (No Honest Way). The next day, the trial commences (The Trial).  Darnay is acquitted after the blackmail attempt  succeeds and prompts the key witness to assert that Darnay and Sydney look similar after Sydney removes his barrister's wig and robe.  The witness then admits it could have been either man-or anyone else-with those papers.\nDarnay takes Sydney and Stryver out to celebrate at a tavern that Sydney calls \"home.\" (Round and Round) After Darnay is insulted by Sydney and leaves, Sydney reflects on why he acted this way (Reflection).\nSeveral months have passed and Darnay now desires Lucie's hand but asks her father's permission first (The Promise). On Christmas Eve, Lucie attempts to convince Sydney to have supper with her and her father, but he declines; out of kindness, she invites him to dinner the following evening, which he must accept. Awakened by her kindness, Sydney realizes what he has been missing in his life (I Can't Recall).\nThe next day Darnay asks Lucie to marry him and she accepts (Now at Last). Sydney arrives and Lucie gives him his gift - a scarf. Unaware that he would be receiving one, Sydney tells Lucie to close her eyes and kisses her. Shocked, she informs him that Mr. Darnay has asked her hand in marriage. Upset - and embarrassed — Sydney leaves and reflects on the life he now cannot attain, and on the marriage and life of Darnay and Lucie together (If Dreams Came True).\nThe action then switches over to France, where the king is expected to drive his carriage past Defarge's wine shop.  Many children are very excited however near the road.  One, the son of a man named Gaspard, is killed when the Marquis St. Evremonde's carriage passes. Madame Defarge, who was unaware of what the children were waiting for, expresses disgust for the death the Marquis has caused and urges Gaspard to murder him (Out of Sight Out of Mind). Gaspard later follows the Marquis to his chateau and does so.\nDarnay receives a letter from Gabelle, a former house servant in France, and agrees to defend him in the courts and leaves (Gabelle's Letter/I Always knew). Stryver and Sydney visit the Manette household one evening and Stryver tells of the killings and other developments there. During their visit, Sydney agrees to help put Little Lucie to bed (Now I Lay Me Down To Sleep). Meanwhile, a funeral is being held for Gaspard's son (Little One). At the funeral, officers come to arrest Gaspard for murder, but Ernest Defarge tells him to remain and the revolution begins (Until Tomorrow) Darnay is arrested when it is revealed that he is the Marquis' nephew.  Lucie is devastated and turns to Sydney for guidance as Darnay left without explanation or revealing his true identity.\n\nAct 2 opens with the storming of the Bastille. The Defarges have found the notes left by Dr. …"
   awards_text: "Drama Desk Award (2009)\nOutstanding Actor in a Musical (Nomination) - James Barbour\nOutstanding Orchestrations (Nomination) - Edward B. Kessel\nOutstanding Lighting Design in a Musical (Nomination) - Richard Pilbrow\nOuter Critics Circle Award (2009)\nOutstanding New Musical (Nomination)\nOutstanding Actor in a Musical (Nomination) - James Barbour\nSarasota Magazine Theatre Awards (2008)\nBest Musical (WIN)\nBest Costume Design (WIN) - David Zinn\nBest Set Design (WIN) - Tony Walton\nBest Lighting Design (WIN) - Richard Pilbrow\nBest Music Direction (WIN) - Jerry Steichen\nBest Choreography (WIN) - Warren Carlyle\nBest Direction (WIN) - Michael Donald Edwards\nBest Supporting Actress (WIN) - Natalie Toro\nBest Supporting Actor (WIN) - Nick Wyman\nBest Actor (WIN-Tie) - James Barbour\nBest Actress (Nomination) - Jessica Rush\nBest Supporting Actor (Nomination) - Joe Cassidy\nFlorida's Curtain Call Awards (2008)\nBest Musical (WIN)\nBest Featured Actor in a Musical - Nick Wyman (WIN)\nBroadwayWorld Fan-Choice Awards (2009)\nBest Featured Actress in a Musical (Nomination) - Natalie Toro (Runner-Up)\nBest Leading Actor in a Musical (Nomination) - James Barbour (Runner-Up)\nBest Leading Actress in a Musical (Nomination) - Brandi Burkhardt\nBest Lighting Design (Nomination) - Richard Pilbrow\nBest Costume Design (Nomination) - David Zinn (Runner-Up)\nBest Orchestrations (Nomination) - Edward B. Kessel\nBest Scenic Design (Nomination) - Tony Walton (Runner-Up)"
-awards: []
+awards:
+  - id: "playbill-311605-2009-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2009
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Edward B. Kessel"
+    recipient_type: "person"
+    person_id: "pbp-edwardbkessel"
+    productions:
+      - "A Tale of Two Cities"
+    production_ids:
+      - "bway-311605"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
+  - id: "playbill-311605-2009-outstanding-lighting-design-for-a-musical-00"
+    award: "Outstanding Lighting Design for a Musical"
+    year: 2009
+    category: "Outstanding Lighting Design for a Musical"
+    result: "nominated"
+    recipient: "Richard Pilbrow"
+    recipient_type: "person"
+    person_id: "93041"
+    productions:
+      - "A Tale of Two Cities"
+    production_ids:
+      - "bway-311605"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
+  - id: "playbill-311605-2009-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2009
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Barbour"
+    recipient_type: "person"
+    person_id: "51196"
+    productions:
+      - "A Tale of Two Cities"
+    production_ids:
+      - "bway-311605"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
+  - id: "playbill-311605-2009-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2009
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "James Barbour"
+    recipient_type: "person"
+    person_id: "51196"
+    productions:
+      - "A Tale of Two Cities"
+    production_ids:
+      - "bway-311605"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
+  - id: "playbill-311605-2009-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2009
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "A Tale of Two Cities"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "A Tale of Two Cities"
+    production_ids:
+      - "bway-311605"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/a-tale-of-two-cities-al-hirschfeld-theatre-vault-0000008202"
 source_material:
   work: null
   author: null
@@ -1019,7 +1094,6 @@ gaps:
   - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -1036,6 +1110,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # A Tale of Two Cities
@@ -1345,7 +1422,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 5 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2009 | Outstanding Orchestrations | Edward B. Kessel | nominated |
+| 2009 | Outstanding Lighting Design for a Musical | Richard Pilbrow | nominated |
+| 2009 | Outstanding Actor in a Musical | James Barbour | nominated |
+| 2009 | Outstanding Actor in a Musical | James Barbour | nominated |
+| 2009 | Outstanding New Broadway Musical | A Tale of Two Cities | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1370,10 +1457,10 @@ Act 2 opens with the storming of the Bastille. The Defarges have found the notes
 - Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [A Tale of Two Cities (musical)](https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -223,6 +223,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-321695-1972-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1972
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
+  - id: "playbill-321695-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
+  - id: "playbill-321695-1972-special-citation-00"
+    award: "Special Citation"
+    year: 1972
+    category: "Special Citation"
+    result: "won"
+    recipient: "Harold Pinter"
+    recipient_type: "person"
+    person_id: "43398"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
+  - id: "playbill-321695-1972-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1972
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Rosemary Harris"
+    recipient_type: "person"
+    person_id: "96280"
+    productions:
+      - "Old Times"
+    production_ids:
+      - "bway-321695"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/old-times-billy-rose-theatre-vault-0000002740"
 source_material:
   work: null
   author: null
@@ -251,6 +311,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -365,17 +428,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actress (Play) | Rosemary Harris | nominated |
 | 1972 | Director (Play) | Peter Hall | nominated |
 | 1972 | Lighting Designer | John Bury | nominated |
 | 1972 | Play | Old Times | nominated |
 | 1972 | Scenic Designer | John Bury | nominated |
+| 1972 | Outstanding Director | Peter Hall | won |
+| 1972 | Outstanding Performance | Rosemary Harris | won |
+| 1972 | Special Citation | Harold Pinter | won |
+| 1972 | Outstanding Actress in a Play | Rosemary Harris | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -403,3 +470,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Old Times](https://en.wikipedia.org/wiki/Old_Times) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

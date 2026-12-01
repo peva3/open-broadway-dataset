@@ -861,6 +861,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330276-2013-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2013
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Jim Norton"
+    recipient_type: "person"
+    person_id: "55529"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2013
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-sound-design-of-a-musical-00"
+    award: "Outstanding Sound Design of a Musical"
+    year: 2013
+    category: "Outstanding Sound Design of a Musical"
+    result: "won"
+    recipient: "Tony Meola"
+    recipient_type: "person"
+    person_id: "105935"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2013
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2013
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Stephanie J. Block"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Andy Karl"
+    recipient_type: "person"
+    person_id: "4877"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jessie Mueller"
+    recipient_type: "person"
+    person_id: "55282"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2013
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2013
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2013
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Will Chase"
+    recipient_type: "person"
+    person_id: "109934"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2013
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Mystery of Edwin Drood"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
+  - id: "playbill-330276-2013-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2013
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "The Mystery of Edwin Drood"
+    production_ids:
+      - "bway-330276"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-mystery-of-edwin-drood-studio-54-vault-0000013878"
 source_material:
   work: null
   author: null
@@ -887,6 +1067,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1128,17 +1311,29 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 16 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Musical) | Stephanie J. Block | nominated |
 | 2013 | Actor (Featured Role – Musical) | Will Chase | nominated |
 | 2013 | Director (Musical) | Scott Ellis | nominated |
 | 2013 | Revival (Musical) | The Mystery of Edwin Drood | nominated |
 | 2013 | Scenic Design (Musical) | Anna Louizos | nominated |
+| 2013 | Outstanding Actor in a Musical | Jim Norton | nominated |
+| 2013 | Outstanding Set Design | Anna Louizos | nominated |
+| 2013 | Outstanding Sound Design of a Musical | Tony Meola | won |
+| 2013 | Outstanding Revival of a Musical | The Mystery of Edwin Drood | nominated |
+| 2013 | Outstanding Actress in a Musical | Stephanie J. Block | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | Andy Karl | nominated |
+| 2013 | Outstanding Featured Actress in a Musical | Jessie Mueller | nominated |
+| 2013 | Distinguished Revival of a Musical | The Mystery of Edwin Drood | nominated |
+| 2013 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2013 | Outstanding Featured Actor in a Musical | Will Chase | nominated |
+| 2013 | Outstanding Revival of a Musical | The Mystery of Edwin Drood | nominated |
+| 2013 | Outstanding Director of a Musical | Scott Ellis | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1159,3 +1354,4 @@ The following synopsis represents one particular version of the plot, though lic
 - `wikipedia` — [The Mystery of Edwin Drood (musical)](https://en.wikipedia.org/wiki/The_Mystery_of_Edwin_Drood_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

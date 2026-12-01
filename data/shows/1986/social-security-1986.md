@@ -530,7 +530,37 @@ wikipedia:
   summary: "Social Security is a play by Andrew Bergman.\nThe lives of trendy Manhattan art gallery owners Barbara and David Kahn are upended when her Mineola housewife sister Trudy deposits their eccentric mother Sophie on the couple's doorstep while she and her husband Martin head to Buffalo to rescue their sexually precocious college student daughter from a menage a trois with two men. Barbara and David introduce Sophie to suave nonagenarian artist Maurice Koenig, who offers to paint her portrait and soon begins to brighten her life in ways she never expected in her twilight years.\nAfter twenty-six previews, the Broadway production, directed by Mike Nichols, opened on April 17, 1986, at the Ethel Barrymore Theatre, where it ran for 388 performances. The cast included Marlo Thomas as Barbara, Ron Silver as David, Joanna Gleason as Trudy, Olympia Dukakis as Sophie, Stefan Schnabel as Maurice, and Kenneth Welsh as Martin. Later in the run, Marilu Henner and Cliff Gorman assumed the roles of Barbara and David. Valerie Harper was originally hired to replace Marlo Thomas, but Harper quit during rehearsals and was replaced by Henner.\nDrama Desk Awards went to Gleason for Outstanding Featured …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323887-1986-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1986
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "Social Security"
+    production_ids:
+      - "bway-323887"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/social-security-ethel-barrymore-theatre-vault-0000004313"
+  - id: "playbill-323887-1986-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1986
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Social Security"
+    production_ids:
+      - "bway-323887"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/social-security-ethel-barrymore-theatre-vault-0000004313"
 source_material:
   work: null
   author: null
@@ -542,7 +572,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -559,6 +588,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Social Security
@@ -722,7 +754,14 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 2 wins, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1986 | Outstanding Featured Actress in a Play | Joanna Gleason | won |
+| 1986 | Outstanding Set Design | Tony Walton | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -738,10 +777,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Social Security (play)](https://en.wikipedia.org/wiki/Social_Security_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

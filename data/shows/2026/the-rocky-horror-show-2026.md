@@ -674,7 +674,232 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-choreography-in-a-broadway-show-00"
+    award: "Outstanding Choreography in a Broadway Show"
+    year: 2026
+    category: "Outstanding Choreography in a Broadway Show"
+    result: "nominated"
+    recipient: "Ani Taj"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2026
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2026
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Alberto “Albee” Alvarado"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-costume-design-of-a-musical-00"
+    award: "Outstanding Costume Design of a Musical"
+    year: 2026
+    category: "Outstanding Costume Design of a Musical"
+    result: "nominated"
+    recipient: "David Israel Reynoso"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-scenic-design-of-a-musical-00"
+    award: "Outstanding Scenic Design of a Musical"
+    year: 2026
+    category: "Outstanding Scenic Design of a Musical"
+    result: "nominated"
+    recipient: "dots"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-featured-performance-in-a-musical-00"
+    award: "Outstanding Featured Performance in a Musical"
+    year: 2026
+    category: "Outstanding Featured Performance in a Musical"
+    result: "nominated"
+    recipient: "Stephanie Hsu"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-lead-performance-in-a-musical-00"
+    award: "Outstanding Lead Performance in a Musical"
+    year: 2026
+    category: "Outstanding Lead Performance in a Musical"
+    result: "nominated"
+    recipient: "Luke Evans"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2026
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Rocky Horror Show"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Stephanie Hsu"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Luke Evans"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-direction-of-a-musical-00"
+    award: "Outstanding Direction of a Musical"
+    year: 2026
+    category: "Outstanding Direction of a Musical"
+    result: "nominated"
+    recipient: "Sam Pinkleton"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-featured-performer-in-a-broadway-musical-00"
+    award: "Outstanding Featured Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Featured Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Andrew Durand"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-lead-performer-in-a-broadway-musical-00"
+    award: "Outstanding Lead Performer in a Broadway Musical"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Musical"
+    result: "nominated"
+    recipient: "Luke Evans"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
+  - id: "playbill-pb-therockyhorrorshow-2026-03-29-2026-outstanding-broadway-or-off-broadway-debut-performance-00"
+    award: "Outstanding Broadway or Off-Broadway Debut Performance"
+    year: 2026
+    category: "Outstanding Broadway or Off-Broadway Debut Performance"
+    result: "won"
+    recipient: "Luke Evans"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "The Rocky Horror Show"
+    production_ids:
+      - "pb-therockyhorrorshow-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rocky-horror-show-broadway-studio-54-2026"
 source_material:
   work: null
   author: null
@@ -688,7 +913,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -700,6 +924,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Rocky Horror Show
@@ -898,7 +1125,27 @@ The full weekly series is embedded in `box_office.weekly` in the front matter.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 14 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2026 | Outstanding Choreography in a Broadway Show | Ani Taj | nominated |
+| 2026 | Outstanding Ensemble in a Broadway Show | The Rocky Horror Show | nominated |
+| 2026 | Outstanding Wig and Hair Design | Alberto “Albee” Alvarado | nominated |
+| 2026 | Outstanding Costume Design of a Musical | David Israel Reynoso | nominated |
+| 2026 | Outstanding Scenic Design of a Musical | dots | nominated |
+| 2026 | Outstanding Featured Performance in a Musical | Stephanie Hsu | nominated |
+| 2026 | Outstanding Lead Performance in a Musical | Luke Evans | nominated |
+| 2026 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
+| 2026 | Outstanding Revival of a Musical | The Rocky Horror Show | nominated |
+| 2026 | Distinguished Performance | Stephanie Hsu | nominated |
+| 2026 | Distinguished Performance | Luke Evans | nominated |
+| 2026 | Outstanding Direction of a Musical | Sam Pinkleton | nominated |
+| 2026 | Outstanding Featured Performer in a Broadway Musical | Andrew Durand | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Musical | Luke Evans | nominated |
+| 2026 | Outstanding Broadway or Off-Broadway Debut Performance | Luke Evans | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -914,7 +1161,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -924,3 +1170,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

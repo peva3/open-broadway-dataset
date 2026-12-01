@@ -705,6 +705,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Condola Rashad"
+    recipient_type: "person"
+    person_id: "19425"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2013
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Cicely Tyson"
+    recipient_type: "person"
+    person_id: "18256"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Trip to Bountiful"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2013
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Trip to Bountiful"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Michael Wilson"
+    recipient_type: "person"
+    person_id: "79298"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2013
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Trip to Bountiful"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Vanessa Williams"
+    recipient_type: "person"
+    person_id: "106717"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
+  - id: "playbill-330606-2013-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2013
+    category: "Outstanding Actress in a Play"
+    result: "won"
+    recipient: "Cicely Tyson"
+    recipient_type: "person"
+    person_id: "18256"
+    productions:
+      - "The Trip to Bountiful"
+    production_ids:
+      - "bway-330606"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-trip-to-bountiful-stephen-sondheim-theatre-vault-0000013990"
 source_material:
   work: null
   author: null
@@ -732,6 +852,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -927,16 +1050,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 3 nominations.
+Awards: 3 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actress (Play) | Cicely Tyson | won |
 | 2013 | Actress (Featured Role – Play) | Condola Rashad | nominated |
 | 2013 | Revival (Play) | The Trip to Bountiful | nominated |
 | 2013 | Sound Design (Play) | John Gromada | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Condola Rashad | nominated |
+| 2013 | Outstanding Actress in a Play | Cicely Tyson | won |
+| 2013 | Outstanding Revival of a Play | The Trip to Bountiful | nominated |
+| 2013 | Distinguished Revival of a Play | The Trip to Bountiful | nominated |
+| 2013 | Outstanding Director of a Play | Michael Wilson | nominated |
+| 2013 | Outstanding Revival of a Play | The Trip to Bountiful | nominated |
+| 2013 | Outstanding Featured Actress in a Play | Vanessa Williams | nominated |
+| 2013 | Outstanding Actress in a Play | Cicely Tyson | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -958,3 +1089,4 @@ No plot summary recorded.
 - `wikipedia` — [The Trip to Bountiful (play)](https://en.wikipedia.org/wiki/The_Trip_to_Bountiful_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

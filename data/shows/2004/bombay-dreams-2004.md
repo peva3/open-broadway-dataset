@@ -1280,6 +1280,171 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3643-2004-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2004
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2004
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Mark Thompson"
+    recipient_type: "person"
+    person_id: "74821"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2004
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Paul Bogaev"
+    recipient_type: "person"
+    person_id: "87468"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Anthony Van Laast"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Farah Khan"
+    recipient_type: "person"
+    person_id: "pbp-farahkhan"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2004
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Bombay Dreams"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Anthony Van Laast"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 2004
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Farah Khan"
+    recipient_type: "person"
+    person_id: "pbp-farahkhan"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2004
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Bombay Dreams"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ayesha Dharker"
+    recipient_type: "person"
+    person_id: "7872"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
+  - id: "playbill-3643-2004-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Sriram Ganesan"
+    recipient_type: "person"
+    person_id: "100721"
+    productions:
+      - "Bombay Dreams"
+    production_ids:
+      - "bway-3643"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bombay-dreams-broadway-theatre-vault-0000012251"
 source_material:
   work: null
   author: null
@@ -1306,6 +1471,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1631,15 +1799,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Choreographer | Anthony Van Laast and Farah Khan | nominated |
 | 2004 | Costume Designer | Mark Thompson | nominated |
 | 2004 | Orchestrations | Paul Bogaev | nominated |
+| 2004 | Outstanding Set Design for a Musical | Mark Thompson | nominated |
+| 2004 | Outstanding Costume Design | Mark Thompson | nominated |
+| 2004 | Outstanding Orchestrations | Paul Bogaev | nominated |
+| 2004 | Outstanding Choreography | Anthony Van Laast | nominated |
+| 2004 | Outstanding Choreography | Farah Khan | nominated |
+| 2004 | Distinguished Production of a Musical | Bombay Dreams | nominated |
+| 2004 | Outstanding Choreography | Anthony Van Laast | nominated |
+| 2004 | Outstanding Choreography | Farah Khan | nominated |
+| 2004 | Outstanding New Broadway Musical | Bombay Dreams | nominated |
+| 2004 | Outstanding Featured Actress in a Musical | Ayesha Dharker | nominated |
+| 2004 | Outstanding Featured Actor in a Musical | Sriram Ganesan | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1661,3 +1840,4 @@ The story also deals with the change of name from Bombay to Mumbai and the ident
 - `wikipedia` — [Bombay Dreams](https://en.wikipedia.org/wiki/Bombay_Dreams) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

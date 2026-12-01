@@ -493,6 +493,51 @@ awards:
     note: "Author: Martin McDonagh; Producers: Randall L. Wreghitt, Dede Harris, Atlantic Theater Company, David Lehrer, Harriet Newman Leve & Ron Nicynski, Zavelson Meyrelles Greiner Group, Mort Swinsky & Redfern Goldman Productions, Ruth Hendel"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2006/category/any/show/any/"
+  - id: "playbill-11427-2006-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2006
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Martin McDonagh"
+    recipient_type: "person"
+    person_id: "75316"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-of-inishmore-lyceum-theatre-vault-0000007085"
+  - id: "playbill-11427-2006-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2006
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Lieutenant of Inishmore"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-of-inishmore-lyceum-theatre-vault-0000007085"
+  - id: "playbill-11427-2006-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2006
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "David Wilmot"
+    recipient_type: "person"
+    person_id: "22423"
+    productions:
+      - "The Lieutenant of Inishmore"
+    production_ids:
+      - "bway-11427"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-lieutenant-of-inishmore-lyceum-theatre-vault-0000007085"
 source_material:
   work: null
   author: null
@@ -520,6 +565,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -699,17 +747,20 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2006 | Actor (Play) | David Wilmot | nominated |
 | 2006 | Actor (Featured Role – Play) | Domhnall Gleeson | nominated |
 | 2006 | Actress (Featured Role – Play) | Alison Pill | nominated |
 | 2006 | Director (Play) | Wilson Milam | nominated |
 | 2006 | Play | The Lieutenant of Inishmore | nominated |
+| 2006 | Outstanding Play | Martin McDonagh | nominated |
+| 2006 | Outstanding New Broadway Play | The Lieutenant of Inishmore | nominated |
+| 2006 | Theatre World Award | David Wilmot | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -731,3 +782,4 @@ In Ireland in 1993, the Northern Ireland peace process is taking its faltering f
 - `wikipedia` — [The Lieutenant of Inishmore](https://en.wikipedia.org/wiki/The_Lieutenant_of_Inishmore) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

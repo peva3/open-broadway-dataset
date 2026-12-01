@@ -942,6 +942,141 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330767-2014-outstanding-male-dancer-in-a-broadway-show-00"
+    award: "Outstanding Male Dancer in a Broadway Show"
+    year: 2014
+    category: "Outstanding Male Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Neil Patrick Harris"
+    recipient_type: "person"
+    person_id: "84158"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Hedwig and the Angry Inch"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2014
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Neil Patrick Harris"
+    recipient_type: "person"
+    person_id: "84158"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2014
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Michael Mayer"
+    recipient_type: "person"
+    person_id: "78949"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2014
+    category: "Distinguished Revival of a Musical"
+    result: "won"
+    recipient: "Hedwig and the Angry Inch"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2014
+    category: "Distinguished Performance"
+    result: "won"
+    recipient: "Neil Patrick Harris"
+    recipient_type: "person"
+    person_id: "84158"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2014
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Hedwig and the Angry Inch"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2014
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Neil Patrick Harris"
+    recipient_type: "person"
+    person_id: "84158"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
+  - id: "playbill-330767-2014-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2014
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Kevin Adams"
+    recipient_type: "person"
+    person_id: "63579"
+    productions:
+      - "Hedwig and the Angry Inch"
+    production_ids:
+      - "bway-330767"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/hedwig-and-the-angry-inch-belasco-theatre-vault-0000014041"
 source_material:
   work: null
   author: null
@@ -969,6 +1104,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1167,9 +1305,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 10 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Musical) | Neil Patrick Harris | won |
 | 2014 | Actress (Featured Role – Musical) | Lena Hall | won |
@@ -1179,8 +1317,17 @@ Tony Awards: 4 wins, 4 nominations.
 | 2014 | Revival (Musical) | Hedwig and the Angry Inch | won |
 | 2014 | Scenic Design (Musical) | Julian Crouch | nominated |
 | 2014 | Sound Design (Musical) | Tim O'Heir | nominated |
+| 2014 | Outstanding Male Dancer in a Broadway Show | Neil Patrick Harris | nominated |
+| 2014 | Outstanding Revival of a Musical | Hedwig and the Angry Inch | won |
+| 2014 | Outstanding Actor in a Musical | Neil Patrick Harris | won |
+| 2014 | Outstanding Director of a Musical | Michael Mayer | nominated |
+| 2014 | Distinguished Revival of a Musical | Hedwig and the Angry Inch | won |
+| 2014 | Distinguished Performance | Neil Patrick Harris | won |
+| 2014 | Outstanding Revival of a Musical | Hedwig and the Angry Inch | won |
+| 2014 | Outstanding Actor in a Musical | Neil Patrick Harris | nominated |
+| 2014 | Outstanding Lighting Design | Kevin Adams | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1208,3 +1355,4 @@ Hedwig grows more erratic and unstable as the evening progresses, …
 - `wikipedia` — [Hedwig and the Angry Inch (musical)](https://en.wikipedia.org/wiki/Hedwig_and_the_Angry_Inch_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1164,6 +1164,291 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-4892-1990-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1990
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Maury Yeston"
+    recipient_type: "person"
+    person_id: "77278"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-music-01"
+    award: "Outstanding Music"
+    year: 1990
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Robert Wright"
+    recipient_type: "person"
+    person_id: "95018"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-music-02"
+    award: "Outstanding Music"
+    year: 1990
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "George Forrest"
+    recipient_type: "person"
+    person_id: "38737"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1990
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1990
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1990
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Maury Yeston"
+    recipient_type: "person"
+    person_id: "77278"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 1990
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Robert Wright"
+    recipient_type: "person"
+    person_id: "95018"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-lyrics-02"
+    award: "Outstanding Lyrics"
+    year: 1990
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "George Forrest"
+    recipient_type: "person"
+    person_id: "38737"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1990
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Peter Matz"
+    recipient_type: "person"
+    person_id: "89326"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1990
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1990
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1990
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Grand Hotel"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Carroll"
+    recipient_type: "person"
+    person_id: "21604"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael Jeter"
+    recipient_type: "person"
+    person_id: "78815"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1990
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jane Krakowski"
+    recipient_type: "person"
+    person_id: "52646"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1990
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1990
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Michael Jeter"
+    recipient_type: "person"
+    person_id: "78815"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1990
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Grand Hotel"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
+  - id: "playbill-4892-1990-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1990
+    category: "Outstanding Director"
+    result: "nominated"
+    recipient: "Tommy Tune"
+    recipient_type: "person"
+    person_id: "105772"
+    productions:
+      - "Grand Hotel"
+    production_ids:
+      - "bway-4892"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/grand-hotel-martin-beck-theatre-vault-0000008218"
 source_material:
   work: null
   author: null
@@ -1191,6 +1476,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1478,9 +1766,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 7 nominations.
+Awards: 11 wins, 20 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Actor (Musical) | David Carroll | nominated |
 | 1990 | Actress (Musical) | Liliane Montevecchi | nominated |
@@ -1494,8 +1782,27 @@ Tony Awards: 5 wins, 7 nominations.
 | 1990 | Musical | Grand Hotel, The Musical | nominated |
 | 1990 | Original Musical Score | Grand Hotel, The Musical | nominated |
 | 1990 | Scenic Designer | Tony Walton | nominated |
+| 1990 | Outstanding Music | Maury Yeston | nominated |
+| 1990 | Outstanding Music | Robert Wright | nominated |
+| 1990 | Outstanding Music | George Forrest | nominated |
+| 1990 | Outstanding Costume Design | Santo Loquasto | won |
+| 1990 | Outstanding Lighting Design | Jules Fisher | won |
+| 1990 | Outstanding Lyrics | Maury Yeston | nominated |
+| 1990 | Outstanding Lyrics | Robert Wright | nominated |
+| 1990 | Outstanding Lyrics | George Forrest | nominated |
+| 1990 | Outstanding Orchestrations | Peter Matz | nominated |
+| 1990 | Outstanding Set Design | Tony Walton | nominated |
+| 1990 | Outstanding Choreography | Tommy Tune | won |
+| 1990 | Outstanding Musical | Grand Hotel | nominated |
+| 1990 | Outstanding Actor in a Musical | David Carroll | nominated |
+| 1990 | Outstanding Featured Actor in a Musical | Michael Jeter | won |
+| 1990 | Outstanding Featured Actress in a Musical | Jane Krakowski | nominated |
+| 1990 | Outstanding Director of a Musical | Tommy Tune | won |
+| 1990 | Outstanding Actor in a Musical | Michael Jeter | won |
+| 1990 | Outstanding New Broadway Musical | Grand Hotel | nominated |
+| 1990 | Outstanding Director | Tommy Tune | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1520,3 +1827,4 @@ Otto offers to take Flaemmchen to Paris; he has plenty of money now, so they can
 - `wikipedia` — [Grand Hotel (musical)](https://en.wikipedia.org/wiki/Grand_Hotel_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

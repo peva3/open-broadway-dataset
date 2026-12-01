@@ -948,6 +948,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11404-2007-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2007
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Coast of Utopia (Part 3: Salvage)"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Coast of Utopia (Part 3: Salvage)"
+    production_ids:
+      - "bway-11404"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-coast-of-utopia-part-3-salvage-vivian-beaumont-theatre-vault-0000011214"
 source_material:
   work: null
   author: null
@@ -970,6 +985,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1215,9 +1233,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 7 wins, 3 nominations.
+Awards: 8 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Play) | Brí­an F. O'Byrne | nominated |
 | 2007 | Actor (Featured Role – Play) | Billy Crudup | won |
@@ -1229,8 +1247,9 @@ Tony Awards: 7 wins, 3 nominations.
 | 2007 | Lighting Design (Play) | Brian MacDevitt, Kenneth Posner, and Natasha Katz | won |
 | 2007 | Play | The Coast of Utopia | won |
 | 2007 | Scenic Design (Play) | Bob Crowley & Scott Pask | won |
+| 2007 | Outstanding New Broadway Play | The Coast of Utopia (Part 3: Salvage) | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1253,3 +1272,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

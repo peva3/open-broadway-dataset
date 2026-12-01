@@ -502,6 +502,171 @@ awards:
     note: "Music by Cy Coleman, lyrics by Michael Stewart"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Joseph Saulter"
+    recipient_type: "person"
+    person_id: "59994"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Kenneth Bichel"
+    recipient_type: "person"
+    person_id: "63285"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1977
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "I Love My Wife"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1977
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Gene Saks"
+    recipient_type: "person"
+    person_id: "38031"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1977
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "John Miller"
+    recipient_type: "person"
+    person_id: "58164"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1977
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Michael Mark"
+    recipient_type: "person"
+    person_id: "78936"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1977
+    category: "Outstanding Actor in a Musical"
+    result: "won"
+    recipient: "Lenny Baker"
+    recipient_type: "person"
+    person_id: "65976"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-best-musical-00"
+    award: "Best Musical"
+    year: 1977
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Cy Coleman"
+    recipient_type: "person"
+    person_id: "20159"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-best-musical-01"
+    award: "Best Musical"
+    year: 1977
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Michael Stewart"
+    recipient_type: "person"
+    person_id: "79207"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
+  - id: "playbill-5182-1977-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1977
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joanna Gleason"
+    recipient_type: "person"
+    person_id: "56082"
+    productions:
+      - "I Love My Wife"
+    production_ids:
+      - "bway-5182"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/i-love-my-wife-ethel-barrymore-theatre-vault-0000004322"
 source_material:
   work: null
   author: null
@@ -528,6 +693,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -714,9 +882,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 9 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Featured Role – Musical) | Lenny Baker | won |
 | 1977 | Book (Musical) | I Love My Wife | nominated |
@@ -724,8 +892,19 @@ Tony Awards: 2 wins, 4 nominations.
 | 1977 | Director (Musical) | Gene Saks | won |
 | 1977 | Musical | I Love My Wife | nominated |
 | 1977 | Original Musical Score | I Love My Wife | nominated |
+| 1977 | Outstanding Featured Actor in a Musical | Joseph Saulter | won |
+| 1977 | Outstanding Featured Actor in a Musical | Kenneth Bichel | won |
+| 1977 | Outstanding Musical | I Love My Wife | nominated |
+| 1977 | Outstanding Director of a Musical | Gene Saks | nominated |
+| 1977 | Outstanding Music | Cy Coleman | won |
+| 1977 | Outstanding Featured Actor in a Musical | John Miller | won |
+| 1977 | Outstanding Featured Actor in a Musical | Michael Mark | won |
+| 1977 | Outstanding Actor in a Musical | Lenny Baker | won |
+| 1977 | Best Musical | Cy Coleman | nominated |
+| 1977 | Best Musical | Michael Stewart | nominated |
+| 1977 | Theatre World Award | Joanna Gleason | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -750,3 +929,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [I Love My Wife](https://en.wikipedia.org/wiki/I_Love_My_Wife) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

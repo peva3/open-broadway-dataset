@@ -307,6 +307,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "playbill-323526-1971-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1971
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-school-for-wives-lyceum-theatre-vault-0000007137"
+  - id: "playbill-323526-1971-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 1971
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "The School for Wives"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-school-for-wives-lyceum-theatre-vault-0000007137"
+  - id: "playbill-323526-1971-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1971
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Joan van Ark"
+    recipient_type: "person"
+    person_id: "56067"
+    productions:
+      - "The School for Wives"
+    production_ids:
+      - "bway-323526"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-school-for-wives-lyceum-theatre-vault-0000007137"
 source_material:
   work: null
   author: null
@@ -333,6 +378,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,15 +525,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 4 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actor (Play) | Brian Bedford | won |
 | 1971 | Actress (Featured Role – Play) | Joan Van Ark | nominated |
 | 1971 | Director (Play) | Stephen Porter | nominated |
+| 1971 | Outstanding Performance | Brian Bedford | won |
+| 1971 | Special Achievement Award | The School for Wives | won |
+| 1971 | Theatre World Award | Joan van Ark | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -512,3 +563,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The School for Wives](https://en.wikipedia.org/wiki/The_School_for_Wives) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -5749,6 +5749,231 @@ awards:
     note: "Music by Alan Menken, lyrics by Howard Ashman and Tim Rice"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1994/category/any/show/any/"
+  - id: "playbill-3409-1994-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1994
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Matt West"
+    recipient_type: "person"
+    person_id: "76641"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1994
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Howard Ashman"
+    recipient_type: "person"
+    person_id: "47350"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 1994
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Tim Rice"
+    recipient_type: "person"
+    person_id: "104990"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1994
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Alan Menken"
+    recipient_type: "person"
+    person_id: "1880"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 1994
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "T. Richard Fitzgerald"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-special-effects-00"
+    award: "Outstanding Special Effects"
+    year: 1994
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "Jim Steinmeyer"
+    recipient_type: "person"
+    person_id: "55566"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-special-effects-01"
+    award: "Outstanding Special Effects"
+    year: 1994
+    category: "Outstanding Special Effects"
+    result: "nominated"
+    recipient: "John Gaughan"
+    recipient_type: "person"
+    person_id: "pbp-johngaughan"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-supporting-actor-in-a-musical-00"
+    award: "Outstanding Supporting Actor in a Musical"
+    year: 1994
+    category: "Outstanding Supporting Actor in a Musical"
+    result: "nominated"
+    recipient: "Burke Moses"
+    recipient_type: "person"
+    person_id: "13499"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1994
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1994
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Danny Troob"
+    recipient_type: "person"
+    person_id: "21214"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1994
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1994
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Terrence Mann"
+    recipient_type: "person"
+    person_id: "103492"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1994
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Susan Egan"
+    recipient_type: "person"
+    person_id: "102079"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1994
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Beauty and the Beast"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
+  - id: "playbill-3409-1994-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1994
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Burke Moses"
+    recipient_type: "person"
+    person_id: "13499"
+    productions:
+      - "Beauty and the Beast"
+    production_ids:
+      - "bway-3409"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/beauty-and-the-beast-palace-theatre-vault-0000009145"
 source_material:
   work: null
   author: null
@@ -5776,6 +6001,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -6314,9 +6542,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 8 nominations.
+Awards: 2 wins, 22 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1994 | Actor (Musical) | Terrence Mann | nominated |
 | 1994 | Actress (Musical) | Susan Egan | nominated |
@@ -6327,8 +6555,23 @@ Tony Awards: 1 win, 8 nominations.
 | 1994 | Lighting Designer | Natasha Katz | nominated |
 | 1994 | Musical | Beauty and the Beast | nominated |
 | 1994 | Original Musical Score | Beauty and the Beast | nominated |
+| 1994 | Outstanding Choreography | Matt West | nominated |
+| 1994 | Outstanding Lyrics | Howard Ashman | nominated |
+| 1994 | Outstanding Lyrics | Tim Rice | nominated |
+| 1994 | Outstanding Music | Alan Menken | nominated |
+| 1994 | Outstanding Sound Design | T. Richard Fitzgerald | nominated |
+| 1994 | Outstanding Special Effects | Jim Steinmeyer | nominated |
+| 1994 | Outstanding Special Effects | John Gaughan | nominated |
+| 1994 | Outstanding Supporting Actor in a Musical | Burke Moses | nominated |
+| 1994 | Outstanding Musical | Beauty and the Beast | nominated |
+| 1994 | Outstanding Orchestrations | Danny Troob | nominated |
+| 1994 | Outstanding Orchestrations | Beauty and the Beast | nominated |
+| 1994 | Outstanding Actor in a Musical | Terrence Mann | nominated |
+| 1994 | Outstanding Actress in a Musical | Susan Egan | nominated |
+| 1994 | Outstanding New Broadway Musical | Beauty and the Beast | nominated |
+| 1994 | Theatre World Award | Burke Moses | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -6354,3 +6597,4 @@ After dinner, Belle gets a tour of the castle courtesy of Cogsworth and Lumière
 - `wikipedia` — [Beauty and the Beast (musical)](https://en.wikipedia.org/wiki/Beauty_and_the_Beast_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

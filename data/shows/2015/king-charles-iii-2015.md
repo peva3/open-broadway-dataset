@@ -483,6 +483,111 @@ awards:
     note: "Author: Mike Bartlett Producers: Stuart Thompson, Sonia Friedman Productions, Almeida Theatre, Robert G. Bartner, Norman Tulchin, Lee Dean & Charles Diamond, Scott M. Delman, Ruth Hendel, Stephanie P. McClelland, Jon B. Platt, Scott Rudin, Richard Winkler, Zeilinger Productions, The Shubert Organization"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331278-2016-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2016
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Mike Bartlett"
+    recipient_type: "person"
+    person_id: "pbp-mikebartlett"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2016
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tim Pigott-Smith"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2016
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "King Charles III"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2016
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Tom Scutt"
+    recipient_type: "person"
+    person_id: "105605"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2016
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Rupert Goold"
+    recipient_type: "person"
+    person_id: "96875"
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
+  - id: "playbill-331278-2016-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2016
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "King Charles III"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "King Charles III"
+    production_ids:
+      - "bway-331278"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/king-charles-iii-music-box-theatre-vault-0000014116"
 source_material:
   work: null
   author: null
@@ -509,6 +614,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -680,17 +788,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Actor (Play) | Tim Pigott-Smith | nominated |
 | 2016 | Actor (Featured Role – Play) | Richard Goulding | nominated |
 | 2016 | Costume Design (Play) | Tom Scutt | nominated |
 | 2016 | Director (Play) | Rupert Goold | nominated |
 | 2016 | Play | King Charles III | nominated |
+| 2016 | Outstanding Play | Mike Bartlett | nominated |
+| 2016 | Outstanding Actor in a Play | Tim Pigott-Smith | nominated |
+| 2016 | Outstanding Director of a Play | Rupert Goold | nominated |
+| 2016 | Distinguished Production of a Play | King Charles III | nominated |
+| 2016 | Outstanding Costume Design | Tom Scutt | nominated |
+| 2016 | Outstanding Director of a Play | Rupert Goold | nominated |
+| 2016 | Outstanding New Broadway Play | King Charles III | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -713,3 +828,4 @@ Protests begin across the country and especially in London. Charles increases th
 - `wikipedia` — [King Charles III (play)](https://en.wikipedia.org/wiki/King_Charles_III_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

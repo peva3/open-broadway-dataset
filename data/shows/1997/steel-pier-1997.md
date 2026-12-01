@@ -1173,6 +1173,351 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1997/category/any/show/any/"
+  - id: "playbill-7309-1997-outstanding-new-musical-00"
+    award: "Outstanding New Musical"
+    year: 1997
+    category: "Outstanding New Musical"
+    result: "nominated"
+    recipient: "Steel Pier"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1997
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Daniel McDonald"
+    recipient_type: "person"
+    person_id: "21004"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1997
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Michael Gibson"
+    recipient_type: "person"
+    person_id: "78695"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1997
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1997
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Wendall K. Harrington"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1997
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Steel Pier"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1997
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1997
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1997
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1997
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Scott Ellis"
+    recipient_type: "person"
+    person_id: "98960"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Peter Kaczorowski"
+    recipient_type: "person"
+    person_id: "89260"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1997
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1997
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Tony Walton"
+    recipient_type: "person"
+    person_id: "105987"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1997
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Steel Pier"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1997
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Gregory Harrison"
+    recipient_type: "person"
+    person_id: "41976"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Daniel McDonald"
+    recipient_type: "person"
+    person_id: "21004"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
+  - id: "playbill-7309-1997-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1997
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Kristin Chenoweth"
+    recipient_type: "person"
+    person_id: "64152"
+    productions:
+      - "Steel Pier"
+    production_ids:
+      - "bway-7309"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/steel-pier-richard-rodgers-theatre-vault-0000003073"
 source_material:
   work: null
   author: null
@@ -1200,6 +1545,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1498,9 +1846,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 11 nominations.
+Awards: 3 wins, 31 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1997 | Actor (Musical) | Daniel McDonald | nominated |
 | 1997 | Actress (Musical) | Karen Ziemba | nominated |
@@ -1513,8 +1861,31 @@ Tony Awards: 0 wins, 11 nominations.
 | 1997 | Orchestrations | Michael Gibson | nominated |
 | 1997 | Original Musical Score | Steel Pier | nominated |
 | 1997 | Scenic Designer | Tony Walton | nominated |
+| 1997 | Outstanding New Musical | Steel Pier | nominated |
+| 1997 | Outstanding Featured Actress in a Musical | Debra Monk | nominated |
+| 1997 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 1997 | Outstanding Choreography | Susan Stroman | nominated |
+| 1997 | Outstanding Actress in a Musical | Karen Ziemba | nominated |
+| 1997 | Outstanding Actor in a Musical | Daniel McDonald | nominated |
+| 1997 | Outstanding Orchestrations | Michael Gibson | nominated |
+| 1997 | Outstanding Set Design for a Musical | Tony Walton | nominated |
+| 1997 | Outstanding Music | John Kander | nominated |
+| 1997 | Outstanding Set Design for a Musical | Wendall K. Harrington | nominated |
+| 1997 | Distinguished Production of a Musical | Steel Pier | nominated |
+| 1997 | Outstanding Actress in a Musical | Karen Ziemba | nominated |
+| 1997 | Outstanding Lighting Design | Peter Kaczorowski | won |
+| 1997 | Outstanding Featured Actress in a Musical | Debra Monk | nominated |
+| 1997 | Outstanding Director of a Musical | Scott Ellis | nominated |
+| 1997 | Outstanding Costume Design | Peter Kaczorowski | nominated |
+| 1997 | Outstanding Costume Design | Peter Kaczorowski | nominated |
+| 1997 | Outstanding Choreography | Susan Stroman | nominated |
+| 1997 | Outstanding Set Design | Tony Walton | nominated |
+| 1997 | Outstanding New Broadway Musical | Steel Pier | nominated |
+| 1997 | Outstanding Actor in a Musical | Gregory Harrison | nominated |
+| 1997 | Theatre World Award | Daniel McDonald | won |
+| 1997 | Theatre World Award | Kristin Chenoweth | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1545,3 +1916,4 @@ As the publicity stunt wedding approaches, Rita is drawn even closer to Bill. Du
 - `wikipedia` — [Steel Pier (musical)](https://en.wikipedia.org/wiki/Steel_Pier_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

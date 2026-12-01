@@ -186,7 +186,37 @@ wikipedia:
   summary: "In Praise of Love, originally entitled After Lydia, is the first part of a 1973 double-bill play by the English playwright Terence Rattigan (the second half being Before Dawn, a burlesque of the opera Tosca).  It was the penultimate play he wrote.\nThe play's action was loosely inspired by the relationship between the actor Rex Harrison and his actress wife Kay Kendall.  In the play, the couple are transformed into the egotistical left-wing literary critic Sebastian and his East European refugee wife Lydia.   During the Second World War, some 30 years previously, Sebastian had served in military intelligence while the part-Jewish Lydia was with the Resistance and then survived on her wits and her feminine charms; each is shown using the aptitude for deception developed then to try to protect the other from the knowledge that Lydia is suffering from a terminal illness.  Rounding out the cast are Mark, a best-selling popular novelist and a friend of Sebastian's, who has long carried a torch for Lydia, and Joey, the couple's 20-year-old son, himself an aspiring writer, who is in rebellion against his father's overbearing manner and professed Marxist views.\n\nThe plays were described by …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-321781-1975-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1975
+    category: "Outstanding New Play (Foreign)"
+    result: "nominated"
+    recipient: "In Praise of Love"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "In Praise of Love"
+    production_ids:
+      - "bway-321781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-praise-of-love-morosco-theatre-vault-0000002395"
+  - id: "playbill-321781-1975-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1975
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Peter Burnell"
+    recipient_type: "person"
+    person_id: "89051"
+    productions:
+      - "In Praise of Love"
+    production_ids:
+      - "bway-321781"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/in-praise-of-love-morosco-theatre-vault-0000002395"
 source_material:
   work: null
   author: null
@@ -200,7 +230,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -214,6 +243,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # In Praise of Love
@@ -344,7 +376,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1975 | Outstanding New Play (Foreign) | In Praise of Love | nominated |
+| 1975 | Theatre World Award | Peter Burnell | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -361,7 +400,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -369,3 +407,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [In Praise of Love (play)](https://en.wikipedia.org/wiki/In_Praise_of_Love_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

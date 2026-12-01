@@ -375,6 +375,186 @@ awards:
     note: "Produced by Elizabeth I. McCann, Nelle Nugent and Ray Larson"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1980/category/any/show/any/"
+  - id: "playbill-311828-1980-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1980
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Vivian Matalon"
+    recipient_type: "person"
+    person_id: "108185"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1980
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Lois De Banzie"
+    recipient_type: "person"
+    person_id: "68311"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1980
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "David Rounds"
+    recipient_type: "person"
+    person_id: "22222"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1980
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "William Ritman"
+    recipient_type: "person"
+    person_id: "111395"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1980
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Richard Nelson"
+    recipient_type: "person"
+    person_id: "93005"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1980
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Linda Fisher"
+    recipient_type: "person"
+    person_id: "67744"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-ensemble-performance-00"
+    award: "Outstanding Ensemble Performance"
+    year: 1980
+    category: "Outstanding Ensemble Performance"
+    result: "won"
+    recipient: "Nancy Marchand"
+    recipient_type: "person"
+    person_id: "83537"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1980
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Maureen O'Sullivan"
+    recipient_type: "person"
+    person_id: "77083"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-performance-01"
+    award: "Outstanding Performance"
+    year: 1980
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Nancy Marchand"
+    recipient_type: "person"
+    person_id: "83537"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-performance-02"
+    award: "Outstanding Performance"
+    year: 1980
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Teresa Wright"
+    recipient_type: "person"
+    person_id: "103458"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-performance-03"
+    award: "Outstanding Performance"
+    year: 1980
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Elizabeth Wilson"
+    recipient_type: "person"
+    person_id: "29809"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
+  - id: "playbill-311828-1980-outstanding-performance-04"
+    award: "Outstanding Performance"
+    year: 1980
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Lois De Banzie"
+    recipient_type: "person"
+    person_id: "68311"
+    productions:
+      - "Morning's at Seven"
+    production_ids:
+      - "bway-311828"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/mornings-at-seven-lyceum-theatre-vault-0000013054"
 source_material:
   work: null
   author: null
@@ -402,6 +582,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -552,16 +735,28 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 3 wins, 1 nomination.
+Awards: 12 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1980 | Actor (Featured Role – Play) | David Rounds | won |
 | 1980 | Actress (Featured Role – Play) | Lois de Banzie | nominated |
 | 1980 | Director (Play) | Vivian Matalon | won |
 | 1980 | Revival | Morning's at Seven | won |
+| 1980 | Outstanding Director of a Play | Vivian Matalon | won |
+| 1980 | Outstanding Featured Actress in a Play | Lois De Banzie | won |
+| 1980 | Outstanding Featured Actor in a Play | David Rounds | won |
+| 1980 | Outstanding Set Design | William Ritman | nominated |
+| 1980 | Outstanding Lighting Design | Richard Nelson | nominated |
+| 1980 | Outstanding Costume Design | Linda Fisher | nominated |
+| 1980 | Outstanding Ensemble Performance | Nancy Marchand | won |
+| 1980 | Outstanding Performance | Maureen O'Sullivan | won |
+| 1980 | Outstanding Performance | Nancy Marchand | won |
+| 1980 | Outstanding Performance | Teresa Wright | won |
+| 1980 | Outstanding Performance | Elizabeth Wilson | won |
+| 1980 | Outstanding Performance | Lois De Banzie | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -586,3 +781,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Morning's at Seven](https://en.wikipedia.org/wiki/Morning%27s_at_Seven) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

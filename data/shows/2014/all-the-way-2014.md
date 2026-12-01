@@ -665,6 +665,186 @@ awards:
     note: "Author: Robert Schenkkan Producers: Jeffrey Richards, Louise Gund, Jerry Frankel, Stephanie P. McClelland, Double Gemini Productions, Rebecca Gold, Scott M. Delman, Barbara H. Freitag, Harvey Weinstein, Gene Korf, William Berlind, Caiola Productions, Gutterman Chernoff, Jam Theatricals, Gabrielle Palitz, Cheryl Wiesenfeld, Will Trice, The Oregon Shakespeare Festival, American Repertory Theater"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2014/category/any/show/any/"
+  - id: "playbill-330820-2014-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2014
+    category: "Outstanding Sound Design of a Play"
+    result: "nominated"
+    recipient: "Paul James Prendergast"
+    recipient_type: "person"
+    person_id: "87721"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2014
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Shawn Sagady"
+    recipient_type: "person"
+    person_id: "99594"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2014
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Robert Schenkkan"
+    recipient_type: "person"
+    person_id: "94784"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2014
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Bill Rauch"
+    recipient_type: "person"
+    person_id: "11246"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Bryan Cranston"
+    recipient_type: "person"
+    person_id: "13291"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2014
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "All The Way"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-best-american-play-00"
+    award: "Best American Play"
+    year: 2014
+    category: "Best American Play"
+    result: "won"
+    recipient: "Robert Schenkkan"
+    recipient_type: "person"
+    person_id: "94784"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2014
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Bill Rauch"
+    recipient_type: "person"
+    person_id: "11246"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2014
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Bryan Cranston"
+    recipient_type: "person"
+    person_id: "13291"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2014
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "All The Way"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2014
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "John McMartin"
+    recipient_type: "person"
+    person_id: "58130"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
+  - id: "playbill-330820-2014-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2014
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Bryan Cranston"
+    recipient_type: "person"
+    person_id: "13291"
+    productions:
+      - "All The Way"
+    production_ids:
+      - "bway-330820"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/all-the-way-neil-simon-theatre-vault-0000014047"
 source_material:
   work: null
   author: null
@@ -692,6 +872,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -890,14 +1073,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 0 nominations.
+Awards: 9 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2014 | Actor (Play) | Bryan Cranston | won |
 | 2014 | Play | All The Way | won |
+| 2014 | Outstanding Sound Design of a Play | Paul James Prendergast | nominated |
+| 2014 | Outstanding Projection Design | Shawn Sagady | nominated |
+| 2014 | Outstanding Play | Robert Schenkkan | won |
+| 2014 | Outstanding Director of a Play | Bill Rauch | nominated |
+| 2014 | Outstanding Actor in a Play | Bryan Cranston | won |
+| 2014 | Distinguished Production of a Play | All The Way | won |
+| 2014 | Best American Play | Robert Schenkkan | won |
+| 2014 | Outstanding Director of a Play | Bill Rauch | nominated |
+| 2014 | Outstanding Actor in a Play | Bryan Cranston | won |
+| 2014 | Outstanding New Broadway Play | All The Way | won |
+| 2014 | Outstanding Featured Actor in a Play | John McMartin | nominated |
+| 2014 | Theatre World Award | Bryan Cranston | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -924,3 +1119,4 @@ In the second act, the action shifts to Atlantic City, New Jersey, where a battl
 - `wikipedia` — [All the Way (play)](https://en.wikipedia.org/wiki/All_the_Way_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

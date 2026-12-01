@@ -590,6 +590,126 @@ awards:
     note: "Author: Christopher Durang; Producers: Joey Parnes, Larry Hirschhorn, Joan Raffe & Jhett Tolentino, Martin Platt & David Elliott, Pat Flicker Addiss, Catherine Adler, John O'Boyle, Joshua Goodman, Jamie deRoy/Richard Winkler, Cricket Hooper Jiranek/Michael Palitz, Mark S. Golub & David S. Golub, Radio Mouse Entertainment, ShadowCatcher Entertainment, Mary Cossette/Barbara Manocherian, Megan Savag…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2013/category/any/show/any/"
+  - id: "playbill-330639-2013-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2013
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Vanya and Sonia and Masha and Spike"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2013
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "Vanya and Sonia and Masha and Spike"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-best-play-00"
+    award: "Best Play"
+    year: 2013
+    category: "Best Play"
+    result: "won"
+    recipient: "Vanya and Sonia and Masha and Spike"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2013
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Nicholas Martin"
+    recipient_type: "person"
+    person_id: "84592"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2013
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "Vanya and Sonia and Masha and Spike"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2013
+    category: "Outstanding Featured Actress in a Play"
+    result: "won"
+    recipient: "Kristine Nielsen"
+    recipient_type: "person"
+    person_id: "64183"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2013
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
+  - id: "playbill-330639-2013-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2013
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Shalita Grant"
+    recipient_type: "person"
+    person_id: "99464"
+    productions:
+      - "Vanya and Sonia and Masha and Spike"
+    production_ids:
+      - "bway-330639"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/vanya-and-sonia-and-masha-and-spike-john-golden-theatre-vault-0000013999"
 source_material:
   work: null
   author: null
@@ -617,6 +737,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -781,9 +904,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 7 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2013 | Actor (Play) | David Hyde Pierce | nominated |
 | 2013 | Actress (Play) | Kristine Nielsen | nominated |
@@ -791,8 +914,16 @@ Tony Awards: 1 win, 5 nominations.
 | 2013 | Actress (Featured Role – Play) | Shalita Grant | nominated |
 | 2013 | Director (Play) | Nicholas Martin | nominated |
 | 2013 | Play | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Outstanding Play | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Distinguished Production of a Play | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Best Play | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Outstanding Director of a Play | Nicholas Martin | nominated |
+| 2013 | Outstanding New Broadway Play | Vanya and Sonia and Masha and Spike | won |
+| 2013 | Outstanding Featured Actress in a Play | Kristine Nielsen | won |
+| 2013 | Outstanding Actor in a Play | David Hyde Pierce | nominated |
+| 2013 | Theatre World Award | Shalita Grant | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -818,3 +949,4 @@ Masha realizes that the person Spike is texting is her personal assistant, with 
 - `wikipedia` — [Vanya and Sonia and Masha and Spike](https://en.wikipedia.org/wiki/Vanya_and_Sonia_and_Masha_and_Spike) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

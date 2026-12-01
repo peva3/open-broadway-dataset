@@ -352,6 +352,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-323549-1975-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1975
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Alec McCowen"
+    recipient_type: "person"
+    person_id: "2395"
+    productions:
+      - "The Misanthrope"
+    production_ids:
+      - "bway-323549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-misanthrope-st-james-theatre-vault-0000004194"
+  - id: "playbill-323549-1975-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1975
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Diana Rigg"
+    recipient_type: "person"
+    person_id: "23311"
+    productions:
+      - "The Misanthrope"
+    production_ids:
+      - "bway-323549"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-misanthrope-st-james-theatre-vault-0000004194"
 source_material:
   work: null
   author: null
@@ -378,6 +408,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -533,15 +566,17 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actress (Play) | Diana Rigg | nominated |
 | 1975 | Costume Designer | Tanya Moiseiwitsch | nominated |
 | 1975 | Scenic Designer | Tanya Moiseiwitsch | nominated |
+| 1975 | Outstanding Actor in a Play | Alec McCowen | nominated |
+| 1975 | Outstanding Actress in a Play | Diana Rigg | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -569,3 +604,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Misanthrope](https://en.wikipedia.org/wiki/The_Misanthrope) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

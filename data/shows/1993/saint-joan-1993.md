@@ -567,7 +567,22 @@ wikipedia:
   summary: "Saint Joan is a play by George Bernard Shaw about the 15th-century French military figure Joan of Arc. It is divided into six scenes and a final epilogue. It was first produced in New York in December 1923 and opened in London three months later.\nWritten after Joan's canonisation by the Roman Catholic Church, the play depicts her progress from peasant girl to military leader, her subsequent trial for heresy and her execution.\nThe central role of Joan was written for the actress Sybil Thorndike but it was Shaw's usual practice between 1920 and the mid-1930s to have his plays premiered by the Theatre Guild in New York. Winifred Lenihan was cast as Joan in the guild's production. Thorndike played the role in the London premiere three months later, and in three revivals over the next seven years.\nThe play reflects Shaw's belief that the people involved in Joan's trial acted according to what they thought was right."
   plot: "Shaw characterised Saint Joan as \"A Chronicle Play in 6 Scenes and an Epilogue \". Joan, a simple peasant girl, claims to experience visions of Saint Margaret, Saint Catherine, and the archangel Michael, which she says were sent by God to guide her conduct.\nScene 1 (23 February 1429): Robert de Baudricourt complains about the inability of the hens on his farm to produce eggs. Joan claims that her voices are telling her to lift the siege of Orléans, and to allow her several of his men for this purpose. Joan also says that she will crown the Dauphin in Reims Cathedral. Baudricourt ridicules Joan, but his Steward feels inspired by her words. Baudricourt eventually begins to feel the same sense of inspiration, and gives his consent to Joan. The Steward enters at the end of the scene to exclaim that the hens have begun to lay eggs again. Baudricourt interprets this as a sign from God of Joan's divine inspiration.\nScene 2 (8 March 1429): Joan talks her way into being received at the court of the weak and vain Dauphin. There, she tells him that her voices have commanded her to help him become a true king by rallying his troops to drive out the English occupiers and restore France to greatness. Joan succeeds in doing this through her excellent powers of flattery, negotiation, leadership, and skill on the battlefield.\nScene 3 (29 April 1429): Dunois and his page are waiting for the wind to turn so that he and his forces can lift the Siege of Orléans. Joan and Dunois commiserate, and Dunois attempts to explain to her more pragmatic realities of an attack, without the wind at their back. Her replies eventually inspire Dunois to rally the forces, and at the scene's end, the wind turns in their favour.\nScene 4 (June 1429): Warwick and Stogumber discuss Joan's stunning series of victories. Joined by the Bishop of Beauvais, they are at a loss to explain her success. Stogumber decides Joan is a witch. Beauvais sees Joan as a threat to the Church, as she claims to receive instructions from God directly. He fears she wants to instil national pride in the people, which would undermine the Church's universal rule. Warwick thinks she wants to create a system in which the king is responsible to God only, ultimately stripping him and other feudal lords of their power. All agree that she must die.\n\nScene 5 (17 July 1429): the Dauphin is crowned Charles VII at Reims Cathedral. A perplexed Joan asks Dunois why she is so unpopular at court. He explains that she has exposed very important people as incompetent and irrelevant. She talks to Dunois, Bluebeard, and La Hire about returning home. Charles, who complains about the weight of his coronation robes and smell of the holy oil, is pleased to hear this. She then says to Dunois \"Before I go home, let's take Paris\", an idea which horrifies Charles, who wants to negotiate a peace immediately. The Archbishop berates her for her \"sin of pride\". Dunois warns her that if she is captured on a campaign he deems foolhardy, no one will ransom or rescue her. Now realising that she is \"alone on earth\", Joan declares that she will gain the strength to do what she must from the people and from God. She leaves, leaving the men dumbfounded.\nScene 6 (30 May 1431): deals with her trial. Stogumber is adamant that she be executed at once. The Inquisitor, the Bishop of Beauvais, and the Church officials on both sides of the trial have a long discussion on the nature of her heresy. Joan is brought to the court, and continues to assert that her voices speak to her directly from God and that she has no need of the Church's officials. This outrages Stogumber. She does not acquiesce to the pressure of torture, but is finally convinced her visions have betrayed her once the court tells her they are ready to execute her at a moment's notice. She agrees to sign a confession relinquishing the truth behind her voices. When she learns she will be imprisoned for life without hope of parole, she renounces her confession:\n\nJoan accepts …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324401-1993-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1993
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Maryann Plunkett"
+    recipient_type: "person"
+    person_id: "76377"
+    productions:
+      - "Saint Joan"
+    production_ids:
+      - "bway-324401"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/saint-joan-lyceum-theatre-vault-0000007110"
 source_material:
   work: null
   author: null
@@ -578,7 +593,6 @@ gaps:
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -595,6 +609,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Saint Joan
@@ -792,7 +809,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1993 | Outstanding Actress in a Play | Maryann Plunkett | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -816,10 +839,10 @@ Joan accepts …
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Saint Joan (play)](https://en.wikipedia.org/wiki/Saint_Joan_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

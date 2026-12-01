@@ -244,6 +244,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2022
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Lackawanna Blues"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2022
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2022
+    category: "Outstanding Music in a Play"
+    result: "won"
+    recipient: "Bill Sims, Jr."
+    recipient_type: "person"
+    person_id: "pbp-billsimsjr"
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2022
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "Ruben Santiago-Hudson"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
+  - id: "playbill-pb-lackawannablues-2021-09-19-2022-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2022
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jen Schriever"
+    recipient_type: "person"
+    person_id: "54397"
+    productions:
+      - "Lackawanna Blues"
+    production_ids:
+      - "pb-lackawannablues-2021-09-19"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/lackawanna-bluessamuel-j-friedman-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -269,6 +359,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -406,13 +499,19 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Performance by an Actor in a Leading Role in a Play | Ruben Santiago-Hudson | nominated |
+| 2022 | Outstanding Revival of a Play | Lackawanna Blues | nominated |
+| 2022 | Outstanding Actor in a Play | Ruben Santiago-Hudson | won |
+| 2022 | Outstanding Music in a Play | Bill Sims, Jr. | won |
+| 2022 | Distinguished Performance | Ruben Santiago-Hudson | nominated |
+| 2022 | Special Achievement Award | Ruben Santiago-Hudson | won |
+| 2022 | Outstanding Lighting Design | Jen Schriever | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -438,3 +537,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -342,7 +342,52 @@ wikipedia:
   summary: "The Rehearsal was a satirical play aimed specifically at John Dryden and generally at the sententious and overly ambitious theatre of the Restoration tragedy. The play was first staged on 7 December 1671 at the Theatre Royal, and published anonymously in 1672, but it is certainly by George Villiers, 2nd Duke of Buckingham and others. Several people have been suggested as collaborators, including Samuel Butler of Hudibras fame, Martin Clifford, and Thomas Sprat, a Royal Society founder and later Bishop of Rochester.\nThe play concerns a playwright named Bayes attempting to stage a play. The play he is going to put on is made up almost entirely of excerpts of existing heroic dramas. The name \"Bayes\" indicates the poet laureate. The previous poet laureate had been William Davenant, and Davenant did stage spectacles and plays with exceptionally bombastic speeches from the heroes (e.g. The Siege of Rhodes). However, the poet laureate at the time of the play was Dryden, and most of the excerpts in the play-within-a-play are liftings from Dryden. In particular, Dryden's The Conquest of Granada, which had been his most popular play (and the one whose preface had defined \"heroic drama\"), is …"
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-324445-1997-outstanding-set-design-for-a-play-00"
+    award: "Outstanding Set Design for a Play"
+    year: 1997
+    category: "Outstanding Set Design for a Play"
+    result: "nominated"
+    recipient: "Robert Brill"
+    recipient_type: "person"
+    person_id: "93798"
+    productions:
+      - "The Rehearsal"
+    production_ids:
+      - "bway-324445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rehearsal-criterion-center-stage-right-vault-0000003809"
+  - id: "playbill-324445-1997-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1997
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Michael Krass"
+    recipient_type: "person"
+    person_id: "78863"
+    productions:
+      - "The Rehearsal"
+    production_ids:
+      - "bway-324445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rehearsal-criterion-center-stage-right-vault-0000003809"
+  - id: "playbill-324445-1997-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1997
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Frances Conroy"
+    recipient_type: "person"
+    person_id: "34578"
+    productions:
+      - "The Rehearsal"
+    production_ids:
+      - "bway-324445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-rehearsal-criterion-center-stage-right-vault-0000003809"
 source_material:
   work: null
   author: null
@@ -354,7 +399,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -371,6 +415,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Rehearsal
@@ -537,7 +584,15 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1997 | Outstanding Set Design for a Play | Robert Brill | nominated |
+| 1997 | Outstanding Costume Design | Michael Krass | nominated |
+| 1997 | Outstanding Actress in a Play | Frances Conroy | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -553,10 +608,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Rehearsal (play)](https://en.wikipedia.org/wiki/The_Rehearsal_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

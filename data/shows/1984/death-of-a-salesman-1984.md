@@ -302,6 +302,96 @@ awards:
     note: "Produced by Robert Whitehead and Roger L. Stevens"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1984/category/any/show/any/"
+  - id: "playbill-11499-1984-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1984
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "John Malkovich"
+    recipient_type: "person"
+    person_id: "58053"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11499-1984-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1984
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11499-1984-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1984
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "David Huddleston"
+    recipient_type: "person"
+    person_id: "21864"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11499-1984-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1984
+    category: "Outstanding Actor in a Play"
+    result: "won"
+    recipient: "Dustin Hoffman"
+    recipient_type: "person"
+    person_id: "25953"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11499-1984-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1984
+    category: "Outstanding Revival"
+    result: "won"
+    recipient: "Death of a Salesman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
+  - id: "playbill-11499-1984-outstanding-debut-performance-00"
+    award: "Outstanding Debut Performance"
+    year: 1984
+    category: "Outstanding Debut Performance"
+    result: "won"
+    recipient: "John Malkovich"
+    recipient_type: "person"
+    person_id: "58053"
+    productions:
+      - "Death of a Salesman"
+    production_ids:
+      - "bway-11499"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/death-of-a-salesman-broadhurst-theatre-vault-0000013048"
 source_material:
   work: null
   author: null
@@ -328,6 +418,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -477,13 +570,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 6 wins, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1984 | Revival | Death of a Salesman | won |
+| 1984 | Outstanding Featured Actor in a Play | John Malkovich | won |
+| 1984 | Outstanding Revival | Death of a Salesman | won |
+| 1984 | Outstanding Featured Actor in a Play | David Huddleston | nominated |
+| 1984 | Outstanding Actor in a Play | Dustin Hoffman | won |
+| 1984 | Outstanding Revival | Death of a Salesman | won |
+| 1984 | Outstanding Debut Performance | John Malkovich | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -507,3 +606,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Death of a Salesman](https://en.wikipedia.org/wiki/Death_of_a_Salesman) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

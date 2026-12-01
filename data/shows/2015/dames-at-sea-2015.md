@@ -449,6 +449,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2016/category/any/show/any/"
+  - id: "playbill-331270-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Eloise Kropp"
+    recipient_type: "person"
+    person_id: "30199"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-female-dancer-in-a-broadway-show-00"
+    award: "Outstanding Female Dancer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Female Dancer in a Broadway Show"
+    result: "nominated"
+    recipient: "Mara Davi"
+    recipient_type: "person"
+    person_id: "71949"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2016
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-00"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Cary Tedder"
+    recipient_type: "person"
+    person_id: "15211"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-01"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Mara Davi"
+    recipient_type: "person"
+    person_id: "71949"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-02"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "John Bolton"
+    recipient_type: "person"
+    person_id: "56925"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-03"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Lesli Margherita"
+    recipient_type: "person"
+    person_id: "66633"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-04"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Eloise Kropp"
+    recipient_type: "person"
+    person_id: "30199"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-ensemble-in-a-broadway-show-05"
+    award: "Outstanding Ensemble in a Broadway Show"
+    year: 2016
+    category: "Outstanding Ensemble in a Broadway Show"
+    result: "nominated"
+    recipient: "Danny Gardner"
+    recipient_type: "person"
+    person_id: "21169"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2016
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-distinguished-revival-of-a-musical-00"
+    award: "Distinguished Revival of a Musical"
+    year: 2016
+    category: "Distinguished Revival of a Musical"
+    result: "nominated"
+    recipient: "Dames at Sea"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-choreographer-00"
+    award: "Outstanding Choreographer"
+    year: 2016
+    category: "Outstanding Choreographer"
+    result: "nominated"
+    recipient: "Randy Skinner"
+    recipient_type: "person"
+    person_id: "91391"
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
+  - id: "playbill-331270-2016-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2016
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Dames at Sea"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Dames at Sea"
+    production_ids:
+      - "bway-331270"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/dames-at-sea-helen-hayes-theatre-vault-0000014132"
 source_material:
   work: null
   author: null
@@ -475,6 +670,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -656,13 +854,26 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2016 | Choreographer | Randy Skinner | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Eloise Kropp | nominated |
+| 2016 | Outstanding Female Dancer in a Broadway Show | Mara Davi | nominated |
+| 2016 | Outstanding Choreographer in a Broadway Show | Randy Skinner | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Cary Tedder | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Mara Davi | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | John Bolton | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Lesli Margherita | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Eloise Kropp | nominated |
+| 2016 | Outstanding Ensemble in a Broadway Show | Danny Gardner | nominated |
+| 2016 | Outstanding Choreography | Randy Skinner | nominated |
+| 2016 | Distinguished Revival of a Musical | Dames at Sea | nominated |
+| 2016 | Outstanding Choreographer | Randy Skinner | nominated |
+| 2016 | Outstanding Revival of a Musical | Dames at Sea | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -683,3 +894,4 @@ In the early 1930s, a Broadway musical is in rehearsal. Mona Kent is its tempera
 - `wikipedia` — [Dames at Sea](https://en.wikipedia.org/wiki/Dames_at_Sea) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

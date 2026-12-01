@@ -570,6 +570,186 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2005/category/any/show/any/"
+  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2005
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Michael Stuhlbarg"
+    recipient_type: "person"
+    person_id: "79217"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2005
+    category: "Outstanding Play"
+    result: "nominated"
+    recipient: "Martin McDonagh"
+    recipient_type: "person"
+    person_id: "75316"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2005
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Jeff Goldblum"
+    recipient_type: "person"
+    person_id: "54177"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2005
+    category: "Outstanding Sound Design"
+    result: "won"
+    recipient: "Paul Arditti"
+    recipient_type: "person"
+    person_id: "87427"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2005
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "The Pillowman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 2005
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Martin McDonagh"
+    recipient_type: "person"
+    person_id: "75316"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2005
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Scott Pask"
+    recipient_type: "person"
+    person_id: "99036"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2005
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "The Pillowman"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2005
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Billy Crudup"
+    recipient_type: "person"
+    person_id: "11488"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2005
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Jeff Goldblum"
+    recipient_type: "person"
+    person_id: "54177"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2005
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "John Crowley"
+    recipient_type: "person"
+    person_id: "57191"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
+  - id: "playbill-11445-2005-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2005
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Brian MacDevitt"
+    recipient_type: "person"
+    person_id: "12901"
+    productions:
+      - "The Pillowman"
+    production_ids:
+      - "bway-11445"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-pillowman-booth-theatre-vault-0000001661"
 source_material:
   work: null
   author: null
@@ -597,6 +777,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -774,9 +957,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 4 nominations.
+Awards: 6 wins, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2005 | Actor (Play) | Billy Crudup | nominated |
 | 2005 | Actor (Featured Role – Play) | Michael Stuhlbarg | nominated |
@@ -784,8 +967,20 @@ Tony Awards: 2 wins, 4 nominations.
 | 2005 | Lighting Design (Play) | Brian MacDevitt | won |
 | 2005 | Play | The Pillowman | nominated |
 | 2005 | Scenic Design (Play) | Scott Pask | won |
+| 2005 | Outstanding Featured Actor in a Play | Michael Stuhlbarg | won |
+| 2005 | Outstanding Play | Martin McDonagh | nominated |
+| 2005 | Outstanding Featured Actor in a Play | Jeff Goldblum | nominated |
+| 2005 | Outstanding Sound Design | Paul Arditti | won |
+| 2005 | Distinguished Production of a Play | The Pillowman | nominated |
+| 2005 | Best Foreign Play | Martin McDonagh | won |
+| 2005 | Outstanding Set Design | Scott Pask | nominated |
+| 2005 | Outstanding New Broadway Play | The Pillowman | nominated |
+| 2005 | Outstanding Actor in a Play | Billy Crudup | nominated |
+| 2005 | Outstanding Featured Actor in a Play | Jeff Goldblum | won |
+| 2005 | Outstanding Director of a Play | John Crowley | nominated |
+| 2005 | Outstanding Lighting Design | Brian MacDevitt | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -813,3 +1008,4 @@ Katurian writes out a false confession and adds the names of his mother and fath
 - `wikipedia` — [The Pillowman](https://en.wikipedia.org/wiki/The_Pillowman) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -248,7 +248,22 @@ wikipedia:
   summary: "The Tunnel of Love is a three-act play with five scenes and a prologue, written by Joseph Fields and Peter De Vries, adapted from the latter's 1954 novel. It is a comedy with a simple plot, small cast, and only one setting. The action is concerned with the efforts of a married couple to conceive a child and the complications that set in when they decide to try adoption. The staging by Fields features many entrances and exits from the single set with moderate pacing.\nThe Theatre Guild produced the play, which was a hit on Broadway, running for 417 performances. Although a box office success, largely due to the star Tom Ewell, it failed to garner any award nominations. When Ewell left after a full year playing the lead, the role was taken over by Johnny Carson for six weeks, in his only Broadway stage appearance. The play also ran for more than a year in London. Popular with regional and community theaters during 1957 through 1959, its thin plot seems to have precluded much interest in revivals during subsequent years."
   plot: "The play opens in Augie's studio with a brief prologue, in which Isolde is furious with Augie over some unknown transgression. She is also unhappy about living in a bedroom community, and wants to return to Manhattan. Alice and Dick Pepper offer unwanted support. Isolde storms out, followed shortly by the Peppers. Augie delivers a self-pitying speech to the empty set, trying to explain to the absent Isolde just how this all started a year ago... (Blackout)\nAn afternoon in June. Alice and Dick bring champagne to Augie's studio for the Poole's 5th anniversary. Augie returns from Manhattan, having failed to sell cartoons to The New Yorker. He calls Dr. Vancouver's office trying to find Isolde. Dick admires Augie's latest cartoon idea, but not the drawing. He tries to get Augie to sell his ideas, but Augie dislikes being a \"gagman\". He asks the Peppers to leave and Alice does, but Dick stays behind. Dick phones the Westport Arms and makes a date with Terry McBain, a young libretist he knows. Augie and Dick argue about Dick's playing around. Isolde returns from shopping in the city. Alice comes back to congratulate Isolde on the anniversary. Isolde announces they are going to apply for adoption at the Rock-a-bye agency, using the Peppers as references. Dick is alarmed at being checked on by a case worker and decides to cancel his date. Alice and Isolde return from the bedroom, and the Peppers leave the studio. Isolde and Augie argue about the precise timing of lovemaking that Dr Vancouver's fertility program requires. Augie pleads for natural methods. Isolde pouts but changes into an enticing outfit. They reconcile, and Augie mentions giving up drawing and just selling his ideas. Isolde forbids it, and the couple embraces. (Curtain)\n\nThe next day. Augie is in his studio battling a mouse. Dick comes in, and Augie chides him again for playing around. Dick leaves in a huff then Isolde comes in. Isolde reveals she is aware of Dick's philandering. She expresses relief that Augie is \"normal\", upsetting Augie who feels he has neuroses like other artists. He goes to take a shower; Alice rushes in to say Estelle Novick, the investigator from Rock-a-bye has just interviewed her. Alice hides bottles from the bar and the two women rush into the bedroom. Augie emerges from the bathroom, sans pants, furiously trying to hit a mouse with his slipper. Noticing the empty bar counter, he finds a hidden Scotch bottle and picks it up. Hearing the doorbell, he wraps a towel around him and answers it, still holding the bottle.\nIt is the caseworker, Estelle Novick, but Augie doesn't recognize the name. His partially-clothed state and the bottle in his hand make a poor impression on her, as does his reference, Dick Pepper, who comes back in and immediately suggests a get together. Miss Novick reveals she is from Rock-a-bye. Both men plead with her as she starts to leave. Isolde and Alice return to the studio, and greet Miss Novick. They are surprised at her quick departure and interrogate their spouses. Isolde is furious with Augie; she and Alice leave for the Pepper's house. Dick explains to Augie the complicated balance between his cheating and his guilt feelings. He suggests Augie's inhibitions are preventing Isolde from conceiving and recommends his friend have an affair himself to \"loosen up\". Augie throws hims out then tries to call Isolde at the Pepper's. Alice and Isolde's' voices are heard through the speaker phone. Isolde rejects his suggestion that the two of them go out alone and hangs up.\nThere is a knock on the front door; Estelle Novick has returned on a personal visit. Her dissertation is on sexual mores of New England, and she has decided Augie would make a good test subject. They share a few double scotch drinks; Augie is delighted when she picks up one of his drawings and laughs. They embrace and kiss. (Curtain)\n\nThree months later (Late September). On a Sunday morning, Isolde and Augie read the papers. Isolde wonders why they haven't …"
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-322938-1957-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1957
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sylvia Daneel"
+    recipient_type: "person"
+    person_id: "102630"
+    productions:
+      - "The Tunnel of Love"
+    production_ids:
+      - "bway-322938"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-tunnel-of-love-royale-theatre-vault-0000010242"
 source_material:
   work: null
   author: null
@@ -262,7 +277,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -276,6 +290,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Tunnel of Love
@@ -413,7 +430,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1957 | Theatre World Award | Sylvia Daneel | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -437,7 +460,6 @@ Three months later (Late September). On a Sunday morning, Isolde and Augie read 
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -445,3 +467,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Tunnel of Love (play)](https://en.wikipedia.org/wiki/The_Tunnel_of_Love_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

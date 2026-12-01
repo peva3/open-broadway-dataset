@@ -1941,6 +1941,141 @@ awards:
     note: "Produced by Barry and Fran Weissler, Kardana, Michael Watt, Irving Welzer, Hal Luftig"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-3223-2001-special-award-00"
+    award: "Special Award"
+    year: 2001
+    category: "Special Award"
+    result: "won"
+    recipient: "Reba McEntire"
+    recipient_type: "person"
+    person_id: "pbp-rebamcentire"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1999
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tom Wopat"
+    recipient_type: "person"
+    person_id: "105682"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1999
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Annie Get Your Gun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-distinguished-production-of-a-revival-00"
+    award: "Distinguished Production of a Revival"
+    year: 1999
+    category: "Distinguished Production of a Revival"
+    result: "nominated"
+    recipient: "Annie Get Your Gun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1999
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Bernadette Peters"
+    recipient_type: "person"
+    person_id: "9560"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 1999
+    category: "Outstanding Revival of a Musical"
+    result: "won"
+    recipient: "Annie Get Your Gun"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-1999-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1999
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Tom Wopat"
+    recipient_type: "person"
+    person_id: "105682"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
+  - id: "playbill-3223-2001-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2001
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Reba McEntire"
+    recipient_type: "person"
+    person_id: "pbp-rebamcentire"
+    productions:
+      - "Annie Get Your Gun"
+    production_ids:
+      - "bway-3223"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/annie-get-your-gun-marquis-theatre-vault-0000008185"
 source_material:
   work: null
   author: null
@@ -1968,6 +2103,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2333,15 +2471,24 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 2 wins, 1 nomination.
+Awards: 7 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Musical) | Tom Wopat | nominated |
 | 1999 | Actress (Musical) | Bernadette Peters | won |
 | 1999 | Revival (Musical) | Annie Get Your Gun. | won |
+| 2001 | Special Award | Reba McEntire | won |
+| 1999 | Outstanding Actress in a Musical | Bernadette Peters | won |
+| 1999 | Outstanding Actor in a Musical | Tom Wopat | nominated |
+| 1999 | Outstanding Revival of a Musical | Annie Get Your Gun | nominated |
+| 1999 | Distinguished Production of a Revival | Annie Get Your Gun | nominated |
+| 1999 | Outstanding Actress in a Musical | Bernadette Peters | won |
+| 1999 | Outstanding Revival of a Musical | Annie Get Your Gun | won |
+| 1999 | Outstanding Actor in a Musical | Tom Wopat | nominated |
+| 2001 | Theatre World Award | Reba McEntire | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2370,3 +2517,4 @@ On the ferry to the Governors Island match site, Dolly attempts to ruin Annie's 
 - `wikipedia` — [Annie Get Your Gun (musical)](https://en.wikipedia.org/wiki/Annie_Get_Your_Gun_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

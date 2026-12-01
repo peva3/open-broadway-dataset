@@ -1693,6 +1693,336 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2011/category/any/show/any/"
+  - id: "playbill-329668-2011-outstanding-choreographer-in-a-broadway-show-00"
+    award: "Outstanding Choreographer in a Broadway Show"
+    year: 2011
+    category: "Outstanding Choreographer in a Broadway Show"
+    result: "nominated"
+    recipient: "Toby Sedgwick"
+    recipient_type: "person"
+    person_id: "105197"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 2011
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Nick Stafford"
+    recipient_type: "person"
+    person_id: "84717"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-00"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Tom Morris"
+    recipient_type: "person"
+    person_id: "105523"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-01"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Toby Sedgwick"
+    recipient_type: "person"
+    person_id: "105197"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-02"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Adrian Sutton"
+    recipient_type: "person"
+    person_id: "1177"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-03"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Christopher Shutt"
+    recipient_type: "person"
+    person_id: "18150"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-04"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-05"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Rae Smith"
+    recipient_type: "person"
+    person_id: "90933"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-06"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "John Tams"
+    recipient_type: "person"
+    person_id: "58664"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-07"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "59 Studio"
+    recipient_type: "person"
+    person_id: "pbp-59studio"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-08"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Marianne Elliott"
+    recipient_type: "person"
+    person_id: "73279"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-09"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Adrian Kohler"
+    recipient_type: "person"
+    person_id: "1163"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-award-10"
+    award: "Special Award"
+    year: 2011
+    category: "Special Award"
+    result: "won"
+    recipient: "Basil Jones"
+    recipient_type: "person"
+    person_id: "pbp-basiljones"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2011
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "War Horse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-citation-00"
+    award: "Special Citation"
+    year: 2011
+    category: "Special Citation"
+    result: "won"
+    recipient: "War Horse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2011
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "War Horse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2011
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Paule Constable"
+    recipient_type: "person"
+    person_id: "88198"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Tom Morris"
+    recipient_type: "person"
+    person_id: "105523"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-director-of-a-play-01"
+    award: "Outstanding Director of a Play"
+    year: 2011
+    category: "Outstanding Director of a Play"
+    result: "won"
+    recipient: "Marianne Elliott"
+    recipient_type: "person"
+    person_id: "73279"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-special-achievement-award-00"
+    award: "Special Achievement Award"
+    year: 2011
+    category: "Special Achievement Award"
+    result: "won"
+    recipient: "War Horse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2011
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Seth Numrich"
+    recipient_type: "person"
+    person_id: "99344"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
+  - id: "playbill-329668-2011-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2011
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Seth Numrich"
+    recipient_type: "person"
+    person_id: "99344"
+    productions:
+      - "War Horse"
+    production_ids:
+      - "bway-329668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/war-horse-vivian-beaumont-theater-vault-0000013730"
 source_material:
   work: null
   author: null
@@ -1720,6 +2050,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2050,17 +2383,39 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 5 wins, 0 nominations.
+Awards: 25 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2011 | Director (Play) | Marianne Elliott and Tom Morris | won |
 | 2011 | Lighting Design (Play) | Paule Constable | won |
 | 2011 | Play | War Horse | won |
 | 2011 | Scenic Design (Play) | Rae Smith | won |
 | 2011 | Sound Design (Play) | Christopher Shutt | won |
+| 2011 | Outstanding Choreographer in a Broadway Show | Toby Sedgwick | nominated |
+| 2011 | Outstanding Play | Nick Stafford | won |
+| 2011 | Special Award | Tom Morris | won |
+| 2011 | Special Award | Toby Sedgwick | won |
+| 2011 | Special Award | Adrian Sutton | won |
+| 2011 | Special Award | Christopher Shutt | won |
+| 2011 | Special Award | Paule Constable | won |
+| 2011 | Special Award | Rae Smith | won |
+| 2011 | Special Award | John Tams | won |
+| 2011 | Special Award | 59 Studio | won |
+| 2011 | Special Award | Marianne Elliott | won |
+| 2011 | Special Award | Adrian Kohler | won |
+| 2011 | Special Award | Basil Jones | won |
+| 2011 | Distinguished Production of a Play | War Horse | won |
+| 2011 | Special Citation | War Horse | won |
+| 2011 | Outstanding New Broadway Play | War Horse | won |
+| 2011 | Outstanding Lighting Design | Paule Constable | won |
+| 2011 | Outstanding Director of a Play | Tom Morris | won |
+| 2011 | Outstanding Director of a Play | Marianne Elliott | won |
+| 2011 | Special Achievement Award | War Horse | won |
+| 2011 | Outstanding Featured Actor in a Play | Seth Numrich | nominated |
+| 2011 | Dorothy Loudon Award for Excellence in the Theater | Seth Numrich | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2091,3 +2446,4 @@ Behind the lines, in a British encampment, Albert tells his story to a nurse jus
 - `wikipedia` — [War Horse (play)](https://en.wikipedia.org/wiki/War_Horse_%28play%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

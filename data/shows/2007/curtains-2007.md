@@ -1321,6 +1321,336 @@ awards:
     note: "Music: John Kander Lyrics: Fred Ebb, John Kander & Rupert Holmes"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2007/category/any/show/any/"
+  - id: "playbill-11185-2007-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2007
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Curtains"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2007
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2007
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Peter Stone"
+    recipient_type: "person"
+    person_id: "89439"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2007
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Debra Monk"
+    recipient_type: "person"
+    person_id: "22741"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-lyrics-01"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Fred Ebb"
+    recipient_type: "person"
+    person_id: "36386"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-lyrics-02"
+    award: "Outstanding Lyrics"
+    year: 2007
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2007
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2007
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2007
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Anna Louizos"
+    recipient_type: "person"
+    person_id: "5609"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2007
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Curtains"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2007
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Rob Ashford"
+    recipient_type: "person"
+    person_id: "93578"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2007
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "David Hyde Pierce"
+    recipient_type: "person"
+    person_id: "21872"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Jason Danieley"
+    recipient_type: "person"
+    person_id: "53113"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2007
+    category: "Outstanding Featured Actress in a Musical"
+    result: "won"
+    recipient: "Karen Ziemba"
+    recipient_type: "person"
+    person_id: "61855"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2007
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Curtains"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-new-score-00"
+    award: "Outstanding New Score"
+    year: 2007
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "John Kander"
+    recipient_type: "person"
+    person_id: "57857"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-new-score-01"
+    award: "Outstanding New Score"
+    year: 2007
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Fred Ebb"
+    recipient_type: "person"
+    person_id: "36386"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
+  - id: "playbill-11185-2007-outstanding-new-score-02"
+    award: "Outstanding New Score"
+    year: 2007
+    category: "Outstanding New Score"
+    result: "nominated"
+    recipient: "Rupert Holmes"
+    recipient_type: "person"
+    person_id: "96883"
+    productions:
+      - "Curtains"
+    production_ids:
+      - "bway-11185"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/curtains-al-hirschfeld-theatre-vault-0000008203"
 source_material:
   work: null
   author: null
@@ -1348,6 +1678,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1659,9 +1992,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 7 nominations.
+Awards: 5 wins, 25 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2007 | Actor (Musical) | David Hyde Pierce | won |
 | 2007 | Actress (Musical) | Debra Monk | nominated |
@@ -1671,8 +2004,30 @@ Tony Awards: 1 win, 7 nominations.
 | 2007 | Director (Musical) | Scott Ellis | nominated |
 | 2007 | Musical | Curtains | nominated |
 | 2007 | Original Musical Score | Curtains | nominated |
+| 2007 | Outstanding Musical | Curtains | nominated |
+| 2007 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Karen Ziemba | nominated |
+| 2007 | Outstanding Book of a Musical | Rupert Holmes | won |
+| 2007 | Outstanding Book of a Musical | Peter Stone | won |
+| 2007 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Debra Monk | won |
+| 2007 | Outstanding Lyrics | John Kander | nominated |
+| 2007 | Outstanding Lyrics | Fred Ebb | nominated |
+| 2007 | Outstanding Lyrics | Rupert Holmes | nominated |
+| 2007 | Outstanding Music | John Kander | nominated |
+| 2007 | Outstanding Orchestrations | William David Brohn | nominated |
+| 2007 | Outstanding Set Design for a Musical | Anna Louizos | nominated |
+| 2007 | Distinguished Production of a Musical | Curtains | nominated |
+| 2007 | Outstanding Choreography | Rob Ashford | nominated |
+| 2007 | Outstanding Actor in a Musical | David Hyde Pierce | nominated |
+| 2007 | Outstanding Featured Actor in a Musical | Jason Danieley | nominated |
+| 2007 | Outstanding Featured Actress in a Musical | Karen Ziemba | won |
+| 2007 | Outstanding New Broadway Musical | Curtains | nominated |
+| 2007 | Outstanding New Score | John Kander | nominated |
+| 2007 | Outstanding New Score | Fred Ebb | nominated |
+| 2007 | Outstanding New Score | Rupert Holmes | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1698,3 +2053,4 @@ Cioffi is left alone with the winsome Niki, who is now the understudy for Georgi
 - `wikipedia` — [Curtains (musical)](https://en.wikipedia.org/wiki/Curtains_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

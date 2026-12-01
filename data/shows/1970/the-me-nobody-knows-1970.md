@@ -429,6 +429,36 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "playbill-5954-1970-most-promising-musical-writer-00"
+    award: "Most Promising Musical Writer"
+    year: 1970
+    category: "Most Promising Musical Writer"
+    result: "won"
+    recipient: "Will Holt"
+    recipient_type: "person"
+    person_id: "109980"
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-me-nobody-knows-helen-hayes-theatre-vault-0000004488"
+  - id: "playbill-5954-1970-most-promising-musical-writer-01"
+    award: "Most Promising Musical Writer"
+    year: 1970
+    category: "Most Promising Musical Writer"
+    result: "won"
+    recipient: "Gary William Friedman"
+    recipient_type: "person"
+    person_id: "37785"
+    productions:
+      - "The Me Nobody Knows"
+    production_ids:
+      - "bway-5954"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-me-nobody-knows-helen-hayes-theatre-vault-0000004488"
 source_material:
   work: null
   author: null
@@ -456,6 +486,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -633,9 +666,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 2 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Book (Musical) | Robert H. Livingston and Herb Schapiro | nominated |
 | 1971 | Director (Musical) | Robert H. Livingston | nominated |
@@ -643,8 +676,10 @@ Tony Awards: 0 wins, 6 nominations.
 | 1971 | Original Musical Score | Will Holt | nominated |
 | 1971 | Original Musical Score | Gary William Friedman | nominated |
 | 1971 | Producer (Musical) | Jeff Britton | nominated |
+| 1970 | Most Promising Musical Writer | Will Holt | won |
+| 1970 | Most Promising Musical Writer | Gary William Friedman | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -669,3 +704,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Me Nobody Knows](https://en.wikipedia.org/wiki/The_Me_Nobody_Knows) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

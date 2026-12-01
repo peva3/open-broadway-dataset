@@ -320,6 +320,96 @@ awards:
     note: "by David Rabe. Produced by New York Shakespeare Festival - Joseph Papp"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1972/category/any/show/any/"
+  - id: "playbill-323248-1972-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1972
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
+  - id: "playbill-323248-1972-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1972
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Jeff Bleckner"
+    recipient_type: "person"
+    person_id: "54142"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
+  - id: "playbill-323248-1972-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1972
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
+  - id: "playbill-323248-1972-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1972
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Tom Aldredge"
+    recipient_type: "person"
+    person_id: "105275"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
+  - id: "playbill-323248-1972-special-citation-00"
+    award: "Special Citation"
+    year: 1972
+    category: "Special Citation"
+    result: "won"
+    recipient: "David Rabe"
+    recipient_type: "person"
+    person_id: "22174"
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
+  - id: "playbill-323248-1972-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1972
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Sticks and Bones"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sticks and Bones"
+    production_ids:
+      - "bway-323248"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sticks-and-bones-john-golden-theatre-vault-0000008422"
 source_material:
   work: null
   author: null
@@ -347,6 +437,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -491,16 +584,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 8 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1972 | Actor (Play) | Tom Aldredge | nominated |
 | 1972 | Actress (Featured Role – Play) | Elizabeth Wilson | won |
 | 1972 | Director (Play) | Jeff Bleckner | nominated |
 | 1972 | Play | Sticks and Bones | won |
+| 1972 | Outstanding Set Design | Santo Loquasto | won |
+| 1972 | Outstanding Director | Jeff Bleckner | won |
+| 1972 | Outstanding Set Design | Santo Loquasto | won |
+| 1972 | Outstanding Performance | Tom Aldredge | won |
+| 1972 | Special Citation | David Rabe | won |
+| 1972 | Outstanding Play | Sticks and Bones | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -525,3 +624,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sticks and Bones](https://en.wikipedia.org/wiki/Sticks_and_Bones) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

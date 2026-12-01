@@ -622,6 +622,81 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1975/category/any/show/any/"
+  - id: "playbill-312365-1975-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1975
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Frank Dunlop"
+    recipient_type: "person"
+    person_id: "35405"
+    productions:
+      - "Sherlock Holmes"
+    production_ids:
+      - "bway-312365"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
+  - id: "playbill-312365-1975-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1975
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Philip Locke"
+    recipient_type: "person"
+    person_id: "89776"
+    productions:
+      - "Sherlock Holmes"
+    production_ids:
+      - "bway-312365"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
+  - id: "playbill-312365-1975-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1975
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Carl Toms"
+    recipient_type: "person"
+    person_id: "14402"
+    productions:
+      - "Sherlock Holmes"
+    production_ids:
+      - "bway-312365"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
+  - id: "playbill-312365-1975-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1975
+    category: "Outstanding Lighting Design"
+    result: "won"
+    recipient: "Neil Peter Jampolis"
+    recipient_type: "person"
+    person_id: "84161"
+    productions:
+      - "Sherlock Holmes"
+    production_ids:
+      - "bway-312365"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
+  - id: "playbill-312365-1975-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1975
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Carl Toms"
+    recipient_type: "person"
+    person_id: "14402"
+    productions:
+      - "Sherlock Holmes"
+    production_ids:
+      - "bway-312365"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sherlock-holmes-broadhurst-theatre-vault-0000002027"
 source_material:
   work: null
   author: null
@@ -650,6 +725,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -853,16 +931,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 2 nominations.
+Awards: 4 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1975 | Actor (Play) | John Wood | nominated |
 | 1975 | Actor (Featured Role – Play) | Philip Locke | nominated |
 | 1975 | Lighting Designer | Neil Peter Jampolis | won |
 | 1975 | Scenic Designer | Carl Toms | won |
+| 1975 | Outstanding Director of a Play | Frank Dunlop | nominated |
+| 1975 | Outstanding Featured Actor in a Play | Philip Locke | nominated |
+| 1975 | Outstanding Set Design | Carl Toms | won |
+| 1975 | Outstanding Lighting Design | Neil Peter Jampolis | won |
+| 1975 | Outstanding Costume Design | Carl Toms | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -887,3 +970,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Sherlock Holmes (play)](https://en.wikipedia.org/wiki/Sherlock_Holmes_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

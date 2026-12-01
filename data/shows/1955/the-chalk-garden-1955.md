@@ -256,6 +256,21 @@ awards:
     note: "by Enid Bagnold. Produced by Irene Mayer Selznick"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322915-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Fritz Weaver"
+    recipient_type: "person"
+    person_id: "37218"
+    productions:
+      - "The Chalk Garden"
+    production_ids:
+      - "bway-322915"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-chalk-garden-ethel-barrymore-theatre-vault-0000004386"
 source_material:
   work: null
   author: null
@@ -285,6 +300,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -404,17 +422,18 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 1 win, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actress (Play) | Gladys Cooper | nominated |
 | 1956 | Actress (Play) | Siobhan McKenna | nominated |
 | 1956 | Actor (Featured Role – Play) | Fritz Weaver | nominated |
 | 1956 | Director [Play or Musical] | Albert Marre | nominated |
 | 1956 | Play | The Chalk Garden | nominated |
+| 1956 | Theatre World Award | Fritz Weaver | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -440,3 +459,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Chalk Garden (play)](https://en.wikipedia.org/wiki/The_Chalk_Garden_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

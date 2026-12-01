@@ -315,6 +315,21 @@ awards:
     note: "by Leslie Lee. Produced by Negro Ensemble Co., Inc"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-323294-1975-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 1975
+    category: "John Gassner Award"
+    result: "won"
+    recipient: "Leslie Lee"
+    recipient_type: "person"
+    person_id: "66718"
+    productions:
+      - "The First Breeze of Summer"
+    production_ids:
+      - "bway-323294"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/the-first-breeze-of-summer-palace-theatre-vault-0000009166"
 source_material:
   work: null
   author: null
@@ -338,6 +353,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -480,13 +498,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 1 win, 1 nomination.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Play | The First Breeze of Summer | nominated |
+| 1975 | John Gassner Award | Leslie Lee | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -510,3 +529,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

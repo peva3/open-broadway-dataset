@@ -349,7 +349,22 @@ wikipedia:
   summary: "The Height of the Storm is a play by Florian Zeller which follows a couple looking back at 50 years of marriage and realising their relationship may not be as perfect as they expected."
   plot: null
   awards_text: "The Wyndham's Theatre performance was named the best theatre show of the year by Michael Billington of The Guardian, and was later ranked by The Guardian writers as the 23rd best theatre show since 2000."
-awards: []
+awards:
+  - id: "playbill-332999-2020-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2020
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Jonathan Pryce"
+    recipient_type: "person"
+    person_id: "59178"
+    productions:
+      - "The Height of the Storm"
+    production_ids:
+      - "bway-332999"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-height-of-the-stormsamuel-j-friedman-theatre-2019-2020"
 source_material:
   work: null
   author: null
@@ -361,7 +376,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -378,6 +392,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # The Height of the Storm
@@ -534,7 +551,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2020 | Distinguished Performance | Jonathan Pryce | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -550,10 +573,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Height of the Storm](https://en.wikipedia.org/wiki/The_Height_of_the_Storm) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

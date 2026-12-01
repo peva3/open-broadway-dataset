@@ -1100,6 +1100,96 @@ awards:
     note: "Producer: Roundabout Theatre Company, Todd Haimes, Ellen Richard, Julia C. Levy"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-4594-2001-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2001
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Jonathan Tunick"
+    recipient_type: "person"
+    person_id: "59210"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
+  - id: "playbill-4594-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Polly Bergen"
+    recipient_type: "person"
+    person_id: "90276"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
+  - id: "playbill-4594-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
+  - id: "playbill-4594-2001-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2001
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Theoni V. Aldredge"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
+  - id: "playbill-4594-2001-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2001
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Kathleen Marshall"
+    recipient_type: "person"
+    person_id: "62518"
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
+  - id: "playbill-4594-2001-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2001
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "Follies"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Follies"
+    production_ids:
+      - "bway-4594"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/follies-belasco-theatre-vault-0000010759"
 source_material:
   work: null
   author: null
@@ -1126,6 +1216,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1425,17 +1518,23 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 11 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actress (Musical) | Blythe Danner | nominated |
 | 2001 | Actress (Featured Role – Musical) | Polly Bergen | nominated |
 | 2001 | Costume Designer | Theoni V. Aldredge | nominated |
 | 2001 | Orchestrations | Jonathan Tunick | nominated |
 | 2001 | Revival (Musical) | Follies | nominated |
+| 2001 | Outstanding Orchestrations | Jonathan Tunick | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Polly Bergen | nominated |
+| 2001 | Outstanding Revival of a Musical | Follies | nominated |
+| 2001 | Outstanding Costume Design | Theoni V. Aldredge | nominated |
+| 2001 | Outstanding Choreography | Kathleen Marshall | nominated |
+| 2001 | Outstanding Revival of a Musical | Follies | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1461,3 +1560,4 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 - `wikipedia` — [Follies](https://en.wikipedia.org/wiki/Follies) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

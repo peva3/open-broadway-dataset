@@ -557,6 +557,186 @@ awards:
     note: "by Martin McDonagh. Produced by Atlantic Theater Company, Randall Wreghitt, Chase Mishkin, Steven M. Levy, Leonard Soloway, Julian Schlossberg, Norma Langworthy, The Druid Theatre Company/Royal Court Theatre"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-324102-1998-outstanding-play-00"
+    award: "Outstanding Play"
+    year: 1998
+    category: "Outstanding Play"
+    result: "won"
+    recipient: "Martin McDonagh"
+    recipient_type: "person"
+    person_id: "75316"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1998
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Garry Hynes"
+    recipient_type: "person"
+    person_id: "37653"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1998
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Marie Mullen"
+    recipient_type: "person"
+    person_id: "73618"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1998
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Beauty Queen of Leenane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 1998
+    category: "Distinguished Production of a Play"
+    result: "won"
+    recipient: "The Beauty Queen of Leenane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-best-play-00"
+    award: "Best Play"
+    year: 1998
+    category: "Best Play"
+    result: "nominated"
+    recipient: "Martin McDonagh"
+    recipient_type: "person"
+    person_id: "75316"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1998
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Garry Hynes"
+    recipient_type: "person"
+    person_id: "37653"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 1998
+    category: "Outstanding New Broadway Play"
+    result: "won"
+    recipient: "The Beauty Queen of Leenane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1998
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Murphy"
+    recipient_type: "person"
+    person_id: "105528"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1998
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Anna Manahan"
+    recipient_type: "person"
+    person_id: "5623"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 1998
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Marie Mullen"
+    recipient_type: "person"
+    person_id: "73618"
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
+  - id: "playbill-324102-1998-theatre-world-special-award-00"
+    award: "Theatre World Special Award"
+    year: 1998
+    category: "Theatre World Special Award"
+    result: "won"
+    recipient: "The Beauty Queen of Leenane"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Beauty Queen of Leenane"
+    production_ids:
+      - "bway-324102"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-beauty-queen-of-leenane-walter-kerr-theatre-vault-0000010045"
 source_material:
   work: null
   author: null
@@ -587,6 +767,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -742,9 +925,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 9 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actress (Play) | Marie Mullen | won |
 | 1998 | Actor (Featured Role – Play) | Tom Murphy | won |
@@ -752,8 +935,20 @@ Tony Awards: 4 wins, 2 nominations.
 | 1998 | Actress (Featured Role – Play) | Anna Manahan | won |
 | 1998 | Director (Play) | Garry Hynes | won |
 | 1998 | Play | The Beauty Queen of Leenane | nominated |
+| 1998 | Outstanding Play | Martin McDonagh | won |
+| 1998 | Outstanding Director of a Play | Garry Hynes | nominated |
+| 1998 | Outstanding Actress in a Play | Marie Mullen | nominated |
+| 1998 | Outstanding New Broadway Play | The Beauty Queen of Leenane | won |
+| 1998 | Distinguished Production of a Play | The Beauty Queen of Leenane | won |
+| 1998 | Best Play | Martin McDonagh | nominated |
+| 1998 | Outstanding Director of a Play | Garry Hynes | nominated |
+| 1998 | Outstanding New Broadway Play | The Beauty Queen of Leenane | won |
+| 1998 | Outstanding Featured Actor in a Play | Tom Murphy | nominated |
+| 1998 | Outstanding Actress in a Play | Anna Manahan | nominated |
+| 1998 | Outstanding Actress in a Play | Marie Mullen | nominated |
+| 1998 | Theatre World Special Award | The Beauty Queen of Leenane | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -779,3 +974,4 @@ Flags: `no-understudies`
 - `wikipedia` — [The Beauty Queen of Leenane](https://en.wikipedia.org/wiki/The_Beauty_Queen_of_Leenane) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

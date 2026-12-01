@@ -447,6 +447,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322922-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Sarah Marshall"
+    recipient_type: "person"
+    person_id: "98768"
+    productions:
+      - "The Ponder Heart"
+    production_ids:
+      - "bway-322922"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-ponder-heart-music-box-theatre-vault-0000002640"
 source_material:
   work: null
   author: null
@@ -476,6 +491,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -639,15 +657,16 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 2 nominations.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actress (Featured Role – Play) | Una Merkel | won |
 | 1956 | Scenic Designer | Ben Edwards | nominated |
 | 1956 | Stage Technician | Larry Bland, carpenter | nominated |
+| 1956 | Theatre World Award | Sarah Marshall | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -678,3 +697,4 @@ Flags: `no-understudies`, `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Ponder Heart](https://en.wikipedia.org/wiki/The_Ponder_Heart) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -360,7 +360,22 @@ wikipedia:
   summary: "Jumpers is a play by Tom Stoppard which was first performed in 1972. It explores and satirises the field of academic philosophy by likening it to a less-than-skilful competitive gymnastics display. Jumpers raises questions such as \"What do we know?\" and \"Where do values come from?\" It is set in an alternative reality in which some British astronauts have landed on the Moon and \"Radical Liberals\" (read pragmatists and relativists) have taken over the British government (the play seems to suggest that pragmatists and relativists would be immoral since Archie says that murder is not wrong, merely \"antisocial\"). It was inspired by the notion that a crewed Moon landing would ruin the Moon as a poetic trope and possibly lead to a collapse of moral values. It has been said that Jumpers is \"a play often dismissed as too clever by half\", but a number of other writers have listed it among Stoppard's highest achievements."
   plot: "A significant element of the play is George's unavailing efforts to define 'Good' and other philosophical abstractions in which he demonstrates his foolishness and lack of connection with the real world.\nThe bathetic climax comes when George, firing an arrow to demonstrate Zeno's paradox, accidentally shoots dead a pet hare that he uses to model the fable of The Hare and the Tortoise. Blinded by grief, he steps on and crushes the tortoise, which forms the other part of the demonstration.\nThe British Moon landing parodies the 1910–1913 Terra Nova expedition to the South Pole led by Robert Falcon Scott since the astronauts, rather than dying together, turn on one another in adversity."
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-11510-1974-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1974
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Brian Bedford"
+    recipient_type: "person"
+    person_id: "12802"
+    productions:
+      - "Jumpers"
+    production_ids:
+      - "bway-11510"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/jumpers-billy-rose-theatre-vault-0000002732"
 source_material:
   work: null
   author: null
@@ -373,7 +388,6 @@ gaps:
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -387,6 +401,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Jumpers
@@ -533,7 +550,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1974 | Outstanding Performance | Brian Bedford | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -551,7 +574,6 @@ The British Moon landing parodies the 1910–1913 Terra Nova expedition to the S
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -559,3 +581,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Jumpers (play)](https://en.wikipedia.org/wiki/Jumpers_%28play%29) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

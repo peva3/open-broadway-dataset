@@ -322,7 +322,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2025
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Leslye Headland"
+    recipient_type: "person"
+    person_id: "pbp-leslyeheadland"
+    productions:
+      - "Cult of Love"
+    production_ids:
+      - "pb-cultoflove-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
+  - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-featured-performer-in-a-broadway-play-00"
+    award: "Outstanding Featured Performer in a Broadway Play"
+    year: 2025
+    category: "Outstanding Featured Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Mare Winningham"
+    recipient_type: "person"
+    person_id: "72251"
+    productions:
+      - "Cult of Love"
+    production_ids:
+      - "pb-cultoflove-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
+  - id: "playbill-pb-cultoflove-2024-11-24-2025-outstanding-direction-of-a-play-00"
+    award: "Outstanding Direction of a Play"
+    year: 2025
+    category: "Outstanding Direction of a Play"
+    result: "nominated"
+    recipient: "Trip Cullman"
+    recipient_type: "person"
+    person_id: "106178"
+    productions:
+      - "Cult of Love"
+    production_ids:
+      - "pb-cultoflove-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
+  - id: "playbill-pb-cultoflove-2024-11-24-2025-dorothy-loudon-award-for-excellence-in-the-theater-00"
+    award: "Dorothy Loudon Award for Excellence in the Theater"
+    year: 2025
+    category: "Dorothy Loudon Award for Excellence in the Theater"
+    result: "won"
+    recipient: "Shailene Woodley"
+    recipient_type: "person"
+    person_id: "pbp-shailenewoodley"
+    productions:
+      - "Cult of Love"
+    production_ids:
+      - "pb-cultoflove-2024-11-24"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/cult-of-love-broadway-helen-hayes-theatre-2024"
 source_material:
   work: null
   author: null
@@ -337,7 +397,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -349,6 +408,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Cult of Love
@@ -504,7 +566,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2025 | Outstanding New Broadway Play | Leslye Headland | nominated |
+| 2025 | Outstanding Featured Performer in a Broadway Play | Mare Winningham | nominated |
+| 2025 | Outstanding Direction of a Play | Trip Cullman | nominated |
+| 2025 | Dorothy Loudon Award for Excellence in the Theater | Shailene Woodley | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -521,7 +592,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -531,3 +601,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

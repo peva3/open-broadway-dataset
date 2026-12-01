@@ -509,6 +509,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324668-2010-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2010
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Superior Donuts"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Superior Donuts"
+    production_ids:
+      - "bway-324668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
+  - id: "playbill-324668-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Jon Michael Hill"
+    recipient_type: "person"
+    person_id: "59049"
+    productions:
+      - "Superior Donuts"
+    production_ids:
+      - "bway-324668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
+  - id: "playbill-324668-2010-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2010
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Jon Michael Hill"
+    recipient_type: "person"
+    person_id: "59049"
+    productions:
+      - "Superior Donuts"
+    production_ids:
+      - "bway-324668"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/superior-donuts-music-box-theatre-vault-0000013322"
 source_material:
   work: null
   author: null
@@ -536,6 +581,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -721,13 +769,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 2 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actor (Featured Role – Play) | Jon Michael Hill | nominated |
+| 2010 | Outstanding New Broadway Play | Superior Donuts | nominated |
+| 2010 | Outstanding Featured Actor in a Play | Jon Michael Hill | won |
+| 2010 | Theatre World Award | Jon Michael Hill | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -749,3 +800,4 @@ The play focuses on the relationship between despondent Arthur Przybyszewski, a 
 - `wikipedia` — [Superior Donuts](https://en.wikipedia.org/wiki/Superior_Donuts) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -1059,6 +1059,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-7072-2001-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2001
+    category: "Outstanding Music"
+    result: "nominated"
+    recipient: "Stephen Flaherty"
+    recipient_type: "person"
+    person_id: "101263"
+    productions:
+      - "Seussical"
+    production_ids:
+      - "bway-7072"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
+  - id: "playbill-7072-2001-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2001
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Janine LaManna"
+    recipient_type: "person"
+    person_id: "53021"
+    productions:
+      - "Seussical"
+    production_ids:
+      - "bway-7072"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
+  - id: "playbill-7072-2001-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2001
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Kevin Chamberlin"
+    recipient_type: "person"
+    person_id: "63612"
+    productions:
+      - "Seussical"
+    production_ids:
+      - "bway-7072"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
+  - id: "playbill-7072-2001-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2001
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Seussical"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Seussical"
+    production_ids:
+      - "bway-7072"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/seussical-richard-rodgers-theatre-vault-0000003070"
 source_material:
   work: null
   author: null
@@ -1086,6 +1146,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1377,13 +1440,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Musical) | Kevin Chamberlin | nominated |
+| 2001 | Outstanding Music | Stephen Flaherty | nominated |
+| 2001 | Outstanding Featured Actress in a Musical | Janine LaManna | nominated |
+| 2001 | Outstanding Actor in a Musical | Kevin Chamberlin | nominated |
+| 2001 | Distinguished Production of a Musical | Seussical | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1405,3 +1472,4 @@ This synopsis describes the tour version of the show, currently being licensed a
 - `wikipedia` — [Seussical](https://en.wikipedia.org/wiki/Seussical) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

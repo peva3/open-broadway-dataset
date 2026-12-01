@@ -295,7 +295,22 @@ wikipedia:
   summary: "Once a Catholic is a play by Mary O'Malley.\nOnce a Catholic is a comedy first performed at The Royal Court Theatre in London in 1977, directed by Mike Ockrent. It concerns a retrospective view of the values of 1950s Catholic convent schools and the female adolescent response to those values.\nThe play won awards from the Evening Standard newspaper and Plays & Players magazine. Mary O'Malley went on to be the Royal Court's resident dramatist for 1977. The production transferred to Wyndham's Theatre in the West End where it ran for over two years.\nIn 2009, it was revived by the LOST Theatre Company, Upstairs at the Gatehouse, London."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-323410-1980-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1980
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Mia Dillon"
+    recipient_type: "person"
+    person_id: "78374"
+    productions:
+      - "Once a Catholic"
+    production_ids:
+      - "bway-323410"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/once-a-catholic-helen-hayes-theatre-vault-0000004468"
 source_material:
   work: null
   author: null
@@ -309,7 +324,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -323,6 +337,9 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Once a Catholic
@@ -472,7 +489,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 1 nomination.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1980 | Outstanding Featured Actress in a Play | Mia Dillon | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -489,7 +512,6 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 Flags: `no-box-office`
 
@@ -497,3 +519,4 @@ Flags: `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Once a Catholic](https://en.wikipedia.org/wiki/Once_a_Catholic) (CC BY-SA).
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

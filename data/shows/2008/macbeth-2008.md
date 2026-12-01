@@ -653,6 +653,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2008/category/any/show/any/"
+  - id: "playbill-311604-2008-outstanding-sound-design-00"
+    award: "Outstanding Sound Design"
+    year: 2008
+    category: "Outstanding Sound Design"
+    result: "nominated"
+    recipient: "Adam Cork"
+    recipient_type: "person"
+    person_id: "766"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082"
+  - id: "playbill-311604-2008-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2008
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Lorna Heavey"
+    recipient_type: "person"
+    person_id: "68686"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082"
+  - id: "playbill-311604-2008-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2008
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Patrick Stewart"
+    recipient_type: "person"
+    person_id: "100354"
+    productions:
+      - "Macbeth"
+    production_ids:
+      - "bway-311604"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/macbeth-lyceum-theatre-vault-0000007082"
 source_material:
   work: null
   author: null
@@ -677,6 +722,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -872,9 +920,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 6 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2008 | Actor (Play) | Patrick Stewart | nominated |
 | 2008 | Actress (Play) | Kate Fleetwood | nominated |
@@ -882,8 +930,11 @@ Tony Awards: 0 wins, 6 nominations.
 | 2008 | Revival (Play) | Macbeth | nominated |
 | 2008 | Scenic Design (Play) | Anthony Ward | nominated |
 | 2008 | Sound Design (Play) | Adam Cork | nominated |
+| 2008 | Outstanding Sound Design | Adam Cork | nominated |
+| 2008 | Outstanding Projection and Video Design | Lorna Heavey | nominated |
+| 2008 | Outstanding Actor in a Play | Patrick Stewart | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -907,3 +958,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

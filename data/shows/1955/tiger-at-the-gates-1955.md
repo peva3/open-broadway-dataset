@@ -412,6 +412,51 @@ awards:
     note: "by Jean Giraudoux, adapted by Christopher Fry. Produced by Robert L. Joseph, The Playwrights' Company, and Henry M. Margolis"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1956/category/any/show/any/"
+  - id: "playbill-322908-1956-best-foreign-play-00"
+    award: "Best Foreign Play"
+    year: 1956
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Jean Giraudoux"
+    recipient_type: "person"
+    person_id: "53568"
+    productions:
+      - "Tiger at the Gates"
+    production_ids:
+      - "bway-322908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tiger-at-the-gates-plymouth-theatre-vault-0000009619"
+  - id: "playbill-322908-1956-best-foreign-play-01"
+    award: "Best Foreign Play"
+    year: 1956
+    category: "Best Foreign Play"
+    result: "won"
+    recipient: "Christopher Fry"
+    recipient_type: "person"
+    person_id: "18073"
+    productions:
+      - "Tiger at the Gates"
+    production_ids:
+      - "bway-322908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tiger-at-the-gates-plymouth-theatre-vault-0000009619"
+  - id: "playbill-322908-1956-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1956
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Diane Cilento"
+    recipient_type: "person"
+    person_id: "23352"
+    productions:
+      - "Tiger at the Gates"
+    production_ids:
+      - "bway-322908"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/tiger-at-the-gates-plymouth-theatre-vault-0000009619"
 source_material:
   work: null
   author: null
@@ -438,6 +483,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -589,16 +637,19 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 4 nominations.
+Awards: 3 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1956 | Actor (Play) | Michael Redgrave | nominated |
 | 1956 | Actress (Featured Role – Play) | Diane Cilento | nominated |
 | 1956 | Director [Play or Musical] | Harold Clurman | nominated |
 | 1956 | Play | Tiger at the Gates | nominated |
+| 1956 | Best Foreign Play | Jean Giraudoux | won |
+| 1956 | Best Foreign Play | Christopher Fry | won |
+| 1956 | Theatre World Award | Diane Cilento | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -624,3 +675,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

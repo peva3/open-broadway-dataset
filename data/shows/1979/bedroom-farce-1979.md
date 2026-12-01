@@ -365,6 +365,81 @@ awards:
     note: "by Alan Ayckbourn. Produced by Robert Whitehead, Roger L. Stevens, George W. George, and Frank Milton"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1979/category/any/show/any/"
+  - id: "playbill-323391-1979-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Peter Hall"
+    recipient_type: "person"
+    person_id: "89204"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
+  - id: "playbill-323391-1979-outstanding-director-of-a-play-01"
+    award: "Outstanding Director of a Play"
+    year: 1979
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Alan Ayckbourn"
+    recipient_type: "person"
+    person_id: "1753"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
+  - id: "playbill-323391-1979-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1979
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Susan Littler"
+    recipient_type: "person"
+    person_id: "102129"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
+  - id: "playbill-323391-1979-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1979
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Joan Hickson"
+    recipient_type: "person"
+    person_id: "55929"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
+  - id: "playbill-323391-1979-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1979
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Gough"
+    recipient_type: "person"
+    person_id: "78718"
+    productions:
+      - "Bedroom Farce"
+    production_ids:
+      - "bway-323391"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/bedroom-farce-brooks-atkinson-theatre-vault-0000008031"
 source_material:
   work: null
   author: null
@@ -391,6 +466,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -538,17 +616,22 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 2 wins, 3 nominations.
+Awards: 2 wins, 8 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1979 | Actor (Featured Role – Play) | Michael Gough | won |
 | 1979 | Actress (Featured Role – Play) | Joan Hickson | won |
 | 1979 | Actress (Featured Role – Play) | Susan Littler | nominated |
 | 1979 | Director (Play) | Alan Ayckbourn and Peter Hall | nominated |
 | 1979 | Play | Bedroom Farce | nominated |
+| 1979 | Outstanding Director of a Play | Peter Hall | nominated |
+| 1979 | Outstanding Director of a Play | Alan Ayckbourn | nominated |
+| 1979 | Outstanding Featured Actress in a Play | Susan Littler | nominated |
+| 1979 | Outstanding Featured Actress in a Play | Joan Hickson | nominated |
+| 1979 | Outstanding Featured Actor in a Play | Michael Gough | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -572,3 +655,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Bedroom Farce (play)](https://en.wikipedia.org/wiki/Bedroom_Farce_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

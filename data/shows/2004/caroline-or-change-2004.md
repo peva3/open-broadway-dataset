@@ -875,6 +875,171 @@ awards:
     note: "Music: Jeanine Tesori Lyrics: Tony Kushner"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2004/category/any/show/any/"
+  - id: "playbill-3869-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2004
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Tony Kushner"
+    recipient_type: "person"
+    person_id: "105913"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 2004
+    category: "Outstanding Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2004
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2004
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Anika Noni Rose"
+    recipient_type: "person"
+    person_id: "5067"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 2004
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Jeanine Tesori"
+    recipient_type: "person"
+    person_id: "53921"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2004
+    category: "Distinguished Production of a Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2004
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Caroline, or Change"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2004
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "George C. Wolfe"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2004
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Tonya Pinkins"
+    recipient_type: "person"
+    person_id: "105998"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
+  - id: "playbill-3869-2004-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2004
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Anika Noni Rose"
+    recipient_type: "person"
+    person_id: "5067"
+    productions:
+      - "Caroline, or Change"
+    production_ids:
+      - "bway-3869"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/caroline-or-change-eugene-oneill-theatre-vault-0000004690"
 source_material:
   work: null
   author: null
@@ -902,6 +1067,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1141,9 +1309,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 5 nominations.
+Awards: 3 wins, 14 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2004 | Actress (Musical) | Tonya Pinkins | nominated |
 | 2004 | Actress (Featured Role – Musical) | Anika Noni Rose | won |
@@ -1151,8 +1319,19 @@ Tony Awards: 1 win, 5 nominations.
 | 2004 | Director (Musical) | George C. Wolfe | nominated |
 | 2004 | Musical | Caroline, or Change | nominated |
 | 2004 | Original Musical Score | Caroline, or Change | nominated |
+| 2004 | Outstanding Director of a Musical | George C. Wolfe | nominated |
+| 2004 | Outstanding Book of a Musical | Tony Kushner | nominated |
+| 2004 | Outstanding Musical | Caroline, or Change | nominated |
+| 2004 | Outstanding Actress in a Musical | Tonya Pinkins | nominated |
+| 2004 | Outstanding Featured Actress in a Musical | Anika Noni Rose | nominated |
+| 2004 | Outstanding Music | Jeanine Tesori | won |
+| 2004 | Distinguished Production of a Musical | Caroline, or Change | nominated |
+| 2004 | Outstanding New Broadway Musical | Caroline, or Change | nominated |
+| 2004 | Outstanding Director of a Musical | George C. Wolfe | nominated |
+| 2004 | Outstanding Actress in a Musical | Tonya Pinkins | nominated |
+| 2004 | Theatre World Award | Anika Noni Rose | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1181,3 +1360,4 @@ At the Chanukah party, Noah educates Emmie about the holiday ("The Chanukah Part
 - `wikipedia` — [Caroline, or Change](https://en.wikipedia.org/wiki/Caroline%2C_or_Change) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

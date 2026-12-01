@@ -428,6 +428,96 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1976/category/any/show/any/"
+  - id: "playbill-7716-1976-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1976
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Virginia Seidel"
+    recipient_type: "person"
+    person_id: "108021"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
+  - id: "playbill-7716-1976-outstanding-revival-00"
+    award: "Outstanding Revival"
+    year: 1976
+    category: "Outstanding Revival"
+    result: "nominated"
+    recipient: "Very Good Eddie"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
+  - id: "playbill-7716-1976-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Travis Hudson"
+    recipient_type: "person"
+    person_id: "106102"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
+  - id: "playbill-7716-1976-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1976
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "James Harder"
+    recipient_type: "person"
+    person_id: "51618"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
+  - id: "playbill-7716-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Virginia Seidel"
+    recipient_type: "person"
+    person_id: "108021"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
+  - id: "playbill-7716-1976-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1976
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Charles Repole"
+    recipient_type: "person"
+    person_id: "16894"
+    productions:
+      - "Very Good Eddie"
+    production_ids:
+      - "bway-7716"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/very-good-eddie-booth-theatre-vault-0000001697"
 source_material:
   work: null
   author: null
@@ -454,6 +544,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -636,15 +729,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1976 | Actor (Featured Role – Musical) | Charles Repole | nominated |
 | 1976 | Actress (Featured Role – Musical) | Virginia Seidel | nominated |
 | 1976 | Director (Musical) | Bill Gile | nominated |
+| 1976 | Outstanding Actress in a Musical | Virginia Seidel | nominated |
+| 1976 | Outstanding Revival | Very Good Eddie | nominated |
+| 1976 | Outstanding Featured Actress in a Musical | Travis Hudson | nominated |
+| 1976 | Outstanding Featured Actor in a Musical | James Harder | nominated |
+| 1976 | Theatre World Award | Virginia Seidel | won |
+| 1976 | Theatre World Award | Charles Repole | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -668,3 +767,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Very Good Eddie](https://en.wikipedia.org/wiki/Very_Good_Eddie) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

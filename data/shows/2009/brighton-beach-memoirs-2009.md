@@ -300,7 +300,67 @@ wikipedia:
   summary: "Brighton Beach Memoirs is a semi-autobiographical play by Neil Simon. The play is a coming of age comedy focused on the main character of Eugene Morris Jerome, a Jewish teenager from a Polish immigrant family. It is set in September 1937 in the Brighton Beach section of Brooklyn, New York, during the Great Depression. According to Simon, the play tells its story \"through the eyes of a 15-year-old boy who is writing his memoirs—which is what I did when I was 15\".\nBrighton Beach Memoirs premiered in December 1982. In 1983, it received the New York Drama Critics' Circle Award for Best Play and was nominated for the Drama Desk Award for Outstanding New Play. Brighton Beach Memoirs is the first play in what is known as Simon's Eugene trilogy, and was followed by Biloxi Blues (1984) and Broadway Bound (1986). The play was adapted into a film of the same name in 1986."
   plot: null
   awards_text: "Tony Award for Best Performance by a Featured Actor in a Play (Broderick, winner; Ivanek, nominee)\nTony Award for Best Performance by a Featured Actress in a Play (Franz, nominee)\nTony Award for Best Direction of a Play (Saks, winner)\nTheatre World Award (Broderick, winner)\nDrama Desk Award for Outstanding New Play (nominee)\nDrama Desk Award for Outstanding Actor in a Play (Broderick, nominee)\nNew York Drama Critics' Circle Award for Best Play (winner)"
-awards: []
+awards:
+  - id: "playbill-324669-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "Santino Fontana"
+    recipient_type: "person"
+    person_id: "98588"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-324669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
+  - id: "playbill-324669-2010-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2010
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Brighton Beach Memoirs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-324669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
+  - id: "playbill-324669-2010-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2010
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "Brighton Beach Memoirs"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-324669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
+  - id: "playbill-324669-2010-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2010
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Noah Robbins"
+    recipient_type: "person"
+    person_id: "85063"
+    productions:
+      - "Brighton Beach Memoirs"
+    production_ids:
+      - "bway-324669"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/brighton-beach-memoirs-nederlander-theatre-vault-0000002706"
 source_material:
   work: null
   author: null
@@ -312,7 +372,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -329,6 +388,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Brighton Beach Memoirs
@@ -484,7 +546,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 3 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2010 | Outstanding Featured Actor in a Play | Santino Fontana | won |
+| 2010 | Outstanding Revival of a Play | Brighton Beach Memoirs | nominated |
+| 2010 | Distinguished Revival of a Play | Brighton Beach Memoirs | nominated |
+| 2010 | Outstanding Featured Actor in a Play | Noah Robbins | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -500,10 +571,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Brighton Beach Memoirs](https://en.wikipedia.org/wiki/Brighton_Beach_Memoirs) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

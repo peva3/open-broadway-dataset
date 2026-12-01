@@ -282,6 +282,111 @@ awards:
     note: "by Simon Gray. Produced by Michael Codron, Frank Milton, and James M. Nederlander"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1977/category/any/show/any/"
+  - id: "playbill-323344-1977-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1977
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Tom Courtenay"
+    recipient_type: "person"
+    person_id: "105338"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 1977
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Michael Lombard"
+    recipient_type: "person"
+    person_id: "78907"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-outstanding-new-play-foreign-00"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "won"
+    recipient: "Michael Codron"
+    recipient_type: "person"
+    person_id: "78543"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-outstanding-new-play-foreign-01"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "won"
+    recipient: "James M. Nederlander"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-outstanding-new-play-foreign-02"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "won"
+    recipient: "Frank Milton"
+    recipient_type: "person"
+    person_id: "35778"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-outstanding-new-play-foreign-03"
+    award: "Outstanding New Play (Foreign)"
+    year: 1977
+    category: "Outstanding New Play (Foreign)"
+    result: "won"
+    recipient: "Simon Gray"
+    recipient_type: "person"
+    person_id: "100283"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
+  - id: "playbill-323344-1977-best-play-00"
+    award: "Best Play"
+    year: 1977
+    category: "Best Play"
+    result: "won"
+    recipient: "Simon Gray"
+    recipient_type: "person"
+    person_id: "100283"
+    productions:
+      - "Otherwise Engaged"
+    production_ids:
+      - "bway-323344"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/otherwise-engaged-plymouth-theatre-vault-0000009579"
 source_material:
   work: null
   author: null
@@ -308,6 +413,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -448,14 +556,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 5 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1977 | Actor (Play) | Tom Courtenay | nominated |
 | 1977 | Play | Otherwise Engaged | nominated |
+| 1977 | Outstanding Actor in a Play | Tom Courtenay | nominated |
+| 1977 | Outstanding Featured Actor in a Play | Michael Lombard | nominated |
+| 1977 | Outstanding New Play (Foreign) | Michael Codron | won |
+| 1977 | Outstanding New Play (Foreign) | James M. Nederlander | won |
+| 1977 | Outstanding New Play (Foreign) | Frank Milton | won |
+| 1977 | Outstanding New Play (Foreign) | Simon Gray | won |
+| 1977 | Best Play | Simon Gray | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -482,3 +597,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Otherwise Engaged](https://en.wikipedia.org/wiki/Otherwise_Engaged) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

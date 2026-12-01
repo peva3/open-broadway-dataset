@@ -437,6 +437,111 @@ awards:
     note: "Producers: Roundabout Theatre Company, Todd Haimes, Harold Wolpert, Julia C. Levy, Elizabeth Ireland McCann"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2009/category/any/show/any/"
+  - id: "playbill-311745-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Irwin"
+    recipient_type: "person"
+    person_id: "11166"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Waiting for Godot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Nathan Lane"
+    recipient_type: "person"
+    person_id: "83930"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2009
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Bill Irwin"
+    recipient_type: "person"
+    person_id: "11166"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2009
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2009
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Waiting for Godot"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
+  - id: "playbill-311745-2009-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2009
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Anthony Page"
+    recipient_type: "person"
+    person_id: "6228"
+    productions:
+      - "Waiting for Godot"
+    production_ids:
+      - "bway-311745"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/waiting-for-godot-studio-54-vault-0000004916"
 source_material:
   work: null
   author: null
@@ -464,6 +569,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -644,15 +752,22 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 3 nominations.
+Awards: 0 wins, 10 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2009 | Actor (Featured Role – Play) | John Glover | nominated |
 | 2009 | Costume Design (Play) | Jane Greenwood | nominated |
 | 2009 | Revival (Play) | Waiting for Godot | nominated |
+| 2009 | Outstanding Actor in a Play | Bill Irwin | nominated |
+| 2009 | Outstanding Revival of a Play | Waiting for Godot | nominated |
+| 2009 | Outstanding Actor in a Play | Nathan Lane | nominated |
+| 2009 | Outstanding Actor in a Play | Bill Irwin | nominated |
+| 2009 | Outstanding Set Design | Santo Loquasto | nominated |
+| 2009 | Outstanding Revival of a Play | Waiting for Godot | nominated |
+| 2009 | Outstanding Director of a Play | Anthony Page | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -679,3 +794,4 @@ Soon after, the boy reappears to again report that Godot will not be coming toni
 - `wikipedia` — [Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

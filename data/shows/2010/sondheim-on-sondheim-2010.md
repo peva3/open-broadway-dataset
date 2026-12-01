@@ -563,6 +563,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2010/category/any/show/any/"
+  - id: "playbill-324697-2010-outstanding-musical-revue-00"
+    award: "Outstanding Musical Revue"
+    year: 2010
+    category: "Outstanding Musical Revue"
+    result: "won"
+    recipient: "Sondheim on Sondheim"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 2010
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Sondheim on Sondheim"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2010
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Sondheim on Sondheim"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2010
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Sondheim on Sondheim"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 2010
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Ken Billington"
+    recipient_type: "person"
+    person_id: "63139"
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2010
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Beowulf Boritt"
+    recipient_type: "person"
+    person_id: "9520"
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
+  - id: "playbill-324697-2010-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2010
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Barbara Cook"
+    recipient_type: "person"
+    person_id: "8186"
+    productions:
+      - "Sondheim on Sondheim"
+    production_ids:
+      - "bway-324697"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/productions/sondheim-on-sondheim-studio-54-vault-0000004914"
 source_material:
   work: null
   author: null
@@ -590,6 +695,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -815,14 +923,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 3 wins, 6 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2010 | Actress (Featured Role – Musical) | Barbara Cook | nominated |
 | 2010 | Sound Design (Musical) | Dan Moses Schreier | nominated |
+| 2010 | Outstanding Musical Revue | Sondheim on Sondheim | won |
+| 2010 | Distinguished Production of a Musical | Sondheim on Sondheim | won |
+| 2010 | Outstanding New Broadway Musical | Sondheim on Sondheim | won |
+| 2010 | Outstanding New Broadway Musical | Sondheim on Sondheim | nominated |
+| 2010 | Outstanding Lighting Design | Ken Billington | nominated |
+| 2010 | Outstanding Set Design | Beowulf Boritt | nominated |
+| 2010 | Outstanding Actress in a Musical | Barbara Cook | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -844,3 +959,4 @@ No plot summary recorded.
 - `wikipedia` — [Sondheim on Sondheim](https://en.wikipedia.org/wiki/Sondheim_on_Sondheim) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

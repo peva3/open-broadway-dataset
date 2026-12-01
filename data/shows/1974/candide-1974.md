@@ -645,6 +645,201 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1974/category/any/show/any/"
+  - id: "playbill-3826-1974-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1974
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Patricia Birch"
+    recipient_type: "person"
+    person_id: "86926"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1974
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Franne Lee"
+    recipient_type: "person"
+    person_id: "36234"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-director-00"
+    award: "Outstanding Director"
+    year: 1974
+    category: "Outstanding Director"
+    result: "won"
+    recipient: "Harold Prince"
+    recipient_type: "person"
+    person_id: "43400"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1974
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Franne Lee"
+    recipient_type: "person"
+    person_id: "36234"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-set-design-01"
+    award: "Outstanding Set Design"
+    year: 1974
+    category: "Outstanding Set Design"
+    result: "won"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1974
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-best-musical-00"
+    award: "Best Musical"
+    year: 1974
+    category: "Best Musical"
+    result: "won"
+    recipient: "Leonard Bernstein"
+    recipient_type: "person"
+    person_id: "66345"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-best-musical-01"
+    award: "Best Musical"
+    year: 1974
+    category: "Best Musical"
+    result: "won"
+    recipient: "John La Touche"
+    recipient_type: "person"
+    person_id: "57953"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-best-musical-02"
+    award: "Best Musical"
+    year: 1974
+    category: "Best Musical"
+    result: "won"
+    recipient: "Richard Wilbur"
+    recipient_type: "person"
+    person_id: "93263"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-best-musical-03"
+    award: "Best Musical"
+    year: 1974
+    category: "Best Musical"
+    result: "won"
+    recipient: "Hugh Wheeler"
+    recipient_type: "person"
+    person_id: "47748"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1974
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Candide"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mark Baker"
+    recipient_type: "person"
+    person_id: "74570"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
+  - id: "playbill-3826-1974-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1974
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Maureen Brennan"
+    recipient_type: "person"
+    person_id: "77059"
+    productions:
+      - "Candide"
+    production_ids:
+      - "bway-3826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/candide-broadway-theatre-vault-0000012268"
 source_material:
   work: null
   author: null
@@ -672,6 +867,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -867,9 +1065,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 17 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1974 | Actor (Musical) | Lewis J. Stadlen | nominated |
 | 1974 | Actor (Featured Role – Musical) | Mark Baker | nominated |
@@ -879,8 +1077,21 @@ Tony Awards: 4 wins, 4 nominations.
 | 1974 | Costume Designer | Franne Lee | won |
 | 1974 | Director (Musical) | Harold Prince | won |
 | 1974 | Scenic Designer | Franne and Eugene Lee | won |
+| 1974 | Outstanding Choreography | Patricia Birch | won |
+| 1974 | Outstanding Costume Design | Franne Lee | won |
+| 1974 | Outstanding Director | Harold Prince | won |
+| 1974 | Outstanding Set Design | Franne Lee | won |
+| 1974 | Outstanding Set Design | Eugene Lee | won |
+| 1974 | Outstanding Book of a Musical | Hugh Wheeler | won |
+| 1974 | Best Musical | Leonard Bernstein | won |
+| 1974 | Best Musical | John La Touche | won |
+| 1974 | Best Musical | Richard Wilbur | won |
+| 1974 | Best Musical | Hugh Wheeler | won |
+| 1974 | Outstanding Musical | Candide | won |
+| 1974 | Theatre World Award | Mark Baker | won |
+| 1974 | Theatre World Award | Maureen Brennan | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -914,3 +1125,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Candide (operetta)](https://en.wikipedia.org/wiki/Candide_%28operetta%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

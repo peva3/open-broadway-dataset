@@ -1530,6 +1530,261 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2000/category/any/show/any/"
+  - id: "playbill-6131-2000-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2000
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Music Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2000
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Luker"
+    recipient_type: "person"
+    person_id: "91881"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Craig Bierko"
+    recipient_type: "person"
+    person_id: "19953"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 2000
+    category: "Outstanding Orchestrations"
+    result: "nominated"
+    recipient: "Doug Besterman"
+    recipient_type: "person"
+    person_id: "25574"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 2000
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Thomas Lynch"
+    recipient_type: "person"
+    person_id: "104615"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2000
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Ruth Williamson"
+    recipient_type: "person"
+    person_id: "97487"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-revival-of-a-musical-00"
+    award: "Outstanding Revival of a Musical"
+    year: 2000
+    category: "Outstanding Revival of a Musical"
+    result: "nominated"
+    recipient: "The Music Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2000
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Craig Bierko"
+    recipient_type: "person"
+    person_id: "19953"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 2000
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Rebecca Luker"
+    recipient_type: "person"
+    person_id: "91881"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 2000
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2000
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "William Ivey Long"
+    recipient_type: "person"
+    person_id: "110901"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 2000
+    category: "Outstanding Director of a Musical"
+    result: "won"
+    recipient: "Susan Stroman"
+    recipient_type: "person"
+    person_id: "102201"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 2000
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Thomas Lynch"
+    recipient_type: "person"
+    person_id: "104615"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
+  - id: "playbill-6131-2000-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 2000
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Craig Bierko"
+    recipient_type: "person"
+    person_id: "19953"
+    productions:
+      - "The Music Man"
+    production_ids:
+      - "bway-6131"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-music-man-neil-simon-theatre-vault-0000000847"
 source_material:
   work: null
   author: null
@@ -1556,6 +1811,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1882,9 +2140,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 8 nominations.
+Awards: 3 wins, 22 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2000 | Actor (Musical) | Craig Bierko | nominated |
 | 2000 | Actress (Musical) | Rebecca Luker | nominated |
@@ -1894,8 +2152,25 @@ Tony Awards: 0 wins, 8 nominations.
 | 2000 | Orchestrations | Doug Besterman | nominated |
 | 2000 | Revival (Musical) | The Music Man | nominated |
 | 2000 | Scenic Designer | Thomas Lynch | nominated |
+| 2000 | Outstanding Revival of a Musical | The Music Man | nominated |
+| 2000 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
+| 2000 | Outstanding Actor in a Musical | Craig Bierko | nominated |
+| 2000 | Outstanding Choreography | Susan Stroman | nominated |
+| 2000 | Outstanding Director of a Musical | Susan Stroman | nominated |
+| 2000 | Outstanding Orchestrations | Doug Besterman | nominated |
+| 2000 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2000 | Outstanding Set Design for a Musical | Thomas Lynch | nominated |
+| 2000 | Outstanding Featured Actress in a Musical | Ruth Williamson | nominated |
+| 2000 | Outstanding Revival of a Musical | The Music Man | nominated |
+| 2000 | Outstanding Actor in a Musical | Craig Bierko | nominated |
+| 2000 | Outstanding Actress in a Musical | Rebecca Luker | nominated |
+| 2000 | Outstanding Choreography | Susan Stroman | won |
+| 2000 | Outstanding Costume Design | William Ivey Long | nominated |
+| 2000 | Outstanding Director of a Musical | Susan Stroman | won |
+| 2000 | Outstanding Set Design | Thomas Lynch | nominated |
+| 2000 | Theatre World Award | Craig Bierko | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1919,3 +2194,4 @@ The next day, Harold walks into the library to woo Marian in earnest ("Marian th
 - `wikipedia` — [The Music Man](https://en.wikipedia.org/wiki/The_Music_Man) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

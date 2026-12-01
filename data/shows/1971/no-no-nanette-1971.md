@@ -737,6 +737,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1971/category/any/show/any/"
+  - id: "playbill-6282-1971-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1971
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Burt Shevelove"
+    recipient_type: "person"
+    person_id: "13562"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1971
+    category: "Outstanding Choreography"
+    result: "won"
+    recipient: "Donald Saddler"
+    recipient_type: "person"
+    person_id: "24365"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-outstanding-performance-00"
+    award: "Outstanding Performance"
+    year: 1971
+    category: "Outstanding Performance"
+    result: "won"
+    recipient: "Helen Gallagher"
+    recipient_type: "person"
+    person_id: "45199"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1971
+    category: "Outstanding Costume Design"
+    result: "won"
+    recipient: "Raoul Pène Du Bois"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1971
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Burt Shevelove"
+    recipient_type: "person"
+    person_id: "13562"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1971
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "No, No, Nanette"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
+  - id: "playbill-6282-1971-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1971
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Roger Rathburn"
+    recipient_type: "person"
+    person_id: "95454"
+    productions:
+      - "No, No, Nanette"
+    production_ids:
+      - "bway-6282"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/no-no-nanette-46th-street-theatre-vault-0000003100"
 source_material:
   work: null
   author: null
@@ -762,6 +867,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1000,9 +1108,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 2 nominations.
+Awards: 11 wins, 2 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1971 | Actor (Musical) | Bobby Van | nominated |
 | 1971 | Actress (Musical) | Helen Gallagher | won |
@@ -1010,8 +1118,15 @@ Tony Awards: 4 wins, 2 nominations.
 | 1971 | Choreographer | Donald Saddler | won |
 | 1971 | Costume Designer | Raoul Pène Du Bois | won |
 | 1971 | Director (Musical) | Burt Shevelove | nominated |
+| 1971 | Outstanding Book of a Musical | Burt Shevelove | won |
+| 1971 | Outstanding Choreography | Donald Saddler | won |
+| 1971 | Outstanding Performance | Helen Gallagher | won |
+| 1971 | Outstanding Costume Design | Raoul Pène Du Bois | won |
+| 1971 | Outstanding Book of a Musical | Burt Shevelove | won |
+| 1971 | Outstanding Musical | No, No, Nanette | won |
+| 1971 | Theatre World Award | Roger Rathburn | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1048,3 +1163,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [No, No, Nanette](https://en.wikipedia.org/wiki/No%2C_No%2C_Nanette) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

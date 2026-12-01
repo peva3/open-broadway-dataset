@@ -575,6 +575,216 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2022/category/any/show/any/"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 2022
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Billy Crystal"
+    recipient_type: "person"
+    person_id: "11489"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 2022
+    category: "Outstanding Lyrics"
+    result: "nominated"
+    recipient: "Amanda Green"
+    recipient_type: "person"
+    person_id: "4179"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Billy Crystal"
+    recipient_type: "person"
+    person_id: "11489"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Lowell Ganz"
+    recipient_type: "person"
+    person_id: "pbp-lowellganz"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Babaloo Mandel"
+    recipient_type: "person"
+    person_id: "pbp-babaloomandel"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Shoshana Bean"
+    recipient_type: "person"
+    person_id: "99998"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2022
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Billy Crystal"
+    recipient_type: "person"
+    person_id: "11489"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-production-of-a-musical-00"
+    award: "Outstanding Production of a Musical"
+    year: 2022
+    category: "Outstanding Production of a Musical"
+    result: "nominated"
+    recipient: "Mr. Saturday Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 2022
+    category: "Outstanding New Broadway Musical"
+    result: "nominated"
+    recipient: "Mr. Saturday Night"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 2022
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Shoshana Bean"
+    recipient_type: "person"
+    person_id: "99998"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Billy Crystal"
+    recipient_type: "person"
+    person_id: "11489"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-01"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Lowell Ganz"
+    recipient_type: "person"
+    person_id: "pbp-lowellganz"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-book-of-a-musical-02"
+    award: "Outstanding Book of a Musical"
+    year: 2022
+    category: "Outstanding Book of a Musical"
+    result: "nominated"
+    recipient: "Babaloo Mandel"
+    recipient_type: "person"
+    person_id: "pbp-babaloomandel"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
+  - id: "playbill-pb-mrsaturdaynight-2022-04-03-2022-outstanding-projection-and-video-design-00"
+    award: "Outstanding Projection and Video Design"
+    year: 2022
+    category: "Outstanding Projection and Video Design"
+    result: "nominated"
+    recipient: "Jeff Sugg"
+    recipient_type: "person"
+    person_id: "54232"
+    productions:
+      - "Mr. Saturday Night"
+    production_ids:
+      - "pb-mrsaturdaynight-2022-04-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/mr-saturday-nightnederlander-theatre-2021-2022"
 source_material:
   work: null
   author: null
@@ -599,6 +809,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -769,17 +982,31 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 5 nominations.
+Awards: 0 wins, 19 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2022 | Best Musical | Mr. Saturday Night | nominated |
 | 2022 | Best Book of a Musical | Mr. Saturday Night | nominated |
 | 2022 | Best Original Score (Music and/or Lyrics) Written for the Theatre | Mr. Saturday Night | nominated |
 | 2022 | Best Performance by an Actor in a Leading Role in a Musical | Billy Crystal | nominated |
 | 2022 | Best Performance by an Actress in a Featured Role in a Musical | Shoshana Bean | nominated |
+| 2022 | Outstanding Actor in a Musical | Billy Crystal | nominated |
+| 2022 | Outstanding Lyrics | Amanda Green | nominated |
+| 2022 | Outstanding Book of a Musical | Billy Crystal | nominated |
+| 2022 | Outstanding Book of a Musical | Lowell Ganz | nominated |
+| 2022 | Outstanding Book of a Musical | Babaloo Mandel | nominated |
+| 2022 | Distinguished Performance | Shoshana Bean | nominated |
+| 2022 | Distinguished Performance | Billy Crystal | nominated |
+| 2022 | Outstanding Production of a Musical | Mr. Saturday Night | nominated |
+| 2022 | Outstanding New Broadway Musical | Mr. Saturday Night | nominated |
+| 2022 | Outstanding Featured Actress in a Musical | Shoshana Bean | nominated |
+| 2022 | Outstanding Book of a Musical | Billy Crystal | nominated |
+| 2022 | Outstanding Book of a Musical | Lowell Ganz | nominated |
+| 2022 | Outstanding Book of a Musical | Babaloo Mandel | nominated |
+| 2022 | Outstanding Projection and Video Design | Jeff Sugg | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -804,3 +1031,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

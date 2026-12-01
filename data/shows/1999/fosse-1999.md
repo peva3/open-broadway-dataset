@@ -1644,6 +1644,231 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1999/category/any/show/any/"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Richard Maltby, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Jane Lanier"
+    recipient_type: "person"
+    person_id: "52648"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1999
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Fosse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1999
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Fosse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1999
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Scott Wise"
+    recipient_type: "person"
+    person_id: "99089"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1999
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Elizabeth Parkinson"
+    recipient_type: "person"
+    person_id: "29709"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1999
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Andrew Bridge"
+    recipient_type: "person"
+    person_id: "4655"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1999
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Valarie Pettiford"
+    recipient_type: "person"
+    person_id: "106546"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1999
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Fosse"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-choreography-01"
+    award: "Outstanding Choreography"
+    year: 1999
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Chet Walker"
+    recipient_type: "person"
+    person_id: "17577"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Richard Maltby, Jr."
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
+  - id: "playbill-4634-1999-outstanding-director-of-a-musical-01"
+    award: "Outstanding Director of a Musical"
+    year: 1999
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Ann Reinking"
+    recipient_type: "person"
+    person_id: "5393"
+    productions:
+      - "Fosse"
+    production_ids:
+      - "bway-4634"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fosse-broadhurst-theatre-vault-0000001999"
 source_material:
   work: null
   author: null
@@ -1672,6 +1897,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1994,9 +2222,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 3 wins, 5 nominations.
+Awards: 6 wins, 17 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1999 | Actor (Featured Role – Musical) | Desmond Richardson | nominated |
 | 1999 | Actor (Featured Role – Musical) | Scott Wise | nominated |
@@ -2006,8 +2234,23 @@ Tony Awards: 3 wins, 5 nominations.
 | 1999 | Lighting Designer | Andrew Bridge | won |
 | 1999 | Musical | Fosse. | won |
 | 1999 | Orchestrations | Ralph Burns and Douglas Besterman | won |
+| 1999 | Outstanding Director of a Musical | Richard Maltby, Jr. | nominated |
+| 1999 | Outstanding Director of a Musical | Ann Reinking | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Jane Lanier | nominated |
+| 1999 | Outstanding New Broadway Musical | Fosse | won |
+| 1999 | Distinguished Production of a Musical | Fosse | won |
+| 1999 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 1999 | Outstanding Featured Actor in a Musical | Scott Wise | nominated |
+| 1999 | Outstanding Featured Actress in a Musical | Elizabeth Parkinson | nominated |
+| 1999 | Outstanding Lighting Design | Andrew Bridge | nominated |
+| 1999 | Outstanding Actress in a Musical | Valarie Pettiford | nominated |
+| 1999 | Outstanding New Broadway Musical | Fosse | won |
+| 1999 | Outstanding Choreography | Ann Reinking | nominated |
+| 1999 | Outstanding Choreography | Chet Walker | nominated |
+| 1999 | Outstanding Director of a Musical | Richard Maltby, Jr. | nominated |
+| 1999 | Outstanding Director of a Musical | Ann Reinking | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2030,3 +2273,4 @@ No plot summary recorded.
 - `wikipedia` — [Fosse (musical)](https://en.wikipedia.org/wiki/Fosse_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

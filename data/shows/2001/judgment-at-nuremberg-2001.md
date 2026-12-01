@@ -504,6 +504,111 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2001/category/any/show/any/"
+  - id: "playbill-311855-2001-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2001
+    category: "Outstanding Featured Actor in a Play"
+    result: "nominated"
+    recipient: "Maximilian Schell"
+    recipient_type: "person"
+    person_id: "77458"
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2001
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Marthe Keller"
+    recipient_type: "person"
+    person_id: "75191"
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-distinguished-production-of-a-play-00"
+    award: "Distinguished Production of a Play"
+    year: 2001
+    category: "Distinguished Production of a Play"
+    result: "nominated"
+    recipient: "Judgment at Nuremberg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-outstanding-new-broadway-play-00"
+    award: "Outstanding New Broadway Play"
+    year: 2001
+    category: "Outstanding New Broadway Play"
+    result: "nominated"
+    recipient: "Judgment at Nuremberg"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-outstanding-actress-in-a-play-00"
+    award: "Outstanding Actress in a Play"
+    year: 2001
+    category: "Outstanding Actress in a Play"
+    result: "nominated"
+    recipient: "Marthe Keller"
+    recipient_type: "person"
+    person_id: "75191"
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 2001
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "George Grizzard"
+    recipient_type: "person"
+    person_id: "38820"
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
+  - id: "playbill-311855-2001-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 2001
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "John Tillinger"
+    recipient_type: "person"
+    person_id: "58682"
+    productions:
+      - "Judgment at Nuremberg"
+    production_ids:
+      - "bway-311855"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/judgment-at-nuremberg-longacre-theatre-vault-0000006858"
 source_material:
   work: null
   author: null
@@ -528,6 +633,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -711,14 +819,21 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 0 wins, 9 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2001 | Actor (Featured Role – Play) | Michael Hayden | nominated |
 | 2001 | Actress (Featured Role – Play) | Marthe Keller | nominated |
+| 2001 | Outstanding Featured Actor in a Play | Maximilian Schell | nominated |
+| 2001 | Outstanding Featured Actress in a Play | Marthe Keller | nominated |
+| 2001 | Distinguished Production of a Play | Judgment at Nuremberg | nominated |
+| 2001 | Outstanding New Broadway Play | Judgment at Nuremberg | nominated |
+| 2001 | Outstanding Actress in a Play | Marthe Keller | nominated |
+| 2001 | Outstanding Actor in a Play | George Grizzard | nominated |
+| 2001 | Outstanding Director of a Play | John Tillinger | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -742,3 +857,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

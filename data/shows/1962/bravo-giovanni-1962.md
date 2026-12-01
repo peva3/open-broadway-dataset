@@ -850,13 +850,13 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 Tony Awards: 0 wins, 3 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1963 | Choreographer | Carol Haney | nominated |
 | 1963 | Conductor and Musical Director | Anton Coppola | nominated |
 | 1963 | Original Musical Score | Milton Schafer and Ronny Graham | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 

@@ -377,6 +377,66 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1990/category/any/show/any/"
+  - id: "playbill-323949-1990-outstanding-director-of-a-play-00"
+    award: "Outstanding Director of a Play"
+    year: 1990
+    category: "Outstanding Director of a Play"
+    result: "nominated"
+    recipient: "Roger Michell"
+    recipient_type: "person"
+    person_id: "95425"
+    productions:
+      - "Some Americans Abroad"
+    production_ids:
+      - "bway-323949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
+  - id: "playbill-323949-1990-outstanding-new-play-00"
+    award: "Outstanding New Play"
+    year: 1990
+    category: "Outstanding New Play"
+    result: "nominated"
+    recipient: "Some Americans Abroad"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Some Americans Abroad"
+    production_ids:
+      - "bway-323949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
+  - id: "playbill-323949-1990-outstanding-actor-in-a-play-00"
+    award: "Outstanding Actor in a Play"
+    year: 1990
+    category: "Outstanding Actor in a Play"
+    result: "nominated"
+    recipient: "Colin Stinton"
+    recipient_type: "person"
+    person_id: "19340"
+    productions:
+      - "Some Americans Abroad"
+    production_ids:
+      - "bway-323949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
+  - id: "playbill-323949-1990-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 1990
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Kate Burton"
+    recipient_type: "person"
+    person_id: "62001"
+    productions:
+      - "Some Americans Abroad"
+    production_ids:
+      - "bway-323949"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/some-americans-abroad-vivian-beaumont-theatre-vault-0000011251"
 source_material:
   work: null
   author: null
@@ -400,6 +460,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -569,13 +632,17 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 0 wins, 1 nomination.
+Awards: 0 wins, 5 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1990 | Scenic Designer | Alexandra Byrne | nominated |
+| 1990 | Outstanding Director of a Play | Roger Michell | nominated |
+| 1990 | Outstanding New Play | Some Americans Abroad | nominated |
+| 1990 | Outstanding Actor in a Play | Colin Stinton | nominated |
+| 1990 | Outstanding Featured Actress in a Play | Kate Burton | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -598,3 +665,4 @@ Flags: `no-wikipedia-match`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

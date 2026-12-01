@@ -2240,6 +2240,501 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1998/category/any/show/any/"
+  - id: "playbill-6826-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Frank Galati"
+    recipient_type: "person"
+    person_id: "35473"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1998
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1998
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Peter Friedman"
+    recipient_type: "person"
+    person_id: "89159"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-book-of-a-musical-00"
+    award: "Outstanding Book of a Musical"
+    year: 1998
+    category: "Outstanding Book of a Musical"
+    result: "won"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-orchestrations-00"
+    award: "Outstanding Orchestrations"
+    year: 1998
+    category: "Outstanding Orchestrations"
+    result: "won"
+    recipient: "William David Brohn"
+    recipient_type: "person"
+    person_id: "110475"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-musical-00"
+    award: "Outstanding Musical"
+    year: 1998
+    category: "Outstanding Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "nominated"
+    recipient: "Steven Sutcliffe"
+    recipient_type: "person"
+    person_id: "101718"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-set-design-for-a-musical-00"
+    award: "Outstanding Set Design for a Musical"
+    year: 1998
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Wendall K. Harrington"
+    recipient_type: "person"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-set-design-for-a-musical-01"
+    award: "Outstanding Set Design for a Musical"
+    year: 1998
+    category: "Outstanding Set Design for a Musical"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-music-00"
+    award: "Outstanding Music"
+    year: 1998
+    category: "Outstanding Music"
+    result: "won"
+    recipient: "Stephen Flaherty"
+    recipient_type: "person"
+    person_id: "101263"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-lyrics-00"
+    award: "Outstanding Lyrics"
+    year: 1998
+    category: "Outstanding Lyrics"
+    result: "won"
+    recipient: "Lynn Ahrens"
+    recipient_type: "person"
+    person_id: "70400"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-distinguished-production-of-a-musical-00"
+    award: "Distinguished Production of a Musical"
+    year: 1998
+    category: "Distinguished Production of a Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1998
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-best-musical-00"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Lynn Ahrens"
+    recipient_type: "person"
+    person_id: "70400"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-best-musical-01"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Stephen Flaherty"
+    recipient_type: "person"
+    person_id: "101263"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-best-musical-02"
+    award: "Best Musical"
+    year: 1998
+    category: "Best Musical"
+    result: "nominated"
+    recipient: "Terrence McNally"
+    recipient_type: "person"
+    person_id: "103493"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-director-of-a-musical-00"
+    award: "Outstanding Director of a Musical"
+    year: 1998
+    category: "Outstanding Director of a Musical"
+    result: "nominated"
+    recipient: "Frank Galati"
+    recipient_type: "person"
+    person_id: "35473"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 1998
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Santo Loquasto"
+    recipient_type: "person"
+    person_id: "98591"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-choreography-00"
+    award: "Outstanding Choreography"
+    year: 1998
+    category: "Outstanding Choreography"
+    result: "nominated"
+    recipient: "Graciela Daniele"
+    recipient_type: "person"
+    person_id: "41747"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-new-broadway-musical-00"
+    award: "Outstanding New Broadway Musical"
+    year: 1998
+    category: "Outstanding New Broadway Musical"
+    result: "won"
+    recipient: "Ragtime"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1998
+    category: "Outstanding Actress in a Musical"
+    result: "nominated"
+    recipient: "Marin Mazzie"
+    recipient_type: "person"
+    person_id: "73897"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-actor-in-a-musical-00"
+    award: "Outstanding Actor in a Musical"
+    year: 1998
+    category: "Outstanding Actor in a Musical"
+    result: "nominated"
+    recipient: "Brian Stokes Mitchell"
+    recipient_type: "person"
+    person_id: "12956"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-featured-actor-in-a-musical-00"
+    award: "Outstanding Featured Actor in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actor in a Musical"
+    result: "won"
+    recipient: "Peter Friedman"
+    recipient_type: "person"
+    person_id: "89159"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-lighting-design-00"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Jules Fisher"
+    recipient_type: "person"
+    person_id: "60857"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-lighting-design-01"
+    award: "Outstanding Lighting Design"
+    year: 1998
+    category: "Outstanding Lighting Design"
+    result: "nominated"
+    recipient: "Peggy Eisenhauer"
+    recipient_type: "person"
+    person_id: "88542"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-featured-actress-in-a-musical-00"
+    award: "Outstanding Featured Actress in a Musical"
+    year: 1998
+    category: "Outstanding Featured Actress in a Musical"
+    result: "nominated"
+    recipient: "Audra McDonald"
+    recipient_type: "person"
+    person_id: "7581"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-outstanding-set-design-00"
+    award: "Outstanding Set Design"
+    year: 1998
+    category: "Outstanding Set Design"
+    result: "nominated"
+    recipient: "Eugene Lee"
+    recipient_type: "person"
+    person_id: "32381"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
+  - id: "playbill-6826-1998-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1998
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Steven Sutcliffe"
+    recipient_type: "person"
+    person_id: "101718"
+    productions:
+      - "Ragtime"
+    production_ids:
+      - "bway-6826"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/ragtime-ford-center-for-the-performing-arts-vault-0000004683"
 source_material:
   work: null
   author: null
@@ -2267,6 +2762,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -2676,9 +3174,9 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 4 wins, 9 nominations.
+Awards: 14 wins, 32 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1998 | Actor (Musical) | Peter Friedman | nominated |
 | 1998 | Actor (Musical) | Brian Stokes Mitchell | nominated |
@@ -2693,8 +3191,41 @@ Tony Awards: 4 wins, 9 nominations.
 | 1998 | Orchestrations | William David Brohn | won |
 | 1998 | Original Musical Score | Ragtime | won |
 | 1998 | Scenic Designer | Eugene Lee | nominated |
+| 1998 | Outstanding Lighting Design | Jules Fisher | nominated |
+| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
+| 1998 | Outstanding Director of a Musical | Frank Galati | nominated |
+| 1998 | Outstanding Choreography | Graciela Daniele | nominated |
+| 1998 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
+| 1998 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
+| 1998 | Outstanding Actor in a Musical | Peter Friedman | nominated |
+| 1998 | Outstanding Book of a Musical | Terrence McNally | won |
+| 1998 | Outstanding Orchestrations | William David Brohn | won |
+| 1998 | Outstanding Musical | Ragtime | won |
+| 1998 | Outstanding Featured Actor in a Musical | Steven Sutcliffe | nominated |
+| 1998 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 1998 | Outstanding Set Design for a Musical | Wendall K. Harrington | nominated |
+| 1998 | Outstanding Set Design for a Musical | Eugene Lee | nominated |
+| 1998 | Outstanding Music | Stephen Flaherty | won |
+| 1998 | Outstanding Lyrics | Lynn Ahrens | won |
+| 1998 | Distinguished Production of a Musical | Ragtime | won |
+| 1998 | Outstanding New Broadway Musical | Ragtime | won |
+| 1998 | Best Musical | Lynn Ahrens | nominated |
+| 1998 | Best Musical | Stephen Flaherty | nominated |
+| 1998 | Best Musical | Terrence McNally | nominated |
+| 1998 | Outstanding Director of a Musical | Frank Galati | nominated |
+| 1998 | Outstanding Costume Design | Santo Loquasto | nominated |
+| 1998 | Outstanding Choreography | Graciela Daniele | nominated |
+| 1998 | Outstanding New Broadway Musical | Ragtime | won |
+| 1998 | Outstanding Actress in a Musical | Marin Mazzie | nominated |
+| 1998 | Outstanding Actor in a Musical | Brian Stokes Mitchell | nominated |
+| 1998 | Outstanding Featured Actor in a Musical | Peter Friedman | won |
+| 1998 | Outstanding Lighting Design | Jules Fisher | nominated |
+| 1998 | Outstanding Lighting Design | Peggy Eisenhauer | nominated |
+| 1998 | Outstanding Featured Actress in a Musical | Audra McDonald | nominated |
+| 1998 | Outstanding Set Design | Eugene Lee | nominated |
+| 1998 | Theatre World Award | Steven Sutcliffe | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -2720,3 +3251,4 @@ At a worker's hall, Younger Brother hears Emma speak passionately about a textil
 - `wikipedia` — [Ragtime (musical)](https://en.wikipedia.org/wiki/Ragtime_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

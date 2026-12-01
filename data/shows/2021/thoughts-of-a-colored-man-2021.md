@@ -346,7 +346,67 @@ wikipedia:
   summary: null
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-music-in-a-play-00"
+    award: "Outstanding Music in a Play"
+    year: 2022
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Te’La"
+    recipient_type: "person"
+    person_id: "pbp-tela"
+    productions:
+      - "Thoughts of a Colored Man"
+    production_ids:
+      - "pb-thoughtsofacoloredman-2021-10-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
+  - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-music-in-a-play-01"
+    award: "Outstanding Music in a Play"
+    year: 2022
+    category: "Outstanding Music in a Play"
+    result: "nominated"
+    recipient: "Kamauu"
+    recipient_type: "person"
+    person_id: "pbp-kamauu"
+    productions:
+      - "Thoughts of a Colored Man"
+    production_ids:
+      - "pb-thoughtsofacoloredman-2021-10-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
+  - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-outstanding-projection-design-00"
+    award: "Outstanding Projection Design"
+    year: 2022
+    category: "Outstanding Projection Design"
+    result: "nominated"
+    recipient: "Sven Ortel"
+    recipient_type: "person"
+    person_id: "102425"
+    productions:
+      - "Thoughts of a Colored Man"
+    production_ids:
+      - "pb-thoughtsofacoloredman-2021-10-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
+  - id: "playbill-pb-thoughtsofacoloredman-2021-10-03-2022-john-gassner-award-00"
+    award: "John Gassner Award"
+    year: 2022
+    category: "John Gassner Award"
+    result: "nominated"
+    recipient: "Keenan Scott II"
+    recipient_type: "person"
+    person_id: "pbp-keenanscottii"
+    productions:
+      - "Thoughts of a Colored Man"
+    production_ids:
+      - "pb-thoughtsofacoloredman-2021-10-03"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/thoughts-of-a-colored-manjohn-golden-theatre-2020-2021"
 source_material:
   work: null
   author: null
@@ -360,7 +420,6 @@ gaps:
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
   - "This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification."
   - "The closing date is the last week with a box-office report, not a verified closing date."
 sources:
@@ -372,6 +431,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Thoughts of a Colored Man
@@ -511,7 +573,16 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 0 wins, 4 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 2022 | Outstanding Music in a Play | Te’La | nominated |
+| 2022 | Outstanding Music in a Play | Kamauu | nominated |
+| 2022 | Outstanding Projection Design | Sven Ortel | nominated |
+| 2022 | John Gassner Award | Keenan Scott II | nominated |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -527,7 +598,6 @@ No plot summary recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
@@ -537,3 +607,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

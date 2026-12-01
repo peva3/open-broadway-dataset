@@ -560,7 +560,22 @@ wikipedia:
   summary: "Nick & Nora is a musical with a book by Arthur Laurents, lyrics by Richard Maltby, Jr., and music by Charles Strouse.\nThe plot involves witty and urbane high society couple Nick and Nora Charles, characters created by Dashiell Hammett in his novel The Thin Man, which inspired six films, a radio show, and a television series. In this version, the two are attempting to solve the murder of a bookkeeper on a film production in Hollywood.  Crucially, the musical departs from the formula of previous incarnations, defined by the chemistry between Nick and Nora, by creating a subplot of marital woes and tensions between them.\nThe show had a brief run of nine performances on Broadway in 1991, and was remounted for the first and only time by San Francisco's 42nd Street Moon in April 2015."
   plot: null
   awards_text: null
-awards: []
+awards:
+  - id: "playbill-6238-1992-outstanding-actress-in-a-musical-00"
+    award: "Outstanding Actress in a Musical"
+    year: 1992
+    category: "Outstanding Actress in a Musical"
+    result: "won"
+    recipient: "Faith Prince"
+    recipient_type: "person"
+    person_id: "33387"
+    productions:
+      - "Nick & Nora"
+    production_ids:
+      - "bway-6238"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/nick-nora-marquis-theatre-vault-0000008195"
 source_material:
   work: null
   author: null
@@ -573,7 +588,6 @@ gaps:
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "No Tony Award nominations or wins recorded for this production."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -590,6 +604,9 @@ sources:
   - id: "playbill-weekly+corgis-broadway-weekly"
     fields:
       - "box_office"
+  - id: "playbill"
+    fields:
+      - "awards"
 ---
 
 # Nick & Nora
@@ -802,7 +819,13 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-No Tony Award nominations or wins recorded for this production.
+Awards: 1 win, 0 nominations.
+
+| Year | Award | Recipient | Result |
+| --- | --- | --- | --- |
+| 1992 | Outstanding Actress in a Musical | Faith Prince | won |
+
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -819,10 +842,10 @@ No plot summary recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- No Tony Award nominations or wins recorded for this production.
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Nick & Nora (musical)](https://en.wikipedia.org/wiki/Nick_%26_Nora_%28musical%29) (CC BY-SA).
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

@@ -592,6 +592,111 @@ awards:
     note: "Producers: Jeffrey Richards, Jerry Frankel, INFINITY Stages, Universal Pictures Stage Productions, Barbara Manocherian/ Michael Palitz, Kathleen K. Johnson, Andy Sandberg, Ken Mahoney/The Broadway Consortium, Fifty Church Street Productions, Larry Hirschhorn/Bennu Productions, Patty Baker, Paul Boskind and Martian Entertainment, Wendy Federman, Mark S. Golub & David S. Golub, Cricket Hooper Jiran…"
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2012/category/any/show/any/"
+  - id: "playbill-329958-2012-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2012
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Best Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2012
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-outstanding-sound-design-of-a-play-00"
+    award: "Outstanding Sound Design of a Play"
+    year: 2012
+    category: "Outstanding Sound Design of a Play"
+    result: "won"
+    recipient: "John Gromada"
+    recipient_type: "person"
+    person_id: "57599"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-distinguished-revival-of-a-play-00"
+    award: "Distinguished Revival of a Play"
+    year: 2012
+    category: "Distinguished Revival of a Play"
+    result: "nominated"
+    recipient: "The Best Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-outstanding-featured-actress-in-a-play-00"
+    award: "Outstanding Featured Actress in a Play"
+    year: 2012
+    category: "Outstanding Featured Actress in a Play"
+    result: "nominated"
+    recipient: "Angela Lansbury"
+    recipient_type: "person"
+    person_id: "4963"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-outstanding-featured-actor-in-a-play-00"
+    award: "Outstanding Featured Actor in a Play"
+    year: 2012
+    category: "Outstanding Featured Actor in a Play"
+    result: "won"
+    recipient: "James Earl Jones"
+    recipient_type: "person"
+    person_id: "51464"
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
+  - id: "playbill-329958-2012-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2012
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "The Best Man"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Best Man"
+    production_ids:
+      - "bway-329958"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-best-man-gerald-schoenfeld-theatre-vault-0000013854"
 source_material:
   work: null
   author: null
@@ -615,6 +720,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -791,14 +899,21 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 0 wins, 2 nominations.
+Awards: 2 wins, 7 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2012 | Actor (Play) | James Earl Jones | nominated |
 | 2012 | Revival (Play) | Gore Vidal's The Best Man | nominated |
+| 2012 | Outstanding Revival of a Play | The Best Man | nominated |
+| 2012 | Outstanding Featured Actress in a Play | Angela Lansbury | nominated |
+| 2012 | Outstanding Sound Design of a Play | John Gromada | won |
+| 2012 | Distinguished Revival of a Play | The Best Man | nominated |
+| 2012 | Outstanding Featured Actress in a Play | Angela Lansbury | nominated |
+| 2012 | Outstanding Featured Actor in a Play | James Earl Jones | won |
+| 2012 | Outstanding Revival of a Play | The Best Man | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -822,3 +937,4 @@ Flags: `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

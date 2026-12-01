@@ -461,6 +461,21 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1949/category/any/show/any/"
+  - id: "playbill-321041-1949-theatre-world-award-00"
+    award: "Theatre World Award"
+    year: 1949
+    category: "Theatre World Award"
+    result: "won"
+    recipient: "Mary McCarty"
+    recipient_type: "person"
+    person_id: "76080"
+    productions:
+      - "Sleepy Hollow"
+    production_ids:
+      - "bway-321041"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/sleepy-hollow-st-james-theatre-vault-0000004220"
 source_material:
   work: null
   author: null
@@ -488,6 +503,9 @@ sources:
       - "credits"
       - "performances"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -638,13 +656,14 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 1 win, 0 nominations.
+Awards: 2 wins, 0 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1949 | Scenic Designer | Jo Mielziner | won |
+| 1949 | Theatre World Award | Mary McCarty | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -671,3 +690,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

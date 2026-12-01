@@ -362,6 +362,126 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/2026/category/any/show/any/"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-wig-and-hair-design-00"
+    award: "Outstanding Wig and Hair Design"
+    year: 2026
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "David Brian Brown"
+    recipient_type: "person"
+    person_id: "21564"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-wig-and-hair-design-01"
+    award: "Outstanding Wig and Hair Design"
+    year: 2026
+    category: "Outstanding Wig and Hair Design"
+    result: "nominated"
+    recipient: "Victoria Tinsman"
+    recipient_type: "person"
+    person_id: "pbp-victoriatinsman"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-revival-of-a-play-00"
+    award: "Outstanding Revival of a Play"
+    year: 2026
+    category: "Outstanding Revival of a Play"
+    result: "nominated"
+    recipient: "Fallen Angels"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Rose Byrne"
+    recipient_type: "person"
+    person_id: "96069"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-distinguished-performance-00"
+    award: "Distinguished Performance"
+    year: 2026
+    category: "Distinguished Performance"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Rose Byrne"
+    recipient_type: "person"
+    person_id: "96069"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-lead-performer-in-a-broadway-play-00"
+    award: "Outstanding Lead Performer in a Broadway Play"
+    year: 2026
+    category: "Outstanding Lead Performer in a Broadway Play"
+    result: "nominated"
+    recipient: "Kelli O'Hara"
+    recipient_type: "person"
+    person_id: "63060"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
+  - id: "playbill-pb-fallenangels-2026-03-29-2026-outstanding-costume-design-00"
+    award: "Outstanding Costume Design"
+    year: 2026
+    category: "Outstanding Costume Design"
+    result: "nominated"
+    recipient: "Jeff Mahshie"
+    recipient_type: "person"
+    person_id: "54199"
+    productions:
+      - "Fallen Angels"
+    production_ids:
+      - "pb-fallenangels-2026-03-29"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/fallen-angels-broadway-todd-haimes-theatre-2026"
 source_material:
   work: null
   author: null
@@ -388,6 +508,9 @@ sources:
     fields:
       - "box_office"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -537,17 +660,25 @@ The weekly source ends on 2026-11-22; later weeks are not recorded.
 
 ## Awards
 
-Tony Awards: 1 win, 4 nominations.
+Awards: 1 win, 12 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 2026 | Best Revival of a Play | Fallen Angels | nominated |
 | 2026 | Best Performance by an Actress in a Leading Role in a Play | Rose Byrne | nominated |
 | 2026 | Best Performance by an Actress in a Leading Role in a Play | Kelli O'Hara | nominated |
 | 2026 | Best Scenic Design of a Play | David Rockwell | nominated |
 | 2026 | Best Costume Design of a Play | Jeff Mahshie | won |
+| 2026 | Outstanding Wig and Hair Design | David Brian Brown | nominated |
+| 2026 | Outstanding Wig and Hair Design | Victoria Tinsman | nominated |
+| 2026 | Outstanding Revival of a Play | Fallen Angels | nominated |
+| 2026 | Distinguished Performance | Rose Byrne | nominated |
+| 2026 | Distinguished Performance | Kelli O'Hara | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | Rose Byrne | nominated |
+| 2026 | Outstanding Lead Performer in a Broadway Play | Kelli O'Hara | nominated |
+| 2026 | Outstanding Costume Design | Jeff Mahshie | nominated |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -574,3 +705,4 @@ Flags: `no-wikipedia-match`, `discovered-from-box-office`
 - `playbill-weekly` — weekly Broadway box-office reports; the run was discovered from these reports because it is missing from the seed dataset.
 - `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.

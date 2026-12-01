@@ -873,6 +873,51 @@ awards:
     note: null
     source: "tonyawards"
     url: "https://www.tonyawards.com/nominees/year/1982/category/any/show/any/"
+  - id: "playbill-323699-1982-special-award-00"
+    award: "Special Award"
+    year: 1982
+    category: "Special Award"
+    result: "won"
+    recipient: "The Royal Shakespeare Company"
+    recipient_type: "person"
+    person_id: "pbp-theroyalshakespearecompany"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570"
+  - id: "playbill-323699-1982-best-play-00"
+    award: "Best Play"
+    year: 1982
+    category: "Best Play"
+    result: "won"
+    recipient: "David Edgar"
+    recipient_type: "person"
+    person_id: "pbp-davidedgar"
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570"
+  - id: "playbill-323699-1982-special-citation-00"
+    award: "Special Citation"
+    year: 1982
+    category: "Special Citation"
+    result: "won"
+    recipient: "The Life and Adventures of Nicholas Nickleby"
+    recipient_type: "show"
+    person_id: null
+    productions:
+      - "The Life and Adventures of Nicholas Nickleby"
+    production_ids:
+      - "bway-323699"
+    note: null
+    source: "playbill"
+    url: "https://playbill.com/production/the-life-and-adventures-of-nicholas-nickleby-plymouth-theatre-vault-0000009570"
 source_material:
   work: null
   author: null
@@ -900,6 +945,9 @@ sources:
       - "plot"
       - "awards_text"
   - id: "tonyawards"
+    fields:
+      - "awards"
+  - id: "playbill"
     fields:
       - "awards"
 ---
@@ -1131,9 +1179,9 @@ No weekly grosses recorded. The weekly table begins in 1990, so earlier producti
 
 ## Awards
 
-Tony Awards: 4 wins, 4 nominations.
+Awards: 7 wins, 4 nominations.
 
-| Year | Category | Recipient | Result |
+| Year | Award | Recipient | Result |
 | --- | --- | --- | --- |
 | 1982 | Actor (Play) | Roger Rees | won |
 | 1982 | Actor (Featured Role – Play) | Edward Petherbridge | nominated |
@@ -1143,8 +1191,11 @@ Tony Awards: 4 wins, 4 nominations.
 | 1982 | Lighting Designer | David Hersey | nominated |
 | 1982 | Play | The Life and Adventures of Nicholas Nickleby | won |
 | 1982 | Scenic Designer | John Napier/Dermot Hayes | won |
+| 1982 | Special Award | The Royal Shakespeare Company | won |
+| 1982 | Best Play | David Edgar | won |
+| 1982 | Special Citation | The Life and Adventures of Nicholas Nickleby | won |
 
-Only Tony Awards are imported so far; other awards are not yet covered.
+Award data comes from the Tony Awards site and Playbill production pages.
 
 ## Adaptations and Recordings
 
@@ -1169,3 +1220,4 @@ Flags: `no-box-office`
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Life and Adventures of Nicholas Nickleby (play)](https://en.wikipedia.org/wiki/The_Life_and_Adventures_of_Nicholas_Nickleby_%28play%29) (CC BY-SA).
 - `tonyawards` — [American Theatre Wing Tony Awards](https://www.tonyawards.com/nominees/): nominations and wins by ceremony year.
+- `playbill` — [Playbill production records](https://playbill.com/): awards from Drama Desk, Pulitzer, Theatre World and other bodies.
