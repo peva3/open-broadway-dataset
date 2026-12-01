@@ -256,6 +256,29 @@ frontend is a Next.js App Router shell that reads the API; charts and the
 proposal workflow build on top of this seam rather than changing the data model
 again.
 
+The wire format is described once, in `web/schemas.py` Pydantic models attached
+as `response_model`. Those models become the OpenAPI schema, and
+`scripts/generate_client.py` turns that schema into `web/lib/api-types.ts`; a
+test fails when the committed client is stale. This exists because two real
+bugs (a lost `synopsis` field and an `award` column that held the prize instead
+of the body) were shape drift between layers that a generated client makes
+impossible to introduce silently. `export-web` writes the same rows as compact
+JSON for static consumers and for diffing two imports.
+
+### 2026-12-01 — Search is a folded key, not Postgres FTS
+
+Every searchable row carries a `search_key`: the name or title with accents
+stripped, casefolded and reduced to `[a-z0-9 ]`. Search is a `LIKE '%q%'` over
+that column, with prefix matches ranked first. This replaces the planned
+`pg_trgm`/`tsvector` work for a concrete reason: the tables hold 7,360
+productions, 91,066 people and 223 venues, so a scan is microseconds, and the
+dictionary is names rather than prose — stemming and token ranks add nothing to
+"who played X". Folding in Python also keeps SQLite (tests, local dev) and
+PostgreSQL (deployment) byte-identical in behaviour, which a `tsvector` column
+cannot promise. The tradeoff is deliberate and reversible: `search_key` is
+derived, so a real FTS index can be added later from the same column without
+touching the API contract.
+
 ## Failure modes to watch
 
 - Treating the compiled dataset as if it carried one blanket open licence.

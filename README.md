@@ -26,6 +26,7 @@ PYTHONPATH=src python3 -m broadway_charts boxoffice  # Playbill weekly grosses, 
 PYTHONPATH=src python3 -m broadway_charts awards     # Tony nominations and wins, 1947→present
 PYTHONPATH=src python3 -m broadway_charts vault      # Playbill cast, understudies and production credits
 PYTHONPATH=src python3 -m broadway_charts generate --min-year 1927
+PYTHONPATH=src python3 -m broadway_charts export-web  # static JSON export of the read store
 ```
 
 The generated data lives in `data/shows/<year>/<slug>.md`, one file per

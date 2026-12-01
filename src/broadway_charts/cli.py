@@ -152,6 +152,10 @@ def main(argv: list[str] | None = None) -> int:
     box.add_argument("--delay", type=float, default=0.15)
     box.add_argument("--workers", type=int, default=4)
 
+    exported = sub.add_parser("export-web", help="export the relational store as JSON")
+    exported.add_argument("--database", default="sqlite:///data/broadway.db")
+    exported.add_argument("--out", type=Path, default=Path("data/export"))
+
     stats = sub.add_parser("stats", help="report coverage of the seed dataset")
     stats.add_argument("--data", type=Path, default=Path("data/raw/obd"))
     stats.add_argument("--min-year", type=int, default=1927)
@@ -167,6 +171,8 @@ def main(argv: list[str] | None = None) -> int:
         return _playbill_awards(args)
     if args.command == "playbill-synopsis":
         return _playbill_synopsis(args)
+    if args.command == "export-web":
+        return _export_web(args)
     dataset = Dataset.load(args.data)
     if args.command == "generate":
         return _generate(dataset, args)
@@ -175,6 +181,22 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "vault":
         return _vault(dataset, args)
     return _stats(dataset, args.min_year)
+
+
+def _export_web(args) -> int:
+    from sqlalchemy import create_engine
+    from sqlalchemy.orm import Session
+
+    from .web.export import export
+
+    engine = create_engine(args.database)
+    with Session(engine) as session:
+        counts = export(session, args.out)
+    print(
+        f"exported {counts['productions']} productions, {counts['people']} people, "
+        f"{counts['venues']} venues to {args.out}"
+    )
+    return 0
 
 
 def _selected(dataset: Dataset, min_year: int) -> list[Show]:
