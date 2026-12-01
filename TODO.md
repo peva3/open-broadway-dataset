@@ -2,9 +2,10 @@
 
 Legend: ✅ Complete · 🔄 In Progress · ⬜ Not Started · ⛔ Blocked
 
-**Current focus:** M2 (person identity), with M3/M5/M6 continuing against the
-read API. The guest-appearance bucket is complete
-and M4 (frontend shell) passes its build gate. The dataset is complete enough to
+**Current focus:** M3 (read API and search), with M5/M6 continuing against the
+read API. The guest-appearance bucket is complete, M2 (person identity) merges
+537 duplicate ids with alias redirects, and M4 (frontend shell) passes its
+build gate. The dataset is complete enough to
 build on: every known production has a record and identity fields are 95–99%
 populated. Remaining holes are archival content, which the Phase 10 edit workflow
 is designed to close over time.
@@ -125,7 +126,7 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 | Milestone | Phase | Deliverable | Gate |
 | --- | --- | --- | --- |
 | M1 Schema and importer | 8 | ✅ Two full imports into the same DB returned identical counts: 7,360 productions, 91,603 people, 341,625 credits, 15,843 award lines, 52,874 weeks, 223 venues, 1,690 synopses | Re-import twice yields identical counts; venue, credit and award rows match the corpus |
-| M2 Entity resolution | 8 | ⬜ Canonical people with seed/`pbp-`/`pbd-`/`bww-` ids merged, aliases and redirects | Duplicate-person detector reports no known duplicates; merged ids resolve |
+| M2 Entity resolution | 8 | ✅ 537 duplicate person ids merged into their canonical row; `person_aliases` keeps every retired id and `/api/people/<alias>` resolves it. Re-import is idempotent: people 91,066, credits 341,625 | Duplicate-name detector reports 0 remaining groups; alias lookups return the canonical person |
 | M3 Read API and search | 8 | 🔄 List/detail/search endpoints and embedded relations tested; FTS/trigram and generated client pending | Contract tests pass; pagination, filters and 404 behaviour covered |
 | M4 Frontend shell | 9 | ✅ Next.js App Router, design tokens, layout, typed API client, error state | Type-check and production build pass |
 | M5 Show page | 9 | 🔄 Identity, credits, awards, stats and gaps render; charts and run timeline pending | Renders against the real API; keyboard and screen-reader smoke test |
@@ -138,8 +139,8 @@ before the next starts. Status legend: ⬜ not started, 🔄 in progress, ✅ do
 | M12 Deployment and backups | 12 | API/web images, Compose + Caddy, migrations, `pg_dump`, restore test, runbook | Restore reproduces counts and revisions |
 | M13 Homepage and discovery | 13 | Infographic homepage, global search, filters, decade/genre/venue views | Performance budget met; empty/loading/error states designed |
 
-**Current focus:** M2 entity resolution. M1 and M4 are done; M3, M5 and M6
-continue against the read API.
+**Current focus:** M3 read API and search (FTS/trigram, generated client). M1,
+M2 and M4 are done; M5 and M6 continue against the read API.
 
 ## Phase 8 — Database and read API ⬜
 

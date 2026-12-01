@@ -73,6 +73,11 @@ data/cache/ (gitignored) ◀──  Wikipedia, Playbill, Tony, drama caches ─�
    writes front matter plus tables.
 12. Files land at `data/shows/<opening-year>/<slug>-<year>.md`; undated runs use
    `data/shows/undated/`.
+13. `web.importer` loads those files into SQLAlchemy tables and then runs
+   `entity.plan_merges()`: person rows whose normalized names collide collapse
+   into the seed id (or the id with most credits), credits and award links are
+   reassigned, and the retired id is kept in `person_aliases` so old links still
+   resolve.
 
 ## Key decisions
 
@@ -82,6 +87,18 @@ The brief calls for a flat-file database first and relational understanding
 later. Keeping markdown canonical means the git history *is* the dataset
 history, diffs are reviewable per show, and contributors can fix one show
 without a migration. The relational export is a build artefact.
+
+### 2026-12-01 — Person identities merge on normalized name, with aliases kept
+
+Sources allocate ids independently, so the seed, Playbill and BroadwayWorld can
+each hold the same human under a different key. The importer merges rows whose
+normalized names match (case, accents, punctuation and generational suffixes
+folded) and picks the seed id, else the id with more credits. The retired id
+lands in `person_aliases`, so `/api/people/<old-id>` still returns the canonical
+person. This is deliberately coarse: two different people who share an exact
+name are merged too, and name variants such as *Max Hoffman Sr.* and
+*Max Hoffmann* stay apart. Aliases keep the merge reversible, and a curated
+override list is the next step if a wrong merge turns up.
 
 ### 2026-12-01 — Seed with Open Broadway Data, record provenance per file
 
