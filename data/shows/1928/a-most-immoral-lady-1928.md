@@ -1,30 +1,215 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-317014"
 title: "A Most Immoral Lady"
 slug: "a-most-immoral-lady-1928"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1928-11-26"
-closing_date: null
-preview_date: null
-performances: 160
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Cort Theatre"
-  city: "New York"
-  id: "5028"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1928-11-26"
+  closing: null
+counts:
+  previews: null
+  performances: 160
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Cort Theatre (Broadway)"
+      city: "New York"
+      start: "1928-11-26"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Laura Sargent"
+      performer: "Alice Brady"
+      person_id: "3165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humphrey Sargent"
+      performer: "Austin Fairman"
+      person_id: "7782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan Porter"
+      performer: "Blythe Daly"
+      person_id: "11907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Ernest R Sharpe"
+      person_id: "31564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony Williams"
+      performer: "Guido Nadzo"
+      person_id: "42148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hoskins"
+      performer: "Harry Barfoot"
+      person_id: "43745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Helen Brooks"
+      person_id: "45034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Inger Ghika"
+      person_id: "48290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned"
+      performer: "Kirk Ames"
+      person_id: "63920"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre d'Hotel"
+      performer: "Lawrence Adams"
+      person_id: "65242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violinist"
+      performer: "Michael Hoffman"
+      person_id: "78769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalie Davis"
+      performer: "Pauline Denton"
+      person_id: "88240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Williams"
+      performer: "Robert Strange"
+      person_id: "94856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alec Pryor"
+      performer: "Sydney Booth"
+      person_id: "102520"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+  crew:
+    - role: "stage manager"
+      name: "Harry Barfoot"
+      person_id: "43745"
+    - role: "assistant stage manager"
+      name: "Kirk Ames"
+      person_id: "63920"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Most Immoral Lady"
+  url: "https://en.wikipedia.org/wiki/A_Most_Immoral_Lady"
+  pageid: 57491021
+  match_score: 6
+  summary: "A Most Immoral Lady is a 1929 American sound (All-Talking) drama film directed by John Griffith Wray and written by Forrest Halsey. It is based on the 1928 play A Most Immoral Lady by Townsend Martin. The film stars Leatrice Joy, Walter Pidgeon, Sidney Blackmer, Montagu Love, Josephine Dunn, and Robert Edeson. The film was released by Warner Bros. Pictures on September 22, 1929."
+  plot: "Laura Sergeant, a sophisticated and enigmatic woman, receives a stock market tip from a wealthy admirer. Ostensibly, she uses the tip to help her husband, the scheming and weak-willed Humphrey Sergeant, pay off a loan from financier Bradford-Fish. But the tip turns out to be a setup, and Humphrey loses everything in the market crash.\nContrite and desperate, Laura is persuaded by Humphrey to join him in a blackmail scheme. Their first target is John Williams, a wealthy and influential man who falls for Laura's carefully crafted charm.\nHowever, things become complicated when Laura meets and genuinely falls in love with John's nephew, the earnest and idealistic Tony Williams. Though she initially \"plays\" Tony as she has other men in the past, her affection for him becomes real. When Humphrey plots to entrap Tony in yet another scheme, Laura turns against her husband in an effort to save the young man she truly loves.\nHer attempt comes too late—Tony, discovering Laura in a compromising situation orchestrated by Humphrey, believes he has been deceived. Worse still, when Tony's uncle John arrives and exposes the blackmail ring, Tony realizes he's just the latest in a string of men who've been manipulated by Laura and Humphrey. Disillusioned and hurt, Tony angrily breaks off with Laura and impulsively marries Joan Porter, a socialite who has long pursued him.\nHeartbroken and alone, Laura leaves Humphrey for good and travels to Paris to get a divorce. There, she finds work as a singer at the Muscovite Café, attempting to rebuild her life. Months later, Laura is stunned when Tony and Joan unexpectedly visit the café where she is performing—alongside Joan's current companion, the gigolo Pedro.\nLaura soon learns that Tony has seen through Joan's façade and is planning to divorce her. He now understands the truth about Laura and realizes that her feelings were always sincere. With Humphrey and Joan out of the picture, and their emotional wounds beginning to heal, Laura and Tony's love finally has a chance—offering a glimmer of hope and redemption for them both."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Most Immoral Lady
 
 *Original play · opened 26 November 1928 at the Cort Theatre (Broadway), New York*
+
+## Summary
+
+A Most Immoral Lady is a 1929 American sound (All-Talking) drama film directed by John Griffith Wray and written by Forrest Halsey. It is based on the 1928 play A Most Immoral Lady by Townsend Martin. The film stars Leatrice Joy, Walter Pidgeon, Sidney Blackmer, Montagu Love, Josephine Dunn, and Robert Edeson. The film was released by Warner Bros. Pictures on September 22, 1929.
 
 ## Run
 
@@ -34,8 +219,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 160 |
-| Theatre | Cort Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Cort Theatre (Broadway), New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +247,19 @@ sources:
 | Tony Williams | Guido Nadzo |
 | Violinist | Michael Hoffman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
 
 ## Design
 
@@ -80,24 +283,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Kirk Ames |
 | stage manager | Harry Barfoot |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Townsend Martin |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Laura Sergeant, a sophisticated and enigmatic woman, receives a stock market tip from a wealthy admirer. Ostensibly, she uses the tip to help her husband, the scheming and weak-willed Humphrey Sergeant, pay off a loan from financier Bradford-Fish. But the tip turns out to be a setup, and Humphrey loses everything in the market crash.
+Contrite and desperate, Laura is persuaded by Humphrey to join him in a blackmail scheme. Their first target is John Williams, a wealthy and influential man who falls for Laura's carefully crafted charm.
+However, things become complicated when Laura meets and genuinely falls in love with John's nephew, the earnest and idealistic Tony Williams. Though she initially "plays" Tony as she has other men in the past, her affection for him becomes real. When Humphrey plots to entrap Tony in yet another scheme, Laura turns against her husband in an effort to save the young man she truly loves.
+Her attempt comes too late—Tony, discovering Laura in a compromising situation orchestrated by Humphrey, believes he has been deceived. Worse still, when Tony's uncle John arrives and exposes the blackmail ring, Tony realizes he's just the latest in a string of men who've been manipulated by Laura and Humphrey. Disillusioned and hurt, Tony angrily breaks off with Laura and impulsively marries Joan Porter, a socialite who has long pursued him.
+Heartbroken and alone, Laura leaves Humphrey for good and travels to Paris to get a divorce. There, she finds work as a singer at the Muscovite Café, attempting to rebuild her life. Months later, Laura is stunned when Tony and Joan unexpectedly visit the café where she is performing—alongside Joan's current companion, the gigolo Pedro.
+Laura soon learns that Tony has seen through Joan's façade and is planning to divorce her. He now understands the truth about Laura and realizes that her feelings were always sincere. With Humphrey and Joan out of the picture, and their emotional wounds beginning to heal, Laura and Tony's love finally has a chance—offering a glimmer of hope and redemption for them both.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Most Immoral Lady](https://en.wikipedia.org/wiki/A_Most_Immoral_Lady) (CC BY-SA).

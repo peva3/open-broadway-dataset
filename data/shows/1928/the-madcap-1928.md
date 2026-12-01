@@ -1,25 +1,367 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320380"
 title: "The Madcap"
 slug: "the-madcap-1928"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1928-01-31"
-closing_date: "1928-04-28"
-preview_date: null
-performances: 103
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1928-01-31"
+  closing: "1928-04-28"
+counts:
+  previews: null
+  performances: 103
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1928-01-31"
+      end: "1928-04-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Chorus"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Agnes Kiley"
+      person_id: "1334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Bertram Hawley"
+      performer: "Arthur Treacher"
+      person_id: "7352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bert Winnek"
+      person_id: "9939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Betty Barclay"
+      person_id: "10470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuthbert Custard"
+      performer: "Charley Sylber"
+      person_id: "17194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Clifford Smith"
+      person_id: "19115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Constance Ford"
+      person_id: "19554"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "D Edwards"
+      person_id: "20319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Edna Paris"
+      person_id: "27520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Eleanor DeViane"
+      person_id: "29017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Valmont"
+      performer: "Ethel Intropidi"
+      person_id: "32077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mary Steeple"
+      performer: "Ethel Morrison"
+      person_id: "32141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gene McGee"
+      person_id: "37991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Genevieve Browne"
+      person_id: "38086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "George Mason"
+      person_id: "39097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Harry Phelps"
+      person_id: "44300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honorable Harry Steeple"
+      performer: "Harry Puck"
+      person_id: "44320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Helen Newton"
+      person_id: "45488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Helene"
+      performer: "Lillian Lane"
+      person_id: "67438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Madeline Morley"
+      person_id: "71347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Madeline Parker"
+      person_id: "71351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emmeline Hawley"
+      performer: "Marcella Swanson"
+      person_id: "72119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Maria Paris"
+      person_id: "73136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marian Grozan"
+      person_id: "73204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petunia"
+      performer: "Marie Dayne"
+      person_id: "73411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Marie Price"
+      person_id: "73661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chibi"
+      performer: "Mitzi Hajos"
+      person_id: "81231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Olga Grannis"
+      person_id: "85747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "James"
+      performer: "Pat Clayton"
+      person_id: "86776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Sally Saunders"
+      person_id: "97978"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Clarence Steeple"
+      performer: "Sydney Greenstreet"
+      person_id: "102541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Theresa Sadowska"
+      person_id: "104264"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Thomas Graham"
+      person_id: "104491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Virginia Sharon"
+      person_id: "108023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "William Bartly"
+      person_id: "110231"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "Bernard Smith"
+      person_id: "9688"
+    - department: "music"
+      role: "lyricist"
+      name: "Clifford Grey"
+      person_id: "19079"
+    - department: "music"
+      role: "composer"
+      name: "Maurice Rubens"
+      person_id: "77218"
+    - department: "direction"
+      role: "director"
+      name: "Duane Nelson"
+      person_id: "25868"
+    - department: "direction"
+      role: "choreographer"
+      name: "Harry Puck"
+      person_id: "44320"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Madcap
@@ -34,15 +376,45 @@ sources:
 | Previewed from | — |
 | Closed | 1928-04-28 |
 | Performances | 103 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Chibi | Mitzi Hajos |
-| Chorus | Agnes Kiley, Bert Winnek, Betty Barclay, Clifford Smith, Constance Ford, D Edwards, Edna Paris, Eleanor DeViane, Gene McGee, Genevieve Browne, George Mason, Harry Phelps, Helen Newton, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Madeline Morley, Madeline Parker, Maria Paris, Marian Grozan, Marie Price, Olga Grannis, Sally Saunders, Theresa Sadowska, Thomas Graham, Virginia Sharon, William Bartly |
+| Chorus | Theresa Sadowska |
+| Chorus | Thomas Graham |
+| Chorus | Betty Barclay |
+| Chorus | Virginia Sharon |
+| Chorus | William Bartly |
+| Chorus | Agnes Kiley |
+| Chorus | Clifford Smith |
+| Chorus | Constance Ford |
+| Chorus | D Edwards |
+| Chorus | Edna Paris |
+| Chorus | Eleanor DeViane |
+| Chorus | Gene McGee |
+| Chorus | Genevieve Browne |
+| Chorus | George Mason |
+| Chorus | Harry Phelps |
+| Chorus | Helen Newton |
+| Chorus | Madeline Morley |
+| Chorus | Madeline Parker |
+| Chorus | Maria Paris |
+| Chorus | Marian Grozan |
+| Chorus | Marie Price |
+| Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Chorus | Olga Grannis |
+| Chorus | Sally Saunders |
+| Chorus | Bert Winnek |
 | Claire Valmont | Ethel Intropidi |
 | Cuthbert Custard | Charley Sylber |
 | Emmeline Hawley | Marcella Swanson |
@@ -54,7 +426,11 @@ sources:
 | Petunia | Marie Dayne |
 | Sir Bertram Hawley | Arthur Treacher |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -71,11 +447,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | choreographer | Harry Puck |
 | director | Duane Nelson |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -83,18 +471,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | bookwriter | Gladys Unger |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

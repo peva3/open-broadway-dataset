@@ -1,30 +1,163 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316030"
 title: "The Man Who Changed His Name"
 slug: "the-man-who-changed-his-name-1932"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1932-05-02"
-closing_date: null
-preview_date: null
-performances: 56
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Broadhurst Theatre"
-  city: "New York"
-  id: "5016"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1932-05-02"
+  closing: null
+counts:
+  previews: null
+  performances: 56
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "1932-05-02"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "The Hon. Frank O'Ryan"
+      performer: "Derek Fairman"
+      person_id: "23113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Emily Graham"
+      person_id: "30704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Selby Clive"
+      performer: "Fay Bainter"
+      person_id: "33496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selby Clive"
+      performer: "Frank Conroy"
+      person_id: "35321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lane"
+      performer: "Maurice Greet"
+      person_id: "77156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeremiah Muller"
+      performer: "Reynolds Denniston"
+      person_id: "92346"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Ralph Whitcombe"
+      performer: "Thomas Louden"
+      person_id: "104614"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Clifford Brooke"
+      person_id: "19059"
+  producers:
+    - role: "producer"
+      name: "Edwal Productions Company"
+      person_id: "27634"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Man Who Changed His Name (play)"
+  url: "https://en.wikipedia.org/wiki/The_Man_Who_Changed_His_Name_%28play%29"
+  pageid: 38205557
+  match_score: 8
+  summary: "The Man Who Changed His Name is a mystery play by the British writer Edgar Wallace, which was first staged in 1928. A young woman begins to suspect that her wealthy, respectable husband may be an escaped Canadian murderer.\nIts initial run lasted for 77 performances at the Apollo Theatre in the West End. The original cast included James Raglan, Hartley Power and Dorothy Dickson."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Man Who Changed His Name
 
 *Original play · opened 02 May 1932 at the Broadhurst Theatre, New York*
+
+## Summary
+
+The Man Who Changed His Name is a mystery play by the British writer Edgar Wallace, which was first staged in 1928. A young woman begins to suspect that her wealthy, respectable husband may be an escaped Canadian murderer.
+Its initial run lasted for 77 performances at the Apollo Theatre in the West End. The original cast included James Raglan, Hartley Power and Dorothy Dickson.
 
 ## Run
 
@@ -34,8 +167,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 56 |
-| Theatre | Broadhurst Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,7 +188,15 @@ sources:
 | Sir Ralph Whitcombe | Thomas Louden |
 | The Hon. Frank O'Ryan | Derek Fairman |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -57,11 +204,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Clifford Brooke |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Edwal Productions Company |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -69,19 +228,37 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | Edgar Wallace |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Man Who Changed His Name (play)](https://en.wikipedia.org/wiki/The_Man_Who_Changed_His_Name_%28play%29) (CC BY-SA).

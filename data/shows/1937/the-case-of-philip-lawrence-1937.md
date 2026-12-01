@@ -1,25 +1,330 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320519"
 title: "The Case of Philip Lawrence"
 slug: "the-case-of-philip-lawrence-1937"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1937-06-07"
-closing_date: "1937-07-31"
-preview_date: null
-performances: 55
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lafayette Theatre"
-  city: "New York"
-  id: "7327"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1937-06-07"
+  closing: "1937-07-31"
+counts:
+  previews: null
+  performances: 55
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lafayette Theatre"
+      city: "New York"
+      start: "1937-06-07"
+      end: "1937-07-31"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Racy Green"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Martha \"Mom\" Robbins"
+      performer: "Alberta Perkins"
+      person_id: "2319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arthis Savage"
+      person_id: "6810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Be Be Townsend"
+      person_id: "8707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Bertram Holmes"
+      person_id: "10084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prosecuting Attorney"
+      performer: "Bertram Miller"
+      person_id: "10086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Accordion Player"
+      performer: "Clarence Brown"
+      person_id: "18599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sue Wilkins"
+      performer: "Dorothy Paul"
+      person_id: "25322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective"
+      performer: "Edward Fleischer"
+      person_id: "27886"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marian"
+      performer: "Eleanor Scher"
+      person_id: "29155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jenkins"
+      performer: "Estelle Hemsley"
+      person_id: "31772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blues Singer"
+      performer: "Frances Smith"
+      person_id: "34826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nancy"
+      performer: "Fraulein Alford"
+      person_id: "36269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Frederic Gibson"
+      person_id: "36801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge"
+      performer: "Fritz Weller"
+      person_id: "37220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Attorney"
+      performer: "George Nixon"
+      person_id: "39184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Stowe"
+      performer: "J Louis Johnson"
+      person_id: "49603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Heavy Head"
+      performer: "Louis Sharp"
+      person_id: "69263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Matron"
+      performer: "Mabel Thorne"
+      person_id: "71118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phil Lawrence"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim"
+      performer: "Milton Lacey"
+      person_id: "80096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ollie Simmons"
+      person_id: "86040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Guard"
+      performer: "Patrick McCullough"
+      person_id: "87228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dreamy Dale"
+      performer: "Robert Veritch"
+      person_id: "94929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Shirley Macey"
+      person_id: "99933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bodyguard"
+      performer: "Sidney Easton"
+      person_id: "100092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guard"
+      performer: "Steve Horn"
+      person_id: "101528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chick Turner"
+      performer: "Thomas Mosely"
+      person_id: "104671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Bodyguard"
+      performer: "Walter Duke"
+      person_id: "109027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Wanda Macey"
+      person_id: "109403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Half Pint"
+      performer: "William Brown"
+      person_id: "110308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Professor"
+      performer: "William Melville"
+      person_id: "111169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Zola King"
+      person_id: "112627"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "J A Smith"
+      person_id: "49234"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Case of Philip Lawrence
@@ -34,8 +339,14 @@ sources:
 | Previewed from | — |
 | Closed | 1937-07-31 |
 | Performances | 55 |
-| Theatre | Lafayette Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lafayette Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,10 +355,15 @@ sources:
 | Accordion Player | Clarence Brown |
 | Blues Singer | Frances Smith |
 | Chick Turner | Thomas Mosely |
-| Child | Bertram Holmes, Shirley Macey, Wanda Macey |
+| Child | Bertram Holmes |
+| Child | Wanda Macey |
+| Child | Shirley Macey |
 | Cigarette Girl | Be Be Townsend |
 | College Professor | William Melville |
-| Dancer | Arthis Savage, Frederic Gibson, Ollie Simmons, Zola King |
+| Dancer | Zola King |
+| Dancer | Frederic Gibson |
+| Dancer | Arthis Savage |
+| Dancer | Ollie Simmons |
 | Defense Attorney | George Nixon |
 | Detective | Edward Fleischer |
 | Dreamy Dale | Robert Veritch |
@@ -70,7 +386,15 @@ sources:
 | Second Guard | Patrick McCullough |
 | Sue Wilkins | Dorothy Paul |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -78,11 +402,23 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | J A Smith |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
 
 ## Other Credits
 
@@ -90,18 +426,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | playwright | George MacEntee |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

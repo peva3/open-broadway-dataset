@@ -1,30 +1,370 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311687"
 title: "Tartuffe"
 slug: "tartuffe-2003"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2003-01-09"
-closing_date: "2003-02-23"
-preview_date: null
-performances: 53
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-01-09"
+  closing: "2003-02-23"
+counts:
+  previews: null
+  performances: 53
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2003-01-09"
+      end: "2003-02-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alec Beard"
+      person_id: "2380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Newfield"
+      person_id: "6221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandy Mitchell"
+      person_id: "12686"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orgon"
+      performer: "Brian Bedford"
+      person_id: "12802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariane"
+      performer: "Bryce Dallas Howard"
+      person_id: "13330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laurent"
+      performer: "Erik Steele"
+      person_id: "31351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tartuffe"
+      performer: "Henry Goodman"
+      person_id: "46151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorine"
+      performer: "J Smith Cameron"
+      person_id: "49770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Carlson"
+      person_id: "54280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Bedford Lloyd"
+      person_id: "56876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Halbach"
+      person_id: "57636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Hayden"
+      person_id: "57677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmire"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melissa Miller"
+      person_id: "78107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Pernelle"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M. Loyal"
+      performer: "Philip Goodwin"
+      person_id: "89727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Thompson"
+      person_id: "94894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Pernelle"
+      performer: "Rosaleen Linehan"
+      person_id: "95936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Damis"
+      performer: "T R Knight"
+      person_id: "102826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flipote"
+      performer: "Virginia Louise Smith"
+      person_id: "107942"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "Mark Bennett"
+      person_id: "74580"
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "assistant director"
+      name: "Douglas Mercer"
+      person_id: "25715"
+    - department: "direction"
+      role: "roundabout director of artistic development / casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Chad Owens"
+      person_id: "15775"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "hair and wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Robert Etter"
+      person_id: "94068"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "production stage manager"
+      name: "Jane Pole"
+      person_id: "52720"
+    - role: "stage manager"
+      name: "Kevin Bertolacci"
+      person_id: "63593"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-12-08"
+  last_week: "2003-02-23"
+  weeks: 12
+  total_gross: 2638852
+  total_attendance: 61354
+  total_performances: 53
+  average_ticket: 43.01
+  average_capacity_pct: 88.9
+  best_week: "2003-02-23"
+  best_week_gross: 268910
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-12-08"
+      gross: 119866
+      attendance: 2972
+      capacity_pct: 80.32
+      performances: 0
+    - week: "2002-12-15"
+      gross: 183534
+      attendance: 4806
+      capacity_pct: 81.18
+      performances: 0
+    - week: "2002-12-22"
+      gross: 198903
+      attendance: 4688
+      capacity_pct: 79.19
+      performances: 0
+    - week: "2002-12-29"
+      gross: 203498
+      attendance: 4816
+      capacity_pct: 81.35
+      performances: 0
+    - week: "2003-01-05"
+      gross: 187505
+      attendance: 4827
+      capacity_pct: 81.54
+      performances: 0
+    - week: "2003-01-12"
+      gross: 216661
+      attendance: 5641
+      capacity_pct: 95.29
+      performances: 5
+    - week: "2003-01-19"
+      gross: 251421
+      attendance: 5615
+      capacity_pct: 94.85
+      performances: 8
+    - week: "2003-01-26"
+      gross: 237780
+      attendance: 5224
+      capacity_pct: 88.24
+      performances: 8
+    - week: "2003-02-02"
+      gross: 255472
+      attendance: 5537
+      capacity_pct: 93.53
+      performances: 8
+    - week: "2003-02-09"
+      gross: 253404
+      attendance: 5595
+      capacity_pct: 94.51
+      performances: 8
+    - week: "2003-02-16"
+      gross: 261898
+      attendance: 5702
+      capacity_pct: 96.32
+      performances: 8
+    - week: "2003-02-23"
+      gross: 268910
+      attendance: 5931
+      capacity_pct: 100.19
+      performances: 8
+wikipedia:
+  title: "Tartuffe"
+  url: "https://en.wikipedia.org/wiki/Tartuffe"
+  pageid: 1167893
+  match_score: 4
+  summary: "Tartuffe, or The Impostor, or The Hypocrite (; French: Tartuffe, ou l'Imposteur, pronounced [taʁtyf u lɛ̃pɔstœʁ]), first performed in 1664, is a theatrical comedy and farce by Molière, written in poetic verse.\nThe play was first performed in 1664 in three acts, but the text of it has been lost after it was condemned by the Archbishop of Paris, Hardouin de Péréfixe de Beaumont.  The play was revised in 1667 to be less provocative, and eventually re-released in its current form in 1669."
+  plot: "Orgon's family is up in arms because Orgon and his mother, Madame Pernelle, have fallen under the influence of Tartuffe, a fraud and vagrant prior to Orgon's charity. Tartuffe manipulates Orgon by aping devotion and pretending to speak with divine authority. Madame Pernelle, also convinced of Tartuffe's piety, denounces Elmire and Cléante, Orgon's second wife and brother-in-law, respectively.\n\nOrgon returns from his estate with news: although his daughter Mariane is engaged to Valère, Tartuffe will now marry his daughter. The news causes a rift between Mariane and Valère as each is convinced of the other's apathy until Dorine, the maid, reconciles the couple and plots to reveal Tartuffe's hypocrisy. Suspecting that Tartuffe will be swayed by Elmire, she arranges for the two to meet. Unbeknownst to her, Damis, Orgon's son and heir, eavesdrops on their conversation. When Tartuffe declares his love for Elmire, Damis interrupts and triumphantly reports everything to his father. However, Tartuffe uses reverse psychology to accuse himself of being the worst sinner:\nOrgon is convinced that Damis is lying and banishes him from the house. He signs over all his worldly possessions to Tartuffe, disinheriting Damis. After seeing that Orgon will listen to neither reason nor emotion after interviews with Cléante and Mariane, Elmire decides to act. She challenges Orgon to eavesdrop on a private meeting between her and Tartuffe. Orgon, convinced of Tartuffe's piety, agrees and hides under a table. Elmire's attempts to seduce Tartuffe make him suspicious, but his lust soon offers Orgon indisputable proof of his hypocrisy. Orgon demands that Tartuffe leave his household, but Tartuffe reminds him that he is its owner as he threatens to return.\nOrgon despondently reveals to his family that, before the events of the play, he had admitted to Tartuffe that he had kept letters written by his friend, Argas, that denounced Louis XIV. The box is nowhere to be found. Soon after, a bailiff, Monsieur Loyal, arrives with a message from Tartuffe: Orgon and his family must vacate the house. Dorine mocks Loyal's name and his false loyalty. As he leaves, Valère enters, warning Orgon that Tartuffe has just revealed the treasonous letters to the King and that an officer is on his way to the house with a warrant for Orgon's arrest.\nBefore Orgon can flee, however, Tartuffe arrives with the officer, but to his surprise, the officer arrests him instead. The officer explains that the enlightened King Louis XIV—who is not mentioned by name—has heard of the injustices happening in the house and, appalled by Tartuffe's treachery toward Orgon, has ordered Tartuffe's arrest. The officer explains that Tartuffe has a long criminal history and has often changed his name to avoid being caught. As a reward for Orgon's previous good services, the King not only forgives him for keeping the letters but also invalidates the deed that gave Tartuffe possession of Orgon's house and possessions.\nThe entire family is thankful that it has escaped the mortification of both Orgon's potential disgrace and their dispossession. As a thanks for Valère's loyalty, Orgon consents for him to marry Mariane. The surprise twist ending, in which everything is set right by the unexpected benevolent intervention of the heretofore unseen King, is considered a notable modern-day example of the classical theatrical plot device deus ex machina."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Tartuffe
 
 *Revival play · opened 09 January 2003 at the American Airlines Theatre, New York*
+
+## Summary
+
+Tartuffe, or The Impostor, or The Hypocrite (; French: Tartuffe, ou l'Imposteur, pronounced [taʁtyf u lɛ̃pɔstœʁ]), first performed in 1664, is a theatrical comedy and farce by Molière, written in poetic verse.
+The play was first performed in 1664 in three acts, but the text of it has been lost after it was condemned by the Archbishop of Paris, Hardouin de Péréfixe de Beaumont.  The play was revised in 1667 to be less provocative, and eventually re-released in its current form in 1669.
 
 ## Run
 
@@ -34,8 +374,14 @@ sources:
 | Previewed from | — |
 | Closed | 2003-02-23 |
 | Performances | 53 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,17 +390,29 @@ sources:
 | Damis | T R Knight |
 | Dorine | J Smith Cameron |
 | Elmire | Kathryn Meisle |
-| Ensemble | Alec Beard, Brandy Mitchell, John Halbach, John Hayden, Melissa Miller, Robert Thompson |
+| Ensemble | Brandy Mitchell |
+| Ensemble | Alec Beard |
+| Ensemble | John Halbach |
+| Ensemble | John Hayden |
+| Ensemble | Melissa Miller |
+| Ensemble | Robert Thompson |
 | Flipote | Virginia Louise Smith |
 | Laurent | Erik Steele |
 | M. Loyal | Philip Goodwin |
 | Mariane | Bryce Dallas Howard |
-| Mme. Pernelle | Patricia Kilgarriff, Rosaleen Linehan |
+| Mme. Pernelle | Patricia Kilgarriff |
+| Mme. Pernelle | Rosaleen Linehan |
 | Orgon | Brian Bedford |
 | Tartuffe | Henry Goodman |
-| Unnamed role | Anthony Newfield, Jeffrey Carlson, John Bedford Lloyd |
+| Unnamed role | Jeffrey Carlson |
+| Unnamed role | John Bedford Lloyd |
+| Unnamed role | Anthony Newfield |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -102,6 +460,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jane Pole |
 | stage manager | Kevin Bertolacci |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -113,17 +475,53 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Steve Beers |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 12 |
+| First report | 2002-12-08 |
+| Last report | 2003-02-23 |
+| Total gross | $2,638,852 |
+| Paid attendance | 61,354 |
+| Reported performances | 53 |
+| Average ticket | $43.01 |
+| Average capacity | 88.9% |
+| Best week | 2003-02-23 · $268,910 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Orgon's family is up in arms because Orgon and his mother, Madame Pernelle, have fallen under the influence of Tartuffe, a fraud and vagrant prior to Orgon's charity. Tartuffe manipulates Orgon by aping devotion and pretending to speak with divine authority. Madame Pernelle, also convinced of Tartuffe's piety, denounces Elmire and Cléante, Orgon's second wife and brother-in-law, respectively.
+
+Orgon returns from his estate with news: although his daughter Mariane is engaged to Valère, Tartuffe will now marry his daughter. The news causes a rift between Mariane and Valère as each is convinced of the other's apathy until Dorine, the maid, reconciles the couple and plots to reveal Tartuffe's hypocrisy. Suspecting that Tartuffe will be swayed by Elmire, she arranges for the two to meet. Unbeknownst to her, Damis, Orgon's son and heir, eavesdrops on their conversation. When Tartuffe declares his love for Elmire, Damis interrupts and triumphantly reports everything to his father. However, Tartuffe uses reverse psychology to accuse himself of being the worst sinner:
+Orgon is convinced that Damis is lying and banishes him from the house. He signs over all his worldly possessions to Tartuffe, disinheriting Damis. After seeing that Orgon will listen to neither reason nor emotion after interviews with Cléante and Mariane, Elmire decides to act. She challenges Orgon to eavesdrop on a private meeting between her and Tartuffe. Orgon, convinced of Tartuffe's piety, agrees and hides under a table. Elmire's attempts to seduce Tartuffe make him suspicious, but his lust soon offers Orgon indisputable proof of his hypocrisy. Orgon demands that Tartuffe leave his household, but Tartuffe reminds him that he is its owner as he threatens to return.
+Orgon despondently reveals to his family that, before the events of the play, he had admitted to Tartuffe that he had kept letters written by his friend, Argas, that denounced Louis XIV. The box is nowhere to be found. Soon after, a bailiff, Monsieur Loyal, arrives with a message from Tartuffe: Orgon and his family must vacate the house. Dorine mocks Loyal's name and his false loyalty. As he leaves, Valère enters, warning Orgon that Tartuffe has just revealed the treasonous letters to the King and that an officer is on his way to the house with a warrant for Orgon's arrest.
+Before Orgon can flee, however, Tartuffe arrives with the officer, but to his surprise, the officer arrests him instead. The officer explains that the enlightened King Louis XIV—who is not mentioned by name—has heard of the injustices happening in the house and, appalled by Tartuffe's treachery toward Orgon, has ordered Tartuffe's arrest. The officer explains that Tartuffe has a long criminal history and has often changed his name to avoid being caught. As a reward for Orgon's previous good services, the King not only forgives him for keeping the letters but also invalidates the deed that gave Tartuffe possession of Orgon's house and possessions.
+The entire family is thankful that it has escaped the mortification of both Orgon's potential disgrace and their dispossession. As a thanks for Valère's loyalty, Orgon consents for him to marry Mariane. The surprise twist ending, in which everything is set right by the unexpected benevolent intervention of the heretofore unseen King, is considered a notable modern-day example of the classical theatrical plot device deus ex machina.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Tartuffe](https://en.wikipedia.org/wiki/Tartuffe) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

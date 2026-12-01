@@ -1,30 +1,1468 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-4629"
 title: "42nd Street"
 slug: "42nd-street-1980"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1980-08-25"
-closing_date: "1989-01-08"
-preview_date: null
-performances: 3486
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Winter Garden Theatre"
-  city: "New York"
-  id: "7070"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-08-25"
+  closing: "1989-01-08"
+counts:
+  previews: null
+  performances: 3486
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Winter Garden Theatre (Broadway)"
+      city: "New York"
+      start: "1980-08-25"
+      end: "1989-01-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Alison Sherve"
+      person_id: "3608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Beth McVey"
+      person_id: "10320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bill Nabel"
+      person_id: "11220"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandt Edwards"
+      person_id: "12680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Carole Banninger"
+      person_id: "14855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Jones"
+      performer: "Carole Cook"
+      person_id: "14861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cathy Greco"
+      person_id: "15519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Christine Jacobsen"
+      person_id: "17930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy Lee"
+      performer: "Danny Carroll"
+      person_id: "21153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Storey"
+      person_id: "22323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dawn Herbert"
+      person_id: "22482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Denise DiRenzo"
+      person_id: "22959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Dillon"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Percassi"
+      person_id: "24063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Donald Johnston"
+      person_id: "24285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine"
+      performer: "Ginny King"
+      person_id: "40634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pat Denning"
+      performer: "James Congdon"
+      person_id: "51349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jean Preece"
+      person_id: "53711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeri Kansas"
+      person_id: "54768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julian Marsh"
+      performer: "Jerry Orbach"
+      person_id: "55001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joel Blum"
+      person_id: "56565"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jon Engstrom"
+      person_id: "59029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bert Barry"
+      performer: "Joseph Bova"
+      person_id: "59436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie"
+      performer: "Karen Prunczik"
+      person_id: "61828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Karen Tamburrelli"
+      person_id: "61842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lars Rosager"
+      person_id: "64834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy Lawlor"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maggie Jones"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Linda Sabatelli"
+      person_id: "67819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lorraine Person"
+      person_id: "68753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mark Dovey"
+      person_id: "74618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Mary Cadorette"
+      person_id: "75644"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Maureen Mellon"
+      person_id: "77078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Sawyer"
+      performer: "Nancy Sinclair"
+      person_id: "83593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nikki Sahagen"
+      person_id: "84851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rick Pessagno"
+      person_id: "93347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Rob Draper"
+      person_id: "93593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oscar"
+      performer: "Robert Colston"
+      person_id: "93902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Black"
+      person_id: "95119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robin Stephens"
+      person_id: "95180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thug"
+      performer: "Ron Schwinn"
+      person_id: "95685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ronny DeVito"
+      person_id: "95882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandra Menhart"
+      person_id: "98500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shan Martin"
+      person_id: "99468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sharon Ferrol"
+      person_id: "99526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thug"
+      performer: "Stan Page"
+      person_id: "100800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Belin"
+      person_id: "101482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dorothy Brock"
+      performer: "Tammy Grimes"
+      person_id: "103021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terri Ann Kundrat"
+      person_id: "103500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Parise"
+      person_id: "105946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Vicki Regan"
+      person_id: "107107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy Sawyer"
+      performer: "Wanda Richert"
+      person_id: "109408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Yveline Semeria"
+      person_id: "112363"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Al Dubin"
+      person_id: "1562"
+    - department: "music"
+      role: "assistant conductor"
+      name: "Donald Johnston"
+      person_id: "24285"
+    - department: "music"
+      role: "composer"
+      name: "Harry Warren"
+      person_id: "44499"
+    - department: "music"
+      role: "musical director"
+      name: "John Lesko"
+      person_id: "57977"
+    - department: "music"
+      role: "lyricist (additional lyrics)"
+      name: "Johnny Mercer"
+      person_id: "58958"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "director/choreographer"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "design"
+      role: "sound designer"
+      name: "Richard Fitzgerald"
+      person_id: "92720"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "hair designer"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer (original producer)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "assistant to the producer"
+      name: "Jon Maas"
+      person_id: "59045"
+  crew:
+    - role: "stage manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "assistant stage manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
+    - role: "production stage manager"
+      name: "Steve Zweigbaum"
+      person_id: "101613"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1985-06-09"
+  last_week: "1989-01-08"
+  weeks: 185
+  total_gross: 44405552
+  total_attendance: 1474416
+  total_performances: 1480
+  average_ticket: 30.12
+  average_capacity_pct: 61.5
+  best_week: "1985-12-29"
+  best_week_gross: 391800
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1985-06-09"
+      gross: 282368
+      attendance: 9281
+      capacity_pct: 70.1
+      performances: 8
+    - week: "1985-06-16"
+      gross: 301417
+      attendance: 10231
+      capacity_pct: 77.27
+      performances: 8
+    - week: "1985-06-23"
+      gross: 296438
+      attendance: 9797
+      capacity_pct: 74.0
+      performances: 8
+    - week: "1985-06-30"
+      gross: 292841
+      attendance: 9957
+      capacity_pct: 75.2
+      performances: 8
+    - week: "1985-07-07"
+      gross: 235685
+      attendance: 8288
+      capacity_pct: 62.6
+      performances: 8
+    - week: "1985-07-14"
+      gross: 252046
+      attendance: 8606
+      capacity_pct: 65.0
+      performances: 8
+    - week: "1985-07-21"
+      gross: 292708
+      attendance: 9838
+      capacity_pct: 74.31
+      performances: 8
+    - week: "1985-07-28"
+      gross: 298993
+      attendance: 10260
+      capacity_pct: 77.49
+      performances: 8
+    - week: "1985-08-04"
+      gross: 273645
+      attendance: 9314
+      capacity_pct: 70.35
+      performances: 8
+    - week: "1985-08-11"
+      gross: 295896
+      attendance: 10048
+      capacity_pct: 75.89
+      performances: 8
+    - week: "1985-08-18"
+      gross: 347623
+      attendance: 10416
+      capacity_pct: 78.67
+      performances: 8
+    - week: "1985-08-25"
+      gross: 341894
+      attendance: 11754
+      capacity_pct: 88.78
+      performances: 8
+    - week: "1985-09-01"
+      gross: 343578
+      attendance: 11475
+      capacity_pct: 86.67
+      performances: 8
+    - week: "1985-09-08"
+      gross: 219745
+      attendance: 7251
+      capacity_pct: 54.77
+      performances: 8
+    - week: "1985-09-15"
+      gross: 240626
+      attendance: 7890
+      capacity_pct: 59.59
+      performances: 8
+    - week: "1985-09-22"
+      gross: 249334
+      attendance: 7949
+      capacity_pct: 60.04
+      performances: 8
+    - week: "1985-09-29"
+      gross: 233486
+      attendance: 7540
+      capacity_pct: 56.95
+      performances: 8
+    - week: "1985-10-06"
+      gross: 262310
+      attendance: 8294
+      capacity_pct: 62.64
+      performances: 8
+    - week: "1985-10-13"
+      gross: 321796
+      attendance: 10084
+      capacity_pct: 76.16
+      performances: 8
+    - week: "1985-10-20"
+      gross: 319742
+      attendance: 10307
+      capacity_pct: 77.85
+      performances: 8
+    - week: "1985-10-27"
+      gross: 302477
+      attendance: 9746
+      capacity_pct: 73.61
+      performances: 8
+    - week: "1985-11-03"
+      gross: 260710
+      attendance: 8100
+      capacity_pct: 61.18
+      performances: 8
+    - week: "1985-11-10"
+      gross: 325960
+      attendance: 10684
+      capacity_pct: 80.69
+      performances: 8
+    - week: "1985-11-17"
+      gross: 289927
+      attendance: 9059
+      capacity_pct: 68.42
+      performances: 8
+    - week: "1985-11-24"
+      gross: 253825
+      attendance: 7928
+      capacity_pct: 59.88
+      performances: 8
+    - week: "1985-12-01"
+      gross: 366677
+      attendance: 11063
+      capacity_pct: 83.56
+      performances: 8
+    - week: "1985-12-08"
+      gross: 314035
+      attendance: 9359
+      capacity_pct: 70.69
+      performances: 8
+    - week: "1985-12-15"
+      gross: 280345
+      attendance: 8573
+      capacity_pct: 64.75
+      performances: 8
+    - week: "1985-12-22"
+      gross: 193717
+      attendance: 5912
+      capacity_pct: 44.65
+      performances: 8
+    - week: "1985-12-29"
+      gross: 391800
+      attendance: 11388
+      capacity_pct: 86.01
+      performances: 8
+    - week: "1986-01-05"
+      gross: 321410
+      attendance: 10145
+      capacity_pct: 76.62
+      performances: 8
+    - week: "1986-01-12"
+      gross: 211864
+      attendance: 6445
+      capacity_pct: 48.68
+      performances: 8
+    - week: "1986-01-19"
+      gross: 216503
+      attendance: 6591
+      capacity_pct: 49.78
+      performances: 8
+    - week: "1986-01-26"
+      gross: 168256
+      attendance: 5200
+      capacity_pct: 39.27
+      performances: 8
+    - week: "1986-02-02"
+      gross: 160221
+      attendance: 5027
+      capacity_pct: 37.97
+      performances: 8
+    - week: "1986-02-09"
+      gross: 145554
+      attendance: 4480
+      capacity_pct: 33.84
+      performances: 8
+    - week: "1986-02-16"
+      gross: 241161
+      attendance: 7226
+      capacity_pct: 54.58
+      performances: 8
+    - week: "1986-02-23"
+      gross: 204408
+      attendance: 6589
+      capacity_pct: 49.77
+      performances: 8
+    - week: "1986-03-02"
+      gross: 179346
+      attendance: 5855
+      capacity_pct: 44.22
+      performances: 8
+    - week: "1986-03-09"
+      gross: 187598
+      attendance: 6576
+      capacity_pct: 49.67
+      performances: 8
+    - week: "1986-03-16"
+      gross: 223095
+      attendance: 7783
+      capacity_pct: 58.78
+      performances: 8
+    - week: "1986-03-30"
+      gross: 285103
+      attendance: 9608
+      capacity_pct: 72.57
+      performances: 8
+    - week: "1986-04-06"
+      gross: 262723
+      attendance: 8814
+      capacity_pct: 66.57
+      performances: 8
+    - week: "1986-04-13"
+      gross: 220125
+      attendance: 7094
+      capacity_pct: 53.58
+      performances: 8
+    - week: "1986-04-20"
+      gross: 246346
+      attendance: 7837
+      capacity_pct: 59.19
+      performances: 8
+    - week: "1986-04-27"
+      gross: 264987
+      attendance: 8569
+      capacity_pct: 64.72
+      performances: 8
+    - week: "1986-05-04"
+      gross: 260372
+      attendance: 8419
+      capacity_pct: 63.59
+      performances: 8
+    - week: "1986-05-11"
+      gross: 240189
+      attendance: 7920
+      capacity_pct: 59.82
+      performances: 8
+    - week: "1986-05-18"
+      gross: 248552
+      attendance: 8107
+      capacity_pct: 61.23
+      performances: 8
+    - week: "1986-05-25"
+      gross: 277929
+      attendance: 9338
+      capacity_pct: 70.53
+      performances: 8
+    - week: "1986-06-01"
+      gross: 214028
+      attendance: 7389
+      capacity_pct: 55.81
+      performances: 8
+    - week: "1986-06-08"
+      gross: 251574
+      attendance: 8608
+      capacity_pct: 65.02
+      performances: 8
+    - week: "1986-06-15"
+      gross: 250203
+      attendance: 8580
+      capacity_pct: 64.8
+      performances: 8
+    - week: "1986-06-22"
+      gross: 254708
+      attendance: 8565
+      capacity_pct: 64.69
+      performances: 8
+    - week: "1986-06-29"
+      gross: 244213
+      attendance: 8278
+      capacity_pct: 62.52
+      performances: 8
+    - week: "1986-07-06"
+      gross: 290297
+      attendance: 7619
+      capacity_pct: 57.55
+      performances: 8
+    - week: "1986-07-13"
+      gross: 282828
+      attendance: 9200
+      capacity_pct: 69.49
+      performances: 8
+    - week: "1986-07-20"
+      gross: 313780
+      attendance: 10542
+      capacity_pct: 79.62
+      performances: 8
+    - week: "1986-07-27"
+      gross: 293863
+      attendance: 10150
+      capacity_pct: 76.66
+      performances: 8
+    - week: "1986-08-03"
+      gross: 289927
+      attendance: 9436
+      capacity_pct: 71.27
+      performances: 8
+    - week: "1986-08-10"
+      gross: 306226
+      attendance: 9995
+      capacity_pct: 75.49
+      performances: 8
+    - week: "1986-08-17"
+      gross: 326009
+      attendance: 10654
+      capacity_pct: 80.47
+      performances: 8
+    - week: "1986-08-31"
+      gross: 318560
+      attendance: 10608
+      capacity_pct: 80.12
+      performances: 8
+    - week: "1986-09-07"
+      gross: 187219
+      attendance: 6214
+      capacity_pct: 46.93
+      performances: 8
+    - week: "1986-09-14"
+      gross: 253834
+      attendance: 8010
+      capacity_pct: 60.5
+      performances: 8
+    - week: "1986-09-21"
+      gross: 265523
+      attendance: 8495
+      capacity_pct: 64.16
+      performances: 8
+    - week: "1986-09-28"
+      gross: 262232
+      attendance: 8230
+      capacity_pct: 62.16
+      performances: 8
+    - week: "1986-10-05"
+      gross: 240747
+      attendance: 7259
+      capacity_pct: 54.83
+      performances: 8
+    - week: "1986-10-12"
+      gross: 305526
+      attendance: 9634
+      capacity_pct: 72.76
+      performances: 8
+    - week: "1986-10-19"
+      gross: 286581
+      attendance: 8855
+      capacity_pct: 66.88
+      performances: 8
+    - week: "1986-10-26"
+      gross: 281040
+      attendance: 8745
+      capacity_pct: 66.05
+      performances: 8
+    - week: "1986-11-02"
+      gross: 217993
+      attendance: 6866
+      capacity_pct: 51.86
+      performances: 8
+    - week: "1986-11-09"
+      gross: 277875
+      attendance: 8435
+      capacity_pct: 63.71
+      performances: 8
+    - week: "1986-11-16"
+      gross: 250838
+      attendance: 7737
+      capacity_pct: 58.44
+      performances: 8
+    - week: "1986-11-23"
+      gross: 234357
+      attendance: 7181
+      capacity_pct: 54.24
+      performances: 8
+    - week: "1986-11-30"
+      gross: 310292
+      attendance: 9282
+      capacity_pct: 70.11
+      performances: 8
+    - week: "1986-12-07"
+      gross: 278191
+      attendance: 8380
+      capacity_pct: 63.29
+      performances: 8
+    - week: "1986-12-14"
+      gross: 253095
+      attendance: 7742
+      capacity_pct: 58.47
+      performances: 8
+    - week: "1986-12-21"
+      gross: 174810
+      attendance: 5375
+      capacity_pct: 40.6
+      performances: 8
+    - week: "1986-12-28"
+      gross: 318061
+      attendance: 9689
+      capacity_pct: 73.18
+      performances: 8
+    - week: "1987-01-04"
+      gross: 338327
+      attendance: 10444
+      capacity_pct: 78.88
+      performances: 8
+    - week: "1987-01-11"
+      gross: 202323
+      attendance: 6452
+      capacity_pct: 48.73
+      performances: 8
+    - week: "1987-01-18"
+      gross: 214875
+      attendance: 6708
+      capacity_pct: 50.66
+      performances: 8
+    - week: "1987-01-25"
+      gross: 153004
+      attendance: 4741
+      capacity_pct: 35.81
+      performances: 8
+    - week: "1987-02-01"
+      gross: 132499
+      attendance: 4281
+      capacity_pct: 32.33
+      performances: 8
+    - week: "1987-02-08"
+      gross: 150033
+      attendance: 4763
+      capacity_pct: 35.97
+      performances: 8
+    - week: "1987-02-15"
+      gross: 234225
+      attendance: 7284
+      capacity_pct: 55.02
+      performances: 8
+    - week: "1987-02-22"
+      gross: 199071
+      attendance: 6777
+      capacity_pct: 51.19
+      performances: 8
+    - week: "1987-03-01"
+      gross: 172484
+      attendance: 5692
+      capacity_pct: 42.99
+      performances: 8
+    - week: "1987-03-08"
+      gross: 185438
+      attendance: 6009
+      capacity_pct: 45.39
+      performances: 8
+    - week: "1987-03-15"
+      gross: 209009
+      attendance: 6962
+      capacity_pct: 52.58
+      performances: 8
+    - week: "1987-03-22"
+      gross: 244401
+      attendance: 7968
+      capacity_pct: 60.18
+      performances: 8
+    - week: "1987-03-29"
+      gross: 253341
+      attendance: 8261
+      capacity_pct: 62.39
+      performances: 8
+    - week: "1987-04-05"
+      gross: 223142
+      attendance: 7075
+      capacity_pct: 53.44
+      performances: 8
+    - week: "1987-04-12"
+      gross: 219136
+      attendance: 6917
+      capacity_pct: 54.62
+      performances: 8
+    - week: "1987-04-19"
+      gross: 278714
+      attendance: 9308
+      capacity_pct: 73.5
+      performances: 8
+    - week: "1987-04-26"
+      gross: 269615
+      attendance: 9029
+      capacity_pct: 71.3
+      performances: 8
+    - week: "1987-05-03"
+      gross: 263410
+      attendance: 8871
+      capacity_pct: 70.05
+      performances: 8
+    - week: "1987-05-10"
+      gross: 230400
+      attendance: 7730
+      capacity_pct: 61.04
+      performances: 8
+    - week: "1987-05-17"
+      gross: 261575
+      attendance: 8717
+      capacity_pct: 68.83
+      performances: 8
+    - week: "1987-05-24"
+      gross: 275368
+      attendance: 9297
+      capacity_pct: 73.41
+      performances: 8
+    - week: "1987-05-31"
+      gross: 228068
+      attendance: 7639
+      capacity_pct: 60.32
+      performances: 8
+    - week: "1987-06-07"
+      gross: 227350
+      attendance: 7680
+      capacity_pct: 60.64
+      performances: 8
+    - week: "1987-06-14"
+      gross: 245554
+      attendance: 8007
+      capacity_pct: 63.23
+      performances: 8
+    - week: "1987-06-21"
+      gross: 221902
+      attendance: 7469
+      capacity_pct: 58.98
+      performances: 8
+    - week: "1987-06-28"
+      gross: 239858
+      attendance: 8148
+      capacity_pct: 64.34
+      performances: 8
+    - week: "1987-07-05"
+      gross: 163295
+      attendance: 5613
+      capacity_pct: 44.32
+      performances: 8
+    - week: "1987-07-12"
+      gross: 204796
+      attendance: 6861
+      capacity_pct: 54.18
+      performances: 8
+    - week: "1987-07-19"
+      gross: 242573
+      attendance: 8138
+      capacity_pct: 64.26
+      performances: 8
+    - week: "1987-07-26"
+      gross: 227085
+      attendance: 7770
+      capacity_pct: 61.36
+      performances: 8
+    - week: "1987-08-02"
+      gross: 239432
+      attendance: 8484
+      capacity_pct: 66.99
+      performances: 8
+    - week: "1987-08-09"
+      gross: 270999
+      attendance: 9122
+      capacity_pct: 72.03
+      performances: 8
+    - week: "1987-08-16"
+      gross: 275238
+      attendance: 9609
+      capacity_pct: 75.88
+      performances: 8
+    - week: "1987-08-30"
+      gross: 259067
+      attendance: 8871
+      capacity_pct: 70.05
+      performances: 8
+    - week: "1987-09-06"
+      gross: 208667
+      attendance: 7065
+      capacity_pct: 55.79
+      performances: 8
+    - week: "1987-09-13"
+      gross: 194270
+      attendance: 5500
+      capacity_pct: 43.43
+      performances: 8
+    - week: "1987-09-20"
+      gross: 232265
+      attendance: 7049
+      capacity_pct: 55.66
+      performances: 8
+    - week: "1987-09-27"
+      gross: 227722
+      attendance: 7271
+      capacity_pct: 57.41
+      performances: 8
+    - week: "1987-10-04"
+      gross: 232865
+      attendance: 7349
+      capacity_pct: 58.03
+      performances: 8
+    - week: "1987-10-11"
+      gross: 276251
+      attendance: 8679
+      capacity_pct: 68.53
+      performances: 8
+    - week: "1987-10-18"
+      gross: 252953
+      attendance: 7877
+      capacity_pct: 62.2
+      performances: 8
+    - week: "1987-10-25"
+      gross: 236200
+      attendance: 7386
+      capacity_pct: 58.32
+      performances: 8
+    - week: "1987-11-01"
+      gross: 164004
+      attendance: 4958
+      capacity_pct: 39.15
+      performances: 8
+    - week: "1987-11-08"
+      gross: 203311
+      attendance: 6068
+      capacity_pct: 47.92
+      performances: 8
+    - week: "1987-11-15"
+      gross: 203936
+      attendance: 6435
+      capacity_pct: 50.81
+      performances: 8
+    - week: "1987-11-22"
+      gross: 198219
+      attendance: 6165
+      capacity_pct: 48.68
+      performances: 8
+    - week: "1987-11-29"
+      gross: 269987
+      attendance: 8366
+      capacity_pct: 66.06
+      performances: 8
+    - week: "1987-12-06"
+      gross: 254225
+      attendance: 8720
+      capacity_pct: 68.86
+      performances: 8
+    - week: "1987-12-13"
+      gross: 230774
+      attendance: 7713
+      capacity_pct: 60.9
+      performances: 8
+    - week: "1987-12-20"
+      gross: 159236
+      attendance: 5728
+      capacity_pct: 45.23
+      performances: 8
+    - week: "1987-12-27"
+      gross: 227033
+      attendance: 8405
+      capacity_pct: 66.37
+      performances: 8
+    - week: "1988-01-03"
+      gross: 353171
+      attendance: 11053
+      capacity_pct: 87.28
+      performances: 8
+    - week: "1988-01-10"
+      gross: 156512
+      attendance: 5033
+      capacity_pct: 39.74
+      performances: 8
+    - week: "1988-01-17"
+      gross: 166706
+      attendance: 6002
+      capacity_pct: 47.39
+      performances: 8
+    - week: "1988-01-24"
+      gross: 156312
+      attendance: 5871
+      capacity_pct: 46.36
+      performances: 8
+    - week: "1988-01-31"
+      gross: 141593
+      attendance: 5155
+      capacity_pct: 40.71
+      performances: 8
+    - week: "1988-02-07"
+      gross: 132634
+      attendance: 4811
+      capacity_pct: 37.99
+      performances: 8
+    - week: "1988-02-14"
+      gross: 215975
+      attendance: 7214
+      capacity_pct: 56.96
+      performances: 8
+    - week: "1988-02-21"
+      gross: 183857
+      attendance: 6575
+      capacity_pct: 51.92
+      performances: 8
+    - week: "1988-02-28"
+      gross: 163185
+      attendance: 5846
+      capacity_pct: 46.16
+      performances: 8
+    - week: "1988-03-06"
+      gross: 170473
+      attendance: 6186
+      capacity_pct: 48.85
+      performances: 8
+    - week: "1988-03-13"
+      gross: 181116
+      attendance: 6384
+      capacity_pct: 50.41
+      performances: 8
+    - week: "1988-03-20"
+      gross: 212884
+      attendance: 6613
+      capacity_pct: 52.22
+      performances: 8
+    - week: "1988-03-27"
+      gross: 233469
+      attendance: 8942
+      capacity_pct: 70.61
+      performances: 8
+    - week: "1988-04-03"
+      gross: 242109
+      attendance: 9462
+      capacity_pct: 74.72
+      performances: 8
+    - week: "1988-04-10"
+      gross: 262856
+      attendance: 10303
+      capacity_pct: 81.36
+      performances: 8
+    - week: "1988-04-17"
+      gross: 188901
+      attendance: 7250
+      capacity_pct: 57.25
+      performances: 8
+    - week: "1988-04-24"
+      gross: 233691
+      attendance: 8552
+      capacity_pct: 67.53
+      performances: 8
+    - week: "1988-05-01"
+      gross: 222519
+      attendance: 7699
+      capacity_pct: 60.79
+      performances: 8
+    - week: "1988-05-08"
+      gross: 219005
+      attendance: 7972
+      capacity_pct: 62.95
+      performances: 8
+    - week: "1988-05-15"
+      gross: 243810
+      attendance: 8540
+      capacity_pct: 67.44
+      performances: 8
+    - week: "1988-05-22"
+      gross: 254507
+      attendance: 9103
+      capacity_pct: 71.88
+      performances: 8
+    - week: "1988-05-29"
+      gross: 232573
+      attendance: 8853
+      capacity_pct: 69.91
+      performances: 8
+    - week: "1988-06-05"
+      gross: 198613
+      attendance: 7429
+      capacity_pct: 58.66
+      performances: 8
+    - week: "1988-06-12"
+      gross: 252701
+      attendance: 9368
+      capacity_pct: 73.97
+      performances: 8
+    - week: "1988-06-19"
+      gross: 248645
+      attendance: 9644
+      capacity_pct: 76.15
+      performances: 8
+    - week: "1988-06-26"
+      gross: 225408
+      attendance: 8329
+      capacity_pct: 65.77
+      performances: 8
+    - week: "1988-07-03"
+      gross: 213655
+      attendance: 8424
+      capacity_pct: 66.52
+      performances: 8
+    - week: "1988-07-10"
+      gross: 195193
+      attendance: 7640
+      capacity_pct: 60.33
+      performances: 8
+    - week: "1988-07-17"
+      gross: 231618
+      attendance: 9023
+      capacity_pct: 71.25
+      performances: 8
+    - week: "1988-07-24"
+      gross: 230359
+      attendance: 9202
+      capacity_pct: 72.66
+      performances: 8
+    - week: "1988-07-31"
+      gross: 231112
+      attendance: 8788
+      capacity_pct: 69.39
+      performances: 8
+    - week: "1988-08-07"
+      gross: 238615
+      attendance: 9297
+      capacity_pct: 73.41
+      performances: 8
+    - week: "1988-08-14"
+      gross: 258212
+      attendance: 9566
+      capacity_pct: 75.54
+      performances: 8
+    - week: "1988-08-21"
+      gross: 254477
+      attendance: 9348
+      capacity_pct: 73.82
+      performances: 8
+    - week: "1988-08-28"
+      gross: 227057
+      attendance: 8329
+      capacity_pct: 65.77
+      performances: 8
+    - week: "1988-09-04"
+      gross: 194897
+      attendance: 7185
+      capacity_pct: 56.74
+      performances: 8
+    - week: "1988-09-11"
+      gross: 175965
+      attendance: 6425
+      capacity_pct: 50.73
+      performances: 8
+    - week: "1988-09-18"
+      gross: 206488
+      attendance: 7011
+      capacity_pct: 55.36
+      performances: 8
+    - week: "1988-09-25"
+      gross: 186968
+      attendance: 6637
+      capacity_pct: 52.41
+      performances: 8
+    - week: "1988-10-02"
+      gross: 196443
+      attendance: 6442
+      capacity_pct: 50.87
+      performances: 8
+    - week: "1988-10-09"
+      gross: 246622
+      attendance: 8606
+      capacity_pct: 67.96
+      performances: 8
+    - week: "1988-10-16"
+      gross: 235112
+      attendance: 8017
+      capacity_pct: 63.31
+      performances: 8
+    - week: "1988-10-23"
+      gross: 234977
+      attendance: 8434
+      capacity_pct: 66.6
+      performances: 8
+    - week: "1988-10-30"
+      gross: 188789
+      attendance: 7053
+      capacity_pct: 55.69
+      performances: 8
+    - week: "1988-11-06"
+      gross: 197394
+      attendance: 7085
+      capacity_pct: 55.95
+      performances: 8
+    - week: "1988-11-13"
+      gross: 225998
+      attendance: 7281
+      capacity_pct: 57.49
+      performances: 8
+    - week: "1988-11-20"
+      gross: 189455
+      attendance: 6321
+      capacity_pct: 49.91
+      performances: 8
+    - week: "1988-11-27"
+      gross: 247697
+      attendance: 8306
+      capacity_pct: 65.59
+      performances: 8
+    - week: "1988-12-04"
+      gross: 217098
+      attendance: 7247
+      capacity_pct: 57.23
+      performances: 8
+    - week: "1988-12-11"
+      gross: 233725
+      attendance: 7593
+      capacity_pct: 59.96
+      performances: 8
+    - week: "1988-12-18"
+      gross: 156160
+      attendance: 5272
+      capacity_pct: 41.63
+      performances: 8
+    - week: "1988-12-25"
+      gross: 110879
+      attendance: 3796
+      capacity_pct: 29.97
+      performances: 8
+    - week: "1989-01-01"
+      gross: 374942
+      attendance: 10728
+      capacity_pct: 84.71
+      performances: 8
+    - week: "1989-01-08"
+      gross: 203079
+      attendance: 5972
+      capacity_pct: 47.16
+      performances: 8
+wikipedia:
+  title: "42nd Street (musical)"
+  url: "https://en.wikipedia.org/wiki/42nd_Street_%28musical%29"
+  pageid: 989687
+  match_score: 13
+  summary: "42nd Street is a 1980 stage musical with a book by Michael Stewart and Mark Bramble, lyrics by Al Dubin and Johnny Mercer and music by Harry Warren. The 1980 Broadway production won the Tony Awards for Best Musical and Best Choreography and it became a long-running hit. The show was also produced in London in 1984 (winning the Olivier Award for Best Musical) and its 2001 Broadway revival won the Tony Award for Best Revival.\nBased on the 1932 novel by Bradford Ropes and the subsequent 1933 Hollywood film adaptation, this backstage musical follows the rehearsal process of a Broadway show staged during the height of the Great Depression.\nThe show is a jukebox musical of sorts, in that, in addition to songs from the 1933 film 42nd Street, it includes songs that Dubin and Warren wrote for many other films at around the same time, including Gold Diggers of 1933, Roman Scandals, Dames, Gold Diggers of 1935, Go into Your Dance, Gold Diggers of 1937 and The Singing Marine. It also includes \"There's a Sunny Side to Every Situation\", written by Warren and Johnny Mercer for Hard to Get. A 2017 revival added the song \"Boulevard of Broken Dreams\", written by Warren and Dubin for Moulin Rouge."
+  plot: "Act I\nAuditions for 1933's newest show, Pretty Lady, are nearly over when Peggy Sawyer, fresh off the bus from Allentown, Pennsylvania, arrives in New York City with valise in hand. Billy Lawlor, already cast as one of the juvenile leads, notices her and hopes to charm her into accepting a date with him (\"Young and Healthy\"). He informs her she has missed the audition but he can help her bypass that process, but choreographer Andy Lee has no time for Billy's latest conquest and tells her, \"Amscray, toots.\" Embarrassed and flustered, she rushes off, only to run into director Julian Marsh. One-time star Dorothy Brock, indignant at being asked to audition for a role, is reassured by co-writer and producer Bert Barry that he merely wants to make sure the songs are in her key (\"Shadow Waltz\"). Despite feeling she is a prima donna past her prime, Marsh agrees to cast her in order to get financial backing from her wealthy beau, Abner Dillon. Outside the theatre, co-writer and producer Maggie Jones and chorus girls Ann \"Anytime Annie\" Reilly, Phyllis Dale, and Lorraine Flemming take pity on Peggy and invite her to join them for lunch and some advice. They encourage her to show them a dance routine that is witnessed by Julian, who decides there might be room for one more chorus girl after all (\"Go Into Your Dance\").\nDorothy and Billy rehearse a kissing scene, but Abner refuses to put money into a show where he has to watch Dorothy kiss someone else. The kiss is removed from Pretty Lady (\"You're Getting to be a Habit With Me\"). Peggy faints and is taken to Dorothy's dressing room. Pat Denning (Dorothy's secret long-term boyfriend and former vaudeville partner) is there and tries to help her. Dorothy finds them there together and, assuming they are having an affair, blows up at them. Julian overhears the argument and, fearing that Abner will pull funding for the show, decides to end the affair between them. A phone call to an unsavory acquaintance brings Pat a visit from a couple of thugs who convince him to break it off with her. The show's cast then departs to Arch Street Theatre in Philadelphia, for the out-of-town tryout (\"Getting Out of Town\").\nThe scenery and costumes will not arrive on time, but the cast begins their dress rehearsal regardless (\"Dames/Keep Young and Beautiful/Dames (Reprise)\"). Peggy asks Julian if he will be attending a planned party, and he accepts because he is attracted to her. At the party, a drunk Dorothy, who misses Pat, tells Abner she was only with him because of his money and breaks up with him. Abner wants to close the show, but he is convinced to keep it running. Dorothy finds Pat, but he is once again driven off by Julian at the hands of the gangsters. Peggy tries to warn Pat, and Dorothy catches them together, becoming greatly upset (\"I Only Have Eyes For You\" and \"Boulevard of Broken Dreams\").\n\"Pretty Lady\" finally opens (\"We're in the Money\"), but someone bumps into Peggy, which causes her to knock over Dorothy. When Dorothy cannot get up, an angered Julian immediately fires Peggy, and tells the audience that the show is canceled.\n\nAct II\nDorothy's ankle is broken, and the show may close, but the chorus kids will not give up (\"Sunny Side to Every Situation\"). The chorus kids, certain Peggy could fill the lead role, find Julian and tell him that she's a fresh young face who can sing and dance circles around Dorothy. He decides it is worth a shot and rushes off to the train station to catch her before she departs. At Philadelphia's Broad Street Station, Julian apologizes to Peggy and asks her to stay and star in the show, but she responds that she has had enough of show business and wants to go home to Allentown. Dumbfounded, he tries to coax her with the words \"Come on along and listen to the lullaby of Broadway...\" After the cast joins him in the serenade, she decides to accept his offer (\"Lullaby of Broadway\"). Forced to learn the part in two days, Peggy is about to mentally collapse when …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # 42nd Street
 
 *Original musical · opened 25 August 1980 at the Winter Garden Theatre (Broadway), New York*
+
+## Summary
+
+42nd Street is a 1980 stage musical with a book by Michael Stewart and Mark Bramble, lyrics by Al Dubin and Johnny Mercer and music by Harry Warren. The 1980 Broadway production won the Tony Awards for Best Musical and Best Choreography and it became a long-running hit. The show was also produced in London in 1984 (winning the Olivier Award for Best Musical) and its 2001 Broadway revival won the Tony Award for Best Revival.
+Based on the 1932 novel by Bradford Ropes and the subsequent 1933 Hollywood film adaptation, this backstage musical follows the rehearsal process of a Broadway show staged during the height of the Great Depression.
+The show is a jukebox musical of sorts, in that, in addition to songs from the 1933 film 42nd Street, it includes songs that Dubin and Warren wrote for many other films at around the same time, including Gold Diggers of 1933, Roman Scandals, Dames, Gold Diggers of 1935, Go into Your Dance, Gold Diggers of 1937 and The Singing Marine. It also includes "There's a Sunny Side to Every Situation", written by Warren and Johnny Mercer for Hard to Get. A 2017 revival added the song "Boulevard of Broken Dreams", written by Warren and Dubin for Moulin Rouge.
 
 ## Run
 
@@ -34,8 +1472,14 @@ sources:
 | Previewed from | — |
 | Closed | 1989-01-08 |
 | Performances | 3,486 |
-| Theatre | Winter Garden Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Winter Garden Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -47,16 +1491,59 @@ sources:
 | Bert Barry | Joseph Bova |
 | Billy Lawlor | Lee Roy Reams |
 | Dorothy Brock | Tammy Grimes |
-| Ensemble | Alison Sherve, Beth McVey, Bill Nabel, Brandt Edwards, Carole Banninger, Cathy Greco, Christine Jacobsen, David Storey, Dawn Herbert, Denise DiRenzo, Don Percassi, Jean Preece, Jeri Kansas, Joel Blum, Jon Engstrom, Karen Tamburrelli, Lars Rosager, Linda Sabatelli, Lorraine Person, Mark Dovey, Mary Cadorette, Maureen Mellon, Nikki Sahagen, Rick Pessagno, Rob Draper, Robin Black, Robin Stephens, Ronny DeVito, Sandra Menhart, Shan Martin, Sharon Ferrol, Steve Belin, Terri Ann Kundrat, Tony Parise, Vicki Regan, Yveline Semeria |
+| Ensemble | Steve Belin |
+| Ensemble | Beth McVey |
+| Ensemble | Terri Ann Kundrat |
+| Ensemble | Tony Parise |
+| Ensemble | Vicki Regan |
+| Ensemble | Bill Nabel |
+| Ensemble | Yveline Semeria |
+| Ensemble | Brandt Edwards |
+| Ensemble | Carole Banninger |
+| Ensemble | Cathy Greco |
+| Ensemble | Christine Jacobsen |
+| Ensemble | David Storey |
+| Ensemble | Dawn Herbert |
+| Ensemble | Denise DiRenzo |
+| Ensemble | Don Percassi |
+| Ensemble | Alison Sherve |
+| Ensemble | Jean Preece |
+| Ensemble | Jeri Kansas |
+| Ensemble | Joel Blum |
+| Ensemble | Jon Engstrom |
+| Ensemble | Karen Tamburrelli |
+| Ensemble | Lars Rosager |
+| Ensemble | Linda Sabatelli |
+| Ensemble | Lorraine Person |
+| Ensemble | Mark Dovey |
+| Ensemble | Mary Cadorette |
+| Ensemble | Maureen Mellon |
+| Ensemble | Nikki Sahagen |
+| Ensemble | Rick Pessagno |
+| Ensemble | Rob Draper |
+| Ensemble | Robin Black |
+| Ensemble | Robin Stephens |
+| Ensemble | Ronny DeVito |
+| Ensemble | Sandra Menhart |
+| Ensemble | Shan Martin |
+| Ensemble | Sharon Ferrol |
 | Julian Marsh | Jerry Orbach |
 | Lorraine | Ginny King |
-| Maggie Jones | Carole Cook, Leila Martin |
-| Oscar | Donald Johnston, Robert Colston |
+| Maggie Jones | Carole Cook |
+| Maggie Jones | Leila Martin |
+| Oscar | Donald Johnston |
+| Oscar | Robert Colston |
 | Pat Denning | James Congdon |
-| Peggy Sawyer | Nancy Sinclair, Wanda Richert |
-| Thug | Ron Schwinn, Stan Page |
+| Peggy Sawyer | Wanda Richert |
+| Peggy Sawyer | Nancy Sinclair |
+| Thug | Stan Page |
+| Thug | Ron Schwinn |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +1592,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Steve Zweigbaum |
 | stage manager | Arturo E Porazzi |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -114,17 +1605,54 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on novel) | Bradford Ropes |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 185 |
+| First report | 1985-06-09 |
+| Last report | 1989-01-08 |
+| Total gross | $44,405,552 |
+| Paid attendance | 1,474,416 |
+| Reported performances | 1,480 |
+| Average ticket | $30.12 |
+| Average capacity | 61.5% |
+| Best week | 1985-12-29 · $391,800 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Act I
+Auditions for 1933's newest show, Pretty Lady, are nearly over when Peggy Sawyer, fresh off the bus from Allentown, Pennsylvania, arrives in New York City with valise in hand. Billy Lawlor, already cast as one of the juvenile leads, notices her and hopes to charm her into accepting a date with him ("Young and Healthy"). He informs her she has missed the audition but he can help her bypass that process, but choreographer Andy Lee has no time for Billy's latest conquest and tells her, "Amscray, toots." Embarrassed and flustered, she rushes off, only to run into director Julian Marsh. One-time star Dorothy Brock, indignant at being asked to audition for a role, is reassured by co-writer and producer Bert Barry that he merely wants to make sure the songs are in her key ("Shadow Waltz"). Despite feeling she is a prima donna past her prime, Marsh agrees to cast her in order to get financial backing from her wealthy beau, Abner Dillon. Outside the theatre, co-writer and producer Maggie Jones and chorus girls Ann "Anytime Annie" Reilly, Phyllis Dale, and Lorraine Flemming take pity on Peggy and invite her to join them for lunch and some advice. They encourage her to show them a dance routine that is witnessed by Julian, who decides there might be room for one more chorus girl after all ("Go Into Your Dance").
+Dorothy and Billy rehearse a kissing scene, but Abner refuses to put money into a show where he has to watch Dorothy kiss someone else. The kiss is removed from Pretty Lady ("You're Getting to be a Habit With Me"). Peggy faints and is taken to Dorothy's dressing room. Pat Denning (Dorothy's secret long-term boyfriend and former vaudeville partner) is there and tries to help her. Dorothy finds them there together and, assuming they are having an affair, blows up at them. Julian overhears the argument and, fearing that Abner will pull funding for the show, decides to end the affair between them. A phone call to an unsavory acquaintance brings Pat a visit from a couple of thugs who convince him to break it off with her. The show's cast then departs to Arch Street Theatre in Philadelphia, for the out-of-town tryout ("Getting Out of Town").
+The scenery and costumes will not arrive on time, but the cast begins their dress rehearsal regardless ("Dames/Keep Young and Beautiful/Dames (Reprise)"). Peggy asks Julian if he will be attending a planned party, and he accepts because he is attracted to her. At the party, a drunk Dorothy, who misses Pat, tells Abner she was only with him because of his money and breaks up with him. Abner wants to close the show, but he is convinced to keep it running. Dorothy finds Pat, but he is once again driven off by Julian at the hands of the gangsters. Peggy tries to warn Pat, and Dorothy catches them together, becoming greatly upset ("I Only Have Eyes For You" and "Boulevard of Broken Dreams").
+"Pretty Lady" finally opens ("We're in the Money"), but someone bumps into Peggy, which causes her to knock over Dorothy. When Dorothy cannot get up, an angered Julian immediately fires Peggy, and tells the audience that the show is canceled.
+
+Act II
+Dorothy's ankle is broken, and the show may close, but the chorus kids will not give up ("Sunny Side to Every Situation"). The chorus kids, certain Peggy could fill the lead role, find Julian and tell him that she's a fresh young face who can sing and dance circles around Dorothy. He decides it is worth a shot and rushes off to the train station to catch her before she departs. At Philadelphia's Broad Street Station, Julian apologizes to Peggy and asks her to stay and star in the show, but she responds that she has had enough of show business and wants to go home to Allentown. Dumbfounded, he tries to coax her with the words "Come on along and listen to the lullaby of Broadway..." After the cast joins him in the serenade, she decides to accept his offer ("Lullaby of Broadway"). Forced to learn the part in two days, Peggy is about to mentally collapse when …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [42nd Street (musical)](https://en.wikipedia.org/wiki/42nd_Street_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

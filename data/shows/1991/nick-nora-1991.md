@@ -1,30 +1,385 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6238"
 title: "Nick & Nora"
 slug: "nick-nora-1991"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1991-12-08"
-closing_date: "1991-12-15"
-preview_date: null
-performances: 9
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Marquis Theatre"
-  city: "New York"
-  id: "7040"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-12-08"
+  closing: "1991-12-15"
+counts:
+  previews: null
+  performances: 9
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Marquis Theatre"
+      city: "New York"
+      start: "1991-12-08"
+      end: "1991-12-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Performer"
+      performer: "Barry Bostwick"
+      person_id: "8512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Chris Sarandon"
+      person_id: "17769"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Christine Baranski"
+      person_id: "17891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cynthia Thole"
+      person_id: "20236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Debra Monk"
+      person_id: "22741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorraine Bixby"
+      performer: "Faith Prince"
+      person_id: "33387"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Selznick"
+      performer: "Hal Robinson"
+      person_id: "42930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jeff Brooks"
+      person_id: "54148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joanna Gleason"
+      person_id: "56082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Msgr. Flaherty"
+      performer: "John Jellison"
+      person_id: "57838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mavis"
+      performer: "Kathy Morath"
+      person_id: "62727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nora Charles"
+      performer: "Kay McClelland"
+      person_id: "62860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward J. Connors"
+      performer: "Kip Niven"
+      person_id: "63901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariachi"
+      performer: "Kris Phillips"
+      person_id: "64118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waitress"
+      performer: "Kristen Wilson"
+      person_id: "64146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mark S Hoebee"
+      person_id: "74784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Wolfe"
+      performer: "Michael Lombard"
+      person_id: "78907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michael Lombardi"
+      person_id: "78908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Bernheim"
+      performer: "Remak Ramsay"
+      person_id: "92101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Moisa"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thom Sesma"
+      person_id: "104314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariachi"
+      performer: "Tim Connell"
+      person_id: "104930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maria Valdez"
+      performer: "Yvette Lawrence"
+      person_id: "112380"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "composer"
+      name: "Charles Strouse"
+      person_id: "17016"
+    - department: "music"
+      role: "dance and incidental music arranger"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "musical director"
+      name: "Jack Lee"
+      person_id: "50412"
+    - department: "music"
+      role: "orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "associate musical director"
+      name: "Patrick Scott Brady"
+      person_id: "87257"
+    - department: "direction"
+      role: "director"
+      name: "Arthur Laurents"
+      person_id: "7134"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "choreographer"
+      name: "Tina Paul"
+      person_id: "105142"
+    - department: "design"
+      role: "scenic designer"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "sound designer"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "make-up designer"
+      name: "Robert DiNiro"
+      person_id: "93984"
+    - department: "design"
+      role: "costume designer"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+  producers:
+    - role: "producer (in association with)"
+      name: "Charles Suisman"
+      person_id: "17022"
+    - role: "producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+  crew:
+    - role: "assistant stage manager"
+      name: "Andrew Feigin"
+      person_id: "4695"
+    - role: "stage manager"
+      name: "Maureen F Gibson"
+      person_id: "77067"
+    - role: "production stage manager"
+      name: "\"i\" Robert Bennett"
+      person_id: "93760"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-10-13"
+  last_week: "1991-12-15"
+  weeks: 10
+  total_gross: 3994646
+  total_attendance: 108368
+  total_performances: 9
+  average_ticket: 36.86
+  average_capacity_pct: 86.0
+  best_week: "1991-10-27"
+  best_week_gross: 456667
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-10-13"
+      gross: 423408
+      attendance: 12457
+      capacity_pct: 98.8
+      performances: 0
+    - week: "1991-10-20"
+      gross: 427966
+      attendance: 12437
+      capacity_pct: 98.64
+      performances: 0
+    - week: "1991-10-27"
+      gross: 456667
+      attendance: 12380
+      capacity_pct: 98.19
+      performances: 0
+    - week: "1991-11-03"
+      gross: 441733
+      attendance: 11907
+      capacity_pct: 94.44
+      performances: 0
+    - week: "1991-11-10"
+      gross: 430107
+      attendance: 11444
+      capacity_pct: 90.77
+      performances: 0
+    - week: "1991-11-17"
+      gross: 371934
+      attendance: 9208
+      capacity_pct: 73.03
+      performances: 0
+    - week: "1991-11-24"
+      gross: 327949
+      attendance: 8228
+      capacity_pct: 65.26
+      performances: 0
+    - week: "1991-12-01"
+      gross: 353472
+      attendance: 10173
+      capacity_pct: 80.69
+      performances: 0
+    - week: "1991-12-08"
+      gross: 406203
+      attendance: 10602
+      capacity_pct: 84.09
+      performances: 1
+    - week: "1991-12-15"
+      gross: 355207
+      attendance: 9532
+      capacity_pct: 75.6
+      performances: 8
+wikipedia:
+  title: "Nick & Nora (musical)"
+  url: "https://en.wikipedia.org/wiki/Nick_%26_Nora_%28musical%29"
+  pageid: 8840216
+  match_score: 13
+  summary: "Nick & Nora is a musical with a book by Arthur Laurents, lyrics by Richard Maltby, Jr., and music by Charles Strouse.\nThe plot involves witty and urbane high society couple Nick and Nora Charles, characters created by Dashiell Hammett in his novel The Thin Man, which inspired six films, a radio show, and a television series. In this version, the two are attempting to solve the murder of a bookkeeper on a film production in Hollywood.  Crucially, the musical departs from the formula of previous incarnations, defined by the chemistry between Nick and Nora, by creating a subplot of marital woes and tensions between them.\nThe show had a brief run of nine performances on Broadway in 1991, and was remounted for the first and only time by San Francisco's 42nd Street Moon in April 2015."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Nick & Nora
 
 *Original musical · opened 08 December 1991 at the Marquis Theatre, New York*
+
+## Summary
+
+Nick & Nora is a musical with a book by Arthur Laurents, lyrics by Richard Maltby, Jr., and music by Charles Strouse.
+The plot involves witty and urbane high society couple Nick and Nora Charles, characters created by Dashiell Hammett in his novel The Thin Man, which inspired six films, a radio show, and a television series. In this version, the two are attempting to solve the murder of a bookkeeper on a film production in Hollywood.  Crucially, the musical departs from the formula of previous incarnations, defined by the chemistry between Nick and Nora, by creating a subplot of marital woes and tensions between them.
+The show had a brief run of nine performances on Broadway in 1991, and was remounted for the first and only time by San Francisco's 42nd Street Moon in April 2015.
 
 ## Run
 
@@ -34,8 +389,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-12-15 |
 | Performances | 9 |
-| Theatre | Marquis Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Marquis Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,17 +406,31 @@ sources:
 | Lorraine Bixby | Faith Prince |
 | Lt. Wolfe | Michael Lombard |
 | Maria Valdez | Yvette Lawrence |
-| Mariachi | Kris Phillips, Tim Connell |
+| Mariachi | Tim Connell |
+| Mariachi | Kris Phillips |
 | Mavis | Kathy Morath |
 | Max Bernheim | Remak Ramsay |
 | Msgr. Flaherty | John Jellison |
 | Nora Charles | Kay McClelland |
-| Performer | Barry Bostwick, Chris Sarandon, Christine Baranski, Cynthia Thole, Debra Monk, Jeff Brooks, Joanna Gleason, Mark S Hoebee, Michael Lombardi, Thom Sesma |
+| Performer | Thom Sesma |
+| Performer | Chris Sarandon |
+| Performer | Christine Baranski |
+| Performer | Cynthia Thole |
+| Performer | Debra Monk |
+| Performer | Jeff Brooks |
+| Performer | Joanna Gleason |
+| Performer | Mark S Hoebee |
+| Performer | Michael Lombardi |
+| Performer | Barry Bostwick |
 | Selznick | Hal Robinson |
 | Victor Moisa | Richard Muenz |
 | Waitress | Kristen Wilson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -105,6 +480,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | "i" Robert Bennett |
 | stage manager | Maureen F Gibson |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -116,17 +495,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Jeremiah J Harris |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 10 |
+| First report | 1991-10-13 |
+| Last report | 1991-12-15 |
+| Total gross | $3,994,646 |
+| Paid attendance | 108,368 |
+| Reported performances | 9 |
+| Average ticket | $36.86 |
+| Average capacity | 86.0% |
+| Best week | 1991-10-27 · $456,667 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Nick & Nora (musical)](https://en.wikipedia.org/wiki/Nick_%26_Nora_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

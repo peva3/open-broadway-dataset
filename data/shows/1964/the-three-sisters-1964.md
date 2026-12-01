@@ -1,25 +1,280 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322076"
 title: "The Three Sisters"
 slug: "the-three-sisters-1964"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1964-06-22"
-closing_date: "1964-10-03"
-preview_date: null
-performances: 119
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1964-06-22"
+  closing: "1964-10-03"
+counts:
+  previews: null
+  performances: 119
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1964-06-22"
+      end: "1964-10-03"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Carnival person"
+      performer: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kulygin"
+      performer: "Albert Paulson"
+      person_id: "2190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Natalya Ivanovna"
+      performer: "Barbara Baxley"
+      person_id: "8128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "Brooks Morton"
+      person_id: "13096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rode"
+      performer: "David Paulsen"
+      person_id: "22126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrei Prozorov"
+      performer: "Gerald Hiken"
+      person_id: "39893"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olga"
+      performer: "Geraldine Page"
+      person_id: "40003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Tuzenbach"
+      performer: "James Olson"
+      person_id: "51996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "James Tolkan"
+      person_id: "52226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Janice Mars"
+      person_id: "52993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Joan Potter"
+      person_id: "56008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fedotik"
+      performer: "John Harkins"
+      person_id: "57659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vershinin"
+      performer: "Kevin McCarthy"
+      person_id: "63676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Masha"
+      performer: "Kim Stanley"
+      person_id: "63824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chebutykin"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "Marcia Haufrecht"
+      person_id: "72154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "Nadyne Turney"
+      person_id: "83322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solyony"
+      performer: "Robert Loggia"
+      person_id: "94438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ferapont"
+      performer: "Salem Ludwig"
+      person_id: "97843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "Sandra Kaufman"
+      person_id: "98486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irina"
+      performer: "Shirley Knight"
+      person_id: "99925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anfisa"
+      performer: "Tamara Daykarhanova"
+      person_id: "102980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnival person"
+      performer: "William Burns"
+      person_id: "110316"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Lee Strasberg"
+      person_id: "65741"
+    - department: "design"
+      role: "costume designer"
+      name: "Ray Diffen"
+      person_id: "91501"
+    - department: "design"
+      role: "hair designer"
+      name: "Ronald De Mann"
+      person_id: "95742"
+    - department: "design"
+      role: "scenic designer"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "assistant stage manager"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "stage manager"
+      name: "John Strasberg"
+      person_id: "58617"
+    - role: "production stage manager"
+      name: "Martin Fried"
+      person_id: "75252"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Three Sisters
@@ -34,8 +289,14 @@ sources:
 | Previewed from | — |
 | Closed | 1964-10-03 |
 | Performances | 119 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,21 +305,36 @@ sources:
 | Andrei Prozorov | Gerald Hiken |
 | Anfisa | Tamara Daykarhanova |
 | Baron Tuzenbach | James Olson |
-| Carnival person | Brooks Morton, James Tolkan, Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh, Marcia Haufrecht, Nadyne Turney, Sandra Kaufman, William Burns |
+| Carnival person | William Burns |
+| Carnival person | Brooks Morton |
+| Carnival person | James Tolkan |
+| Carnival person | Marcia Haufrecht |
+| Carnival person | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Carnival person | Nadyne Turney |
+| Carnival person | Sandra Kaufman |
 | Chebutykin | Luther Adler |
 | Fedotik | John Harkins |
 | Ferapont | Salem Ludwig |
 | Irina | Shirley Knight |
 | Kulygin | Albert Paulson |
 | Maid | Janice Mars |
-| Masha | Joan Potter, Kim Stanley |
+| Masha | Joan Potter |
+| Masha | Kim Stanley |
 | Natalya Ivanovna | Barbara Baxley |
 | Olga | Geraldine Page |
 | Rode | David Paulsen |
 | Solyony | Robert Loggia |
 | Vershinin | Kevin McCarthy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -90,6 +366,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Martin Fried |
 | stage manager | John Strasberg |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -97,17 +377,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Keith Cuerden |
 | production coordinator | Richard Blofson |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

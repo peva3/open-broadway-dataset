@@ -1,30 +1,281 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311866"
 title: "The Price"
 slug: "the-price-1999"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1999-11-15"
-closing_date: "2000-03-05"
-preview_date: null
-performances: 128
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Royale Theatre"
-  city: "New York"
-  id: "7059"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1999-11-15"
+  closing: "2000-03-05"
+counts:
+  previews: null
+  performances: 128
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Royale Theatre"
+      city: "New York"
+      start: "1999-11-15"
+      end: "2000-03-05"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Gregory Solomon"
+      performer: "Bob Dishy"
+      person_id: "11974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Franz"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Franz"
+      performer: "George Guidall"
+      person_id: "38825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Franz"
+      performer: "Harris Yulin"
+      person_id: "43663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor Franz"
+      performer: "Jeffrey DeMunn"
+      person_id: "54288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther Franz"
+      performer: "Maryann Urbano"
+      person_id: "76378"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "James Naughton"
+      person_id: "51959"
+    - department: "design"
+      role: "sound designer"
+      name: "Jerry M Yager"
+      person_id: "54974"
+    - department: "design"
+      role: "costume designer"
+      name: "Laurie A Churba"
+      person_id: "65171"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Paul D Miller"
+      person_id: "87533"
+    - department: "design"
+      role: "lighting designer"
+      name: "Rui Rita"
+      person_id: "96857"
+  producers:
+    - role: "producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "executive producer"
+      name: "\"i\" Robert Cole"
+      person_id: "93896"
+  crew:
+    - role: "production stage manager"
+      name: "Grayson Meritt"
+      person_id: "41857"
+    - role: "stage manager"
+      name: "Kelley Kirkpatrick"
+      person_id: "63048"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1999-10-31"
+  last_week: "2000-02-27"
+  weeks: 18
+  total_gross: 2857979
+  total_attendance: 86281
+  total_performances: 120
+  average_ticket: 33.12
+  average_capacity_pct: 56.7
+  best_week: "2000-02-27"
+  best_week_gross: 217492
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1999-10-31"
+      gross: 41766
+      attendance: 1750
+      capacity_pct: 40.58
+      performances: 0
+    - week: "1999-11-07"
+      gross: 115278
+      attendance: 4539
+      capacity_pct: 52.63
+      performances: 0
+    - week: "1999-11-14"
+      gross: 143844
+      attendance: 5510
+      capacity_pct: 63.89
+      performances: 0
+    - week: "1999-11-21"
+      gross: 153566
+      attendance: 6150
+      capacity_pct: 71.31
+      performances: 8
+    - week: "1999-11-28"
+      gross: 192700
+      attendance: 4575
+      capacity_pct: 53.05
+      performances: 8
+    - week: "1999-12-05"
+      gross: 155583
+      attendance: 4455
+      capacity_pct: 51.66
+      performances: 8
+    - week: "1999-12-12"
+      gross: 160425
+      attendance: 4528
+      capacity_pct: 52.5
+      performances: 8
+    - week: "1999-12-19"
+      gross: 142135
+      attendance: 3933
+      capacity_pct: 45.61
+      performances: 8
+    - week: "1999-12-26"
+      gross: 118985
+      attendance: 2939
+      capacity_pct: 34.08
+      performances: 8
+    - week: "2000-01-02"
+      gross: 146395
+      attendance: 3144
+      capacity_pct: 36.46
+      performances: 8
+    - week: "2000-01-09"
+      gross: 159494
+      attendance: 4406
+      capacity_pct: 51.09
+      performances: 8
+    - week: "2000-01-16"
+      gross: 185960
+      attendance: 5922
+      capacity_pct: 68.67
+      performances: 8
+    - week: "2000-01-23"
+      gross: 177566
+      attendance: 5699
+      capacity_pct: 66.08
+      performances: 8
+    - week: "2000-01-30"
+      gross: 171850
+      attendance: 5060
+      capacity_pct: 58.67
+      performances: 8
+    - week: "2000-02-06"
+      gross: 181639
+      attendance: 5472
+      capacity_pct: 63.45
+      performances: 8
+    - week: "2000-02-13"
+      gross: 195402
+      attendance: 5945
+      capacity_pct: 68.94
+      performances: 8
+    - week: "2000-02-20"
+      gross: 197899
+      attendance: 5890
+      capacity_pct: 68.3
+      performances: 8
+    - week: "2000-02-27"
+      gross: 217492
+      attendance: 6364
+      capacity_pct: 73.79
+      performances: 8
+wikipedia:
+  title: "The Price (play)"
+  url: "https://en.wikipedia.org/wiki/The_Price_%28play%29"
+  pageid: 8163172
+  match_score: 11
+  summary: "The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.\nMiller stated that he wrote the play as a response to the Vietnam War and the \"avant-garde plays that to one or another degree fit the absurd styles.\""
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Price
 
 *Revival play · opened 15 November 1999 at the Royale Theatre, New York*
+
+## Summary
+
+The Price is a two-act play written in 1967 by Arthur Miller. It is about family dynamics, the price of furniture and the price of one's decisions. The play premiered on Broadway in 1968, and has been revived four times on Broadway. It was nominated for two 1968 Tony Awards.
+Miller stated that he wrote the play as a response to the Vietnam War and the "avant-garde plays that to one or another degree fit the absurd styles."
 
 ## Run
 
@@ -34,19 +285,36 @@ sources:
 | Previewed from | — |
 | Closed | 2000-03-05 |
 | Performances | 128 |
-| Theatre | Royale Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Royale Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Esther Franz | Lizbeth MacKay, Maryann Urbano |
+| Esther Franz | Lizbeth MacKay |
+| Esther Franz | Maryann Urbano |
 | Gregory Solomon | Bob Dishy |
-| Victor Franz | Edward James Hyland, Jeffrey DeMunn |
-| Walter Franz | George Guidall, Harris Yulin |
+| Victor Franz | Edward James Hyland |
+| Victor Franz | Jeffrey DeMunn |
+| Walter Franz | George Guidall |
+| Walter Franz | Harris Yulin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -83,6 +351,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Grayson Meritt |
 | stage manager | Kelley Kirkpatrick |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -91,17 +363,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 18 |
+| First report | 1999-10-31 |
+| Last report | 2000-02-27 |
+| Total gross | $2,857,979 |
+| Paid attendance | 86,281 |
+| Reported performances | 120 |
+| Average ticket | $33.12 |
+| Average capacity | 56.7% |
+| Best week | 2000-02-27 · $217,492 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Price (play)](https://en.wikipedia.org/wiki/The_Price_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

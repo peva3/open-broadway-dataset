@@ -1,30 +1,534 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2461"
 title: "Billion Dollar Baby"
 slug: "billion-dollar-baby-1945"
+aliases:
+  - "There She Goes (working title)"
 show_type: "musical"
 production_type: "original"
-opening_date: "1945-12-21"
-closing_date: "1946-06-29"
-preview_date: null
-performances: 220
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Alvin Theatre"
-  city: "New York"
-  id: "6905"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1945-12-21"
+  closing: "1946-06-29"
+counts:
+  previews: null
+  performances: 220
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1945-12-21"
+      end: "1946-06-29"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Reporter"
+      performer: "Alan Gilbert"
+      person_id: "1822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Allen Waine"
+      person_id: "3829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Texas"
+      performer: "Althea Elder"
+      person_id: "4046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ann Hutchinson"
+      person_id: "5306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer"
+      performer: "Anthony Reed"
+      person_id: "6250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beth Shea"
+      person_id: "10341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Betty Saunders"
+      person_id: "10800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Bill Summer"
+      person_id: "11298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Cecille Mann"
+      person_id: "15680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Champ Watson"
+      performer: "Danny Daniels"
+      person_id: "21155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dapper Welch"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Waiter"
+      performer: "\"ii\" David Thomas"
+      person_id: "22339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerry Bonanza"
+      performer: "Don De Leo"
+      person_id: "23942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Doris Hollingsworth"
+      person_id: "24692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Douglas Deane"
+      person_id: "25657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Douglas Jones"
+      person_id: "25699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Eddie Hodge"
+      person_id: "26752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ma Jones"
+      performer: "Emily Ross"
+      person_id: "30775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Franklin Powell"
+      person_id: "36190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Fred Hearne"
+      person_id: "36441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Future Fulton"
+      person_id: "37245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Helen Gallagher"
+      person_id: "45199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C. Creasy"
+      performer: "Horace Cooper"
+      person_id: "47270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Howard Lenters"
+      person_id: "47467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jacqueline Dodge"
+      person_id: "50945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky (who dances)"
+      performer: "James Mitchell"
+      person_id: "51925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Jeri Archer"
+      person_id: "54766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maribelle Jones"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Joe Landis"
+      person_id: "56374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lorraine Todd"
+      person_id: "68763"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lucas Aco"
+      person_id: "69734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lynne Gammon"
+      person_id: "70497"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbor"
+      performer: "Maria Harriton"
+      person_id: "73094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Georgia Motley"
+      performer: "Mitzi Green"
+      person_id: "81229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Peggy Anne Ellis"
+      person_id: "88475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Philip La Torre"
+      person_id: "89764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ray Morrissey"
+      person_id: "91589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rodney Gender"
+      performer: "Richard Sanford"
+      person_id: "93117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Newsboy"
+      performer: "Richard Thomas"
+      person_id: "93194"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "M.M. Montague"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Watchman"
+      performer: "Robert Edwin"
+      person_id: "94048"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esme"
+      performer: "Shirley Van"
+      person_id: "99962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Sydney Wylie"
+      person_id: "102587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Thelma Stevens"
+      person_id: "104069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tony Caffaro"
+      person_id: "105849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danny"
+      performer: "Tony Gardell"
+      person_id: "105890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorine"
+      performer: "Virginia Gorski"
+      person_id: "107884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Virginia Poe"
+      person_id: "107996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa Jones"
+      performer: "William David"
+      person_id: "110474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rocky Barton"
+      performer: "William Tabbert"
+      person_id: "111581"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Adolph Green"
+      person_id: "1121"
+    - department: "music"
+      role: "orchestrator (additional orchestrations)"
+      name: "Allan Small"
+      person_id: "3715"
+    - department: "music"
+      role: "musical director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "composer"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "music"
+      role: "orchestrator"
+      name: "Morton Gould"
+      person_id: "81934"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Anita Alvarez"
+      person_id: "5076"
+    - department: "direction"
+      role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "technical director"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "lighting designer"
+      name: "George Schaff"
+      person_id: "39376"
+    - department: "design"
+      role: "costume designer"
+      name: "Irene Sharaff"
+      person_id: "48549"
+  producers: []
+  crew:
+    - role: "assistant stage manager"
+      name: "Dan Sattler"
+      person_id: "20740"
+    - role: "stage manager"
+      name: "Robert Griffith"
+      person_id: "94178"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Billion Dollar Baby"
+  url: "https://en.wikipedia.org/wiki/Billion_Dollar_Baby"
+  pageid: 7023360
+  match_score: 4
+  summary: "Billion Dollar Baby is a musical with the book and lyrics by Betty Comden and Adolph Green and the score by Morton Gould. Comden and Green were fresh from their success with On the Town, and the production team was something of an On the Town reunion: once again, George Abbott directed and Jerome Robbins choreographed.\nThe musical is set on Staten Island and in Atlantic City during the late 1920s.  It follows the adventures of an ambitious young woman, Maribelle Jones, in her quest for wealth during the Prohibition era."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Billion Dollar Baby
 
 *Original musical · opened 21 December 1945 at the Alvin Theatre, New York*
+
+## Summary
+
+Billion Dollar Baby is a musical with the book and lyrics by Betty Comden and Adolph Green and the score by Morton Gould. Comden and Green were fresh from their success with On the Town, and the production team was something of an On the Town reunion: once again, George Abbott directed and Jerome Robbins choreographed.
+The musical is set on Staten Island and in Atlantic City during the late 1920s.  It follows the adventures of an ambitious young woman, Maribelle Jones, in her quest for wealth during the Prohibition era.
 
 ## Run
 
@@ -34,8 +538,14 @@ sources:
 | Previewed from | — |
 | Closed | 1946-06-29 |
 | Performances | 220 |
-| Theatre | Alvin Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,7 +554,19 @@ sources:
 | Champ Watson | Danny Daniels |
 | Chorine | Virginia Gorski |
 | Cigarette Girl | Jeri Archer |
-| Dancer | Allen Waine, Ann Hutchinson, Arthur Partington, Bill Summer, Cecille Mann, Fred Hearne, Helen Gallagher, Jacqueline Dodge, Joan Mann, Joe Landis, Lorraine Todd, Lucas Aco, Virginia Poe |
+| Dancer | Virginia Poe |
+| Dancer | Bill Summer |
+| Dancer | Cecille Mann |
+| Dancer | Fred Hearne |
+| Dancer | Allen Waine |
+| Dancer | Helen Gallagher |
+| Dancer | Jacqueline Dodge |
+| Dancer | Ann Hutchinson |
+| Dancer | Joan Mann |
+| Dancer | Joe Landis |
+| Dancer | Lorraine Todd |
+| Dancer | Lucas Aco |
+| Dancer | Arthur Partington |
 | Danny | Tony Gardell |
 | Dapper Welch | David Burns |
 | Esme | Shirley Van |
@@ -55,19 +577,40 @@ sources:
 | Ma Jones | Emily Ross |
 | Maribelle Jones | Joan McCracken |
 | Miss Texas | Althea Elder |
-| Neighbor | Douglas Deane, Eddie Hodge, Howard Lenters, Maria Harriton |
-| Newsboy | Douglas Jones, Richard Thomas |
+| Neighbor | Douglas Deane |
+| Neighbor | Eddie Hodge |
+| Neighbor | Howard Lenters |
+| Neighbor | Maria Harriton |
+| Newsboy | Douglas Jones |
+| Newsboy | Richard Thomas |
 | Pa Jones | William David |
 | Photographer | Anthony Reed |
-| Reporter | Alan Gilbert, Alan Gilbert |
+| Reporter | Alan Gilbert |
+| Reporter | Alan Gilbert |
 | Rocky (who dances) | James Mitchell |
 | Rocky Barton | William Tabbert |
 | Rodney Gender | Richard Sanford |
-| Singer | Beth Shea, Betty Saunders, Beverly Hosier, Doris Hollingsworth, Franklin Powell, Future Fulton, Lynne Gammon, Peggy Anne Ellis, Philip La Torre, Ray Morrissey, Sydney Wylie, Thelma Stevens, Tony Caffaro |
+| Singer | Sydney Wylie |
+| Singer | Beth Shea |
+| Singer | Thelma Stevens |
+| Singer | Tony Caffaro |
+| Singer | Betty Saunders |
+| Singer | Beverly Hosier |
+| Singer | Doris Hollingsworth |
+| Singer | Franklin Powell |
+| Singer | Future Fulton |
+| Singer | Lynne Gammon |
+| Singer | Peggy Anne Ellis |
+| Singer | Philip La Torre |
+| Singer | Ray Morrissey |
 | Waiter | "ii" David Thomas |
 | Watchman | Robert Edwin |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -110,6 +653,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Dan Sattler |
 | stage manager | Robert Griffith |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -118,17 +665,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | rehearsal pianist | Trude Rittman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Billion Dollar Baby](https://en.wikipedia.org/wiki/Billion_Dollar_Baby) (CC BY-SA).

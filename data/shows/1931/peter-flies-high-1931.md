@@ -1,25 +1,194 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-314629"
 title: "Peter Flies High"
 slug: "peter-flies-high-1931"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1931-11-09"
-closing_date: null
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Gaiety Theatre"
-  city: "New York"
-  id: "7245"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1931-11-09"
+  closing: null
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Gaiety Theatre"
+      city: "New York"
+      start: "1931-11-09"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mrs. Turner"
+      performer: "Adelaide Hibbard"
+      person_id: "902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Curdy"
+      performer: "Brian Donlevy"
+      person_id: "12841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Brooks"
+      performer: "Burke Clarke"
+      person_id: "13495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Express Man"
+      performer: "Charles Gabest"
+      person_id: "16329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Irma Brooks"
+      performer: "Dulcie Cooper"
+      person_id: "25914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Walker"
+      performer: "Eileen Wilson"
+      person_id: "28819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Barrett"
+      performer: "Forrest Orr"
+      person_id: "34444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Michael O'Brien"
+      performer: "Henry Crosby"
+      person_id: "46066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. O'Brien"
+      performer: "Ida Backus"
+      person_id: "47981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim Walker"
+      performer: "Ivan Miller"
+      person_id: "49121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Turner"
+      performer: "John Hole"
+      person_id: "57739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Brooks"
+      performer: "Kathryn Givney"
+      person_id: "62621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judy Walker"
+      performer: "Mary Loane"
+      person_id: "75999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Thomas Stone"
+      person_id: "104766"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative: []
+  producers:
+    - role: "producer"
+      name: "Leonard Bergman"
+      person_id: "66344"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Peter Flies High
@@ -34,8 +203,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 8 |
-| Theatre | Gaiety Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Gaiety Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -56,7 +231,23 @@ sources:
 | Peter Turner | John Hole |
 | Sheriff | Thomas Stone |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
+
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
 
 ## Producing and Management
 
@@ -64,25 +255,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | Leonard Bergman |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Myron C Fagan |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

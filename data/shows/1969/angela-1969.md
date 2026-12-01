@@ -1,25 +1,171 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323212"
 title: "Angela"
 slug: "angela-1969"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1969-10-30"
-closing_date: "1969-11-01"
-preview_date: null
-performances: 4
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1969-10-30"
+  closing: "1969-11-01"
+counts:
+  previews: null
+  performances: 4
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1969-10-30"
+      end: "1969-11-01"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "T.V. Repairman"
+      performer: "Angelo Mango"
+      person_id: "5026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Dolan"
+      performer: "Dale Helward"
+      person_id: "20520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angela Palmer"
+      performer: "Geraldine Page"
+      person_id: "40003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "T.V. Repairman"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Women"
+      performer: "Judith Searle"
+      person_id: "60737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian Palmer"
+      performer: "Simon Oakland"
+      person_id: "100295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jeff Dolan"
+      performer: "Tom Ligon"
+      person_id: "105489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Jack Ragotzy"
+      person_id: "50581"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Robert Randolph"
+      person_id: "94704"
+  producers:
+    - role: "producer"
+      name: "Elliot Martin Productions"
+      person_id: "30058"
+    - role: "associate producer"
+      name: "Samuel Bronstein"
+      person_id: "98308"
+  crew:
+    - role: "production stage manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "stage manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Angela
@@ -34,8 +180,14 @@ sources:
 | Previewed from | — |
 | Closed | 1969-11-01 |
 | Performances | 4 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,11 +196,21 @@ sources:
 | Alice | Michaele Myers |
 | Angela Palmer | Geraldine Page |
 | Brian Palmer | Simon Oakland |
-| Jeff Dolan | Dale Helward, Tom Ligon |
-| T.V. Repairman | Angelo Mango, Howard Fischer |
+| Jeff Dolan | Tom Ligon |
+| Jeff Dolan | Dale Helward |
+| T.V. Repairman | Howard Fischer |
+| T.V. Repairman | Angelo Mango |
 | The Women | Judith Searle |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +244,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Harry Young |
 | stage manager | Howard Fischer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +256,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant to mr. randolph | Tom Scott |
 | playwright | Sumner Arthur Long |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

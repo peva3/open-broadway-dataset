@@ -1,30 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11533"
 title: "The Homecoming"
 slug: "the-homecoming-1991"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "1991-10-27"
-closing_date: "1991-12-08"
-preview_date: null
-performances: 49
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Criterion Center Stage Right"
-  city: "New York"
-  id: "5271"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1991-10-27"
+  closing: "1991-12-08"
+counts:
+  previews: null
+  performances: 49
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Criterion Center Stage Right"
+      city: "New York"
+      start: "1991-10-27"
+      end: "1991-12-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lenny"
+      performer: "Daniel Gerroll"
+      person_id: "20931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "John Horton"
+      person_id: "57750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teddy"
+      performer: "Jonathan Hogan"
+      person_id: "59148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth"
+      performer: "Lindsay Crouse"
+      person_id: "67849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joey"
+      performer: "Reed Diamond"
+      person_id: "91944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Roy Dotrice"
+      person_id: "96517"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "fight director"
+      name: "David Leong"
+      person_id: "21983"
+    - department: "direction"
+      role: "director"
+      name: "Gordon Edelstein"
+      person_id: "41272"
+    - department: "direction"
+      role: "roundabout director of press and marketing"
+      name: "Joshua Ellis"
+      person_id: "60351"
+    - department: "direction"
+      role: "roundabout director of developmen"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "technical director"
+      name: "Mitch Christenson"
+      person_id: "81162"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound designer"
+      name: "Philip Campanella"
+      person_id: "89678"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ivey Long"
+      person_id: "110901"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "production stage manager"
+      name: "Kathy J Faul"
+      person_id: "62721"
+    - role: "stage manager"
+      name: "Matthew T Mundinger"
+      person_id: "76783"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1991-10-20"
+  last_week: "1991-12-08"
+  weeks: 5
+  total_gross: 373748
+  total_attendance: 17043
+  total_performances: 32
+  average_ticket: 21.93
+  average_capacity_pct: 85.4
+  best_week: "1991-11-17"
+  best_week_gross: 89912
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1991-10-20"
+      gross: 80446
+      attendance: 3336
+      capacity_pct: 83.57
+      performances: 0
+    - week: "1991-11-03"
+      gross: 80669
+      attendance: 3518
+      capacity_pct: 88.13
+      performances: 8
+    - week: "1991-11-17"
+      gross: 89912
+      attendance: 3841
+      capacity_pct: 96.22
+      performances: 8
+    - week: "1991-11-24"
+      gross: 80761
+      attendance: 3732
+      capacity_pct: 93.49
+      performances: 8
+    - week: "1991-12-08"
+      gross: 41960
+      attendance: 2616
+      capacity_pct: 65.53
+      performances: 8
+wikipedia:
+  title: "The Homecoming"
+  url: "https://en.wikipedia.org/wiki/The_Homecoming"
+  pageid: 4287721
+  match_score: 7
+  summary: "The Homecoming is a two-act play written in 1964 and published in 1965 by the English playwright and screenwriter Harold Pinter. Its premières in London (1965) and New York (1967) were both directed by Sir Peter Hall. The original Broadway production won the 1967 Tony Award for Best Play. Its 40th-anniversary Broadway production at the Cort Theatre was nominated for a 2008 Tony Award for \"Best Revival of a Play\".\nSet in North London, the play has six characters. Five of these are men of the same family: Max, a retired butcher; his brother Sam, a chauffeur; and Max's three sons: Teddy, a philosophy professor in the United States; Lenny, a pimp who only makes discreet references to his \"occupation\" and his clientele and flats in the city (London); and Joey, a brute training to become a professional boxer and who works in demolition. The sixth character is a woman, Ruth, Teddy's wife. The play concerns Teddy's and Ruth's \"homecoming\", which has distinctly different symbolic and thematic implications. In the initial productions (as well as a 1973 film adaptation), Pinter's first wife, Vivien Merchant, played Ruth."
+  plot: "After having lived in the United States for six years, Teddy brings his wife, Ruth, home for the first time to meet his working-class family in North London, where he grew up, and which she finds more familiar than their academic life in America. The two married in London before moving to the United States.\nMuch sexual tension occurs as Ruth teases Teddy's brothers and father, and the men taunt one another in a game of one-upmanship, resulting in Ruth's staying behind with Teddy's relatives as \"one of the family\" and Teddy returning home to their three sons in America without her."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Homecoming
 
 *Revival play · opened 27 October 1991 at the Criterion Center Stage Right, New York*
+
+## Summary
+
+The Homecoming is a two-act play written in 1964 and published in 1965 by the English playwright and screenwriter Harold Pinter. Its premières in London (1965) and New York (1967) were both directed by Sir Peter Hall. The original Broadway production won the 1967 Tony Award for Best Play. Its 40th-anniversary Broadway production at the Cort Theatre was nominated for a 2008 Tony Award for "Best Revival of a Play".
+Set in North London, the play has six characters. Five of these are men of the same family: Max, a retired butcher; his brother Sam, a chauffeur; and Max's three sons: Teddy, a philosophy professor in the United States; Lenny, a pimp who only makes discreet references to his "occupation" and his clientele and flats in the city (London); and Joey, a brute training to become a professional boxer and who works in demolition. The sixth character is a woman, Ruth, Teddy's wife. The play concerns Teddy's and Ruth's "homecoming", which has distinctly different symbolic and thematic implications. In the initial productions (as well as a 1973 film adaptation), Pinter's first wife, Vivien Merchant, played Ruth.
 
 ## Run
 
@@ -34,8 +221,14 @@ sources:
 | Previewed from | — |
 | Closed | 1991-12-08 |
 | Performances | 49 |
-| Theatre | Criterion Center Stage Right |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Criterion Center Stage Right, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,7 +241,15 @@ sources:
 | Sam | John Horton |
 | Teddy | Jonathan Hogan |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -85,6 +286,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Kathy J Faul |
 | stage manager | Matthew T Mundinger |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -93,17 +298,48 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Harold Pinter |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 5 |
+| First report | 1991-10-20 |
+| Last report | 1991-12-08 |
+| Total gross | $373,748 |
+| Paid attendance | 17,043 |
+| Reported performances | 32 |
+| Average ticket | $21.93 |
+| Average capacity | 85.4% |
+| Best week | 1991-11-17 · $89,912 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+After having lived in the United States for six years, Teddy brings his wife, Ruth, home for the first time to meet his working-class family in North London, where he grew up, and which she finds more familiar than their academic life in America. The two married in London before moving to the United States.
+Much sexual tension occurs as Ruth teases Teddy's brothers and father, and the men taunt one another in a game of one-upmanship, resulting in Ruth's staying behind with Teddy's relatives as "one of the family" and Teddy returning home to their three sons in America without her.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Homecoming](https://en.wikipedia.org/wiki/The_Homecoming) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,430 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311843"
 title: "The Crucible"
 slug: "the-crucible-2002"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2002-03-07"
-closing_date: "2002-06-09"
-preview_date: null
-performances: 101
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Virginia Theatre"
-  city: "New York"
-  id: "7020"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2002-03-07"
+  closing: "2002-06-09"
+counts:
+  previews: null
+  performances: 101
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Virginia Theatre"
+      city: "New York"
+      start: "2002-03-07"
+      end: "2002-06-09"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Abigail Williams"
+      performer: "Angela Bettis"
+      person_id: "4940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betty Parris"
+      performer: "Betsy Hogg"
+      person_id: "10392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy-Governor Danforth"
+      performer: "Brian Murray"
+      person_id: "12918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Parris"
+      performer: "Christopher Evan Welch"
+      person_id: "18065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Martha Corey"
+      performer: "Dale Soules"
+      person_id: "20543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Nurse"
+      performer: "Frank Raiter"
+      person_id: "35879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rebecca Nurse"
+      performer: "Helen Stenborg"
+      person_id: "45616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ezekiel Cheever"
+      performer: "Henry Stram"
+      person_id: "46402"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hawthorne"
+      performer: "J R Horne"
+      person_id: "49706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marshall Herrick"
+      performer: "Jack Willis"
+      person_id: "50757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann Putnam"
+      performer: "Jeanne Paulson"
+      person_id: "54019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Warren"
+      performer: "Jennifer Carpenter"
+      person_id: "54508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend John Hale"
+      performer: "John Benjamin Hickey"
+      person_id: "56887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Susanna Walcott"
+      performer: "Kristen Bell"
+      person_id: "64128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in courtroom"
+      performer: "Laura Breckenridge"
+      person_id: "64864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Proctor"
+      performer: "Laura Linney"
+      person_id: "64959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Proctor"
+      performer: "Liam Neeson"
+      person_id: "67111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Proctor"
+      performer: "Lise Bruneau"
+      person_id: "68073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Hawthorne"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Martha Corey"
+      performer: "Marsha Stephanie Blake"
+      person_id: "74958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reverend Samuel Parris"
+      performer: "Michael Winther"
+      person_id: "79301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tituba"
+      performer: "Patrice Johnson"
+      person_id: "86907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Putnam"
+      performer: "Paul O'Brien"
+      person_id: "87881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mercy Lewis"
+      performer: "Sevrin Anne Mason"
+      person_id: "99362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hopkins"
+      performer: "Stephen Lee Anderson"
+      person_id: "101322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Giles Corey"
+      performer: "Tom Aldredge"
+      person_id: "105275"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Frank Champa"
+      person_id: "35295"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Ilona Somogyi"
+      person_id: "48154"
+    - department: "design"
+      role: "associate scenic designer"
+      name: "Michael Brown"
+      person_id: "78494"
+    - department: "design"
+      role: "lighting designer"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "wig designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "associate lighting designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Robert Kaplowitz"
+      person_id: "94328"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "costume designer"
+      name: "Tim Hatley"
+      person_id: "104950"
+  producers:
+    - role: "producer (by special arrangement with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "producer (in association with)"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "associate producer"
+      name: "Toby Simkin"
+      person_id: "105198"
+  crew:
+    - role: "stage manager"
+      name: "Laura Brown MacKinnon"
+      person_id: "64867"
+    - role: "production stage manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2002-02-17"
+  last_week: "2002-06-09"
+  weeks: 17
+  total_gross: 7657715
+  total_attendance: 115021
+  total_performances: 101
+  average_ticket: 66.58
+  average_capacity_pct: 77.3
+  best_week: "2002-03-24"
+  best_week_gross: 633988
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2002-02-17"
+      gross: 181934
+      attendance: 2420
+      capacity_pct: 95.96
+      performances: 0
+    - week: "2002-02-24"
+      gross: 519126
+      attendance: 7418
+      capacity_pct: 84.04
+      performances: 0
+    - week: "2002-03-03"
+      gross: 422441
+      attendance: 6699
+      capacity_pct: 75.89
+      performances: 0
+    - week: "2002-03-10"
+      gross: 454306
+      attendance: 7116
+      capacity_pct: 70.76
+      performances: 5
+    - week: "2002-03-17"
+      gross: 508763
+      attendance: 7901
+      capacity_pct: 89.94
+      performances: 7
+    - week: "2002-03-24"
+      gross: 633988
+      attendance: 9260
+      capacity_pct: 92.23
+      performances: 8
+    - week: "2002-03-31"
+      gross: 534361
+      attendance: 7807
+      capacity_pct: 88.87
+      performances: 7
+    - week: "2002-04-07"
+      gross: 518211
+      attendance: 7781
+      capacity_pct: 88.57
+      performances: 7
+    - week: "2002-04-14"
+      gross: 508511
+      attendance: 7406
+      capacity_pct: 73.76
+      performances: 8
+    - week: "2002-04-21"
+      gross: 443585
+      attendance: 6544
+      capacity_pct: 74.49
+      performances: 7
+    - week: "2002-04-28"
+      gross: 446272
+      attendance: 6523
+      capacity_pct: 64.97
+      performances: 8
+    - week: "2002-05-05"
+      gross: 327338
+      attendance: 4905
+      capacity_pct: 55.83
+      performances: 7
+    - week: "2002-05-12"
+      gross: 375188
+      attendance: 5595
+      capacity_pct: 55.73
+      performances: 8
+    - week: "2002-05-19"
+      gross: 402620
+      attendance: 6226
+      capacity_pct: 70.87
+      performances: 7
+    - week: "2002-05-26"
+      gross: 503231
+      attendance: 7840
+      capacity_pct: 78.09
+      performances: 8
+    - week: "2002-06-02"
+      gross: 400096
+      attendance: 6271
+      capacity_pct: 71.38
+      performances: 7
+    - week: "2002-06-09"
+      gross: 477744
+      attendance: 7309
+      capacity_pct: 83.2
+      performances: 7
+wikipedia:
+  title: "The Crucible"
+  url: "https://en.wikipedia.org/wiki/The_Crucible"
+  pageid: 199491
+  match_score: 7
+  summary: "The Crucible is a 1953 play by the American playwright Arthur Miller. It is a dramatized and partially fictionalized story of the Salem witch trials that took place in the Province of Massachusetts Bay from 1692 to 1693. Miller wrote the play as an allegory for McCarthyism, when the United States government persecuted people accused of being communists. Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended.\nThe play was first performed at the Martin Beck Theatre on Broadway on January 22, 1953, starring E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that this production was too stylized and cold, and the reviews for it were largely hostile (although The New York Times noted \"a powerful play [in a] driving performance\"). The production won the 1953 Tony Award for Best Play. A year later, a new production succeeded and the play became a classic. It is regarded as a central work in the canon of American drama."
+  plot: "In Salem, Province of Massachusetts Bay, Puritan colonists lead an isolated theocracy in constant conflict with Native Americans. The story begins with Betty Parris lying motionless in an attic. The previous evening, her father Samuel Parris witnessed her, some other girls, and his slave Tituba dancing in the forest while naked. The village becomes rife with rumors of witchcraft. Parris is concerned that the event will cause him to be removed from his position as the town's preacher. He questions his niece and adopted daughter Abigail Williams. Abigail denies that her and the girls were engaged in witchcraft. Afterwards, Thomas Putnam and his wife Ann arrive. At the Putnams' urging, Parris reluctantly reveals that he has invited John Hale to investigate. Betty attempts to jump out of the window, and Abigail coerces the others to \"stick to their story\" of merely dancing in the woods. They comply out of fear of being labelled witches, despite trying to conjure a curse against Elizabeth Proctor that night. Betty then passes out. \nJohn Proctor, Elizabeth's husband, arrives and sends the other girls out and confronts Abigail, who denies allegations of witchcraft. It is revealed that Abigail once worked as a servant for the Proctors, and that she and John had an affair, for which she was fired. Abigail still harbors feelings for John and believes they are reciprocated, but John denies this. Abigail angrily mocks John for denying his true feelings for her. Meanwhile, Betty bolts upright and begins screaming. Parris runs back into the bedroom and various villagers arrive. Abigail, standing quietly in a corner, witnesses them bickering over witchcraft, Betty's health, and Parris' pay as minister.\nJohn Hale arrives and questions Parris, Abigail and Tituba over the girls' activities in the woods. Abigail claims Tituba forced her to drink blood; Tituba instead states that Abigail begged her to conjure a deadly curse. Parris threatens to whip Tituba to death if she does not confess to witchcraft. Tituba breaks down and falsely claims that the Devil is bewitching her and others in town and accuses Sarah Osborne and Sarah Good of witchcraft. Mrs. Putnam identifies Osborne as her former midwife and asserts that she must have killed her children. Abigail decides to play along with Tituba in order to prevent others from discovering her affair with Proctor. She leaps up, begins contorting wildly, and names Osborne, Good, and Bridget Bishop as having been \"dancing with the devil\". Betty suddenly rises and begins mimicking Abigail's movements and words, and accuses George Jacobs. The three continue with their accusations as Hale orders the arrest of the named people and sends for judges to try them.\n\nJohn and Elizabeth are incredulous that nearly forty people have been arrested for witchcraft. John knows that these allegations are untrue, as Abigail told him such, but is unsure of how to confess without revealing their affair. Elizabeth is disconcerted to learn her husband was alone with Abigail, who she believes still lusts after him. Mary Warren, the Proctors' servant, arrives at the Proctors' home and gives Elizabeth a poppet that she made while serving as a court witness. She reveals that 39 of the accused have been arrested so far, and might be hanged. She also reveals that Goody Osborne will be hanged, but Sarah Good's life is safe, as she confessed that she made a compact with Lucifer to torment Christians. Angered that Mary is neglecting her duties, John threatens to beat her. Mary retorts that she is now an official in the court, and that she must appear there on a daily basis. It is revealed that Elizabeth was to be arrested until Mary spoke in her defense. Mary refuses to identify Elizabeth's accuser, but Elizabeth surmises accurately that it was Abigail. She implores John to tell the court that the witchcraft allegations are false. John is reluctant, fearing that doing so will require him to reveal his affair.\nHale arrives at the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Crucible
 
 *Revival play · opened 07 March 2002 at the Virginia Theatre, New York*
+
+## Summary
+
+The Crucible is a 1953 play by the American playwright Arthur Miller. It is a dramatized and partially fictionalized story of the Salem witch trials that took place in the Province of Massachusetts Bay from 1692 to 1693. Miller wrote the play as an allegory for McCarthyism, when the United States government persecuted people accused of being communists. Miller was later questioned by the House of Representatives' Committee on Un-American Activities in 1956 and convicted of contempt of Congress for refusing to identify others present at meetings he had attended.
+The play was first performed at the Martin Beck Theatre on Broadway on January 22, 1953, starring E. G. Marshall, Beatrice Straight and Madeleine Sherwood. Miller felt that this production was too stylized and cold, and the reviews for it were largely hostile (although The New York Times noted "a powerful play [in a] driving performance"). The production won the 1953 Tony Award for Best Play. A year later, a new production succeeded and the play became a classic. It is regarded as a central work in the canon of American drama.
 
 ## Run
 
@@ -34,8 +434,14 @@ sources:
 | Previewed from | — |
 | Closed | 2002-06-09 |
 | Performances | 101 |
-| Theatre | Virginia Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Virginia Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,26 +451,38 @@ sources:
 | Ann Putnam | Jeanne Paulson |
 | Betty Parris | Betsy Hogg |
 | Deputy-Governor Danforth | Brian Murray |
-| Elizabeth Proctor | Laura Linney, Lise Bruneau |
+| Elizabeth Proctor | Laura Linney |
+| Elizabeth Proctor | Lise Bruneau |
 | Ezekiel Cheever | Henry Stram |
 | Francis Nurse | Frank Raiter |
 | Giles Corey | Tom Aldredge |
 | Girl in courtroom | Laura Breckenridge |
 | Hopkins | Stephen Lee Anderson |
 | John Proctor | Liam Neeson |
-| Judge Hawthorne | J R Horne, MacIntyre Dixon |
+| Judge Hawthorne | J R Horne |
+| Judge Hawthorne | MacIntyre Dixon |
 | Marshall Herrick | Jack Willis |
 | Mary Warren | Jennifer Carpenter |
 | Mercy Lewis | Sevrin Anne Mason |
 | Rebecca Nurse | Helen Stenborg |
 | Reverend John Hale | John Benjamin Hickey |
-| Reverend Samuel Parris | Christopher Evan Welch, Michael Winther |
+| Reverend Samuel Parris | Christopher Evan Welch |
+| Reverend Samuel Parris | Michael Winther |
 | Susanna Walcott | Kristen Bell |
 | Thomas Putnam | Paul O'Brien |
 | Tituba | Patrice Johnson |
-| Voice of Martha Corey | Dale Soules, Marsha Stephanie Blake |
+| Voice of Martha Corey | Dale Soules |
+| Voice of Martha Corey | Marsha Stephanie Blake |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -108,6 +526,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Susie Cordon |
 | stage manager | Laura Brown MacKinnon |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +539,52 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | O'Donovan  Bradford |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 17 |
+| First report | 2002-02-17 |
+| Last report | 2002-06-09 |
+| Total gross | $7,657,715 |
+| Paid attendance | 115,021 |
+| Reported performances | 101 |
+| Average ticket | $66.58 |
+| Average capacity | 77.3% |
+| Best week | 2002-03-24 · $633,988 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In Salem, Province of Massachusetts Bay, Puritan colonists lead an isolated theocracy in constant conflict with Native Americans. The story begins with Betty Parris lying motionless in an attic. The previous evening, her father Samuel Parris witnessed her, some other girls, and his slave Tituba dancing in the forest while naked. The village becomes rife with rumors of witchcraft. Parris is concerned that the event will cause him to be removed from his position as the town's preacher. He questions his niece and adopted daughter Abigail Williams. Abigail denies that her and the girls were engaged in witchcraft. Afterwards, Thomas Putnam and his wife Ann arrive. At the Putnams' urging, Parris reluctantly reveals that he has invited John Hale to investigate. Betty attempts to jump out of the window, and Abigail coerces the others to "stick to their story" of merely dancing in the woods. They comply out of fear of being labelled witches, despite trying to conjure a curse against Elizabeth Proctor that night. Betty then passes out. 
+John Proctor, Elizabeth's husband, arrives and sends the other girls out and confronts Abigail, who denies allegations of witchcraft. It is revealed that Abigail once worked as a servant for the Proctors, and that she and John had an affair, for which she was fired. Abigail still harbors feelings for John and believes they are reciprocated, but John denies this. Abigail angrily mocks John for denying his true feelings for her. Meanwhile, Betty bolts upright and begins screaming. Parris runs back into the bedroom and various villagers arrive. Abigail, standing quietly in a corner, witnesses them bickering over witchcraft, Betty's health, and Parris' pay as minister.
+John Hale arrives and questions Parris, Abigail and Tituba over the girls' activities in the woods. Abigail claims Tituba forced her to drink blood; Tituba instead states that Abigail begged her to conjure a deadly curse. Parris threatens to whip Tituba to death if she does not confess to witchcraft. Tituba breaks down and falsely claims that the Devil is bewitching her and others in town and accuses Sarah Osborne and Sarah Good of witchcraft. Mrs. Putnam identifies Osborne as her former midwife and asserts that she must have killed her children. Abigail decides to play along with Tituba in order to prevent others from discovering her affair with Proctor. She leaps up, begins contorting wildly, and names Osborne, Good, and Bridget Bishop as having been "dancing with the devil". Betty suddenly rises and begins mimicking Abigail's movements and words, and accuses George Jacobs. The three continue with their accusations as Hale orders the arrest of the named people and sends for judges to try them.
+
+John and Elizabeth are incredulous that nearly forty people have been arrested for witchcraft. John knows that these allegations are untrue, as Abigail told him such, but is unsure of how to confess without revealing their affair. Elizabeth is disconcerted to learn her husband was alone with Abigail, who she believes still lusts after him. Mary Warren, the Proctors' servant, arrives at the Proctors' home and gives Elizabeth a poppet that she made while serving as a court witness. She reveals that 39 of the accused have been arrested so far, and might be hanged. She also reveals that Goody Osborne will be hanged, but Sarah Good's life is safe, as she confessed that she made a compact with Lucifer to torment Christians. Angered that Mary is neglecting her duties, John threatens to beat her. Mary retorts that she is now an official in the court, and that she must appear there on a daily basis. It is revealed that Elizabeth was to be arrested until Mary spoke in her defense. Mary refuses to identify Elizabeth's accuser, but Elizabeth surmises accurately that it was Abigail. She implores John to tell the court that the witchcraft allegations are false. John is reluctant, fearing that doing so will require him to reveal his affair.
+Hale arrives at the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Crucible](https://en.wikipedia.org/wiki/The_Crucible) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -1,30 +1,178 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-311818"
 title: "A Lesson From Aloes"
 slug: "a-lesson-from-aloes-1980"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1980-11-17"
-closing_date: "1981-02-08"
-preview_date: null
-performances: 96
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Playhouse Theatre"
-  city: "New York"
-  id: "7900"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-11-17"
+  closing: "1981-02-08"
+counts:
+  previews: null
+  performances: 96
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Playhouse Theatre"
+      city: "New York"
+      start: "1980-11-17"
+      end: "1981-02-08"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Piet Bezuidenhout"
+      performer: "Baxter Harris"
+      person_id: "8697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piet Bezuidenhout"
+      performer: "Harris Yulin"
+      person_id: "43663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Daniels"
+      performer: "James Earl Jones"
+      person_id: "51464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Bezuidenhout"
+      performer: "Linda McGuire"
+      person_id: "67795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Bezuidenhout"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steve Daniels"
+      performer: "Zakes Mokae"
+      person_id: "112504"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Athol Fugard"
+      person_id: "7539"
+    - department: "design"
+      role: "scenic designer"
+      name: "Michael H Yeargan"
+      person_id: "78740"
+    - department: "design"
+      role: "costume designer"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "lighting designer"
+      name: "William Armstrong"
+      person_id: "110189"
+  producers:
+    - role: "executive producer"
+      name: "Ashton Springer"
+      person_id: "7500"
+    - role: "producer"
+      name: "Richard Press"
+      person_id: "93056"
+    - role: "producer (in association with)"
+      name: "Yale Repertory Theatre"
+      person_id: "112215"
+  crew:
+    - role: "production stage manager"
+      name: "Laurence Rothenberg"
+      person_id: "65141"
+    - role: "stage manager"
+      name: "Neal Ann Stephens"
+      person_id: "84000"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "A Lesson from Aloes"
+  url: "https://en.wikipedia.org/wiki/A_Lesson_from_Aloes"
+  pageid: 63924918
+  match_score: 6
+  summary: "A Lesson from Aloes is a 1978 play by South African playwright Athol Fugard.  It is the story of Piet Bezuidenhout, a red-faced, big-hearted Afrikaner, who is suspected of being an informer; Gladys, his fragile embittered wife, whose tenuous hold on sanity has been broken by a routine police raid during which her diaries were ransacked; and Steve Daniels, a Colored activist just out of jail and about to leave South Africa for England on an Exit visa (which means he can never return).\nThe play was first performed in the U.S. at Yale University in 1980, in a production starring James Earl Jones, Harris Yulin, and Maria Tucci."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # A Lesson From Aloes
 
 *Original play · opened 17 November 1980 at the Playhouse Theatre, New York*
+
+## Summary
+
+A Lesson from Aloes is a 1978 play by South African playwright Athol Fugard.  It is the story of Piet Bezuidenhout, a red-faced, big-hearted Afrikaner, who is suspected of being an informer; Gladys, his fragile embittered wife, whose tenuous hold on sanity has been broken by a routine police raid during which her diaries were ransacked; and Steve Daniels, a Colored activist just out of jail and about to leave South Africa for England on an Exit visa (which means he can never return).
+The play was first performed in the U.S. at Yale University in 1980, in a production starring James Earl Jones, Harris Yulin, and Maria Tucci.
 
 ## Run
 
@@ -34,18 +182,35 @@ sources:
 | Previewed from | — |
 | Closed | 1981-02-08 |
 | Performances | 96 |
-| Theatre | Playhouse Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Playhouse Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Gladys Bezuidenhout | Linda McGuire, Maria Tucci |
-| Piet Bezuidenhout | Baxter Harris, Harris Yulin |
-| Steve Daniels | James Earl Jones, Zakes Mokae |
+| Gladys Bezuidenhout | Linda McGuire |
+| Gladys Bezuidenhout | Maria Tucci |
+| Piet Bezuidenhout | Harris Yulin |
+| Piet Bezuidenhout | Baxter Harris |
+| Steve Daniels | Zakes Mokae |
+| Steve Daniels | James Earl Jones |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -82,6 +247,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Laurence Rothenberg |
 | stage manager | Neal Ann Stephens |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -90,17 +259,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Gerry Goodstein |
 | production supervisor | Ray Cook |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [A Lesson from Aloes](https://en.wikipedia.org/wiki/A_Lesson_from_Aloes) (CC BY-SA).

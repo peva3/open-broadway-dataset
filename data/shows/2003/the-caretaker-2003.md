@@ -1,30 +1,259 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-11486"
 title: "The Caretaker"
 slug: "the-caretaker-2003"
+aliases: []
 show_type: "play"
 production_type: "revival"
-opening_date: "2003-11-09"
-closing_date: "2004-01-04"
-preview_date: null
-performances: 63
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "American Airlines Theatre"
-  city: "New York"
-  id: "5013"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "2003-11-09"
+  closing: "2004-01-04"
+counts:
+  previews: null
+  performances: 63
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "American Airlines Theatre"
+      city: "New York"
+      start: "2003-11-09"
+      end: "2004-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Mick"
+      performer: "Aidan Gillen"
+      person_id: "1431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davies"
+      performer: "Julian Gamble"
+      person_id: "61074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mick"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aston"
+      performer: "Kyle MacLachlan"
+      person_id: "64272"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Davies"
+      performer: "Patrick Stewart"
+      person_id: "100354"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "roundabout director of marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "director"
+      name: "David Jones"
+      person_id: "21893"
+    - department: "direction"
+      role: "roundabout associate artistic director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "design"
+      role: "make-up designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "Charlie Grieco"
+      person_id: "17215"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "scenic designer"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "eyebrow designer"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "sound designer"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+  producers:
+    - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "stage manager"
+      name: "Leslie C Lyter"
+      person_id: "66664"
+    - role: "production stage manager"
+      name: "Matthew Silver"
+      person_id: "76773"
+  orchestra: []
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "2003-10-26"
+  last_week: "2004-01-04"
+  weeks: 11
+  total_gross: 2156333
+  total_attendance: 48149
+  total_performances: 63
+  average_ticket: 44.78
+  average_capacity_pct: 79.4
+  best_week: "2004-01-04"
+  best_week_gross: 251623
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "2003-10-26"
+      gross: 95656
+      attendance: 2396
+      capacity_pct: 80.95
+      performances: 0
+    - week: "2003-11-02"
+      gross: 179003
+      attendance: 4501
+      capacity_pct: 76.03
+      performances: 0
+    - week: "2003-11-09"
+      gross: 173118
+      attendance: 5399
+      capacity_pct: 91.2
+      performances: 1
+    - week: "2003-11-16"
+      gross: 226301
+      attendance: 4775
+      capacity_pct: 80.66
+      performances: 8
+    - week: "2003-11-23"
+      gross: 226157
+      attendance: 4783
+      capacity_pct: 80.79
+      performances: 8
+    - week: "2003-11-30"
+      gross: 184598
+      attendance: 3859
+      capacity_pct: 74.5
+      performances: 7
+    - week: "2003-12-07"
+      gross: 189266
+      attendance: 3870
+      capacity_pct: 65.37
+      performances: 8
+    - week: "2003-12-14"
+      gross: 209449
+      attendance: 4336
+      capacity_pct: 73.24
+      performances: 8
+    - week: "2003-12-21"
+      gross: 222272
+      attendance: 4675
+      capacity_pct: 78.97
+      performances: 8
+    - week: "2003-12-28"
+      gross: 198890
+      attendance: 4182
+      capacity_pct: 80.73
+      performances: 7
+    - week: "2004-01-04"
+      gross: 251623
+      attendance: 5373
+      capacity_pct: 90.76
+      performances: 8
+wikipedia:
+  title: "The Caretaker (play)"
+  url: "https://en.wikipedia.org/wiki/The_Caretaker_%28play%29"
+  pageid: 4287676
+  match_score: 9
+  summary: "The Caretaker is a drama in three acts by Harold Pinter. Although it was the sixth of his major works for stage and television, this psychological study of the confluence of power, allegiance, innocence, and corruption among two brothers and a tramp, became Pinter's first significant commercial success. It premiered at the Arts Theatre Club in London's West End on 27 April 1960 and transferred to the Duchess Theatre the following month, where it ran for 444 performances before departing London for Broadway. In 1963, a film version of the play based on Pinter's unpublished screenplay was directed by Clive Donner. The movie starred Alan Bates as Mick and Donald Pleasence as Davies in their original stage roles, while Robert Shaw replaced Peter Woodthorpe as Aston. First published by both Encore Publishing and Eyre Methuen in 1960, The Caretaker remains one of Pinter's most celebrated and oft-performed plays."
+  plot: "A night in winter\n\n[Scene 1]\nAston has invited Davies, a homeless man, into his flat after rescuing him from a bar fight (7–9). Davies comments on the flat and criticises the fact that it is cluttered and badly kept. Aston attempts to find a pair of shoes for Davies but Davies rejects all the offers. He turns down a pair that doesn't fit well enough and another that has the wrong colour laces.  Early on, Davies reveals to Aston that his real name is not \"Bernard Jenkins\", his \"assumed name\", but really \"Mac Davies\" (19–20, 25). He claims that his papers validating this fact are in Sidcup and that he must and will return there to retrieve them just as soon as he has a good pair of shoes.  Aston and Davies discuss where he will sleep and the problem of the \"bucket\" attached to the ceiling to catch dripping rain water from the leaky roof (20–21) and Davies \"gets into bed\" while \"ASTON sits, poking his [electrical] plug (21).\n\n[Scene 2]\n\nThe LIGHTS FADE OUT.  Darkness.\nLIGHTS UP.  Morning.  (21)\nAs Aston dresses for the day, Davies awakes with a start, and Aston informs Davies that he was kept up all night by Davies muttering in his sleep. Davies denies that he made any noise and blames the racket on the neighbours, revealing his fear of foreigners: \"I tell you what, maybe it were them Blacks\" (23). Aston informs Davies that he is going out, but invites him to stay if he likes, indicating that he trusts him (23–24), something unexpected by Davies; for, as soon as Aston does leave the room (27), Davies begins rummaging through Aston's \"stuff\" (27–28) but he is interrupted when Mick, Aston's brother, unexpectedly arrives, \"moves upstage, silently\", \"slides across the room\" and then suddenly \"seizes Davies' \"arm and forces it up his back\", in response to which \"DAVIES screams\", and they engage in a minutely choreographed struggle, which Mick wins (28–29), ending Act One with the \"Curtain\" line, \"What's the game?\" (29).\n\n[Scene 1]\nA few seconds later\nMick demands to know Davies' name, which the latter gives as \"Jenkins\" (30), interrogates him about how well he slept the night before (30), wonders whether or not Davies is actually \"a foreigner\"—to which Davies retorts that he \"was\" indeed (in Mick's phrase) \"Born and bred in the British Isles\" (33)—going on to accuse Davies of being \"an old robber […] an old skate\" who is \"stinking the place out\" (35), and spinning a verbal web full of banking jargon designed to confuse Davies, while stating, hyperbolically, that his brother Aston is \"a number one decorator\" (36), either an outright lie or self-deceptive wishful thinking on his part.  Just as Mick reaches the climactic line of his diatribe geared to put the old tramp off balance—\"Who do you bank with?\" (36), Aston enters with a \"bag\" ostensibly for Davies, and the brothers debate how to fix the leaking roof and Davies interrupts to inject the more practical question: \"What do you do . . . when that bucket's full?\" (37) and Aston simply says, \"Empty it\" (37). The three battle over the \"bag\" that Aston has brought Davies, one of the most comic and often-cited Beckettian routines in the play (38–39). After Mick leaves, and Davies recognises him to be \"a real joker, that lad\" (40), they discuss Mick's work in \"the building trade\" and Davies ultimately discloses that the bag they have fought over and that he was so determined to hold on to \"ain't my bag\" at all (41).  Aston offers Davies the job of Caretaker, (42–43), leading to Davies' various assorted animadversions about the dangers that he faces for \"going under an assumed name\" and possibly being found out by anyone who might \"ring the bell called Caretaker\" (44).\n\n[Scene 2]\nTHE LIGHTS FADE TO BLACKOUT.\nTHEN UP TO DIM LIGHT THROUGH THE WINDOW.\nA door bangs.\nSound of a key in the door of the room.\n\nDAVIES enters, closes the door, and tries the light switch, on, off, on, off.\nIt appears to Davies that \"the damn light's gone now\", but, it becomes clear that Mick has sneaked back into the …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # The Caretaker
 
 *Revival play · opened 09 November 2003 at the American Airlines Theatre, New York*
+
+## Summary
+
+The Caretaker is a drama in three acts by Harold Pinter. Although it was the sixth of his major works for stage and television, this psychological study of the confluence of power, allegiance, innocence, and corruption among two brothers and a tramp, became Pinter's first significant commercial success. It premiered at the Arts Theatre Club in London's West End on 27 April 1960 and transferred to the Duchess Theatre the following month, where it ran for 444 performances before departing London for Broadway. In 1963, a film version of the play based on Pinter's unpublished screenplay was directed by Clive Donner. The movie starred Alan Bates as Mick and Donald Pleasence as Davies in their original stage roles, while Robert Shaw replaced Peter Woodthorpe as Aston. First published by both Encore Publishing and Eyre Methuen in 1960, The Caretaker remains one of Pinter's most celebrated and oft-performed plays.
 
 ## Run
 
@@ -34,18 +263,34 @@ sources:
 | Previewed from | — |
 | Closed | 2004-01-04 |
 | Performances | 63 |
-| Theatre | American Airlines Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | American Airlines Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Aston | Kyle MacLachlan |
-| Davies | Julian Gamble, Patrick Stewart |
-| Mick | Aidan Gillen, Karl Kenzler |
+| Davies | Patrick Stewart |
+| Davies | Julian Gamble |
+| Mick | Aidan Gillen |
+| Mick | Karl Kenzler |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -89,6 +334,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Matthew Silver |
 | stage manager | Leslie C Lyter |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -98,17 +347,69 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Joan Marcus |
 | roundabout technical supervisor | Steve Beers |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 11 |
+| First report | 2003-10-26 |
+| Last report | 2004-01-04 |
+| Total gross | $2,156,333 |
+| Paid attendance | 48,149 |
+| Reported performances | 63 |
+| Average ticket | $44.78 |
+| Average capacity | 79.4% |
+| Best week | 2004-01-04 · $251,623 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+A night in winter
+
+[Scene 1]
+Aston has invited Davies, a homeless man, into his flat after rescuing him from a bar fight (7–9). Davies comments on the flat and criticises the fact that it is cluttered and badly kept. Aston attempts to find a pair of shoes for Davies but Davies rejects all the offers. He turns down a pair that doesn't fit well enough and another that has the wrong colour laces.  Early on, Davies reveals to Aston that his real name is not "Bernard Jenkins", his "assumed name", but really "Mac Davies" (19–20, 25). He claims that his papers validating this fact are in Sidcup and that he must and will return there to retrieve them just as soon as he has a good pair of shoes.  Aston and Davies discuss where he will sleep and the problem of the "bucket" attached to the ceiling to catch dripping rain water from the leaky roof (20–21) and Davies "gets into bed" while "ASTON sits, poking his [electrical] plug (21).
+
+[Scene 2]
+
+The LIGHTS FADE OUT.  Darkness.
+LIGHTS UP.  Morning.  (21)
+As Aston dresses for the day, Davies awakes with a start, and Aston informs Davies that he was kept up all night by Davies muttering in his sleep. Davies denies that he made any noise and blames the racket on the neighbours, revealing his fear of foreigners: "I tell you what, maybe it were them Blacks" (23). Aston informs Davies that he is going out, but invites him to stay if he likes, indicating that he trusts him (23–24), something unexpected by Davies; for, as soon as Aston does leave the room (27), Davies begins rummaging through Aston's "stuff" (27–28) but he is interrupted when Mick, Aston's brother, unexpectedly arrives, "moves upstage, silently", "slides across the room" and then suddenly "seizes Davies' "arm and forces it up his back", in response to which "DAVIES screams", and they engage in a minutely choreographed struggle, which Mick wins (28–29), ending Act One with the "Curtain" line, "What's the game?" (29).
+
+[Scene 1]
+A few seconds later
+Mick demands to know Davies' name, which the latter gives as "Jenkins" (30), interrogates him about how well he slept the night before (30), wonders whether or not Davies is actually "a foreigner"—to which Davies retorts that he "was" indeed (in Mick's phrase) "Born and bred in the British Isles" (33)—going on to accuse Davies of being "an old robber […] an old skate" who is "stinking the place out" (35), and spinning a verbal web full of banking jargon designed to confuse Davies, while stating, hyperbolically, that his brother Aston is "a number one decorator" (36), either an outright lie or self-deceptive wishful thinking on his part.  Just as Mick reaches the climactic line of his diatribe geared to put the old tramp off balance—"Who do you bank with?" (36), Aston enters with a "bag" ostensibly for Davies, and the brothers debate how to fix the leaking roof and Davies interrupts to inject the more practical question: "What do you do . . . when that bucket's full?" (37) and Aston simply says, "Empty it" (37). The three battle over the "bag" that Aston has brought Davies, one of the most comic and often-cited Beckettian routines in the play (38–39). After Mick leaves, and Davies recognises him to be "a real joker, that lad" (40), they discuss Mick's work in "the building trade" and Davies ultimately discloses that the bag they have fought over and that he was so determined to hold on to "ain't my bag" at all (41).  Aston offers Davies the job of Caretaker, (42–43), leading to Davies' various assorted animadversions about the dangers that he faces for "going under an assumed name" and possibly being found out by anyone who might "ring the bell called Caretaker" (44).
+
+[Scene 2]
+THE LIGHTS FADE TO BLACKOUT.
+THEN UP TO DIM LIGHT THROUGH THE WINDOW.
+A door bangs.
+Sound of a key in the door of the room.
+
+DAVIES enters, closes the door, and tries the light switch, on, off, on, off.
+It appears to Davies that "the damn light's gone now", but, it becomes clear that Mick has sneaked back into the …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Caretaker (play)](https://en.wikipedia.org/wiki/The_Caretaker_%28play%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

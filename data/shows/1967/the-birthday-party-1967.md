@@ -1,30 +1,196 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323168"
 title: "The Birthday Party"
 slug: "the-birthday-party-1967"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1967-10-03"
-closing_date: "1968-01-20"
-preview_date: null
-performances: 126
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Booth Theatre"
-  city: "New York"
-  id: "5334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1967-10-03"
+  closing: "1968-01-20"
+counts:
+  previews: null
+  performances: 126
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Booth Theatre (Broadway)"
+      city: "New York"
+      start: "1967-10-03"
+      end: "1968-01-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Lulu"
+      performer: "Alexandra Berlin"
+      person_id: "2735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldberg"
+      performer: "Ed Flanders"
+      person_id: "26560"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCann"
+      performer: "Edward Winter"
+      person_id: "28393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petey"
+      performer: "Henderson Forsythe"
+      person_id: "45874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldberg"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petey"
+      performer: "James Karen"
+      person_id: "51733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "James Patterson"
+      person_id: "52018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "McCann"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Marilyn Chris"
+      person_id: "73818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Meg"
+      performer: "Ruth White"
+      person_id: "97483"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "design"
+      role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "costume designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "associate producer"
+      name: "Duane Wilder"
+      person_id: "25872"
+    - role: "producer"
+      name: "Mark Wright"
+      person_id: "74847"
+  crew:
+    - role: "production stage manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Birthday Party (play)"
+  url: "https://en.wikipedia.org/wiki/The_Birthday_Party_%28play%29"
+  pageid: 2767923
+  match_score: 8
+  summary: "The Birthday Party is the first full-length play by Harold Pinter, first performed in 1958 and first published in 1959. It is one of Pinter's best-known and most frequently performed plays.\nIn the setting of a rundown seaside boarding house, a little birthday party is turned into a nightmare when two sinister strangers arrive unexpectedly. The play has been classified as a comedy of menace, characterised by Pinteresque elements such as ambiguous identity, confusions of time and place, and dark political symbolism.\nPinter began writing The Birthday Party in the summer of 1957 while touring in Doctor in the House. He later said: \"I remember writing the big interrogation scene in a dressing room in Leicester.\""
+  plot: "While Meg prepares to serve her husband, Petey, breakfast, Stanley, described as a man \"in his late thirties\", who is dishevelled and unshaven, enters from upstairs. Alternating between maternal and flirtatious affectation toward Stanley, Meg tells him that \"two gentlemen\", two new \"visitors\", will be arriving; Stanley appears concerned and suspicious at this information.\nAt \"[a] sudden knock on the front door\", Meg goes offstage while Stanley \"listens\" at a voice coming \"through the letter box\", but it is just Lulu carrying in a package delivered for Meg. Right after Meg and Lulu exit, Goldberg and McCann arrive, but Stanley immediately \"sidles through the kitchen door and out of the back door\" to eavesdrop, but they speak only vaguely about \"this job\" they must do with bureaucratic clichés, nevertheless rendering McCann \"satisfied\".\nAfter Meg's new \"guests\" go up to their room, Stanley enters and Meg gives him the package brought by Lulu containing his birthday present. He opens it to reveal a toy drum.\n\nStanley encounters McCann and the two talk. McCann is determined to stop Stanley from leaving the house. Stanley's behaviour and speech start to become erratic. He denies the fact that it is his birthday, insists that Meg is mad for saying so, and asks McCann if Goldberg told him why he has been brought to the house. Goldberg enters and sends McCann out to collect some whiskey that he has ordered for the party. When McCann returns, he and Goldberg interrogate Stanley with a series of ambiguous, rhetorical questions, tormenting him to complete collapse. Meg then enters in her party dress, and the party proceeds with a series of toasts in Stanley's honor. Lulu then arrives and engages with Goldberg in romance. The party culminates with a game of blind man's bluff, during which McCann further taunts Stanley by breaking his glasses and trapping his foot in the toy drum. Stanley then attacks Meg and, in the blackout that immediately follows, attacks and attempts to rape Lulu. The act ends with Goldberg and McCann backing the maniacally laughing Stanley against a wall.\n\nParalleling the first scene of the play, Petey is having breakfast, and Meg asks him innocuous questions, with important differences revealing the aftermath of the party. After Meg leaves to do some shopping, Petey begins to express concern to Goldberg about Stanley's condition and Goldberg's intention to take him to an unseen character called Monty. There then follows an exchange between Goldberg and McCann during which Goldberg's usual confident style temporarily abandons him, though he seems to recover after asking McCann to blow in his mouth. Lulu then confronts Goldberg about the way he was the previous night (during unseen events that occurred after the party) but is driven from the house by McCann making unsavoury comments about her character and demanding that she confess her sins to him.\nMcCann then brings in Stanley, with his broken glasses, and he and Goldberg bombard him with a list of his faults and of all the benefits he will obtain by submitting to their influence. When asked for his opinion of what he has to gain, Stanley is unable to answer. They begin to lead him out of the house toward the car waiting to take him to Monty.\nPetey confronts them one last time but passively backs down as they take Stanley away, \"broken\", calling out \"Stan, don't let them tell you what to do!\" After Meg returns from shopping, she notices that \"The car's gone\" and as Petey remains silent, he continues to withhold his knowledge of Stanley's departure, allowing her to end the play without knowing the truth about Stanley."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Birthday Party
 
 *Original play · opened 03 October 1967 at the Booth Theatre (Broadway), New York*
+
+## Summary
+
+The Birthday Party is the first full-length play by Harold Pinter, first performed in 1958 and first published in 1959. It is one of Pinter's best-known and most frequently performed plays.
+In the setting of a rundown seaside boarding house, a little birthday party is turned into a nightmare when two sinister strangers arrive unexpectedly. The play has been classified as a comedy of menace, characterised by Pinteresque elements such as ambiguous identity, confusions of time and place, and dark political symbolism.
+Pinter began writing The Birthday Party in the summer of 1957 while touring in Doctor in the House. He later said: "I remember writing the big interrogation scene in a dressing room in Leicester."
 
 ## Run
 
@@ -34,21 +200,39 @@ sources:
 | Previewed from | — |
 | Closed | 1968-01-20 |
 | Performances | 126 |
-| Theatre | Booth Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Booth Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Goldberg | Ed Flanders, Jack Hollander |
+| Goldberg | Ed Flanders |
+| Goldberg | Jack Hollander |
 | Lulu | Alexandra Berlin |
-| McCann | Edward Winter, Jordan Charney |
-| Meg | Marilyn Chris, Ruth White |
-| Petey | Henderson Forsythe, James Karen |
+| McCann | Edward Winter |
+| McCann | Jordan Charney |
+| Meg | Marilyn Chris |
+| Meg | Ruth White |
+| Petey | Henderson Forsythe |
+| Petey | James Karen |
 | Stanley | James Patterson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -80,6 +264,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | production stage manager | John Drew Devereaux |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +275,42 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Harold Pinter |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+While Meg prepares to serve her husband, Petey, breakfast, Stanley, described as a man "in his late thirties", who is dishevelled and unshaven, enters from upstairs. Alternating between maternal and flirtatious affectation toward Stanley, Meg tells him that "two gentlemen", two new "visitors", will be arriving; Stanley appears concerned and suspicious at this information.
+At "[a] sudden knock on the front door", Meg goes offstage while Stanley "listens" at a voice coming "through the letter box", but it is just Lulu carrying in a package delivered for Meg. Right after Meg and Lulu exit, Goldberg and McCann arrive, but Stanley immediately "sidles through the kitchen door and out of the back door" to eavesdrop, but they speak only vaguely about "this job" they must do with bureaucratic clichés, nevertheless rendering McCann "satisfied".
+After Meg's new "guests" go up to their room, Stanley enters and Meg gives him the package brought by Lulu containing his birthday present. He opens it to reveal a toy drum.
+
+Stanley encounters McCann and the two talk. McCann is determined to stop Stanley from leaving the house. Stanley's behaviour and speech start to become erratic. He denies the fact that it is his birthday, insists that Meg is mad for saying so, and asks McCann if Goldberg told him why he has been brought to the house. Goldberg enters and sends McCann out to collect some whiskey that he has ordered for the party. When McCann returns, he and Goldberg interrogate Stanley with a series of ambiguous, rhetorical questions, tormenting him to complete collapse. Meg then enters in her party dress, and the party proceeds with a series of toasts in Stanley's honor. Lulu then arrives and engages with Goldberg in romance. The party culminates with a game of blind man's bluff, during which McCann further taunts Stanley by breaking his glasses and trapping his foot in the toy drum. Stanley then attacks Meg and, in the blackout that immediately follows, attacks and attempts to rape Lulu. The act ends with Goldberg and McCann backing the maniacally laughing Stanley against a wall.
+
+Paralleling the first scene of the play, Petey is having breakfast, and Meg asks him innocuous questions, with important differences revealing the aftermath of the party. After Meg leaves to do some shopping, Petey begins to express concern to Goldberg about Stanley's condition and Goldberg's intention to take him to an unseen character called Monty. There then follows an exchange between Goldberg and McCann during which Goldberg's usual confident style temporarily abandons him, though he seems to recover after asking McCann to blow in his mouth. Lulu then confronts Goldberg about the way he was the previous night (during unseen events that occurred after the party) but is driven from the house by McCann making unsavoury comments about her character and demanding that she confess her sins to him.
+McCann then brings in Stanley, with his broken glasses, and he and Goldberg bombard him with a list of his faults and of all the benefits he will obtain by submitting to their influence. When asked for his opinion of what he has to gain, Stanley is unable to answer. They begin to lead him out of the house toward the car waiting to take him to Monty.
+Petey confronts them one last time but passively backs down as they take Stanley away, "broken", calling out "Stan, don't let them tell you what to do!" After Meg returns from shopping, she notices that "The car's gone" and as Petey remains silent, he continues to withhold his knowledge of Stanley's departure, allowing her to end the play without knowing the truth about Stanley.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Birthday Party (play)](https://en.wikipedia.org/wiki/The_Birthday_Party_%28play%29) (CC BY-SA).

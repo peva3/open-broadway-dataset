@@ -1,25 +1,217 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322846"
 title: "My 3 Angels"
 slug: "my-3-angels-1953"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1953-03-11"
-closing_date: "1954-01-02"
-preview_date: null
-performances: 344
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Morosco Theatre"
-  city: "New York"
-  id: "5488"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1953-03-11"
+  closing: "1954-01-02"
+counts:
+  previews: null
+  performances: 344
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1953-03-11"
+      end: "1954-01-02"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Emilie Ducatel"
+      performer: "Carmen Mathews"
+      person_id: "14632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred"
+      performer: "Darren McGavin"
+      person_id: "21330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieutenant"
+      performer: "Eric Fleming"
+      person_id: "31152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri Trochard"
+      performer: "Henry Daniell"
+      person_id: "46073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jules"
+      performer: "Jerome Cowan"
+      person_id: "54791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie Louise Ducotel"
+      performer: "Joan Chandler"
+      person_id: "55858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Larry Buchanan"
+      person_id: "64658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Parole"
+      performer: "Nan McFarland"
+      person_id: "83369"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Paul Lilly"
+      person_id: "87784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Peggy Nelson"
+      person_id: "88641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Towers"
+      person_id: "93207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paul"
+      performer: "Robert Carroll"
+      person_id: "93858"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joseph"
+      performer: "Walter Slezak"
+      person_id: "109314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Felix Ducotel"
+      performer: "Will Kuluva"
+      person_id: "109994"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "assistant to the director"
+      name: "Edward Moser"
+      person_id: "28155"
+    - department: "direction"
+      role: "director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "design"
+      role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+  producers:
+    - role: "producer"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "assistant to the producer"
+      name: "William Noffke"
+      person_id: "111244"
+  crew:
+    - role: "production stage manager"
+      name: "Ben Kranz"
+      person_id: "9237"
+    - role: "stage manager"
+      name: "Thomas J King"
+      person_id: "104557"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # My 3 Angels
@@ -34,8 +226,14 @@ sources:
 | Previewed from | — |
 | Closed | 1954-01-02 |
 | Performances | 344 |
-| Theatre | Morosco Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -51,9 +249,20 @@ sources:
 | Marie Louise Ducotel | Joan Chandler |
 | Mme. Parole | Nan McFarland |
 | Paul | Robert Carroll |
-| Performer | Larry Buchanan, Paul Lilly, Peggy Nelson, Richard Towers |
+| Performer | Larry Buchanan |
+| Performer | Paul Lilly |
+| Performer | Peggy Nelson |
+| Performer | Richard Towers |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -86,6 +295,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Ben Kranz |
 | stage manager | Thomas J King |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -95,17 +308,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Bella Spewack |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,396 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-2561"
 title: "Die Fledermaus"
 slug: "die-fledermaus-1954"
+aliases:
+  - "Champagne, Sec (revival title)"
 show_type: "musical"
 production_type: "revival"
-opening_date: "1954-05-19"
-closing_date: null
-preview_date: null
-performances: 15
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "City Center"
-  city: "New York"
-  id: "7191"
-  verified: true
+is_revival: true
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1954-05-19"
+  closing: null
+counts:
+  previews: null
+  performances: 15
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "City Center"
+      city: "New York"
+      start: "1954-05-19"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Adele"
+      performer: "Adelaide Bishop"
+      person_id: "885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Alan James"
+      person_id: "1847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Barbara Ford"
+      person_id: "8221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Benjamin Bajorek"
+      person_id: "9373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Benjamin Plotkin"
+      person_id: "9437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blind"
+      performer: "Carl Nicholas"
+      person_id: "14348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Charles Kuestner"
+      person_id: "16587"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frosch"
+      performer: "Colee Worth"
+      person_id: "19273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Dawin Emanuel"
+      person_id: "22474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Don Ratka"
+      person_id: "24077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Orlofsky"
+      performer: "Donald Gramm"
+      person_id: "24254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Dorothy Mirr"
+      person_id: "25289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Ellen Gleason"
+      person_id: "29931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "George Tucker"
+      person_id: "39506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalinda"
+      performer: "Gloria Lind"
+      person_id: "41098"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Gloria Sacks"
+      person_id: "41131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Greta Thormsen"
+      person_id: "42055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosalinda"
+      performer: "Guen Omeron"
+      person_id: "42140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfredo"
+      performer: "Harold Brown"
+      person_id: "43225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Hill Eller"
+      person_id: "47059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel von Eisenstein"
+      performer: "Jack Russell"
+      person_id: "50622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "James Martindale"
+      person_id: "51871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "James Spicer"
+      person_id: "52165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Falke"
+      performer: "John Tyers"
+      person_id: "58707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Joseph Tanner"
+      person_id: "60051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally"
+      performer: "Lidija Franklin"
+      person_id: "67168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabriel von Eisenstein"
+      performer: "Lloyd Thomas Leech"
+      person_id: "68267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Marilyn Bladd"
+      person_id: "73811"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Rina Falcone"
+      person_id: "93418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boris"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Roland Miles"
+      person_id: "95509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Rose Virga"
+      person_id: "96243"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Sheila Mathews"
+      person_id: "99645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Stanley Bakis"
+      person_id: "100839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivan"
+      performer: "Thomas R Powell"
+      person_id: "104718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "William W Reynolds"
+      person_id: "111654"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Arthur Anderson"
+      person_id: "6821"
+    - department: "music"
+      role: "composer"
+      name: "Johann Strauss Jr."
+      person_id: "56686"
+    - department: "music"
+      role: "musical director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Glenn Jordan"
+      person_id: "40974"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Pagent"
+      person_id: "94634"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "costume designer"
+      name: "John Boyt"
+      person_id: "56949"
+  producers:
+    - role: "producer"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+  crew:
+    - role: "stage manager"
+      name: "Hans Sondheimer"
+      person_id: "43125"
+    - role: "production stage manager"
+      name: "Lucia Victor"
+      person_id: "69772"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Die Fledermaus
@@ -34,8 +405,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 15 |
-| Theatre | City Center |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | City Center, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -48,15 +425,43 @@ sources:
 | Dr. Falke | John Tyers |
 | Frank | Stanley Carlson |
 | Frosch | Colee Worth |
-| Gabriel von Eisenstein | Jack Russell, Lloyd Thomas Leech |
-| Guest | Barbara Ford, Benjamin Bajorek, Benjamin Plotkin, Charles Kuestner, Dawin Emanuel, Dorothy Mirr, Ellen Gleason, Gloria Sacks, Greta Thormsen, James Martindale, Joseph Tanner, Marilyn Bladd, Rina Falcone, Roland Miles, Rose Virga, Russell Goodwin, Sheila Mathews, William W Reynolds |
+| Gabriel von Eisenstein | Jack Russell |
+| Gabriel von Eisenstein | Lloyd Thomas Leech |
+| Guest | William W Reynolds |
+| Guest | Charles Kuestner |
+| Guest | Dawin Emanuel |
+| Guest | Dorothy Mirr |
+| Guest | Ellen Gleason |
+| Guest | Gloria Sacks |
+| Guest | Greta Thormsen |
+| Guest | James Martindale |
+| Guest | Joseph Tanner |
+| Guest | Marilyn Bladd |
+| Guest | Barbara Ford |
+| Guest | Rina Falcone |
+| Guest | Benjamin Bajorek |
+| Guest | Benjamin Plotkin |
+| Guest | Roland Miles |
+| Guest | Rose Virga |
+| Guest | Russell Goodwin |
+| Guest | Sheila Mathews |
 | Ivan | Thomas R Powell |
 | Prince Orlofsky | Donald Gramm |
-| Rosalinda | Gloria Lind, Guen Omeron |
+| Rosalinda | Gloria Lind |
+| Rosalinda | Guen Omeron |
 | Sally | Lidija Franklin |
-| Servant | Alan James, Don Ratka, George Tucker, Hill Eller, James Spicer, Stanley Bakis |
+| Servant | Stanley Bakis |
+| Servant | Alan James |
+| Servant | Don Ratka |
+| Servant | George Tucker |
+| Servant | Hill Eller |
+| Servant | James Spicer |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -93,6 +498,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Lucia Victor |
 | stage manager | Hans Sondheimer |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -102,18 +511,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | libretto | Gladys Unger |
 | production assistant | Michael Shurtleff |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

@@ -1,25 +1,276 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323061"
 title: "Romulus"
 slug: "romulus-1962"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1962-01-10"
-closing_date: "1962-03-10"
-preview_date: null
-performances: 69
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Music Box Theatre"
-  city: "New York"
-  id: "5057"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1962-01-10"
+  closing: "1962-03-10"
+counts:
+  previews: null
+  performances: 69
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Music Box Theatre"
+      city: "New York"
+      start: "1962-01-10"
+      end: "1962-03-10"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Julia"
+      performer: "Cathleen Nesbitt"
+      person_id: "15502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Romulus"
+      performer: "Cyril Ritchard"
+      person_id: "20275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Gothic Soldier"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldiers"
+      performer: "Drew Elliot"
+      person_id: "25816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zeno"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodoric"
+      performer: "Edwin Sherin"
+      person_id: "28576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pyramus"
+      performer: "Francis Compton"
+      person_id: "34979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Otto Rupf"
+      performer: "Fred Stewart"
+      person_id: "36652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Metellus"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apollonius"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gothic Soldier"
+      performer: "Harvey Vincent"
+      person_id: "44602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ottaker"
+      performer: "Howard Da Silva"
+      person_id: "47388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Titus"
+      performer: "James Olson"
+      person_id: "51996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldiers"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rea"
+      performer: "Marcia Stillman"
+      person_id: "72188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldiers"
+      performer: "Michael O'Reilly"
+      person_id: "79026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Achilles"
+      performer: "Russell Collins"
+      person_id: "96932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Julia"
+      performer: "Ruth Maynard"
+      person_id: "97310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rea"
+      performer: "Suzanne Osborne"
+      person_id: "102368"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aemilian"
+      performer: "Ted Van Griethuysen"
+      person_id: "103301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tullius"
+      performer: "William LeMassena"
+      person_id: "111054"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "design"
+      role: "assistant costume designer"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "costume designer"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "scenic designer"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+  producers:
+    - role: "producer (in association with)"
+      name: "Henry Guettel"
+      person_id: "46160"
+    - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "associate producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+  crew:
+    - role: "assistant stage manager"
+      name: "Harvey Vincent"
+      person_id: "44602"
+    - role: "production stage manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "stage manager"
+      name: "Michael Sinclair"
+      person_id: "79182"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Romulus
@@ -34,8 +285,14 @@ sources:
 | Previewed from | — |
 | Closed | 1962-03-10 |
 | Performances | 69 |
-| Theatre | Music Box Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Music Box Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,13 +302,17 @@ sources:
 | Aemilian | Ted Van Griethuysen |
 | Apollonius | Graham Jarvis |
 | First Gothic Soldier | Harvey Vincent |
-| Julia | Cathleen Nesbitt, Ruth Maynard |
+| Julia | Cathleen Nesbitt |
+| Julia | Ruth Maynard |
 | Metellus | George S Irving |
-| Other Gothic Soldiers | Drew Elliot, Jim Oyster, Michael O'Reilly |
+| Other Gothic Soldiers | Drew Elliot |
+| Other Gothic Soldiers | Jim Oyster |
+| Other Gothic Soldiers | Michael O'Reilly |
 | Ottaker | Howard Da Silva |
 | Otto Rupf | Fred Stewart |
 | Pyramus | Francis Compton |
-| Rea | Marcia Stillman, Suzanne Osborne |
+| Rea | Suzanne Osborne |
+| Rea | Marcia Stillman |
 | Romulus | Cyril Ritchard |
 | Second Gothic Soldier | Dolph Sweet |
 | Theodoric | Edwin Sherin |
@@ -59,7 +320,15 @@ sources:
 | Tullius | William LeMassena |
 | Zeno | Earl Montgomery |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -96,6 +365,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Leonard Patrick |
 | stage manager | Michael Sinclair |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -104,17 +377,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production assistant | Michael Mabry |
 | theatre owner / operator | J J Shubert |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

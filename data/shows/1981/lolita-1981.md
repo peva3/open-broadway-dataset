@@ -1,30 +1,260 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323733"
 title: "Lolita"
 slug: "lolita-1981"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1981-03-19"
-closing_date: "1981-03-28"
-preview_date: null
-performances: 12
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Brooks Atkinson Theatre"
-  city: "New York"
-  id: "5018"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1981-03-19"
+  closing: "1981-03-28"
+counts:
+  previews: null
+  performances: 12
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Brooks Atkinson Theatre"
+      city: "New York"
+      start: "1981-03-19"
+      end: "1981-03-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Annabel"
+      performer: "Alaina Wojek"
+      person_id: "1737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse #2"
+      performer: "Barbara Ware"
+      person_id: "8414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Constance"
+      performer: "Bella Jarrett"
+      person_id: "9040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lolita"
+      performer: "Blanche Baker"
+      person_id: "11734"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clare Quilty"
+      performer: "Clive Revill"
+      person_id: "19190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse #1"
+      performer: "Colette Alexander"
+      person_id: "19282"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Humbert Humbert"
+      performer: "Donald Sutherland"
+      person_id: "24382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Certain Gentleman"
+      performer: "Ian Richardson"
+      person_id: "47953"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill"
+      performer: "Joe Pagano"
+      person_id: "56452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick"
+      performer: "Kevin Conroy"
+      person_id: "63615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louise"
+      performer: "Marcella Lowery"
+      person_id: "72115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor"
+      performer: "Norman Abrams"
+      person_id: "85352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Shirley Stoler"
+      person_id: "99958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlotte"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clare Quilty"
+      performer: "William Mooney"
+      person_id: "111196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Head Nurse"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "design"
+      role: "lighting designer"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "hair designer"
+      name: "Gerry Leddy"
+      person_id: "40115"
+    - department: "design"
+      role: "costume designer"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Susan A White"
+      person_id: "102020"
+    - department: "design"
+      role: "scenic designer"
+      name: "William Ritman"
+      person_id: "111395"
+  producers:
+    - role: "producer"
+      name: "Jerry Sherlock"
+      person_id: "55023"
+    - role: "associate producer"
+      name: "Kee Young"
+      person_id: "62933"
+    - role: "executive producer"
+      name: "Robert Hartman"
+      person_id: "94221"
+  crew:
+    - role: "production stage manager"
+      name: "Jon R Hand"
+      person_id: "59058"
+    - role: "assistant stage manager"
+      name: "Norman Abrams"
+      person_id: "85352"
+    - role: "stage manager"
+      name: "Sally Hassenfelt"
+      person_id: "97930"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Lolita (play)"
+  url: "https://en.wikipedia.org/wiki/Lolita_%28play%29"
+  pageid: 34213231
+  match_score: 13
+  summary: "Lolita is a play adapted by Edward Albee from Vladimir Nabokov's 1955 novel of the same name. The troubled production opened at the Brooks Atkinson Theatre on Broadway on March 19, 1981, after 31 previews and closed after only 12 performances.\nAlbee later insisted, \"My adaptation of Nabokov's Lolita, of course, was never done on Broadway. Something called Lolita with my name attached to it was produced on Broadway, but it was not my adaptation of Nabokov's Lolita. The one really truly ugly theater experience I have had in a long and reasonably happy career was the experience of losing control of the production of that play.\" The full text of Albee's adaptation of Lolita, with copyright dates of 1979, 1980, and 1984, was published in the third volume of his collected plays. In his introduction he noted, \"no one who saw the execrable production the play received on Broadway could penetrate through it to the homage I was paying Nabokov.\"\nFrank Rich in his New York Times review wondered why the play even opened after \"weeks of delays\" as it was \"the kind of embarrassment that audiences do not quickly forget or forgive.\" Rich said the least of its sins were incompetence, being boring, …"
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Lolita
 
 *Original play · opened 19 March 1981 at the Brooks Atkinson Theatre, New York*
+
+## Summary
+
+Lolita is a play adapted by Edward Albee from Vladimir Nabokov's 1955 novel of the same name. The troubled production opened at the Brooks Atkinson Theatre on Broadway on March 19, 1981, after 31 previews and closed after only 12 performances.
+Albee later insisted, "My adaptation of Nabokov's Lolita, of course, was never done on Broadway. Something called Lolita with my name attached to it was produced on Broadway, but it was not my adaptation of Nabokov's Lolita. The one really truly ugly theater experience I have had in a long and reasonably happy career was the experience of losing control of the production of that play." The full text of Albee's adaptation of Lolita, with copyright dates of 1979, 1980, and 1984, was published in the third volume of his collected plays. In his introduction he noted, "no one who saw the execrable production the play received on Broadway could penetrate through it to the homage I was paying Nabokov."
+Frank Rich in his New York Times review wondered why the play even opened after "weeks of delays" as it was "the kind of embarrassment that audiences do not quickly forget or forgive." Rich said the least of its sins were incompetence, being boring, …
 
 ## Run
 
@@ -34,8 +264,14 @@ sources:
 | Previewed from | — |
 | Closed | 1981-03-28 |
 | Performances | 12 |
-| Theatre | Brooks Atkinson Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Brooks Atkinson Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -44,8 +280,10 @@ sources:
 | A Certain Gentleman | Ian Richardson |
 | Annabel | Alaina Wojek |
 | Bill | Joe Pagano |
-| Charlotte | Shirley Stoler, Tresa Hughes |
-| Clare Quilty | Clive Revill, William Mooney |
+| Charlotte | Tresa Hughes |
+| Charlotte | Shirley Stoler |
+| Clare Quilty | William Mooney |
+| Clare Quilty | Clive Revill |
 | Constance | Bella Jarrett |
 | Dick | Kevin Conroy |
 | Doctor | Norman Abrams |
@@ -56,7 +294,15 @@ sources:
 | Nurse #1 | Colette Alexander |
 | Nurse #2 | Barbara Ware |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -93,6 +339,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Jon R Hand |
 | stage manager | Sally Hassenfelt |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -101,17 +351,35 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | The Messrs Nederlander |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Lolita (play)](https://en.wikipedia.org/wiki/Lolita_%28play%29) (CC BY-SA).

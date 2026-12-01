@@ -1,30 +1,319 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323097"
 title: "The Ballad of the Sad Cafe"
 slug: "the-ballad-of-the-sad-cafe-1963"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1963-10-30"
-closing_date: "1964-02-15"
-preview_date: null
-performances: 123
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Martin Beck Theatre"
-  city: "New York"
-  id: "7042"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1963-10-30"
+  closing: "1964-02-15"
+counts:
+  previews: null
+  performances: 123
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Martin Beck Theatre"
+      city: "New York"
+      start: "1963-10-30"
+      end: "1964-02-15"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Townsperson"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hasty Malone"
+      performer: "Bette Henritze"
+      person_id: "10418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Amelia Evans"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Ford Crimp"
+      performer: "David Clarke"
+      person_id: "21619"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rainey 2"
+      performer: "Deane Selmier"
+      person_id: "22607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emma Hale"
+      performer: "Enid Markey"
+      person_id: "31035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Ernest Austin"
+      person_id: "31444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rosser Cline"
+      performer: "Griff Evans"
+      person_id: "42114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Jack Kehoe"
+      person_id: "50373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Peterson"
+      performer: "Jenny Egan"
+      person_id: "54648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stumpy MacPhail"
+      performer: "John C Becher"
+      person_id: "57013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Lyman"
+      performer: "Julian Miller"
+      person_id: "61091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marvin Macy"
+      performer: "Lou Antonio"
+      person_id: "68867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rainey 1"
+      performer: "Louis W Waldon"
+      person_id: "69303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cousin Lyman"
+      performer: "Michael Dunn"
+      person_id: "78613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Willins"
+      performer: "Nell Harrison"
+      person_id: "84216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Merlie Ryan"
+      performer: "Roberts Blossom"
+      person_id: "95107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Narrator"
+      performer: "Roscoe Lee Browne"
+      person_id: "96034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Amelia Evans"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henrietta Ford Crimp Jr."
+      performer: "Susan Dunfee"
+      person_id: "102074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Horace Wells"
+      performer: "William Duell"
+      person_id: "110523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Macy"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "conductor"
+      name: "Samuel Baron"
+      person_id: "98302"
+    - department: "music"
+      role: "composer (incidental music)"
+      name: "William Flanagan"
+      person_id: "110614"
+    - department: "direction"
+      role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "assistant director"
+      name: "Melvin Bernhardt"
+      person_id: "78163"
+    - department: "design"
+      role: "costume designer"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "lighting designer"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+  producers:
+    - role: "producer"
+      name: "Ben Edwards"
+      person_id: "9169"
+  crew:
+    - role: "stage manager"
+      name: "Don Gilliland"
+      person_id: "23971"
+    - role: "assistant stage manager"
+      name: "Ernest Austin"
+      person_id: "31444"
+    - role: "production stage manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+  orchestra:
+    - instrument: "percussion"
+      performer: "Herbert Harris"
+      person_id: "46623"
+      chair: null
+    - instrument: "flute"
+      performer: "Julius Baker"
+      person_id: "61326"
+      chair: null
+    - instrument: "harp"
+      performer: "Laura Newell"
+      person_id: "64983"
+      chair: null
+    - instrument: "trumpet"
+      performer: "Raymond Crisara"
+      person_id: "91692"
+      chair: null
+    - instrument: "cello"
+      performer: "Seymour Barab"
+      person_id: "99367"
+      chair: null
+    - instrument: "clarinet"
+      performer: "Stanley Drucker"
+      person_id: "100863"
+      chair: null
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Ballad of the Sad Café"
+  url: "https://en.wikipedia.org/wiki/The_Ballad_of_the_Sad_Caf%C3%A9"
+  pageid: 6137287
+  match_score: 4
+  summary: "The Ballad of the Sad Café, first published in 1951, is a book by Carson McCullers comprising a novella of the same title along with six short stories: \"Wunderkind\", \"The Jockey\", \"Madame Zilensky and the King of Finland\", \"The Sojourner\", \"A Domestic Dilemma\", and \"A Tree, a Rock, a Cloud\".\nThe first edition of the book also included McCullers' previously published novels The Heart Is a Lonely Hunter, Reflections in a Golden Eye, and The Member of the Wedding.\nThe American playwright Edward Albee adapted the novella as a stage play in 1963, which itself was adapted into a 1991 film of the same name starring Vanessa Redgrave and Keith Carradine."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Ballad of the Sad Cafe
 
 *Original play · opened 30 October 1963 at the Martin Beck Theatre, New York*
+
+## Summary
+
+The Ballad of the Sad Café, first published in 1951, is a book by Carson McCullers comprising a novella of the same title along with six short stories: "Wunderkind", "The Jockey", "Madame Zilensky and the King of Finland", "The Sojourner", "A Domestic Dilemma", and "A Tree, a Rock, a Cloud".
+The first edition of the book also included McCullers' previously published novels The Heart Is a Lonely Hunter, Reflections in a Golden Eye, and The Member of the Wedding.
+The American playwright Edward Albee adapted the novella as a stage play in 1963, which itself was adapted into a 1991 film of the same name starring Vanessa Redgrave and Keith Carradine.
 
 ## Run
 
@@ -34,14 +323,21 @@ sources:
 | Previewed from | — |
 | Closed | 1964-02-15 |
 | Performances | 123 |
-| Theatre | Martin Beck Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Martin Beck Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Cousin Lyman | Julian Miller, Michael Dunn |
+| Cousin Lyman | Julian Miller |
+| Cousin Lyman | Michael Dunn |
 | Emma Hale | Enid Markey |
 | Henrietta Ford Crimp Jr. | Susan Dunfee |
 | Henry Ford Crimp | David Clarke |
@@ -50,7 +346,8 @@ sources:
 | Lucy Willins | Nell Harrison |
 | Marvin Macy | Lou Antonio |
 | Merlie Ryan | Roberts Blossom |
-| Miss Amelia Evans | Colleen Dewhurst, Rosemary Murphy |
+| Miss Amelia Evans | Colleen Dewhurst |
+| Miss Amelia Evans | Rosemary Murphy |
 | Mrs. Hasty Malone | Bette Henritze |
 | Mrs. Peterson | Jenny Egan |
 | Rainey 1 | Louis W Waldon |
@@ -58,9 +355,15 @@ sources:
 | Rosser Cline | Griff Evans |
 | Stumpy MacPhail | John C Becher |
 | The Narrator | Roscoe Lee Browne |
-| Townsperson | Alice Drummond, Ernest Austin, Jack Kehoe |
+| Townsperson | Ernest Austin |
+| Townsperson | Alice Drummond |
+| Townsperson | Jack Kehoe |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -121,16 +424,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | playwright | Edward Albee |
 | production associate | Harry Rigby |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Ballad of the Sad Café](https://en.wikipedia.org/wiki/The_Ballad_of_the_Sad_Caf%C3%A9) (CC BY-SA).

@@ -1,25 +1,170 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-315164"
 title: "The Love Expert"
 slug: "the-love-expert-1929"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1929-09-23"
-closing_date: null
-preview_date: null
-performances: 16
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Wallack's Theatre"
-  city: "New York"
-  id: "7344"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1929-09-23"
+  closing: null
+counts:
+  previews: null
+  performances: 16
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Wallack's Theatre"
+      city: "New York"
+      start: "1929-09-23"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Minnie Belle Carter"
+      performer: "Anna Thomas"
+      person_id: "5714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Jones"
+      performer: "Earl McDonald"
+      person_id: "26415"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Jackson"
+      performer: "Hallam Bosworth"
+      person_id: "42982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Alice"
+      performer: "Helen Holmes"
+      person_id: "45290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wade"
+      performer: "Janet Merle"
+      person_id: "52917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Riley"
+      performer: "Lawrence O'Brien"
+      person_id: "65363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Jackson"
+      performer: "Mabel Montgomery"
+      person_id: "71053"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Jackson"
+      performer: "Natalie Wykes"
+      person_id: "83863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester Wade"
+      performer: "Owen Cunningham"
+      person_id: "86399"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tony"
+      performer: "William Lovejoy"
+      person_id: "111095"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Gustav Blum"
+      person_id: "42246"
+  producers:
+    - role: "producer (in association with)"
+      name: "A T Jones"
+      person_id: "349"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Love Expert
@@ -34,8 +179,14 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 16 |
-| Theatre | Wallack's Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Wallack's Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -52,7 +203,15 @@ sources:
 | Tom Jones | Earl McDonald |
 | Tony | William Lovejoy |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -60,25 +219,58 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | director (staging) | Gustav Blum |
 
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
 | producer (in association with) | A T Jones |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

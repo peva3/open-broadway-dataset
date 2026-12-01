@@ -1,30 +1,143 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-323828"
 title: "The Babe"
 slug: "the-babe-1984"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1984-05-17"
-closing_date: "1984-05-20"
-preview_date: null
-performances: 5
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Princess Theatre"
-  city: "New York"
-  id: "7334"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1984-05-17"
+  closing: "1984-05-20"
+counts:
+  previews: null
+  performances: 5
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Princess Theatre"
+      city: "New York"
+      start: "1984-05-17"
+      end: "1984-05-20"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "George Herman Ruth"
+      performer: "Max Gail"
+      person_id: "77332"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director"
+      name: "Noam Pitlik"
+      person_id: "85065"
+    - department: "design"
+      role: "lighting designer"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "costume designer"
+      name: "Judy Dearing"
+      person_id: "60773"
+    - department: "design"
+      role: "scenic designer"
+      name: "Ray Recht"
+      person_id: "91603"
+    - department: "design"
+      role: "make-up designer"
+      name: "Steve Laporte"
+      person_id: "101538"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Susan A White"
+      person_id: "102020"
+  producers:
+    - role: "producer"
+      name: "Ltd. Corniche Productions"
+      person_id: "19837"
+  crew:
+    - role: "production stage manager"
+      name: "Doug Laidlaw"
+      person_id: "25591"
+    - role: "stage manager"
+      name: "John O'Neill"
+      person_id: "58262"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "The Babe"
+  url: "https://en.wikipedia.org/wiki/The_Babe"
+  pageid: 10272267
+  match_score: 4
+  summary: "The Babe is a 1992 American biographical sports drama film about the life of famed baseball player Babe Ruth, who is portrayed by John Goodman. Directed by Arthur Hiller, written by John Fusco, it was released in the United States on April 17, 1992, to mixed reviews. The somewhat fictionalized account of Ruth's life begins in Maryland with his childhood. The film covers his personal life and rise as a ball player with the Red Sox, trade to New York, and decline in health and career that ends with his walking away after being a \"name only\" manager to boost ticket sales."
+  plot: "The story begins in Baltimore, Maryland in 1902 where seven-year-old George Herman Ruth Jr. is sent to the St. Mary's Industrial School for Boys, a reformatory and orphanage. Ruth is sent by his father, George Herman Ruth Sr., who cannot handle raising the boy on his own.  At the school, Ruth is schooled by Catholic missionaries and ridiculed by the other children for his large size.  Brother Matthias Boutlier, the Head of Discipline at St. Mary's, first introduces Ruth to the game of baseball.  During a session of batting practice, Ruth hits several towering home runs. Matthias and others are stunned by Ruth's amazing power to drive the ball.\nThe film then flashes forward to 1914, where a 19-year-old Ruth excels on St. Mary's baseball team, both as a powerful hitter and a great pitcher.  Ruth's amazing skills come to the attention of manager Jack Dunn. Since Ruth is underage, Dunn decides to adopt Ruth and sign him to a contract with the Baltimore Orioles.  In the middle of the 1914 baseball season, Ruth is sold to the Boston Red Sox.  Ruth begins to gain wide attention for his home runs and becomes popular in Boston. However, he angers Red Sox owner Harry Frazee during a party, and following the 1919 season, Ruth demands a raise and a suite for road games. Instead of meeting his demands, Frazee sells him to the New York Yankees to finance his Broadway shows, which have lost money.\nRuth becomes very popular in New York, helping the Yankees win the 1923 World Series. Later he hits two home runs for Johnny Sylvester, a sick boy whom he had recently visited in hospital. Two years later, after divorcing his first wife, Helen Woodford, Ruth starts to go into a slump. His teammate Lou Gehrig begins to steal his spotlight, becoming known as the \"Iron Horse\" and \"The Pride of the Yankees\". After getting pelted with lemons during a game, Ruth gets angry and storms onto the dugout, yelling at the crowd and further tarnishing his failing public image with the team.\nIn 1927, Ruth returns to his old self and hits 60 home runs, breaking his old record of 59. During game three of the 1932 World Series against the Cubs, he \"calls his shot\" by pointing to center field, then hits a towering home run.\nBy 1934, Ruth's career is well on the decline. He wants to pursue his post-career ambition of managing a baseball team, but Yankees owner Colonel Jacob Ruppert decides to release him instead.  Under the promise of becoming a manager, Ruth signs with the Boston Braves, but his presence on the team is more comedic than anything else.  Before a game against the Pittsburgh Pirates, Ruth overhears the Boston owners saying he's only good for drawing a gate.  He responds by hitting three home runs in the game—then dramatically shuns the owner's proffered handshake of congratulations and drops his Braves cap on the ground, indicating that he is quitting the team.\nThe film ends with Ruth broken, trudging alone through the entrance tunnel. He is confronted by Johnny, now a grown man, who tells Ruth that he is still his hero and returns the signed ball that Ruth gave him during his hospital visit when Johnny was sick. Ruth remarks, \"I'm gone, Johnny. I'm gone\" and begins to leave, but Johnny calls after him \"You're the best... you're the best there's ever been!\""
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # The Babe
 
 *Original production · opened 17 May 1984 at the Princess Theatre, New York*
+
+## Summary
+
+The Babe is a 1992 American biographical sports drama film about the life of famed baseball player Babe Ruth, who is portrayed by John Goodman. Directed by Arthur Hiller, written by John Fusco, it was released in the United States on April 17, 1992, to mixed reviews. The somewhat fictionalized account of Ruth's life begins in Maryland with his childhood. The film covers his personal life and rise as a ball player with the Red Sox, trade to New York, and decline in health and career that ends with his walking away after being a "name only" manager to boost ticket sales.
 
 ## Run
 
@@ -34,8 +147,14 @@ sources:
 | Previewed from | — |
 | Closed | 1984-05-20 |
 | Performances | 5 |
-| Theatre | Princess Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Princess Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,7 +162,15 @@ sources:
 | --- | --- |
 | George Herman Ruth | Max Gail |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -79,6 +206,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Doug Laidlaw |
 | stage manager | John O'Neill |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -87,17 +218,39 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production photographer | Martha Swope |
 | theatre owner / operator | Ruetoo Management |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The story begins in Baltimore, Maryland in 1902 where seven-year-old George Herman Ruth Jr. is sent to the St. Mary's Industrial School for Boys, a reformatory and orphanage. Ruth is sent by his father, George Herman Ruth Sr., who cannot handle raising the boy on his own.  At the school, Ruth is schooled by Catholic missionaries and ridiculed by the other children for his large size.  Brother Matthias Boutlier, the Head of Discipline at St. Mary's, first introduces Ruth to the game of baseball.  During a session of batting practice, Ruth hits several towering home runs. Matthias and others are stunned by Ruth's amazing power to drive the ball.
+The film then flashes forward to 1914, where a 19-year-old Ruth excels on St. Mary's baseball team, both as a powerful hitter and a great pitcher.  Ruth's amazing skills come to the attention of manager Jack Dunn. Since Ruth is underage, Dunn decides to adopt Ruth and sign him to a contract with the Baltimore Orioles.  In the middle of the 1914 baseball season, Ruth is sold to the Boston Red Sox.  Ruth begins to gain wide attention for his home runs and becomes popular in Boston. However, he angers Red Sox owner Harry Frazee during a party, and following the 1919 season, Ruth demands a raise and a suite for road games. Instead of meeting his demands, Frazee sells him to the New York Yankees to finance his Broadway shows, which have lost money.
+Ruth becomes very popular in New York, helping the Yankees win the 1923 World Series. Later he hits two home runs for Johnny Sylvester, a sick boy whom he had recently visited in hospital. Two years later, after divorcing his first wife, Helen Woodford, Ruth starts to go into a slump. His teammate Lou Gehrig begins to steal his spotlight, becoming known as the "Iron Horse" and "The Pride of the Yankees". After getting pelted with lemons during a game, Ruth gets angry and storms onto the dugout, yelling at the crowd and further tarnishing his failing public image with the team.
+In 1927, Ruth returns to his old self and hits 60 home runs, breaking his old record of 59. During game three of the 1932 World Series against the Cubs, he "calls his shot" by pointing to center field, then hits a towering home run.
+By 1934, Ruth's career is well on the decline. He wants to pursue his post-career ambition of managing a baseball team, but Yankees owner Colonel Jacob Ruppert decides to release him instead.  Under the promise of becoming a manager, Ruth signs with the Boston Braves, but his presence on the team is more comedic than anything else.  Before a game against the Pittsburgh Pirates, Ruth overhears the Boston owners saying he's only good for drawing a gate.  He responds by hitting three home runs in the game—then dramatically shuns the owner's proffered handshake of congratulations and drops his Braves cap on the ground, indicating that he is quitting the team.
+The film ends with Ruth broken, trudging alone through the entrance tunnel. He is confronted by Johnny, now a grown man, who tells Ruth that he is still his hero and returns the signed ball that Ruth gave him during his hospital visit when Johnny was sick. Ruth remarks, "I'm gone, Johnny. I'm gone" and begins to leave, but Johnny calls after him "You're the best... you're the best there's ever been!"
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [The Babe](https://en.wikipedia.org/wiki/The_Babe) (CC BY-SA).

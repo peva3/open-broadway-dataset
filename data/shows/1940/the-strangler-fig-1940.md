@@ -1,25 +1,180 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-320612"
 title: "The Strangler Fig"
 slug: "the-strangler-fig-1940"
+aliases: []
 show_type: "play"
 production_type: "original"
-opening_date: "1940-05-06"
-closing_date: "1940-05-11"
-preview_date: null
-performances: 8
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Lyceum Theatre"
-  city: "New York"
-  id: "7033"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1940-05-06"
+  closing: "1940-05-11"
+counts:
+  previews: null
+  performances: 8
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Lyceum Theatre (Broadway)"
+      city: "New York"
+      start: "1940-05-06"
+      end: "1940-05-11"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Franklin"
+      performer: "Dooley Wilson"
+      person_id: "24514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boliver Brown"
+      performer: "Eddie Nugent"
+      person_id: "26793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lydia Vaughn"
+      performer: "Edith Meiser"
+      person_id: "27143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Stuart"
+      performer: "James Todd"
+      person_id: "52224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solomon Jura"
+      performer: "John Lorenz"
+      person_id: "58001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madeleine Huntington"
+      performer: "Madeleine Clive"
+      person_id: "71247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele Huntington"
+      performer: "Margaret Curtis"
+      person_id: "72358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maman Chloe"
+      performer: "Musa Williams"
+      person_id: "83086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Stella Drew"
+      performer: "Paula MacLean"
+      person_id: "88158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacob Grass"
+      performer: "Beal"
+      person_id: "96655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Lane"
+      performer: "William Roselle"
+      person_id: "111417"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - department: "design"
+      role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+  producers:
+    - role: "producer"
+      name: "William Herz"
+      person_id: "110848"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # The Strangler Fig
@@ -34,8 +189,14 @@ sources:
 | Previewed from | — |
 | Closed | 1940-05-11 |
 | Performances | 8 |
-| Theatre | Lyceum Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Lyceum Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -53,7 +214,15 @@ sources:
 | Mrs. Stella Drew | Paula MacLean |
 | Solomon Jura | John Lorenz |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -73,18 +242,47 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | producer | William Herz |
 
-## Data gaps
+## Stage Crew
 
-- No preview date recorded.
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

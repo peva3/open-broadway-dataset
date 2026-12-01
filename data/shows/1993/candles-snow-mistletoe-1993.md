@@ -1,30 +1,141 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-322234"
 title: "Candles, Snow & Mistletoe"
 slug: "candles-snow-mistletoe-1993"
+aliases: []
 show_type: null
 production_type: "original"
-opening_date: "1993-12-26"
-closing_date: "1993-12-30"
-preview_date: null
-performances: 10
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "Palace Theatre"
-  city: "New York"
-  id: "5060"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1993-12-26"
+  closing: "1993-12-30"
+counts:
+  previews: null
+  performances: 10
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Palace Theatre (Broadway)"
+      city: "New York"
+      start: "1993-12-26"
+      end: "1993-12-30"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Bram"
+      performer: "Bram Morrison"
+      person_id: "12630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lois"
+      performer: "Lois Lilienstein"
+      person_id: "68352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sharon"
+      performer: "Sharon Hampson"
+      person_id: "99528"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Glen Roven"
+      person_id: "40935"
+    - department: "music"
+      role: "composer"
+      name: "Mark Saltzman"
+      person_id: "74787"
+  producers:
+    - role: "producer (in association with)"
+      name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
+      person_id: "80"
+    - role: "producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Candles, Snow & Mistletoe"
+  url: "https://en.wikipedia.org/wiki/Candles%2C_Snow_%26_Mistletoe"
+  pageid: 22670311
+  match_score: 7
+  summary: "Candles, Snow & Mistletoe is the 13th album by popular children's entertainers Sharon, Lois & Bram, originally released in 1993. This holiday album is one of Sharon, Lois & Bram's biggest productions and recordings they worked on during their career. The album is produced by Glen Roven, an Emmy-Award winning producer who has worked with Liza Minnelli. Lyrics were written by Mark Saltzman who also worked with Sesame Street. This album, unlike previous Sharon, Lois & Bram albums, has a Broadway sound to the album. It featured a complete orchestra and was recorded using the same microphones as The Manhattan Transfer.\nNot only was Candles, Snow & Mistletoe a musical recording, but it was also a CBC Television Special, later released onto video, as well as a Broadway Show. This was Sharon, Lois & Bram's first holiday-themed album that was recorded for the, then newly founded, Drive Entertainment label. The album featured all the lyrics to the songs as well a recipe from each member of the trio. The album became the fastest selling album in their career with initial shipments in excess of 100,000 units."
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No plot section found in the matched article."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Candles, Snow & Mistletoe
 
 *Original production · opened 26 December 1993 at the Palace Theatre (Broadway), New York*
+
+## Summary
+
+Candles, Snow & Mistletoe is the 13th album by popular children's entertainers Sharon, Lois & Bram, originally released in 1993. This holiday album is one of Sharon, Lois & Bram's biggest productions and recordings they worked on during their career. The album is produced by Glen Roven, an Emmy-Award winning producer who has worked with Liza Minnelli. Lyrics were written by Mark Saltzman who also worked with Sesame Street. This album, unlike previous Sharon, Lois & Bram albums, has a Broadway sound to the album. It featured a complete orchestra and was recorded using the same microphones as The Manhattan Transfer.
+Not only was Candles, Snow & Mistletoe a musical recording, but it was also a CBC Television Special, later released onto video, as well as a Broadway Show. This was Sharon, Lois & Bram's first holiday-themed album that was recorded for the, then newly founded, Drive Entertainment label. The album featured all the lyrics to the songs as well a recipe from each member of the trio. The album became the fastest selling album in their career with initial shipments in excess of 100,000 units.
 
 ## Run
 
@@ -34,8 +145,14 @@ sources:
 | Previewed from | — |
 | Closed | 1993-12-30 |
 | Performances | 10 |
-| Theatre | Palace Theatre (Broadway) |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | Palace Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -45,7 +162,11 @@ sources:
 | Lois | Lois Lilienstein |
 | Sharon | Sharon Hampson |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -54,6 +175,14 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | composer | Mark Saltzman |
 | lyricist | Glen Roven |
 
+## Direction and Choreography
+
+No direction and choreography credits recorded.
+
+## Design
+
+No design credits recorded.
+
 ## Producing and Management
 
 | Role | Person |
@@ -61,24 +190,50 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | producer | James L Nederlander |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No plot section found in the matched article.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Candles, Snow & Mistletoe](https://en.wikipedia.org/wiki/Candles%2C_Snow_%26_Mistletoe) (CC BY-SA).

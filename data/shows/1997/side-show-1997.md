@@ -1,30 +1,513 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3003"
 title: "Side Show"
 slug: "side-show-1997"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1997-10-16"
-closing_date: "1998-01-04"
-preview_date: null
-performances: 91
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Richard Rodgers Theatre"
-  city: "New York"
-  id: "6994"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1997-10-16"
+  closing: "1998-01-04"
+counts:
+  previews: null
+  performances: 91
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Richard Rodgers Theatre"
+      city: "New York"
+      start: "1997-10-16"
+      end: "1998-01-04"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Violet Hilton"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alicia Irving"
+      person_id: "3530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Andy Gale"
+      person_id: "4868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reptile Man"
+      performer: "Barry Finkel"
+      person_id: "8530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Hartung"
+      person_id: "11531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harem Girl"
+      performer: "Darlene Wilson"
+      person_id: "21300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheik"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "David McDonald"
+      person_id: "22051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fakir"
+      performer: "Devanand N Janki"
+      person_id: "23197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Emily Hsu"
+      person_id: "30721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Hilton"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Hugh Panaro"
+      person_id: "47723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "J Robert Spencer"
+      person_id: "49736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terry Connor"
+      performer: "Jeff McCarthy"
+      person_id: "54203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jenny Lynn Suckling"
+      person_id: "54682"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jim T Ruttman"
+      person_id: "55571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Frenzer"
+      person_id: "57494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Paul Almon"
+      person_id: "58316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Exhibit"
+      performer: "Judy Malloy"
+      person_id: "60801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kelly Cole"
+      person_id: "63077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Boss"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Violet Hilton"
+      performer: "Kristen Behrendt"
+      person_id: "64127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisy Hilton"
+      performer: "Lauren Kennedy"
+      person_id: "65076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Michelle Millerick"
+      person_id: "79435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Norm Lewis"
+      person_id: "85263"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geek"
+      performer: "Phillip Officer"
+      person_id: "89925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Susan Taylor"
+      person_id: "102206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Timothy Warmen"
+      person_id: "105114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jake"
+      performer: "Todd Hunter"
+      person_id: "105232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Verna Pierce"
+      person_id: "106975"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "musical director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "composer"
+      name: "Henry Krieger"
+      person_id: "46221"
+    - department: "direction"
+      role: "choreographer"
+      name: "Robert Longbottom"
+      person_id: "94441"
+    - department: "direction"
+      role: "associate choreographer"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "design"
+      role: "lighting designer"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "costume designer"
+      name: "Gregg Barnes"
+      person_id: "41930"
+    - department: "design"
+      role: "assistant sound designer"
+      name: "JR Conklin"
+      person_id: "49976"
+    - department: "design"
+      role: "assistant lighting designer"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "make-up designer"
+      name: "Maria Verel"
+      person_id: "73166"
+    - department: "design"
+      role: "associate costume designer"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "scenic designer"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "assistant scenic designer"
+      name: "Thomas Peter Sarr"
+      person_id: "104702"
+    - department: "design"
+      role: "sound designer"
+      name: "Tom Clark"
+      person_id: "105334"
+  producers:
+    - role: "associate producer"
+      name: "Ginger Montel"
+      person_id: "40619"
+    - role: "producer"
+      name: "Herschel Waxman"
+      person_id: "46896"
+  crew:
+    - role: "stage manager"
+      name: "Maximo Torres"
+      person_id: "77462"
+    - role: "production stage manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "assistant stage manager"
+      name: "Rebecca C Monroe"
+      person_id: "91855"
+  orchestra:
+    - instrument: "trumpet"
+      performer: "Bob Millikan"
+      person_id: "12094"
+      chair: null
+    - instrument: "cello"
+      performer: "Clay C Ruede"
+      person_id: "18892"
+      chair: null
+    - instrument: "woodwind"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "guitar"
+      performer: "Greg Utzig"
+      person_id: "41919"
+      chair: null
+    - instrument: "trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "violin"
+      performer: "Paul Woodiel"
+      person_id: "88100"
+      chair: null
+    - instrument: "drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "french horn"
+      performer: "Roger Wendt"
+      person_id: "95471"
+      chair: null
+    - instrument: "harp"
+      performer: "Susan Jolles"
+      person_id: "102115"
+      chair: null
+  replacements: []
+box_office:
+  source: "playbill-weekly+corgis-broadway-weekly"
+  first_week: "1997-09-21"
+  last_week: "1998-01-04"
+  weeks: 16
+  total_gross: 4315283
+  total_attendance: 114189
+  total_performances: 91
+  average_ticket: 37.79
+  average_capacity_pct: 70.7
+  best_week: "1998-01-04"
+  best_week_gross: 438527
+  coverage_end: "2026-11-22"
+  weekly:
+    - week: "1997-09-21"
+      gross: 110633
+      attendance: 3971
+      capacity_pct: 98.49
+      performances: 0
+    - week: "1997-09-28"
+      gross: 251224
+      attendance: 10250
+      capacity_pct: 95.33
+      performances: 0
+    - week: "1997-10-05"
+      gross: 201045
+      attendance: 8371
+      capacity_pct: 77.86
+      performances: 0
+    - week: "1997-10-12"
+      gross: 181270
+      attendance: 7462
+      capacity_pct: 69.4
+      performances: 0
+    - week: "1997-10-19"
+      gross: 211764
+      attendance: 8897
+      capacity_pct: 82.75
+      performances: 4
+    - week: "1997-10-26"
+      gross: 271135
+      attendance: 6659
+      capacity_pct: 61.93
+      performances: 8
+    - week: "1997-11-02"
+      gross: 274454
+      attendance: 5697
+      capacity_pct: 60.55
+      performances: 7
+    - week: "1997-11-09"
+      gross: 283180
+      attendance: 6100
+      capacity_pct: 56.73
+      performances: 8
+    - week: "1997-11-16"
+      gross: 302120
+      attendance: 6346
+      capacity_pct: 59.02
+      performances: 8
+    - week: "1997-11-23"
+      gross: 283161
+      attendance: 6730
+      capacity_pct: 62.59
+      performances: 8
+    - week: "1997-11-30"
+      gross: 333897
+      attendance: 7480
+      capacity_pct: 69.57
+      performances: 8
+    - week: "1997-12-07"
+      gross: 315941
+      attendance: 7293
+      capacity_pct: 67.83
+      performances: 8
+    - week: "1997-12-14"
+      gross: 272444
+      attendance: 6485
+      capacity_pct: 60.31
+      performances: 8
+    - week: "1997-12-21"
+      gross: 216147
+      attendance: 5326
+      capacity_pct: 49.53
+      performances: 8
+    - week: "1997-12-28"
+      gross: 368341
+      attendance: 7985
+      capacity_pct: 74.27
+      performances: 8
+    - week: "1998-01-04"
+      gross: 438527
+      attendance: 9137
+      capacity_pct: 84.98
+      performances: 8
+wikipedia:
+  title: "Side Show (musical)"
+  url: "https://en.wikipedia.org/wiki/Side_Show_%28musical%29"
+  pageid: 4299907
+  match_score: 13
+  summary: "Side Show is a musical by Bill Russell (book and lyrics) and Henry Krieger (music) based on the lives of Daisy and Violet Hilton, conjoined twins who became famous stage performers in the 1930s.\nThe musical opened October 16, 1997, on Broadway; Robert Longbottom directed and choreographed, and the cast starred Emily Skinner as Daisy and Alice Ripley as Violet. Despite receiving some positive reviews, the show closed after 91 performances.  A Broadway revival opened in November 2014, and closed after 56 performances."
+  plot: "The Boss, the ringmaster of a sideshow, introduces the exhibits: the bearded lady, a geek, the Cannibal King, the seraglio of a Hashemite sheik, and, lastly, his star attraction, the Siamese twins (\"Come Look at the Freaks\"). Buddy Foster, an aspiring musician, brings Terry Connor, a press agent and talent scout for the Orpheum Circuit, to see the Siamese twins, persuading him to enter the show all the way. Coerced ominously in by the Boss, Buddy thinks he could help them create an act and convinces Terry to meet them. The two men interrupt a birthday party for the girls (\"Happy Birthday To You And To You\").\nTerry asks their names and they respond, \"I'm Daisy\" and \"I'm Violet\". He then asks them their dreams (\"Like Everyone Else\"); Violet, the gentler of the two, wants a life of a husband and home; Daisy, on the other hand, seeks fame and fortune. Terry tells them he wants to help their dreams come true (\"You Deserve a Better Life\"). After the Boss rudely refuses Terry's offer to be cut in on the twins' potential vaudeville career (\"Crazy, Deaf and Blind\"), Terry devises a scheme whereby Buddy will teach the girls a song. Jake, who plays the Cannibal King in the sideshow and is the twins' friend and protector, begs them to consider what they're getting into and the whole sideshow family adds its opinion (\"The Devil You Know\").\nTwo weeks later, Terry returns to see the twins perform and Buddy tells him how the personal dynamics with the girls are getting sticky (\"More Than We Bargained For\"). Before their secret late-night performance, the twins confess to each other how infatuated they are with the two men who've come into their lives (\"Feelings You've Got to Hide\").\nThe Hilton Sisters' secret debut is a great success (\"When I'm By Your Side\"). But the Boss discovers the subterfuge and physically threatens the twins when they tell him they're leaving the sideshow. Jake comes to their rescue and the other attractions threaten to leave also, causing the Boss to back down. Daisy, Violet and Jake, whom Terry has invited to help backstage on the twins' tour, bid farewell to their sideshow family (\"Say Goodbye to the Freak Show\").\nIt's time for the twins' first public performance, and Terry invites a group of reporters together before the show (\"Overnight Sensation\"). Before their vaudeville debut, the twins argue about their different ways of expressing interest in men (\"Leave Me Alone\"). Onstage they sing \"We Share Everything\" in a production number featuring them as queens of ancient Egypt.\nAfter the twins' performing triumph, Terry and Buddy shower them with kisses. Hostile reporters ask tough questions about the girls' love life (\"The Interview\"). Terry and Buddy deny any romantic inclinations, leaving the twins to wonder if they will ever find romantic fulfillment (\"Who Will Love Me as I Am?\").\n\nThe second act opens with the Hilton Sisters at the height of their success - a Follies-style production number (\"Rare Songbirds on Display\"). Daisy's dream of stardom has come true but Violet seems no closer to her dream of finding a husband.\nAt a fancy New Year's Eve party, Buddy tries to cheer up Violet and ends up proposing marriage (\"New Year's Day\"). Afterwards, Terry imagines what it would be like to be alone with Daisy (\"Private Conversation\").\nIn an onstage number (\"One Plus One Equals Three\"), Buddy, Violet and Daisy issue an upbeat invitation to their wedding. But backstage both Daisy and Buddy separately express doubts as to how the arrangement will work. Jake overhears Buddy and, in an effort to save Violet from seemingly imminent heartbreak, confesses that he has loved her for years (\"You Should Be Loved\").\nThe night before Violet and Buddy's wedding as the grand finale of the Texas Centennial, Daisy is feeling left out. To appease her, Terry suggests going where they could be more-or-less alone together (\"Tunnel of Love\").\nThe big day arrives. Hawkers sell tickets and souvenirs (\"Beautiful Day for a Wedding\"). But in …"
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
+  - id: "playbill-weekly+corgis-broadway-weekly"
+    fields:
+      - "box_office"
 ---
 
 # Side Show
 
 *Original musical · opened 16 October 1997 at the Richard Rodgers Theatre, New York*
+
+## Summary
+
+Side Show is a musical by Bill Russell (book and lyrics) and Henry Krieger (music) based on the lives of Daisy and Violet Hilton, conjoined twins who became famous stage performers in the 1930s.
+The musical opened October 16, 1997, on Broadway; Robert Longbottom directed and choreographed, and the cast starred Emily Skinner as Daisy and Alice Ripley as Violet. Despite receiving some positive reviews, the show closed after 91 performances.  A Broadway revival opened in November 2014, and closed after 56 performances.
 
 ## Run
 
@@ -34,27 +517,55 @@ sources:
 | Previewed from | — |
 | Closed | 1998-01-04 |
 | Performances | 91 |
-| Theatre | Richard Rodgers Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Richard Rodgers Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | 6th Exhibit | Judy Malloy |
-| Daisy Hilton | Emily Skinner, Lauren Kennedy |
+| Daisy Hilton | Emily Skinner |
+| Daisy Hilton | Lauren Kennedy |
 | Fakir | Devanand N Janki |
 | Geek | Phillip Officer |
 | Harem Girl | Darlene Wilson |
-| Jake | Norm Lewis, Todd Hunter |
-| Performer | Alicia Irving, Andy Gale, Billy Hartung, David McDonald, Emily Hsu, Hugh Panaro, J Robert Spencer, Jenny Lynn Suckling, Jim T Ruttman, John Frenzer, John Paul Almon, Kelly Cole, Michelle Millerick, Susan Taylor, Timothy Warmen, Verna Pierce |
+| Jake | Todd Hunter |
+| Jake | Norm Lewis |
+| Performer | Susan Taylor |
+| Performer | Timothy Warmen |
+| Performer | Verna Pierce |
+| Performer | Billy Hartung |
+| Performer | David McDonald |
+| Performer | Emily Hsu |
+| Performer | Alicia Irving |
+| Performer | Hugh Panaro |
+| Performer | Andy Gale |
+| Performer | J Robert Spencer |
+| Performer | Jenny Lynn Suckling |
+| Performer | Jim T Ruttman |
+| Performer | John Frenzer |
+| Performer | John Paul Almon |
+| Performer | Kelly Cole |
+| Performer | Michelle Millerick |
 | Reptile Man | Barry Finkel |
 | Sheik | David Masenheimer |
 | Terry Connor | Jeff McCarthy |
 | The Boss | Ken Jennings |
-| Violet Hilton | Alice Ripley, Kristen Behrendt |
+| Violet Hilton | Alice Ripley |
+| Violet Hilton | Kristen Behrendt |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -134,16 +645,57 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+| Field | Value |
+| --- | --- |
+| Reported weeks | 16 |
+| First report | 1997-09-21 |
+| Last report | 1998-01-04 |
+| Total gross | $4,315,283 |
+| Paid attendance | 114,189 |
+| Reported performances | 91 |
+| Average ticket | $37.79 |
+| Average capacity | 70.7% |
+| Best week | 1998-01-04 · $438,527 |
+
+The full weekly series is embedded in `box_office.weekly` in the front matter.
+The weekly source ends on 2026-11-22; later weeks are not recorded.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+The Boss, the ringmaster of a sideshow, introduces the exhibits: the bearded lady, a geek, the Cannibal King, the seraglio of a Hashemite sheik, and, lastly, his star attraction, the Siamese twins ("Come Look at the Freaks"). Buddy Foster, an aspiring musician, brings Terry Connor, a press agent and talent scout for the Orpheum Circuit, to see the Siamese twins, persuading him to enter the show all the way. Coerced ominously in by the Boss, Buddy thinks he could help them create an act and convinces Terry to meet them. The two men interrupt a birthday party for the girls ("Happy Birthday To You And To You").
+Terry asks their names and they respond, "I'm Daisy" and "I'm Violet". He then asks them their dreams ("Like Everyone Else"); Violet, the gentler of the two, wants a life of a husband and home; Daisy, on the other hand, seeks fame and fortune. Terry tells them he wants to help their dreams come true ("You Deserve a Better Life"). After the Boss rudely refuses Terry's offer to be cut in on the twins' potential vaudeville career ("Crazy, Deaf and Blind"), Terry devises a scheme whereby Buddy will teach the girls a song. Jake, who plays the Cannibal King in the sideshow and is the twins' friend and protector, begs them to consider what they're getting into and the whole sideshow family adds its opinion ("The Devil You Know").
+Two weeks later, Terry returns to see the twins perform and Buddy tells him how the personal dynamics with the girls are getting sticky ("More Than We Bargained For"). Before their secret late-night performance, the twins confess to each other how infatuated they are with the two men who've come into their lives ("Feelings You've Got to Hide").
+The Hilton Sisters' secret debut is a great success ("When I'm By Your Side"). But the Boss discovers the subterfuge and physically threatens the twins when they tell him they're leaving the sideshow. Jake comes to their rescue and the other attractions threaten to leave also, causing the Boss to back down. Daisy, Violet and Jake, whom Terry has invited to help backstage on the twins' tour, bid farewell to their sideshow family ("Say Goodbye to the Freak Show").
+It's time for the twins' first public performance, and Terry invites a group of reporters together before the show ("Overnight Sensation"). Before their vaudeville debut, the twins argue about their different ways of expressing interest in men ("Leave Me Alone"). Onstage they sing "We Share Everything" in a production number featuring them as queens of ancient Egypt.
+After the twins' performing triumph, Terry and Buddy shower them with kisses. Hostile reporters ask tough questions about the girls' love life ("The Interview"). Terry and Buddy deny any romantic inclinations, leaving the twins to wonder if they will ever find romantic fulfillment ("Who Will Love Me as I Am?").
+
+The second act opens with the Hilton Sisters at the height of their success - a Follies-style production number ("Rare Songbirds on Display"). Daisy's dream of stardom has come true but Violet seems no closer to her dream of finding a husband.
+At a fancy New Year's Eve party, Buddy tries to cheer up Violet and ends up proposing marriage ("New Year's Day"). Afterwards, Terry imagines what it would be like to be alone with Daisy ("Private Conversation").
+In an onstage number ("One Plus One Equals Three"), Buddy, Violet and Daisy issue an upbeat invitation to their wedding. But backstage both Daisy and Buddy separately express doubts as to how the arrangement will work. Jake overhears Buddy and, in an effort to save Violet from seemingly imminent heartbreak, confesses that he has loved her for years ("You Should Be Loved").
+The night before Violet and Buddy's wedding as the grand finale of the Texas Centennial, Daisy is feeling left out. To appease her, Terry suggests going where they could be more-or-less alone together ("Tunnel of Love").
+The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a Wedding"). But in …
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
 Flags: `no-understudies`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Side Show (musical)](https://en.wikipedia.org/wiki/Side_Show_%28musical%29) (CC BY-SA).
+- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

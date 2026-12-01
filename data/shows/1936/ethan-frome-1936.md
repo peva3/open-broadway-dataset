@@ -1,25 +1,284 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-316880"
 title: "Ethan Frome"
 slug: "ethan-frome-1936"
+aliases: []
 show_type: "unknown"
 production_type: null
-opening_date: "1936-01-21"
-closing_date: null
-preview_date: null
-performances: 120
-intermissions: 0
-run_minutes: null
-theatre:
-  name: "National Theatre"
-  city: "New York"
-  id: "7050"
-  verified: true
+is_revival: false
+status: "open-ended"
+dates:
+  preview_start: null
+  opening: "1936-01-21"
+  closing: null
+counts:
+  previews: null
+  performances: 120
+  intermissions: 0
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "National Theatre"
+      city: "New York"
+      start: "1936-01-21"
+      end: null
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Citizen of Starkfield"
+      performer: "Almira Sessions"
+      person_id: "3997"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Arthur Rosen"
+      person_id: "7267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Beatrice Graham"
+      person_id: "8791"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Catherine Carey"
+      person_id: "15332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ed Varnum"
+      performer: "Charles Henderson"
+      person_id: "16465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Eddie James"
+      person_id: "26759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Ella Morrice"
+      person_id: "29863"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Evelyn Monte"
+      person_id: "32958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jotham"
+      performer: "Francis Pierlot"
+      person_id: "35063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "George Parkes"
+      person_id: "39227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Jessie Wilson"
+      person_id: "55314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harmon Gow"
+      performer: "John Winthrop"
+      person_id: "58850"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Hale"
+      performer: "Marie Falls"
+      person_id: "73446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man"
+      performer: "Oliver Barbour"
+      person_id: "85946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Pam Lawrence"
+      person_id: "86598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zenobia Frome"
+      performer: "Pauline Lord"
+      person_id: "88273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethan Frome"
+      performer: "Raymond Massey"
+      person_id: "91759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mattie Silver"
+      performer: "Ruth Gordon"
+      person_id: "97178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruth Varnum"
+      performer: "Sylvia Weld"
+      person_id: "102735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dennis Eady"
+      performer: "Tom Ewell"
+      person_id: "105380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Tom Tempest"
+      person_id: "105636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Virgilia Chew"
+      person_id: "107773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "Virginia Frank"
+      person_id: "107875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ned Hale"
+      performer: "W Dana Hardwick"
+      person_id: "108380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Starkfield"
+      performer: "William Morris"
+      person_id: "111205"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "direction"
+      role: "director (staging)"
+      name: "Guthrie McClintic"
+      person_id: "42299"
+    - department: "design"
+      role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+  producers:
+    - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+  crew:
+    - role: "assistant stage manager"
+      name: "Don Wayne"
+      person_id: "24136"
+    - role: "stage manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No closing date recorded."
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Ethan Frome
@@ -34,15 +293,34 @@ sources:
 | Previewed from | — |
 | Closed | open-ended |
 | Performances | 120 |
-| Theatre | National Theatre |
+| Intermissions | 0 |
+| Runtime | unknown |
+| Broadway theatre | National Theatre, New York |
 | Status | open-ended |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Young Man | Oliver Barbour |
-| Citizen of Starkfield | Almira Sessions, Arthur Rosen, Beatrice Graham, Catherine Carey, Eddie James, Ella Morrice, Evelyn Monte, George Parkes, Jessie Wilson, Pam Lawrence, Tom Tempest, Virgilia Chew, Virginia Frank, William Morris |
+| Citizen of Starkfield | Tom Tempest |
+| Citizen of Starkfield | Virgilia Chew |
+| Citizen of Starkfield | Virginia Frank |
+| Citizen of Starkfield | William Morris |
+| Citizen of Starkfield | Catherine Carey |
+| Citizen of Starkfield | Eddie James |
+| Citizen of Starkfield | Ella Morrice |
+| Citizen of Starkfield | Evelyn Monte |
+| Citizen of Starkfield | George Parkes |
+| Citizen of Starkfield | Almira Sessions |
+| Citizen of Starkfield | Jessie Wilson |
+| Citizen of Starkfield | Arthur Rosen |
+| Citizen of Starkfield | Pam Lawrence |
+| Citizen of Starkfield | Beatrice Graham |
 | Dennis Eady | Tom Ewell |
 | Ed Varnum | Charles Henderson |
 | Ethan Frome | Raymond Massey |
@@ -54,7 +332,15 @@ sources:
 | Ruth Varnum | Sylvia Weld |
 | Zenobia Frome | Pauline Lord |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
+
+## Music
+
+No music credits recorded.
 
 ## Direction and Choreography
 
@@ -84,24 +370,45 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Don Wayne |
 | stage manager | Karl Nielsen |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
 | playwright | Owen Davis |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
 - No closing date recorded.
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

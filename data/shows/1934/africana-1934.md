@@ -1,25 +1,743 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3067"
 title: "Africana"
 slug: "africana-1934"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1934-11-26"
-closing_date: "1934-11-28"
-preview_date: null
-performances: 3
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Venice Theatre"
-  city: "New York"
-  id: "7319"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1934-11-26"
+  closing: "1934-11-28"
+counts:
+  previews: null
+  performances: 3
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Venice Theatre"
+      city: "New York"
+      start: "1934-11-26"
+      end: "1934-11-28"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Nuba"
+      performer: "Alexander Adderly"
+      person_id: "2571"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janoba"
+      performer: "Alice Ramsay"
+      person_id: "3436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Janoba"
+      performer: "Alice Ramsey"
+      person_id: "3437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Andrew Harding"
+      person_id: "4714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Arnold Nelson"
+      person_id: "6729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Augustine Joseph"
+      person_id: "7721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francois"
+      performer: "Barrington Guy"
+      person_id: "8504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Beatrice Lewis"
+      person_id: "8826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Guard"
+      performer: "C M Davis"
+      person_id: "13792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Guard"
+      performer: "CM Bootsie Davis"
+      person_id: "13925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Capitola Taylor"
+      person_id: "14159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Cashious Hall"
+      person_id: "15250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Charles Ford"
+      person_id: "16291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alvarez"
+      performer: "Charles Ware"
+      person_id: "17123"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rastus"
+      performer: "Dan C Michaels"
+      person_id: "20610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls' Singing Ensemble"
+      performer: "Dora Bacote"
+      person_id: "24515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kini"
+      performer: "Douglas Martin"
+      person_id: "25709"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "E A Jackson"
+      person_id: "26017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rahmo (Witch Doctor)"
+      performer: "E W Barber"
+      person_id: "26244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "EA Jackson"
+      person_id: "26262"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rahmo"
+      performer: "EW Barber"
+      person_id: "26322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poungla"
+      performer: "Earl Carter"
+      person_id: "26359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Ed Perkins"
+      person_id: "26610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls' Singing Ensemble"
+      performer: "Edna Brevard"
+      person_id: "27386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Elmina Padgett"
+      person_id: "30172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Emily Malloy"
+      person_id: "30738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Emma Moorehead"
+      person_id: "30880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Ena Brown"
+      person_id: "31003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zebo"
+      performer: "Ernest Adderly"
+      person_id: "31437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Ernest Brown"
+      person_id: "31457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Ernestine Robinson"
+      person_id: "31623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Ethel Owen"
+      person_id: "32151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tanganya (Ritual Dancer)"
+      performer: "Ethel Williams"
+      person_id: "32235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Evelyn Brevard"
+      person_id: "32816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Florence Gould"
+      person_id: "34060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Fred Lane"
+      person_id: "36509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Geneva Reed"
+      person_id: "38078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Gordon Osborne"
+      person_id: "41333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wamba"
+      performer: "Gretchen Branch"
+      person_id: "42059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Hannah Lance"
+      person_id: "43071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Helen Taylor"
+      person_id: "45635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Yasogi"
+      performer: "Heshla Tamayana"
+      person_id: "46912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Henri Petain"
+      performer: "Howard Gould"
+      person_id: "47417"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moca (African Jumper)"
+      performer: "Isaac Baker"
+      person_id: "48849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Banjo (Witch Woman)"
+      performer: "Ismay Andrews"
+      person_id: "49039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Crier"
+      performer: "Ivan Lewis"
+      person_id: "49119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Yafouba"
+      performer: "Jack Carr"
+      person_id: "50127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Court Guard"
+      performer: "James Cooper"
+      person_id: "51358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leoni (Officer of the Foreign Legion)"
+      performer: "Jerry Sylvon"
+      person_id: "55036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Jo Stripling"
+      person_id: "55781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puka"
+      performer: "John Dawson"
+      person_id: "57240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean (Officer of the Foreign Legion)"
+      performer: "John Hastings"
+      person_id: "57671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rufus"
+      performer: "Joseph Byrd"
+      person_id: "59452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bayla"
+      performer: "Joseph Nealy"
+      person_id: "59879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Lee David"
+      person_id: "65598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sonny"
+      performer: "Leo Bailey"
+      person_id: "66034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Leon Threadgill"
+      person_id: "66280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jubo"
+      performer: "Leonard Sturrup"
+      person_id: "66462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls' Singing Ensemble"
+      performer: "Lillian Howard"
+      person_id: "67421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Lillian Pryor"
+      person_id: "67508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Margaret Clinton"
+      person_id: "72342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Marie Clinton"
+      person_id: "73390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Mary Alice Stripling"
+      person_id: "75521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Mary Brown"
+      person_id: "75632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Mary Lewis"
+      person_id: "75995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Mildred Kelly"
+      person_id: "79795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls' Singing Ensemble"
+      performer: "Millie Holmes"
+      person_id: "80011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kunka"
+      performer: "Mulford Lee"
+      person_id: "82871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Mulforo Lee"
+      person_id: "82873"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Murray Jackson"
+      person_id: "83040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Nancy Hunt"
+      person_id: "83507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mme. Adrienne Retain"
+      performer: "Nita Gale"
+      person_id: "85030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Congi"
+      performer: "Olivette Miller"
+      person_id: "86006"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl Singing Ensemble"
+      performer: "Ora Hines"
+      person_id: "86099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bastaboo (Witch Doctor)"
+      performer: "Richard Webb"
+      person_id: "93248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Robert Price"
+      person_id: "94681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Siloka (African Jumper)"
+      performer: "Rooney Branch"
+      person_id: "95888"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Men Singing Ensemble"
+      performer: "Roy De+Lapina"
+      person_id: "96513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Ruby Cole"
+      person_id: "96716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corinna"
+      performer: "Sally Ellis"
+      person_id: "97916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petion (Officer of the Foreign Legion)"
+      performer: "Sy Altman"
+      person_id: "102443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "Thomas Bolden"
+      person_id: "104364"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Victoria Hunt"
+      person_id: "107292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-ju Stomper"
+      performer: "Viola Gibson"
+      person_id: "107559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girls' Singing Ensemble"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Sayonga"
+      performer: "Walter Richardson"
+      person_id: "109279"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roko"
+      performer: "Walter Roper"
+      person_id: "109288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ju-Ju Stamper"
+      performer: "Wilhelmina Bridgewater"
+      person_id: "109904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mens' Singing Ensemble"
+      performer: "William Waters"
+      person_id: "111683"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist (additional)"
+      name: "Abe Tuvim"
+      person_id: "575"
+    - department: "music"
+      role: "composer"
+      name: "Donald Heyward"
+      person_id: "24271"
+    - department: "music"
+      role: "musical director"
+      name: "Donald Heywood"
+      person_id: "24272"
+    - department: "music"
+      role: "orchestrator"
+      name: "Fredda Feranda"
+      person_id: "36743"
+    - department: "music"
+      role: "choral director"
+      name: "Philomena Perry"
+      person_id: "89951"
+    - department: "direction"
+      role: "director (staging)"
+      name: "Peter Morell"
+      person_id: "89344"
+    - department: "design"
+      role: "scenic designer"
+      name: "Anthony Continer"
+      person_id: "6150"
+  producers: []
+  crew: []
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: null
+  url: null
+  pageid: null
+  match_score: null
+  summary: null
+  plot: null
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+  - "no-wikipedia-match"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "No Wikipedia article matched, so no summary or plot is recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
 ---
 
 # Africana
@@ -34,8 +752,14 @@ sources:
 | Previewed from | — |
 | Closed | 1934-11-28 |
 | Performances | 3 |
-| Theatre | Venice Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Venice Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -49,21 +773,69 @@ sources:
 | Congi | Olivette Miller |
 | Corinna | Sally Ellis |
 | Court Crier | Ivan Lewis |
-| Court Guard | C M Davis, CM Bootsie Davis, James Cooper |
+| Court Guard | C M Davis |
+| Court Guard | CM Bootsie Davis |
+| Court Guard | James Cooper |
 | Francois | Barrington Guy |
-| Girl Singing Ensemble | Ethel Owen, Hannah Lance, Mary Alice Stripling, Mary Brown, Ora Hines |
-| Girls' Singing Ensemble | Dora Bacote, Edna Brevard, Lillian Howard, Millie Holmes, Virginia Robinson |
-| Janoba | Alice Ramsay, Alice Ramsey |
+| Girl Singing Ensemble | Ethel Owen |
+| Girl Singing Ensemble | Hannah Lance |
+| Girl Singing Ensemble | Mary Alice Stripling |
+| Girl Singing Ensemble | Mary Brown |
+| Girl Singing Ensemble | Ora Hines |
+| Girls' Singing Ensemble | Virginia Robinson |
+| Girls' Singing Ensemble | Dora Bacote |
+| Girls' Singing Ensemble | Edna Brevard |
+| Girls' Singing Ensemble | Lillian Howard |
+| Girls' Singing Ensemble | Millie Holmes |
+| Janoba | Alice Ramsay |
+| Janoba | Alice Ramsey |
 | Jean (Officer of the Foreign Legion) | John Hastings |
-| Ju-Ju Stamper | Augustine Joseph, Capitola Taylor, Ena Brown, Geneva Reed, Lillian Pryor, Margaret Clinton, Marie Clinton, Victoria Hunt, Wilhelmina Bridgewater |
-| Ju-ju Stomper | Beatrice Lewis, Elmina Padgett, Emily Malloy, Emma Moorehead, Ernestine Robinson, Evelyn Brevard, Florence Gould, Helen Taylor, Mary Lewis, Mildred Kelly, Nancy Hunt, Ruby Cole, Viola Gibson |
+| Ju-Ju Stamper | Victoria Hunt |
+| Ju-Ju Stamper | Wilhelmina Bridgewater |
+| Ju-Ju Stamper | Capitola Taylor |
+| Ju-Ju Stamper | Ena Brown |
+| Ju-Ju Stamper | Geneva Reed |
+| Ju-Ju Stamper | Lillian Pryor |
+| Ju-Ju Stamper | Margaret Clinton |
+| Ju-Ju Stamper | Marie Clinton |
+| Ju-Ju Stamper | Augustine Joseph |
+| Ju-ju Stomper | Viola Gibson |
+| Ju-ju Stomper | Elmina Padgett |
+| Ju-ju Stomper | Emily Malloy |
+| Ju-ju Stomper | Emma Moorehead |
+| Ju-ju Stomper | Ernestine Robinson |
+| Ju-ju Stomper | Evelyn Brevard |
+| Ju-ju Stomper | Florence Gould |
+| Ju-ju Stomper | Helen Taylor |
+| Ju-ju Stomper | Mary Lewis |
+| Ju-ju Stomper | Mildred Kelly |
+| Ju-ju Stomper | Nancy Hunt |
+| Ju-ju Stomper | Beatrice Lewis |
+| Ju-ju Stomper | Ruby Cole |
 | Jubo | Leonard Sturrup |
 | King Yafouba | Jack Carr |
 | Kini | Douglas Martin |
 | Kunka | Mulford Lee |
 | Leoni (Officer of the Foreign Legion) | Jerry Sylvon |
-| Men Singing Ensemble | Andrew Harding, Cashious Hall, Charles Ford, EA Jackson, Gordon Osborne, Lee David, Leon Threadgill, Robert Price, Roy De+Lapina |
-| Mens' Singing Ensemble | Arnold Nelson, E A Jackson, Ed Perkins, Ernest Brown, Fred Lane, Jo Stripling, Mulforo Lee, Murray Jackson, Thomas Bolden, William Waters |
+| Men Singing Ensemble | Cashious Hall |
+| Men Singing Ensemble | Charles Ford |
+| Men Singing Ensemble | EA Jackson |
+| Men Singing Ensemble | Gordon Osborne |
+| Men Singing Ensemble | Andrew Harding |
+| Men Singing Ensemble | Lee David |
+| Men Singing Ensemble | Leon Threadgill |
+| Men Singing Ensemble | Robert Price |
+| Men Singing Ensemble | Roy De+Lapina |
+| Mens' Singing Ensemble | Thomas Bolden |
+| Mens' Singing Ensemble | William Waters |
+| Mens' Singing Ensemble | E A Jackson |
+| Mens' Singing Ensemble | Ed Perkins |
+| Mens' Singing Ensemble | Ernest Brown |
+| Mens' Singing Ensemble | Fred Lane |
+| Mens' Singing Ensemble | Jo Stripling |
+| Mens' Singing Ensemble | Arnold Nelson |
+| Mens' Singing Ensemble | Mulforo Lee |
+| Mens' Singing Ensemble | Murray Jackson |
 | Mme. Adrienne Retain | Nita Gale |
 | Moca (African Jumper) | Isaac Baker |
 | Nuba | Alexander Adderly |
@@ -83,7 +855,11 @@ sources:
 | Wamba | Gretchen Branch |
 | Zebo | Ernest Adderly |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -107,18 +883,51 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | --- | --- |
 | scenic designer | Anthony Continer |
 
-## Data gaps
+## Producing and Management
 
-- No preview date recorded.
+No producing and management credits recorded.
+
+## Stage Crew
+
+No stage crew credits recorded.
+
+## Orchestra
+
+No orchestra credits recorded.
+
+## Other Credits
+
+No other credits credits recorded.
+
+## Box Office
+
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+No plot summary recorded.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- No Wikipedia article matched, so no summary or plot is recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.

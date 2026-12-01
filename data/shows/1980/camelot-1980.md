@@ -1,30 +1,466 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-3799"
 title: "Camelot"
 slug: "camelot-1980"
+aliases: []
 show_type: "musical"
 production_type: "revival"
-opening_date: "1980-07-08"
-closing_date: "1980-08-23"
-preview_date: null
-performances: 56
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "New York State Theatre"
-  city: "New York"
-  id: "7671"
-  verified: true
+is_revival: true
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1980-07-08"
+  closing: "1980-08-23"
+counts:
+  previews: null
+  performances: 56
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "New York State Theatre"
+      city: "New York"
+      start: "1980-07-08"
+      end: "1980-08-23"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Ensemble"
+      performer: "Andy McAvin"
+      person_id: "4887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Cecil Fulfer"
+      person_id: "15586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guenevere"
+      performer: "Christine Ebersole"
+      person_id: "17916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "D Paul Shannon"
+      person_id: "20363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Davis Gaines"
+      person_id: "22463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Sybil"
+      performer: "Deborah Magid"
+      person_id: "22699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Deborah Roshe"
+      person_id: "22708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Debra Dickinson"
+      person_id: "22728"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knight of the Investiture"
+      performer: "Gary Jaketic"
+      person_id: "37717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dinadan's Squire"
+      performer: "Herndon Lackey"
+      person_id: "46885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack Starkey"
+      person_id: "50679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friar"
+      performer: "James Valentine"
+      person_id: "52240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janelle Price"
+      person_id: "52818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nimue"
+      performer: "Jeanne Caryl"
+      person_id: "53944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Deyle"
+      person_id: "57271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Herrera"
+      person_id: "57712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kelby Kirk"
+      person_id: "63040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Henley"
+      person_id: "63163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Laura McCarthy"
+      person_id: "64969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lisa Ann Grant"
+      person_id: "67950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lynn Keeton"
+      person_id: "70443"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Melanie Clements"
+      person_id: "78036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nancy Rieth"
+      person_id: "83580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nora Brennan"
+      person_id: "85175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrice Pickering"
+      person_id: "86909"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patrick Rogers"
+      person_id: "87252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Pellinore"
+      performer: "Paxton Whitehead"
+      person_id: "88339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "Richard Burton"
+      person_id: "92566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur"
+      performer: "\"ii\" Richard Burton"
+      person_id: "92568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Dodd"
+      person_id: "92666"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Richard Maxon"
+      person_id: "92968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancelot Du Lac"
+      performer: "Richard Muenz"
+      person_id: "92996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mordred"
+      performer: "\"ii\" Robert Fox"
+      person_id: "94119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Molnar"
+      person_id: "94558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Knight of the Investiture"
+      performer: "Ronald Bennett Stratton"
+      person_id: "95727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Ann Swarm"
+      person_id: "97882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sally Williams"
+      person_id: "98003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephanie Conlow"
+      person_id: "101125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steve Osborn"
+      person_id: "101564"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom of Warwick"
+      performer: "Thor Fields"
+      person_id: "104842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Van Craig"
+      person_id: "106667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William James"
+      person_id: "110947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Dinadan"
+      performer: "William Parry"
+      person_id: "111294"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "lyricist"
+      name: "Alan Jay Lerner"
+      person_id: "1849"
+    - department: "music"
+      role: "musical director"
+      name: "Franz Allers"
+      person_id: "36242"
+    - department: "music"
+      role: "composer"
+      name: "Frederick Loewe"
+      person_id: "36975"
+    - department: "music"
+      role: "conductor"
+      name: "James Martin"
+      person_id: "51870"
+    - department: "music"
+      role: "orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "direction"
+      role: "choreographer"
+      name: "Buddy Schwab"
+      person_id: "13440"
+    - department: "direction"
+      role: "assistant choreographer"
+      name: "Dee Erickson"
+      person_id: "22764"
+    - department: "direction"
+      role: "director"
+      name: "Frank Dunlop"
+      person_id: "35405"
+    - department: "design"
+      role: "special effects designer"
+      name: "Robert Joyce"
+      person_id: "94319"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+    - department: "design"
+      role: "hair designer"
+      name: "Vincenzo Prestia"
+      person_id: "107497"
+  producers:
+    - role: "associate producer"
+      name: "Dome  Cutler Herman"
+      person_id: "23860"
+    - role: "producer (by arrangement with)"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "producer"
+      name: "Mike Merrick"
+      person_id: "79616"
+  crew:
+    - role: "assistant stage manager"
+      name: "Cathy Rice"
+      person_id: "15526"
+    - role: "stage manager"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Camelot (musical)"
+  url: "https://en.wikipedia.org/wiki/Camelot_%28musical%29"
+  pageid: 435750
+  match_score: 11
+  summary: "Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.\nThe original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. \nIt spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.\nThe musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the \"Camelot Era\", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song."
+  plot: "In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version."
+  awards_text: "Source: IBDB"
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Camelot
 
 *Revival musical · opened 08 July 1980 at the New York State Theatre, New York*
+
+## Summary
+
+Camelot is a musical with music by Frederick Loewe and lyrics and a book by Alan Jay Lerner. It is based on the legend of King Arthur as adapted from the 1958 novel The Once and Future King by T. H. White.
+The original 1960 production, directed by Moss Hart with orchestrations by Robert Russell Bennett and Philip J. Lang, ran on Broadway for 873 performances, winning four Tony Awards. It starred Richard Burton as Arthur, Julie Andrews as Guenevere, and Robert Goulet as Lancelot. 
+It spawned several notable productions including four Broadway revivals and a 1967 film adaptation. The 2023 Broadway revival featured a revised book by Aaron Sorkin.
+The musical has become associated with the Presidency of John F. Kennedy, which is sometimes called the "Camelot Era", because of an interview with Jackie Kennedy in which she compared her husband's presidency to King Arthur's reign, specifically mentioning his fondness for the musical and particularly the closing lyrics of the eponymous final song.
 
 ## Run
 
@@ -34,29 +470,68 @@ sources:
 | Previewed from | — |
 | Closed | 1980-08-23 |
 | Performances | 56 |
-| Theatre | New York State Theatre |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | New York State Theatre, New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
-| Arthur | "ii" Richard Burton, Richard Burton |
-| Ensemble | Andy McAvin, Cecil Fulfer, D Paul Shannon, Davis Gaines, Deborah Roshe, Debra Dickinson, Jack Starkey, Janelle Price, John Deyle, John Herrera, Kelby Kirk, Ken Henley, Laura McCarthy, Lisa Ann Grant, Melanie Clements, Nancy Rieth, Nora Brennan, Patrice Pickering, Patrick Rogers, Richard Dodd, Robert Molnar, Sally Ann Swarm, Sally Williams, Stephanie Conlow, Steve Osborn, Van Craig, William James |
+| Arthur | Richard Burton |
+| Arthur | "ii" Richard Burton |
+| Ensemble | Stephanie Conlow |
+| Ensemble | Steve Osborn |
+| Ensemble | Van Craig |
+| Ensemble | William James |
+| Ensemble | Cecil Fulfer |
+| Ensemble | D Paul Shannon |
+| Ensemble | Davis Gaines |
+| Ensemble | Deborah Roshe |
+| Ensemble | Debra Dickinson |
+| Ensemble | Andy McAvin |
+| Ensemble | Jack Starkey |
+| Ensemble | Janelle Price |
+| Ensemble | John Deyle |
+| Ensemble | John Herrera |
+| Ensemble | Kelby Kirk |
+| Ensemble | Ken Henley |
+| Ensemble | Laura McCarthy |
+| Ensemble | Lisa Ann Grant |
+| Ensemble | Melanie Clements |
+| Ensemble | Nancy Rieth |
+| Ensemble | Nora Brennan |
+| Ensemble | Patrice Pickering |
+| Ensemble | Patrick Rogers |
+| Ensemble | Richard Dodd |
+| Ensemble | Robert Molnar |
+| Ensemble | Sally Ann Swarm |
+| Ensemble | Sally Williams |
 | Friar | James Valentine |
 | Guenevere | Christine Ebersole |
 | King Pellinore | Paxton Whitehead |
-| Knight of the Investiture | Gary Jaketic, Ronald Bennett Stratton |
+| Knight of the Investiture | Gary Jaketic |
+| Knight of the Investiture | Ronald Bennett Stratton |
 | Lady Sybil | Deborah Magid |
 | Lancelot Du Lac | Richard Muenz |
 | Mordred | "ii" Robert Fox |
 | Nimue | Jeanne Caryl |
-| Performer | Lynn Keeton, Richard Maxon |
+| Performer | Lynn Keeton |
+| Performer | Richard Maxon |
 | Sir Dinadan | William Parry |
 | Sir Dinadan's Squire | Herndon Lackey |
 | Tom of Warwick | Thor Fields |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -104,6 +579,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | assistant stage manager | Cathy Rice |
 | stage manager | Jonathan Weiss |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -117,17 +596,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | technical supervisor | Arthur Siccardi |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+In the 1981 revision of the stage musical, the action starts at the end of the plot as Arthur is about to fight Mordred. Arthur asks that Merlin take his memory back to the beginning and the rest of the musical is told in  flashback from this frame story. This was a device adopted from the 1967 film adaptation. The 1981 revision also changes the sequence of some scenes especially in Act II. What follows is a synopsis of the original 1960 version.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Camelot (musical)](https://en.wikipedia.org/wiki/Camelot_%28musical%29) (CC BY-SA).

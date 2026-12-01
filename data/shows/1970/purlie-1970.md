@@ -1,30 +1,414 @@
 ---
-schema_version: 1
+schema_version: 2
 id: "bway-6793"
 title: "Purlie"
 slug: "purlie-1970"
+aliases: []
 show_type: "musical"
 production_type: "original"
-opening_date: "1970-03-15"
-closing_date: "1971-11-06"
-preview_date: null
-performances: 688
-intermissions: 1
-run_minutes: null
-theatre:
-  name: "Broadway Theatre"
-  city: "New York"
-  id: "5017"
-  verified: true
+is_revival: false
+status: "closed"
+dates:
+  preview_start: null
+  opening: "1970-03-15"
+  closing: "1971-11-06"
+counts:
+  previews: null
+  performances: 688
+  intermissions: 1
+runtime_minutes: null
+venues:
+  broadway:
+    - name: "Broadway Theatre (Broadway)"
+      city: "New York"
+      start: "1970-03-15"
+      end: "1971-11-06"
+      note: null
+  pre_broadway:
+    flagged: false
+    engagements: []
+  tours: []
+people:
+  cast:
+    - character: "Dancer"
+      performer: "Al Perryman"
+      person_id: "1654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Alyce Webb"
+      person_id: "4137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arlene Roland"
+      person_id: "6583"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Arlene Rowland"
+      person_id: "6585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Barbara Christopher"
+      person_id: "8175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie"
+      performer: "C David Colson"
+      person_id: "13712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carolyn Byrd"
+      person_id: "14989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purlie"
+      performer: "Cleavon Little"
+      person_id: "18945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ol' Cap'n"
+      performer: "Curt Williams"
+      person_id: "20122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Denise Elliott"
+      person_id: "22961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ella Thompson"
+      person_id: "29881"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "George Faison"
+      person_id: "38704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Idella"
+      performer: "Helen Martin"
+      person_id: "45420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Hope Clark"
+      person_id: "47229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ol' Cap'n"
+      performer: "\"i\" John Heffernan"
+      person_id: "57688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Judy Gibson"
+      person_id: "60783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Larry Vickers"
+      person_id: "64817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Lavinia Hamilton"
+      person_id: "65228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Church Soloist"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Loretta Abbott"
+      person_id: "68579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lutiebelle"
+      performer: "Melba Moore"
+      person_id: "78060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mildred Lane"
+      person_id: "79801"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Mildred Pratcher"
+      person_id: "79853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Milt Grayson"
+      person_id: "80043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Morris Donaldson"
+      person_id: "81846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Myrna White"
+      person_id: "83153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Missy"
+      performer: "Novella Nelson"
+      person_id: "85563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Peter Colly"
+      person_id: "89074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ray Pollard"
+      person_id: "91598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Purlie"
+      performer: "Robert Jackson"
+      person_id: "94297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitlow"
+      performer: "Sherman Hemsley"
+      person_id: "99790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Synthia Jackson"
+      person_id: "102746"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Swing Dancer"
+      performer: "Ted Goodridge"
+      person_id: "103210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gitlow"
+      performer: "Ted Ross"
+      person_id: "103269"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Tony Middleton"
+      person_id: "105936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Taylor"
+      person_id: "111589"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies: []
+  swings: []
+  standbys: []
+  creative:
+    - department: "music"
+      role: "orchestrator"
+      name: "Garry Sherman"
+      person_id: "37658"
+    - department: "music"
+      role: "composer"
+      name: "Gary Geld"
+      person_id: "37699"
+    - department: "music"
+      role: "musical director"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "lyricist"
+      name: "Peter Udell"
+      person_id: "89451"
+    - department: "music"
+      role: "music arranger (additional arrangements)"
+      name: "Ray Wright"
+      person_id: "91653"
+    - department: "direction"
+      role: "choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
+    - department: "direction"
+      role: "assistant to the choreographer"
+      name: "Mabel Robinson"
+      person_id: "71090"
+    - department: "design"
+      role: "hair designer"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "sound designer"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "lighting designer"
+      name: "Thomas Skelton"
+      person_id: "104756"
+  producers:
+    - role: "producer"
+      name: "Philip Rose"
+      person_id: "89832"
+  crew:
+    - role: "assistant stage manager"
+      name: "Charles Briggs"
+      person_id: "16006"
+    - role: "production stage manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "stage manager"
+      name: "Mortimer Halpern"
+      person_id: "81912"
+  orchestra: []
+  replacements: []
+box_office:
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
+wikipedia:
+  title: "Purlie"
+  url: "https://en.wikipedia.org/wiki/Purlie"
+  pageid: 925419
+  match_score: 4
+  summary: "Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, lyrics by Udell and music by Gary Geld. It is based on Davis's 1961 play Purlie Victorious."
+  plot: "Purlie is set in an era when Jim Crow laws still were in effect in the American South. Its focus is on the dynamic traveling preacher Purlie Victorious Judson, who returns to his small Georgia town hoping to save Big Bethel, the community's church, and emancipate the cotton pickers who work on oppressive Ol' Cap'n Cotchipee's plantation. With the assistance of Lutiebelle Gussie Mae Jenkins, Purlie hopes to pry loose from Cotchipee an inheritance due his long-lost cousin and use the money to achieve his goals. Also playing a part in Purlie's plans is Cotchipee's son Charlie, who ultimately proves to be far more fair-minded than his Simon Legree–like father and who saves the church from destruction with an act of defiance that has dire consequences for the tyrannical Cap'n."
+  awards_text: null
+awards: []
+source_material:
+  work: null
+  author: null
+adaptations: []
+recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
+gaps:
+  - "No preview start recorded; the preview count is also unknown."
+  - "No understudies, standbys or swings recorded."
+  - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
+  - "Casting-change dates and replacement timelines are not recorded."
+  - "Awards, source material, adaptations and recordings are not imported yet."
 sources:
-  - "obd-ibdb-2020"
+  - id: "obd-ibdb-2020"
+    fields:
+      - "dates"
+      - "venues"
+      - "production_type"
+      - "credits"
+      - "performances"
+  - id: "wikipedia"
+    fields:
+      - "summary"
+      - "plot"
+      - "awards_text"
 ---
 
 # Purlie
 
 *Original musical · opened 15 March 1970 at the Broadway Theatre (Broadway), New York*
+
+## Summary
+
+Purlie is a musical with a book by Ossie Davis, Philip Rose, and Peter Udell, lyrics by Udell and music by Gary Geld. It is based on Davis's 1961 play Purlie Victorious.
 
 ## Run
 
@@ -34,8 +418,14 @@ sources:
 | Previewed from | — |
 | Closed | 1971-11-06 |
 | Performances | 688 |
-| Theatre | Broadway Theatre (Broadway) |
+| Intermissions | 1 |
+| Runtime | unknown |
+| Broadway theatre | Broadway Theatre (Broadway), New York |
 | Status | closed |
+
+## Pre-Broadway
+
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -43,17 +433,47 @@ sources:
 | --- | --- |
 | Charlie | C David Colson |
 | Church Soloist | Linda Hopkins |
-| Dancer | Al Perryman, Arlene Roland, Arlene Rowland, Ella Thompson, George Faison, Harold Pierson, Hope Clark, Judy Gibson, Larry Vickers, Lavinia Hamilton, Loretta Abbott, Morris Donaldson, Myrna White, William Taylor |
-| Gitlow | Sherman Hemsley, Ted Ross |
+| Dancer | William Taylor |
+| Dancer | Al Perryman |
+| Dancer | Ella Thompson |
+| Dancer | George Faison |
+| Dancer | Harold Pierson |
+| Dancer | Hope Clark |
+| Dancer | Judy Gibson |
+| Dancer | Larry Vickers |
+| Dancer | Lavinia Hamilton |
+| Dancer | Arlene Roland |
+| Dancer | Arlene Rowland |
+| Dancer | Loretta Abbott |
+| Dancer | Morris Donaldson |
+| Dancer | Myrna White |
+| Gitlow | Ted Ross |
+| Gitlow | Sherman Hemsley |
 | Idella | Helen Martin |
 | Lutiebelle | Melba Moore |
 | Missy | Novella Nelson |
-| Ol' Cap'n | "i" John Heffernan, Curt Williams |
-| Purlie | Cleavon Little, Robert Jackson |
-| Singer | Alyce Webb, Barbara Christopher, Carolyn Byrd, Denise Elliott, Mildred Lane, Mildred Pratcher, Milt Grayson, Peter Colly, Ray Pollard, Synthia Jackson, Tony Middleton |
+| Ol' Cap'n | Curt Williams |
+| Ol' Cap'n | "i" John Heffernan |
+| Purlie | Cleavon Little |
+| Purlie | Robert Jackson |
+| Singer | Synthia Jackson |
+| Singer | Tony Middleton |
+| Singer | Carolyn Byrd |
+| Singer | Denise Elliott |
+| Singer | Alyce Webb |
+| Singer | Mildred Lane |
+| Singer | Mildred Pratcher |
+| Singer | Milt Grayson |
+| Singer | Barbara Christopher |
+| Singer | Peter Colly |
+| Singer | Ray Pollard |
 | Swing Dancer | Ted Goodridge |
 
-Roles are listed alphabetically; the source does not preserve billing order.
+Roles are alphabetical; the source does not preserve billing order.
+
+## Understudies, Standbys and Swings
+
+No understudies, standbys or swings recorded.
 
 ## Music
 
@@ -98,6 +518,10 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | production stage manager | Leonard Auerbach |
 | stage manager | Mortimer Halpern |
 
+## Orchestra
+
+No orchestra credits recorded.
+
 ## Other Credits
 
 | Role | Person |
@@ -110,17 +534,34 @@ Roles are listed alphabetically; the source does not preserve billing order.
 | source material (based on play) | Ossie Davis |
 | theatre owner / operator | The Shubert Organization |
 
-## Data gaps
+## Box Office
 
-- No preview date recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
+
+## Awards
+
+No structured award records imported yet; the article's awards text, when available, is stored under `wikipedia.awards_text`.
+
+## Adaptations and Recordings
+
+No cast recordings, film or television adaptations recorded yet.
+
+## Plot
+
+Purlie is set in an era when Jim Crow laws still were in effect in the American South. Its focus is on the dynamic traveling preacher Purlie Victorious Judson, who returns to his small Georgia town hoping to save Big Bethel, the community's church, and emancipate the cotton pickers who work on oppressive Ol' Cap'n Cotchipee's plantation. With the assistance of Lutiebelle Gussie Mae Jenkins, Purlie hopes to pry loose from Cotchipee an inheritance due his long-lost cousin and use the money to achieve his goals. Also playing a part in Purlie's plans is Cotchipee's son Charlie, who ultimately proves to be far more fair-minded than his Simon Legree–like father and who saves the church from destruction with an act of defiance that has dire consequences for the tyrannical Cap'n.
+
+## Data Gaps
+
+- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- Weekly grosses, ticket prices and attendance are not in the seed source.
-- Casting-change dates are not in the seed source.
-- Plot summary not yet imported.
+- No weekly grosses, ticket prices or attendance recorded.
+- Casting-change dates and replacement timelines are not recorded.
+- Awards, source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
-- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Unlicensed; see `docs/SOURCES.md` for provenance and constraints.
+- `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
+- `wikipedia` — [Purlie](https://en.wikipedia.org/wiki/Purlie) (CC BY-SA).
